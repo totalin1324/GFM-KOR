@@ -1,0 +1,33 @@
+key	hash	status	source	ko
+activate_disunited_kingdom_title	8f1b9eb80874	가져옴	dc20166	분열된 왕국 결정 활성화
+activate_disunited_kingdom_desc	7fc18a0f9f2e	가져옴	dc20166	이 결정은 '분열된 왕국'과 관련된 모든 선택적 결정을 보여줍니다. 다른 설정 결정과 마찬가지로 1837년 1월 1일에 사라집니다.\n\n§R이 결정을 사용할 경우 책임은 본인에게 있습니다! 확실히 게임의 분위기를 깨뜨릴 가능성이 있습니다...§!
+deactivate_disunited_kingdom_title	ec417db435f8	가져옴	dc20166	분열된 왕국 결정 비활성화
+deactivate_disunited_kingdom_desc	ac52009cd307	가져옴	dc20166	이 결정은 '분열된 왕국'과 관련된 모든 선택적 결정을 숨깁니다. 다른 설정 결정과 마찬가지로 1837년 1월 1일에 사라집니다.
+disunited_kingdom_release_CAN_title	42dcf8303495	가져옴	dc20166	분열된 왕국: 캐나다 독립
+disunited_kingdom_release_CAN_desc	21fbfcdec2fb	가져옴	dc20166	영국으로부터 캐나다와 모든 캐나다 소국들을 독립시킵니다.
+disunited_kingdom_play_CAN_title	1cdbee795eff	가져옴	dc20166	분열된 왕국: 캐나다 플레이
+disunited_kingdom_play_CAN_desc	b84bfe907fcd	가져옴	dc20166	캐나다로 플레이합니다!
+disunited_kingdom_release_IRE_title	1d6b992e1194	가져옴	dc20166	분열된 왕국: 아일랜드 독립
+disunited_kingdom_release_IRE_desc	d130c98a61c2	가져옴	dc20166	영국으로부터 아일랜드를 독립시킵니다. §R아일랜드, 스코틀랜드, 웨일스를 플레이하고 싶다면, '플레이' 결정을 누르기 전에 세 나라 모두 독립시키는 것을 권장합니다§!
+disunited_kingdom_play_IRE_title	ec92e5bf96e4	가져옴	dc20166	분열된 왕국: 아일랜드 플레이
+disunited_kingdom_play_IRE_desc	01051971aab2	가져옴	dc20166	아일랜드로 플레이합니다!
+disunited_kingdom_release_SCO_title	06f95ae80385	가져옴	dc20166	분열된 왕국: 스코틀랜드 독립
+disunited_kingdom_release_SCO_desc	e977601009f5	가져옴	dc20166	영국으로부터 스코틀랜드를 독립시킵니다. §R아일랜드, 스코틀랜드, 웨일스를 플레이하고 싶다면, '플레이' 결정을 누르기 전에 세 나라 모두 독립시키는 것을 권장합니다§!
+disunited_kingdom_play_SCO_title	2f70da36065e	가져옴	dc20166	분열된 왕국: 스코틀랜드 플레이
+disunited_kingdom_play_SCO_desc	740649a44e08	가져옴	dc20166	스코틀랜드로 플레이합니다!
+disunited_kingdom_release_WHA_title	62432e6e14cf	가져옴	dc20166	분열된 왕국: 웨일스 독립
+disunited_kingdom_release_WHA_desc	bd0503b8f1f7	가져옴	dc20166	영국으로부터 웨일스를 독립시킵니다. §R아일랜드, 스코틀랜드, 웨일스를 플레이하고 싶다면, '플레이' 결정을 누르기 전에 세 나라 모두 독립시키는 것을 권장합니다§!
+disunited_kingdom_play_WHA_title	e934e0f452db	가져옴	dc20166	분열된 왕국: 웨일스 플레이
+disunited_kingdom_play_WHA_desc	b5d69e0c3cdb	가져옴	dc20166	웨일스로 플레이합니다!
+disunited_kingdom_release_SAF_title	4243d895a1b9	가져옴	dc20166	분열된 왕국: 남아프리카 독립
+disunited_kingdom_release_SAF_desc	9903ae41f133	가져옴	dc20166	영국으로부터 남아프리카를 독립시킵니다.
+disunited_kingdom_play_SAF_title	9f1a09ad99ce	가져옴	dc20166	분열된 왕국: 남아프리카 플레이
+disunited_kingdom_play_SAF_desc	039b41b779be	가져옴	dc20166	남아프리카로 플레이합니다!
+disunited_kingdom_release_AST_title	f19875b45935	가져옴	dc20166	분열된 왕국: 호주 독립
+disunited_kingdom_release_AST_desc	cf46fcd8bcc0	가져옴	dc20166	영국으로부터 호주를 독립시킵니다.
+disunited_kingdom_play_AST_title	d72bbe268490	가져옴	dc20166	분열된 왕국: 호주 플레이
+disunited_kingdom_play_AST_desc	d8de231549bd	가져옴	dc20166	호주로 플레이합니다!
+disunited_kingdom_release_NZL_title	1ff793d54bdc	가져옴	dc20166	분열된 왕국: 뉴질랜드 독립
+disunited_kingdom_release_NZL_desc	0828729dd538	가져옴	dc20166	영국으로부터 뉴질랜드를 독립시킵니다.
+disunited_kingdom_play_NZL_title	17213317e774	가져옴	dc20166	분열된 왕국: 뉴질랜드 플레이
+disunited_kingdom_play_NZL_desc	1e4c3f58483f	가져옴	dc20166	뉴질랜드로 플레이합니다!

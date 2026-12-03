@@ -1,0 +1,316 @@
+key	hash	status	source	ko
+SUPPLY_OWNER	719379ae1580	가져옴	dc20166	소유국:
+SUPPLY_ALLIED	ab5c1882570e	가져옴	dc20166	동맹국:
+SUPPLY_ACCESS	2121af6bb1c2	가져옴	dc20166	군사통행권:
+SUPPLY_CONTROLLER	453451b58e23	가져옴	dc20166	통제국:
+SUPPLY_CONTROLLER_ALLIANCE	51c7410449b8	가져옴	dc20166	통제국(동맹국):
+SUPPLY_SIEGE	66ec690576a8	가져옴	dc20166	포위:
+SUPPLY_CORE	020c60da15d5	가져옴	dc20166	코어:
+fascist_uh	8d959e36627a	가져옴	dc20166	파쇼는 사회 개혁의 시행과 정치개혁의 후퇴를 지지합니다. 그러나 여당이 아니면 어떠한 개혁도 반대합니다.
+reactionary_uh	6e28c507bbb2	가져옴	dc20166	반동주의자는 모든 개혁의 시행을 반대하며, 동시에 후퇴를 지지합니다.
+conservative_uh	25a8511f3702	가져옴	dc20166	보수주의자는 현상 유지를 선호합니다. 그러나 불만도가 높으면 정치개혁의 후퇴를 지지합니다.
+socialist_uh	a03f1ea45eba	가져옴	dc20166	사회주의자는 사회개혁의 시행을 지지합니다. 그러나 불만도가 높으면 정치개혁의 후퇴를 지지합니다.
+communist_uh	2a55fdd3bd3f	가져옴	dc20166	공산주의자는 사회개혁의 시행과 정치개혁의 후퇴를 지지합니다.
+liberal_uh	9c6bd65ed761	가져옴	dc20166	자유주의자는 정치개혁의 시행을 지지합다. 그러나 불만도가 높으면 사회개혁의 시행도 지지합니다.
+radical_uh	41f91f43a7d6	가져옴	dc20166	급진주의자는 더 많은 정치 및 사회 개혁을 입법하기를 원합니다.
+RP_ACCUMULATED	5262b383686e	가져옴	dc20166	사용하지 않은 연구점이 §Y$VAL$§W 쌓여있습니다.
+WEGAINCB_SETUP	392fa5640598	가져옴	dc20166	우리나라가 전쟁명분을 획득했을 때
+WEGAINCB_1	c396042f860d	가져옴	dc20166	전쟁명분
+WEGAINCB_2	c1bca07d8d2d	가져옴	dc20166	$ENEMY$에 대해
+WEGAINCB_4	b51c31d9cefe	가져옴	dc20166	전쟁명분을
+WEGAINCB_5	de1aea395c28	가져옴	dc20166	획득했습니다.
+WEGAINCB_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+WEGAINCB_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+WEGAINCB_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+ADJ_FORT_EXTRA_ATTR	aace3b678926	가져옴	dc20166	그리고 적대적인 인접 요새로부터 §R+$VAL$%§W 오릅니다.
+IS_NOT_ACCEPTED_CULTURE_POP	39375117b350	가져옴	dc20166	 소수 문화\n
+IS_ACCEPTED_CULTURE_POP	abe22b6fb99e	가져옴	dc20166	 수용 문화\n
+IS_NOT_PRIMARY_CULTURE_POP	d9041e0ce79c	가져옴	dc20166	 핵심문화(§Y$NAME$§W)가 아닙니다.\n
+IS_PRIMARY_CULTURE_POP	ce43bee1faa0	가져옴	dc20166	 핵심 문화(§Y$NAME$§W)입니다\n
+digin	21fa9b3b59cb	가져옴	dc20166	참호
+terrain	e7d721bc9ae7	가져옴	dc20166	지형
+crossing	606e4664f28e	가져옴	dc20166	도하
+total_occupation	e1866975b6c0	가져옴	dc20166	점령된 본국 지역
+total_blockaded	7794ed9ce0bc	가져옴	dc20166	봉쇄된 본국 항구
+PW_SLAVE_STATE	d044b78cfd01	가져옴	dc20166	노예주
+CURR_REL_TT	3baa12f56e5a	가져옴	dc20166	현재 관계입니다.
+great_power	107bbd3547ab	가져옴	dc20166	강대국
+second_power	fe97163a2125	가져옴	dc20166	지역강국
+civ_nation	e392b6f4803e	가져옴	dc20166	문명국
+unciv_nation	bdd17494b738	가져옴	dc20166	비문명국
+REB_TYPE_SIZE	76d00f151e3c	가져옴	dc20166	§Y반군 후원자§W
+REB_TYPE_POWER	ece7027fa589	가져옴	dc20166	§Y반군 세력§W
+PRODUCTION_MUST_PORT_ONLY	54332a4f1d2f	가져옴	dc20166	항구에서만 생산합니다.\n
+POPULATION_CHANGED_BY	ea92b8caee94	가져옴	dc20166	인구 변동
+COMBAT_LEADER_MOD	e26c936bbeca	가져옴	dc20166	지휘관
+POLITICS_CANNOT_SET_RULING_PARTY_IN_ELECTION	0992b70fab75	가져옴	dc20166	선거를 진행하는 동안에는 여당을 변경할 수 없습니다.
+IS_NOT_OVERSEAS	a5bee1ffcc42	가져옴	dc20166	 비해외
+IS_OVERSEAS	9f6e99dd2444	가져옴	dc20166	 해외
+SHIP_SUB_NAME	58037b4a1f38	가져옴	dc20166	제$NUM$$HOME$$TYPE$
+FOLLOWING_HAVE_CLAIMS	11cdf5af9c66	가져옴	dc20166	영유권을 주장하는 국가들의 목록입니다.
+COUNTRY_IS_NOT_CULTURE	f5feacb8f691	가져옴	dc20166	비핵심 문화: 
+COUNTRY_IS_CULTURE	0a460553c4dc	가져옴	dc20166	핵심 문화: 
+NO_ASSIM_NOW	7a4a0818e9d7	가져옴	dc20166	동화되지 않고 있음
+MODIFIER_LOCAL_REPAIR	23e6b2ea68e2	가져옴	dc20166	전함 수리 속도
+BADBOY_DRO_1	a24a084871b9	가져옴	dc20166	월간 악명 변동:\n
+REGIMENT_SIZE	2816b16f638f	가져옴	dc20166	현재 병력: §Y$SIZE$§W\n
+CURRENT_MORALE	21c2b46dc201	가져옴	dc20166	조직력: §Y$SIZE$§W/$MAX$\n
+SUPPLY_COST	bca65958863e	가져옴	dc20166	보급비
+BREAKCOUNTRY_SETUP	35b1b2c3f88c	가져옴	dc20166	반군이 우리나라에서 자신들의 요구를 관철했을 때
+BREAKCOUNTRY_HEADER	257eafe0de4b	가져옴	dc20166	$CAPITAL$의 보고서
+BREAKCOUNTRY_1	60725674d3fa	가져옴	dc20166	반군 승리!
+BREAKCOUNTRY_2	a5304966b060	가져옴	dc20166	$MONARCHTITLE$, $FACTION$이(가) $EFFECTS$을(를) 관철했습니다!
+BREAKCOUNTRY_LOG	e47d34add05f	가져옴	dc20166	$FACTION$이(가) 자신들의 요구를 관철했습니다!
+BREAKCOUNTRY_BTN1	e8f7b59fd1ab	가져옴	dc20166	끔찍하군!
+BREAKCOUNTRY_BTN2	e8f7b59fd1ab	가져옴	dc20166	끔찍하군!
+BREAKCOUNTRY_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+BREAKCOUNTRYOTHER_SETUP	ef8a486bab8c	가져옴	dc20166	반군이 다른 국가에서 자신들의 요구를 관철했을 때
+BREAKCOUNTRYOTHER_HEADER	79b094964b70	가져옴	dc20166	대사 보고서
+BREAKCOUNTRYOTHER_2	f182b7d826f6	가져옴	dc20166	$FACTION$이(가) $OTHER$에서
+BREAKCOUNTRYOTHER_3	6627a6d88e16	가져옴	dc20166	$EFFECTS$을(를)
+BREAKCOUNTRYOTHER_4	80e26821a7d9	가져옴	dc20166	관철했습니다.
+BREAKCOUNTRYOTHER_LOG	7d3266a51fdc	가져옴	dc20166	$FACTION$이(가) $OTHER$에서 자신들의 요구를 관철했습니다!
+BREAKCOUNTRYOTHER_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+BREAKCOUNTRYOTHER_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+BREAKCOUNTRYOTHER_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+INVENTION_SETUP	50b632cd48c8	가져옴	dc20166	우리가 새로운 발명품을 발명했을 때
+INVENTION_HEADER	24f4853052a9	가져옴	dc20166	보고
+INVENTION_1	43a89e46a56b	가져옴	dc20166	중요한 발견
+INVENTION_2	78ec7aeb5e72	가져옴	dc20166	우리 과학자들이
+INVENTION_3	24bbae549c6e	가져옴	dc20166	$INVENTION$을(를) 발견했습니다.
+INVENTION_5	f3a9bae72f90	가져옴	dc20166	효과 -
+INVENTION_LOG	5e64d238ce6b	가져옴	dc20166	우리나라가 $INVENTION$의 작동 원리를 발견했습니다.
+INVENTION_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+INVENTION_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+INVENTION_BTN3	dc3decbb9384	가져옴	dc20166	세부사항
+revanchism	3111b68b0fef	가져옴	dc20166	보복주의
+plurality	d86b699589df	가져옴	dc20166	다양성
+UW_AASIGN	411bbf320f9a	가져옴	dc20166	지휘관 자동 배치
+ATTR_SAFE_RANGE	724695d3cce8	가져옴	dc20166	보급선 범위와 해안 근처에 있는 함대는 어떤 피해도 받지 않습니다.
+TECHNOLOGYVIEW_HAVE_NOT_YEAR	34f4bec10e1f	가져옴	dc20166	§Y$YEAR$§W년 이후에 연구할 수 있습니다.
+ENCOURAGEMENT_FOR	5849bbddb87d	가져옴	dc20166	육성: 
+IS_NOT_PRIMARY_CULTURE	997d09536408	가져옴	dc20166	 §Y$NAME$§W이(가) 핵심 문화가 아닙니다.\n
+IS_PRIMARY_CULTURE	5db953955f05	가져옴	dc20166	 §Y$NAME$§W이(가) 핵심 문화입니다.\n§Y
+IS_NOT_ACCEPTED_CULTURE2	151ede27ae35	가져옴	dc20166	 §Y$NAME$§W이(가) 소수 문화입니다.\n
+IS_ACCEPTED_CULTURE2	639098504d21	가져옴	dc20166	 §Y$NAME$§W이(가) 수용 문화입니다.\n
+ALL_COUNTRIES_EFF	b5fccc286fd7	가져옴	dc20166	 전체 국가
+GETTING_ONLY_NEEDS	a3d8b9e7fc37	가져옴	dc20166	$NEED$ 욕구 충족량: §Y$VAL$%§W
+tutorial_chapter_introduction	72818c66e228	가져옴	dc20166	도입부가 끝났습니다.
+tutorial_end_of_chapter	5778760f036b	가져옴	dc20166	연습이 끝났습니다.
+WARDIALOG_TRUCE	e9f2a8f34b99	가져옴	dc20166	휴전국: 
+WARDIALOG_NOCB	d0ec6fc14c45	가져옴	dc20166	전쟁명분 없음: 
+DIPLOMACY_INFAMY2	dcc5694a0b0b	가져옴	dc20166	악명: §Y$VALUE$§W
+DIPLOMACY_PRESTIGE2	0c184059df2e	가져옴	dc20166	위신: $VALUE$
+DIPLOMACY_MILITANCY2	b8205672f912	가져옴	dc20166	불만도: $VALUE$
+REMOVE_DIPLOMACY_WARDIALOG_ALLIES	d7d9ce7031bc	가져옴	dc20166	§Y$COUNTRY$§W의 동맹국:
+REMOVE_DIPLOMACY_WARDIALOG_NUM_ALLIES	a2187abc0ca8	가져옴	dc20166	§Y$COUNTRY$§W의 동맹국: §Y$NUM$§W개국
+DIPLOMACY_WAR_HASTRUCE	99f15dd0193a	가져옴	dc20166	§R§Y$COUNTRY$§R과(와) 휴전 중입니다.(만료일: §Y$DATE$§R) 전쟁을 선포하면 위신에 상당한 타격을 입습니다.
+REMOVE_DIPLOMACY_DAILYINFLULENCE_GAIN	f646f7840ec0	가져옴	dc20166	매일마다 §Y$COUNTRY$§W에 영향력을 §Y$NUM$§W 투사합니다.
+tutorial_chapter_budget_victoria	dd110f5568f9	가져옴	dc20166	중급 예산 연습이 끝났습니다.
+NO_RELEASEABLE_NATIONS	c577da498ce3	가져옴	dc20166	해방할 국가가 없습니다.
+DIPLOMACY_CALL_ALLIES_NOT_LEADER	01464a04b0f7	가져옴	dc20166	전쟁주도국이 아니므로 동맹국을 소집할 수 없습니다.
+LEDGER_NEXT	bc981983e7f5	가져옴	dc20166	다음
+LEDGER_PREV	50f94286ba30	가져옴	dc20166	이전
+COUNTRYALERT_CanIncreaseOpinion	373c5c2cd0d9	가져옴	dc20166	§Y발언력§W을 높이거나, §Y영향권§W에 편입할 국가가 있습니다.
+COUNTRYALERT_NO_CanIncreaseOpinion	80fbb6bfb62f	가져옴	dc20166	§Y발언력§W을 높이거나, §Y영향권§W에 편입할 국가가 없습니다.
+COLONY_SUCCESS_LOG	423ac4acbf13	가져옴	dc20166	우리나라가 $TARGET$을(를) 식민화했습니다.
+COLONY_FAIL_LOG	40aa8d656826	가져옴	dc20166	$OTHER$이(가) 우리보다 먼저 $TARGET$을(를) 식민화했습니다.
+american_cultures	c929305a2f3b	가져옴	dc20166	미국 문화
+CANT_USE_LAST_WAR_GOALS	2212c9e6877f	가져옴	dc20166	해당 전쟁목표를 선택하면 전쟁을 끝낼 수 있으나, 이는 전쟁주도국과 평화조약을 맺어야만 가능합니다.
+tut_6a_13	1c0e16f3d358	가져옴	dc20166	벨기에의 산업 생산량을 향상시키려면 직공이 필요합니다. 기술자 아이콘을 클릭해 해당 중점을 설정하세요.
+CANCELALLIANCE_THEY_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CANCELALLIANCE_THEY_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
+tut_1b_19	fc4f75efe3e9	가져옴	dc20166	수동으로 장군을 배치하고, 여단을 선택하세요.
+TOPBAR_DEC_SPEED	628a1602778f	가져옴	dc20166	속도 감소
+fort	e57965f736d2	가져옴	dc20166	방어시설
+fort_short	e57965f736d2	가져옴	dc20166	방어시설
+IS_GREAT_NATION	99aa08f3c3ad	가져옴	dc20166	: 강대국
+NO_DEMOTION	0e8a25968106	가져옴	dc20166	이달에는 강등되지 않습니다.
+NO_PROMOTION	bc8b99f5d6ff	가져옴	dc20166	이달에는 승격되지 않습니다.
+INCREASEOPINION_THEY_ACCEPT_MAP	164198596f02	가져옴	dc20166	발언력 확대
+INCREASEOPINION_WE_ACCEPT_MAP	164198596f02	가져옴	dc20166	발언력 확대
+DECREASEOPINION_THEY_ACCEPT_MAP	bcae8d669fd2	가져옴	dc20166	발언력 축소
+DECREASEOPINION_WE_ACCEPT_MAP	bcae8d669fd2	가져옴	dc20166	발언력 축소
+ADDTOSPHERE_THEY_ACCEPT_MAP	78256770de76	가져옴	dc20166	영향권 편입
+ADDTOSPHERE_WE_ACCEPT_MAP	78256770de76	가져옴	dc20166	영향권 편입
+REMOVEFROMSPHERE_THEY_ACCEPT_MAP	10c48c2193e1	가져옴	dc20166	영향권 이탈
+REMOVEFROMSPHERE_WE_ACCEPT_MAP	10c48c2193e1	가져옴	dc20166	영향권 이탈
+INCREASERELATION_THEY_ACCEPT_MAP	ab9918d56ed1	가져옴	dc20166	관계 개선
+INCREASERELATION_WE_ACCEPT_MAP	ab9918d56ed1	가져옴	dc20166	관계 개선
+DECREASERELATION_THEY_ACCEPT_MAP	7b04df101aa1	가져옴	dc20166	관계 악화
+DECREASERELATION_WE_ACCEPT_MAP	7b04df101aa1	가져옴	dc20166	관계 악화
+WETARGET_DISCREDIT_MAP	5709aed5aeaf	가져옴	dc20166	발언력 실추!
+WETARGET_EXPELADVISORS_MAP	580076b44048	가져옴	dc20166	고문 추방!
+WETARGET_BANEMBASSY_MAP	20362924e851	가져옴	dc20166	대사 추방!
+WETARGET_DECREASEOPINION_MAP	0a3844b2f2ee	가져옴	dc20166	발언력 감소!
+WETARGET_REMOVEFROMSPHERE_MAP	a567c59df1b9	가져옴	dc20166	영향권 이탈!
+WAR_GOOD_RELATION	6d6d42838392	가져옴	dc20166	좋은 관계(§Y$REL$§W), 평균 의식도(§Y$CON$§W): 
+make_slave	15f1b96588c6	가져옴	dc20166	노예주 설립
+make_free	fb18f4600848	가져옴	dc20166	자유주 설립
+POP_OTHER_CULT	6e6a6f2086bb	가져옴	dc20166	기타
+BLOCKADED_PEACE	70c9af2cb31a	가져옴	dc20166	봉쇄됨
+PRODUCTION_DESTROY_FACTORY_BECAUSE_TOOLTIP	45fe69cf1f04	가져옴	dc20166	해당 공장을 철거할 수 있습니다.\n이유:\n
+PRODUCTION_NOT_DESTROY_FACTORY_BECAUSE_TOOLTIP	45fe69cf1f04	가져옴	dc20166	해당 공장을 철거할 수 없습니다.\n이유:\n
+RULE_DESTROY_FACTORY	68e930018eba	가져옴	dc20166	공장 철거
+INCREASE_RELATION_MAX	ad6f41ebfe54	가져옴	dc20166	관계 개선 불가능: 
+DECREASE_RELATION_MAX	dc0a237b4f66	가져옴	dc20166	이미 관계가 최악입니다: 
+BANKRUPTCY_SETUP	87c6875ec244	가져옴	dc20166	우리나라가 파산했을 때
+BANKRUPTCY_1	1e1b5f39edd4	가져옴	dc20166	비보!
+BANKRUPTCY_2	58022bd546b1	가져옴	dc20166	파산을 선언할 수 밖에 없습니다.
+BANKRUPTCY_3	77b0d64ddec1	가져옴	dc20166	우리의 모든 채무는 사라지겠지만,
+BANKRUPTCY_4	6288db728d5c	가져옴	dc20166	국민들에게 큰 우려를 아기할 것이며
+BANKRUPTCY_5	95f084303155	가져옴	dc20166	우리의 위신 또한 크게 떨어질 것입니다.
+BANKRUPTCY_6	5c34ccff575a	가져옴	dc20166	마지막으로 은행에서 돈을 빌리기도 어려워질 것입니다.
+BANKRUPTCY_LOG	4bb47f43d8b1	가져옴	dc20166	우리나라가 파산했습니다.
+BANKRUPTCY_BTN1	a2a7fcb9617a	가져옴	dc20166	이런...
+THEY_BANKRUPTCY_SETUP	b4464bcd1770	가져옴	dc20166	다른 국가가 파산했을 때
+THEY_BANKRUPTCY_1	7e98f1a15a01	가져옴	dc20166	파산!
+THEY_BANKRUPTCY_2	7ac8e0daa41e	가져옴	dc20166	$COUNTRY$이(가)
+THEY_BANKRUPTCY_3	c8e7f40fad75	가져옴	dc20166	파산을 선언했습니다.
+THEY_BANKRUPTCY_LOG	850fe0dc2bbc	가져옴	dc20166	$COUNTRY$이(가) 파산했습니다.
+THEY_BANKRUPTCY_BTN1	b0a98216a324	가져옴	dc20166	확인
+LIT_CHANGE	9ced68024747	가져옴	dc20166	월간 변동
+DIPLOMACY_CANNOT_SET_PRIO_BANNED	a3b75ac1143d	가져옴	dc20166	대사가 추방됐으므로 영향력을 투사할 수 없습니다.
+PROV1723	0542768f110b	가져옴	dc20166	발보아
+PROV353	e7c2fd80fcef	가져옴	dc20166	사레마
+MILITARY_MOBILIZE	340f9165ec40	가져옴	dc20166	동원령 선포
+MILITARY_MOBILIZE_DESC	8c0caadc5d85	가져옴	dc20166	전시에는 상비군과는 별도로 징병을 통해 추가적으로 병력을 투입할 수 있습니다. 일단 예비군들을 주요 도심에 집결시키고 전면전에 대한 대비를 시작합니다. 상당한 규모의 침략을 극복하는데는 필수적이겠지만, 동시에 국가 경제에 미치는 악영향을 항상 경계해야 합니다.
+MILITARY_DEMOBILIZE	f4b8c6ddede4	가져옴	dc20166	동원령 해제
+MILITARY_DEMOBILIZE_DESC	809345f58986	가져옴	dc20166	예비군을 해산해 집으로 돌려보냅니다. 전쟁으로 황폐해진 나라들은 하루 빨리 전쟁을 끝내기를 갈망하지만, 그 전에 전쟁에서 승리하는 것이 우선입니다.
+BE_TECH	4d646f727d7f	가져옴	dc20166	기술:
+BE_INVENT	d331fbf4beac	가져옴	dc20166	발명:
+TOPBAR_DIPLOPOINTS_GAIN	06dcd00ca9cc	가져옴	dc20166	월간 획득: §Y$VALUE$§W점
+TOPBAR_DIPLOPOINTS_BASEGAIN	c9459c793c69	가져옴	dc20166	기본 획득: §Y$VALUE$§W점
+MOBILISE	8751dea4b8ec	가져옴	dc20166	동원령 선포
+DEMOBILISE	17008b897044	가져옴	dc20166	동원령 해제
+THE_WORLD_IN	42d7d614457a	가져옴	dc20166	$YEAR$년의 세계
+TECHNOLOGY_ACTIVATION_YEAR	2809dccb5f45	가져옴	dc20166	활성화 연도:
+TECHNOLOGY_RESEARCH_POINTS	7dd7ff86fcd6	가져옴	dc20166	연구점:
+tut_8c_12	f88472fd1aec	가져옴	dc20166	빅토리아2에서는 개전할 때 전쟁목표를 설정해야 합니다. 선전포고 창 오른쪽에서 보이는 전쟁 목표만 선택할 수 있습니다. 이러한 전쟁목표는 여러분이 평화롭게 요구할 유일한 것이라는 것을 명심하세요. \n전쟁목표를 확인하려면 전쟁을 클릭하세요.
+tut_6b_14	0d4cfc79548b	가져옴	dc20166	계속하려면 다음을 클릭하세요.
+tut_8a_7	b2827590bb60	가져옴	dc20166	영국과 동맹을 맺으려면 외교적 조치가 필요합니다. 외교적 행동은 동맹 요청에서 선전포고에 이르기까지 무엇이든 가능합니다. 외교적 행동을 취하려면 매달 축적되는 외교점이 필요합니다. 상단표시줄에서 외교를 보면, 우리는 연구점을 동맹 제안에 필요한 1점 이상 가지고 있음을 알 수 있습니다. 영국과의 동맹을 제안하려면 먼저 동맹 제안을 누른 다음 수락 버튼을 누르세요.
+TEMP_NEXT	bc981983e7f5	가져옴	dc20166	다음
+bad_debter	40af5cac8c54	가져옴	dc20166	나쁜 채무국
+bad_debter_desc	f5e7127a60c6	가져옴	dc20166	파산 전적으로 인해 은행들이 차관 도입에 더 높은 이자를 요구합니다.
+MUST_NEGOTIATE_WITH_WAR_LEADER	7a9aa5aa90ed	가져옴	dc20166	전쟁주도국이 아니므로 적 진영의 §Y전쟁주도국§W과 협상해야 합니다.
+BAD_ADJ	b50963459042	가져옴	dc20166	바덴령
+WAR_LEADER	b66ba2cbf74e	가져옴	dc20166	§Y전쟁주도국§W
+MUST_NEGOTIATE_WITH_WAR_LEADER_NO_LEFTOVER_WARGOALS	d8255e459f8e	가져옴	dc20166	§Y$COUNTRY$§W과(와) 평화 협정을 맺은 후에는 적 진영의 §Y전쟁주도국§W과 협상해야 합니다.
+WARGOAL_DEMAND	17266addba1d	가져옴	dc20166	§Y$COUNTRY$§W이(가) §Y$ENEMY$§W에게 해당 사항을 요구합니다.
+POP_DETAILS_PROMOTIONS	8b24725d6218	가져옴	dc20166	승격:
+POP_DETAILS_DEMOTIONS	36bb25ac7c02	가져옴	dc20166	강등:
+NO_WAR_SPHERE_LEADER	8909bdba8e4d	가져옴	dc20166	영향권 맹주에게는 전쟁을 선포할 수 없습니다.
+EVTNAME15310	56788e345d04	가져옴	dc20166	지하대학
+GO_TO_DIPLOMACY	b09338583b8e	가져옴	dc20166	외교 참조
+PROVINCE_CONTROL_DAYS_LATER_THAN	fc5c13360b12	가져옴	dc20166	최근 §Y$DAYS$§W일 동안 지역의 소유국이 바뀌지 않았습니다.\n
+PROVINCE_CONTROL_DAYS	147368e2437c	가져옴	dc20166	최근 §Y$DAYS$§W일 동안 지역의 소유국이 바뀌었습니다.\n
+ENFORCE_DEMANDS_TRIGGER	ada7a177d2c4	가져옴	dc20166	반군 승리 조건:
+tut_1a_40	6e0bb140dba1	가져옴	dc20166	이동 화살표가 보이면 게임을 재개하세요.
+EVTNAME15060	14bff60b7dd5	가져옴	dc20166	첫번째 농민은행
+POLITICS_REFORMS	c020c5158031	가져옴	dc20166	개혁
+POLITICS_RELEASE_NATIONS	d4f6307d1c57	가져옴	dc20166	해방
+MILITARY_LEADER_NAME_TOOLTIP	bc0f800a4cf9	가져옴	dc20166	§Y$NAME$§W이(가) §Y$LOCATION$§W에서 §Y$ARMY$§W을(를) 지휘합니다.
+EVTNAME19310	2014abf8c486	가져옴	dc20166	천명
+EVTOPTA19310	80519cae3a2f	가져옴	dc20166	좋아!
+EVTNAME19320	79d0a21c2c52	가져옴	dc20166	태양의 제국
+EVTDESC19320	57872907a5b9	가져옴	dc20166	태양이 떠오르는 나라 일본. 양이가 흑선을 이끌고 연안에 나타난 이후, 몇 년 동안 일본은 강대한 서구의 뒤를 쫓았습니다. 최근 강대국으로의 상승은 이를 바꿔놓았습니다. 이제 강대국 일본의 신성한 영토를 침범하려는 모든 무모한 양이들을 격퇴하고 물리칠 신의 바람이 되어 주십시오!
+EVTOPTA19320	1c588b1b9ddd	가져옴	dc20166	반자이!
+form_union_nation_title	2c2a203c90f5	가져옴	dc20166	$CULTURE_GROUP_UNION$ 결성
+form_union_nation_desc	d6510d75ced8	가져옴	dc20166	동포 사이에서 우세한 지위를 가진다면 $CULTURE_GROUP_UNION$을(를) 결성할 수 있게 됩니다.
+BE_SECOND_RANK	fe97163a2125	가져옴	dc20166	지역강국
+COUNTRYALERT_HasUnemployedWorkers	fe9d14a85e91	가져옴	dc20166	실업자 목록:
+REMOVE_TOPBAR_POPULATION	4c314646e4ab	가져옴	dc20166	현재 인구는 $CURR$ 명 입니다. 어제부터의 변화는 $CHANGE$ 명 입니다.
+TOPBAR_POPULATION_VISUAL	6c763c4b72c6	가져옴	dc20166	총인구: $CURR$명
+BUILD_COLONIAL	dddae25be413	가져옴	dc20166	비식민주
+EVTDESC60080	9a579df24f05	가져옴	dc20166	최근 $COUNTRY$이(가) 침묵하고 있다는 섬뜩한 느낌이 들었습니다. 자유로운 의견 교환이 이뤄지던 거리 모퉁이, 버스 정류장, 술집, 대학 등에서 이제는 침묵의 소리만이 메아리를 울립니다. 점점 더 분명해지는 결론은 $COUNTRY$의 민주주의적 전통이 뒤집혔다는 것입니다. 최소한 $COUNTRY$에서, 국민을 위한, 국민의 정부는 사라졌습니다.
+EVTOPTA60080	d7746aa150d5	가져옴	dc20166	우하하하하!
+EVTNAME14210_sub	3584c92b525e	가져옴	dc20166	"그들 모두가 '평화의 기회를!""라고 외치고 있습니다"
+EVTNAME14040	312f9631d347	가져옴	dc20166	사랑과 전쟁
+REL_SPHERE_OF_INFLUENCE	3d4f2dc66191	가져옴	dc20166	영향권
+tut_3a_21b	4285a9ea70f6	가져옴	dc20166	차관 도입 버튼을 누르고 때까지 슬라이더를 당겨서 원하는만큼 대출금을 설정하고 확인을 누르세요.
+REVANCHISM_EXPLANATION	30ff297610f2	가져옴	dc20166	프랑스어로 '보복'을 뜻하는 'Revanchism'에서 유래한 보복주의는 타국에 빼앗긴 영토의 탈환을 염원하는 현상을 일컫습니다. 우리 민족은 사랑과 전쟁과 평화 속에서 성스러운 땅을 되찾기 위해 기꺼이 더 큰 희생을 치를 준비가 되어있습니다.
+EVTNAME14120_sub	4a4c946be9aa	가져옴	dc20166	지방 선거에서의 종교정책 논의
+tut_8c_10	8580651728da	가져옴	dc20166	하지만, 아직 늦지 않았습니다. 이 재앙을 피하는 한 가지 방법은 물론 전쟁입니다. 자신의 위신을 높이기 위한 전쟁, 아니면 다른 사람의 위신을 떨어뜨리기 위한 전쟁입니다. 전쟁에 대해 좀 이야기해보죠. 프랑스를 찾아 전쟁을 선포합시다. 선전포고, 전쟁 목표 선택, '확인'을 클릭하세요.
+BE_GREAT_POWER	107bbd3547ab	가져옴	dc20166	강대국
+DIPLOMACY_GREATNATION_STATUS	107bbd3547ab	가져옴	dc20166	강대국
+WE_NO_LONGER_GREAT_POWER_2	0b6ffc18d4c9	가져옴	dc20166	우리나라가 강대국의 대열에서 탈락하면서
+THEY_NO_LONGER_GREAT_POWER_3	0b6ffc18d4c9	가져옴	dc20166	강대국의 대열에서 탈락하면서
+WE_BECAME_GREAT_POWER_2	776ef761d4af	가져옴	dc20166	그러므로 이제부터 강대국으로 간주됩니다!
+SERVER_LOST_DESC	914fa35fe2d8	가져옴	dc20166	서버와의 연결이 끊겼습니다. 게임을 저장하거나 계속을 선택하고 이 창을 닫을 수 있습니다. 게임을 계속하려면 기존 게임을 종료하고 다시 방을 열어야 합니다.
+MODIFIER_GLOBAL_POP_MILITANCY_MODIFIER	22d0dbad65ec	가져옴	dc20166	주민 불만도
+MODIFIER_GLOBAL_POP_CONSCIOUSNESS_MODIFIER	40dfb06acaaf	가져옴	dc20166	주민 의식도
+global_liberal_agitation	65d88d097d53	가져옴	dc20166	자유주의자들의 소요
+desc_global_liberal_agitation	bddef4ef62c5	가져옴	dc20166	선동가들이 자유주의 혁명의 대의명분을 주장하고 있습니다.
+COMBATEND_INITIAL	f145cc6f22ec	가져옴	dc20166	총병력
+COMBATEND_CASUALTIES	f8434f3d0373	가져옴	dc20166	사망자
+COMBATEND_SURVIVORS	ccb839754eef	가져옴	dc20166	생존자
+cavours_diplomacy_title	c046833c1128	가져옴	dc20166	카보우르의 외교
+cavours_diplomacy_desc	0cbeba160238	가져옴	dc20166	사르데냐 왕국의 수상인 카보우르 백작 카밀로 벤소는 이탈리아 통일운동의 주역입니다. 특히 외교력에 대해서는 제2차 이탈리아 독립전쟁에서 프랑스 나폴레옹 3세의 지지를 확보한 것이 유명합니다.
+EVTOPTA36898	3d8133986aec	가져옴	dc20166	빅토리아 여왕!
+EVTNAME11100	d5fe0437afaa	가져옴	dc20166	$FROMCOUNTRY$ 의회
+EVTDESC11100	1efb0da95625	가져옴	dc20166	$CULTURE_GROUP_UNION$ 내에서의 거대한 자유주의적인 민족주의의 물결이 $FROMCOUNTRY$ 정부를 무너뜨렸습니다. $CULTURE_GROUP_UNION$의 대표들이 소집되었습니다. 이 의회는 국가가 하나의 깃발 아래 단결해야 할 때라고 판단했습니다. 의회는 이 $CULTURE_GROUP_UNION$의 왕관을 우리에게 제공했습니다. 이를 수락한다면 국제적인 경종을 울리게 할 것이고, 혁명가들에게 정치적인 보상을 요구하게 될 것입니다.
+EVTOPTA11100	fcfdd1467894	가져옴	dc20166	만세!
+EVTOPTB11100	eb52a59747b6	가져옴	dc20166	시궁창과 운명을 함께할 생각은 없다.
+IS_IN_A_SPHERE	921057c0e40a	가져옴	dc20166	 영향권에 속합니다
+PROVINCEVIEW_SUPPLY_LIMIT	8271c39763d6	가져옴	dc20166	보급 한계:
+PRODUCTION_COST_REOPEN	014562f198d4	가져옴	dc20166	가동비: §Y$VAL$§W
+EVTNAME11102	d767b89401a4	가져옴	dc20166	$CULTURE_GROUP_UNION$에 만세삼창!
+EVTDESC11102	6ef6c4d4808c	가져옴	dc20166	"$COUNTRY$ 전역에서 환호하는 군중들이 $COUNTRY$의 깃발 아래 $CULTURE_GROUP_UNION$을(를) 통일하겠다고 선언한 $CAPITAL$ 정부를 축하하기 위해 $CULTURE_GROUP_UNION$ 깃발을 흔들며 거리를 행진하고 있습니다.\n\n""우리는 너무 오랫동안 외세의 모략과 음모에 대해 앞날을 가로막혀왔습니다. 오늘 그리고 앞으로 우리는 고대부터 고향인 이곳에서 더욱 완벽하게 연대할 것입니다. $CULTURE_GROUP_UNION$ 만세!'\n\n"
+EVTOPTA11102	8a65d7b64593	가져옴	dc20166	만세!
+NAVALATTACKTHEM_HEADER	872405fabb95	가져옴	dc20166	해군참모총장 보고서
+NAVALATTACKUS_HEADER	872405fabb95	가져옴	dc20166	해군참모총장 보고서
+SIEGEUS_SETUP	48738063aa89	가져옴	dc20166	적군이 우리 지역에서 점령전을 시작했을 때
+SIEGEUS_1	936217564432	가져옴	dc20166	점령전 개시
+SIEGEUS_2	effecbf0fba0	가져옴	dc20166	$MONARCHTITLE$ 각하,
+SIEGEUS_3	bfed8214ba3d	가져옴	dc20166	적군이 $PROV$에서
+SIEGEUS_4	8203137ca948	가져옴	dc20166	점령전을 개시했습니다. 하지만 두려워 마십시오!
+SIEGEUS_5	3dc559e545b0	가져옴	dc20166	$ATTACKER$은(는) 필시
+SIEGEUS_6	ee3c8637e3d4	가져옴	dc20166	우리 군대에게 패퇴당할 겁니다.
+SIEGEUS_LOG	8cab4ff28bd1	가져옴	dc20166	$PROV$에서 점령전이 시작됐습니다.
+SIEGEUS_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+SIEGEUS_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+SIEGEUS_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+SIEGETHEM_SETUP	dbdcafed4c07	가져옴	dc20166	우리나라가 적군의 지역에서 점령전을 시작했을 때
+SIEGETHEM_1	5aca52bc6eb8	가져옴	dc20166	점령전 개시
+SIEGETHEM_2	70e3dcee5f29	가져옴	dc20166	$MONARCHTITLE$, 우리 군대가
+SIEGETHEM_3	e4c6bdbc1364	가져옴	dc20166	$PROV$에서 점령전을 시작했습니다.
+SIEGETHEM_4	b90d80ae9361	가져옴	dc20166	$DEFENDER$의 손아귀에서 그곳을
+SIEGETHEM_5	ce182a3e8fb9	가져옴	dc20166	비틀어 떼어내는데는 오랜 시간이 걸리지 않을 것으로 보입니다.
+SIEGETHEM_6	265f7824c66b	가져옴	dc20166	그곳 주민들도 우리 정부의 통치를 분명 고대하고 있을 겁니다.
+SIEGETHEM_LOG	33eb9a3323eb	가져옴	dc20166	우리나라가 $PROV$에서 점령전을 시작했습니다.
+SIEGETHEM_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+SIEGETHEM_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+SIEGETHEM_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+chief_of_army	e901b0eef3ea	가져옴	dc20166	육군참모총장
+chief_of_navy	7c380359de93	가져옴	dc20166	해군참모총장
+chief_of_staff	ab970bed2e1f	가져옴	dc20166	참모총장
+SPHERE_LEADER	53a01cbc8e8d	가져옴	dc20166	영향권 맹주
+CONFIRM_INTERVENTION	81cce07368aa	가져옴	dc20166	개입!
+CONFIRM_INTERVENTION_DESC	d2f7549e7a71	가져옴	dc20166	$WAR$에 개입합니다.
+CHAT_NONE_TIP	b1f80e319341	가져옴	dc20166	대화 필터를 지웁니다.
+CHAT_ALLIES_TIP	e47c47333164	가져옴	dc20166	동맹국과만 대화합니다.
+CHAT_ENEMIES_TIP	636b174b5c5c	가져옴	dc20166	적국과만 대화합니다.
+CHAT_ALL_TIP	2ed398c4ccf6	가져옴	dc20166	모두와 대화합니다.
+CHAT_FILTER	c94e61f96a67	가져옴	dc20166	클릭해 유저의 대화 수신 여부를 변경합니다.
+UV_NO_MORALE	22d9a3b521b4	가져옴	dc20166	조직력이 형편없어 움직일 수 없습니다. 현재 조직력은 필요한 §Y$NEED$§W 중 §Y$ORG$§W 밖에 없습니다.
+UV_NO_STRENGHT	344910fe5489	가져옴	dc20166	병력이 형편없어 움직일 수 없습니다. 현재 병력은 필요한 §Y$NEED$§W 중 §Y$STR$§W 밖에 없습니다.
+tut_7a_6b	8f93fa9f2c61	가져옴	dc20166	아래는 자동화 확인란입니다.\n자동화는 자동으로 군대에게 필요한 품목을 구매하도록 주문을 설정할 것입니다.
+tut_1a_4	6dc0978f572a	가져옴	dc20166	우리 국경으로 집단으로 몰려드는 네덜란드군을 격퇴해야 합니다. 가장 먼저 할 일은 부대를 선발하는 것입니다.\n 부대를 선택하려면 브뤼셀의 군대를 클릭하세요.
+CONT_AI	f2bd585b92b0	가져옴	dc20166	인공지능과 교대
+CONT_CONTINUE	2944f6178f36	가져옴	dc20166	계속(인공지능 아님)
+ASKMILITARYACCESS_THEY_ACCEPT_6	efe172f43df2	가져옴	dc20166	이제 조약이 발효되는 동안은 우리 군이 그들 영토를 자유롭게 가로질러갈 수 있습니다.
+ASKMILITARYACCESS_THEY_DECLINE_6	403c718547c2	가져옴	dc20166	어떻게 이런 어리석은 결정을 내렸는지 모르겠습니다.
+DISBAND_UNIT_DRO	b41e609240a6	가져옴	dc20166	부대를 해산하면 군사유지비가 감소합니다.
+small_arms_production_desc	0864b886a720	가져옴	dc20166	후장식 소총, 기계화한 소총 사용법 훈련, 반자동화, 그리고 무기 설계 기술적 개선으로 인해 19세기 동안 소화기 생산량이 엄청나게 증가했습니다.
+ammunition_production_desc	4b27cfdd90b1	가져옴	dc20166	19세기 동안 기본 군수품의 설계와 생산이 많이 향상됐습니다. 전장식 소총에서 후장식 소총으로, 반자동 소총에서 기관총까지의 여러 진보는 탄약의 설계와 생산도 이를 따라가야함을 의미했습니다.
+explosives_production_desc	f2ec6c7753ed	가져옴	dc20166	빅토리아시대는 폭약 화력의 엄청난 발전을 목격했습니다. 단순한 화약보다 조금 나은 정도로 시작해 플라스틱 폭탄과 니트로글리세린의 출현을 확인할 것입니다.
+PO_PD_70	c9573b09cdcc	가져옴	dc20166	여러 전쟁목표를 요구할 수 있습니다.
+PO_PD_40	3f4599672a77	가져옴	dc20166	하나 이상의 전쟁목표의 이행을 요구할 수 있습니다.
+PO_PD_10	7e8eed999e24	가져옴	dc20166	무조건 평화를 받아들일 가능성이 매우 높습니다. 그렇지 않더라도 제한적인 전쟁목표만을 원할 것입니다.
+PO_PD_NEG_25	6cbfb188e751	가져옴	dc20166	적이 제한적으로라도 전쟁목표를 요구할 수 있습니다.
+PO_PD_NEG_60	0f657c42df9f	가져옴	dc20166	적이 하나 이상의 전쟁목표의 이행을 요구할 수 있습니다.
+PO_PD_NEG_99	fc0f2c32cd7f	가져옴	dc20166	적이 여러 전쟁목표를 요구할 수 있습니다.
+TOPBAR_AT_WAR_WITH	8d1080f38b8b	가져옴	dc20166	교전국: §Y$COUNTRY$§W
+tut_7a_8a	cc81c47444c7	가져옴	dc20166	아이콘 아래에 구매라고 적힌 아이콘 옆에 슬라이더가 있습니다. 즉, 슬라이더를 특정량만큼 끌어놓으면 게임이 그만큼을 비축할 때까지 무역품 구매를 시도합니다.
+EVTOPTA17000	b333e2f3fa7b	가져옴	dc20166	지금 참정권을 줄 생각은 없다
+EVTOPTB17000	1d814474cef5	가져옴	dc20166	이 생각을 사람들이 지지해주면...

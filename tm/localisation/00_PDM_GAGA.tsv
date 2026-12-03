@@ -1,0 +1,1257 @@
+key	hash	status	source	ko
+TAG_social_liberal	fd4e2f5145ec	가져옴	dc20166	사회자유주의 정당
+disable_state_election_events_title	20bf1102fcd5	가져옴	dc20166	주 단위 선거 이벤트 비활성화
+disable_state_election_events_desc	c8ef06af010b	가져옴	dc20166	선거 기간 동안 쏟아지는 이벤트에 지치셨나요? 여기를 클릭해 비활성화하세요! (참고: 국가 단위 선거 이벤트는 활성 상태로 유지됩니다)
+enable_state_election_events_title	523d259d97d6	가져옴	dc20166	주 단위 선거 이벤트 활성화
+enable_state_election_events_desc	1662273b864b	가져옴	dc20166	평소처럼 주 단위 선거 이벤트를 보고 싶으신가요? 여기를 클릭해 활성화하세요!
+disable_rgo_change_events_title	5fb6b51e6b73	가져옴	dc20166	RGO 변경 이벤트 비활성화
+disable_rgo_change_events_desc	f65d70d83e90	가져옴	dc20166	농부들이 농업 절차를 강화해달라고 42번째로 요청하는 것에 질리셨나요? 곡물 생산지를 양모로 바꾸고 싶지 않으신가요? (참고: 식민지 농업 이벤트는 활성 상태로 유지됩니다)
+enable_rgo_change_events_title	bdd6bcf0fe9b	가져옴	dc20166	RGO 변경 이벤트 활성화
+enable_rgo_change_events_desc	c01d1b4e1b1a	가져옴	dc20166	RGO 상품을 다시 변경할 기회를 얻고 싶으신가요? 이벤트를 켜려면 여기를 클릭하세요!
+growth_focus	3450b9861fc3	가져옴	dc20166	인구 성장 장려 (전역 효과!)
+progress_focus	4f228d944660	가져옴	dc20166	진보 장려
+order_focus	36bf62e21413	가져옴	dc20166	질서 장려
+education_focus	5d5175b812da	가져옴	dc20166	교육 장려 (전역 효과!)
+the_metro	96122cd8b6de	가져옴	dc20166	메트로 (+)
+the_metro_desc	d2be08b01395	가져옴	dc20166	고속 대중교통은 1863년 메트로폴리탄 철도(현재 런던 지하철의 일부)가 개통되면서 시작되었습니다. 고속 대중교통은 19세기 후반 증기 철도에서 진화했습니다. 1890년 런던의 시티 & 사우스 런던 철도는 최초의 전기 고속 대중교통 철도였습니다. 이 전기 철도는 결국 런던 지하철로 통합되었습니다. 이 기술은 1896년 헝가리 부다페스트와 같이 유럽의 다른 도시로 빠르게 퍼져 나갔고, 이후 미국으로 이어졌습니다. 1893년 100% 전기로 설계된 리버풀 고가 철도를 시작으로 다수의 고가 시스템이 건설되었으며, 이 철도는 역을 포함한 작은 지하 구간도 갖추고 있었습니다. 시카고와 뉴욕의 고가 철도는 증기 추진에서 전기 추진으로 전환되었습니다.
+skyscrapers	bf159cf605e0	가져옴	dc20166	마천루 건축
+skyscrapers_desc	80d20bda3124	가져옴	dc20166	현대적인 마천루는 강철 또는 철근 콘크리트 골조와 유리 또는 연마된 석재로 된 커튼월로 건설됩니다. 워터 펌프 및 엘리베이터와 같은 기계 장비를 활용합니다. 19세기까지는 수많은 계단을 오르는 것이 거주자들에게 비현실적이었고, 수압이 보통 50m(164피트) 위로 수돗물을 공급하기에 불충분했기 때문에 6층 이상의 건물은 드물었습니다. 초기 마천루의 대부분은 19세기 말 시카고, 런던, 뉴욕의 토지가 부족한 지역에서 나타났습니다. 1888년에서 1891년 사이 호주 멜버른의 토지 붐은 상당한 수의 초기 마천루 건설을 촉진했지만, 이 중 강철로 보강된 건물은 없었으며 오늘날까지 남아 있는 건물은 거의 없습니다.
+social_engineering	06e6f624ad1a	가져옴	dc20166	사회 공학 (!)
+social_engineering_desc	c61d1d7ac5bd	가져옴	dc20166	사회 공학은 정부나 민간 단체가 대규모로 대중의 태도와 사회적 행동에 영향을 미치려는 노력을 일컫는 사회 과학의 한 분야입니다. 정치 분야에서 사회 공학의 대응물은 정치 공학입니다. 사실상 모든 법률과 거버넌스는 행동을 변화시키려는 효과를 지니고 있으며 어느 정도 '사회 공학'으로 간주될 수 있습니다. 정부는 또한 예를 들어 경제 정책과 조세 정책에 포함된 인센티브와 억제책을 통해 수 세기 동안 해온 것처럼 더 미묘하게 행동에 영향을 미칩니다.
+technocracy	4a23f3068bf3	가져옴	dc20166	테크노크라시 (!)
+technocracy_desc	aff3d9298603	가져옴	dc20166	테크노크라시는 기술 전문가가 모든 의사 결정을 통제하는 정부 형태입니다. 지식, 전문성 또는 기술을 가진 과학자, 엔지니어 및 기술자가 정치인, 사업가, 경제학자 대신 통치 기구를 구성합니다. 테크노크라시에서 의사 결정권자는 해당 분야에서 얼마나 해박한 지식과 기술을 가졌는지에 따라 선발됩니다. 테크노크라시라는 용어는 원래 전통적인 경제적, 정치적 또는 철학적 접근 방식과 대조적으로 사회 문제를 해결하기 위해 과학적 방법을 적용하는 것을 지정하는 데 사용되었습니다.
+roaring_twenties	08b5a63000d8	가져옴	dc20166	광란의 20년대
+roaring_twenties_desc	f78b4fafa83b	가져옴	dc20166	광란의 20년대는 1920년대를 지칭하는 용어로, 지속적인 경제적 번영의 시기 동안 세계 주요 도시 대부분에서 나타난 독특한 문화적 우위를 특징으로 합니다. 제1차 세계 대전 중의 과도한 애국심 이후 정치에는 '정상 상태'가 돌아왔고, 재즈 음악이 꽃피웠으며, 플래퍼가 현대적 여성성을 재정의했고, 아르 데코가 정점에 달했습니다. 경제적으로 이 시대는 자동차, 전화, 영화, 전기의 대규모 보급과 사용, 유례없는 산업 성장, 가속화된 소비 수요와 열망, 그리고 생활 방식과 문화의 중대한 변화를 목격했습니다. 마침내 1929년 월스트리트 대폭락으로 이 시대는 끝이 났고, 전 세계적으로 대공황이 시작되어 수년간 전 세계적인 우울함과 고난을 가져왔습니다.
+art_deco	6b8c81db0772	가져옴	dc20166	아르 데코
+art_deco_desc	968d349c18a3	가져옴	dc20166	아르 데코는 1920년대 프랑스에서 처음 등장하여 30년대와 40년대에 국제적으로 번성했다가 제2차 세계 대전 이후 쇠퇴한 영향력 있는 시각 예술 디자인 스타일입니다. 이는 전통적인 공예 모티프와 기계 시대의 이미지 및 재료를 결합한 절충주의 스타일입니다. 이 스타일은 종종 풍부한 색상, 대담한 기하학적 모양 및 사치스러운 장식으로 특징지어집니다. 데코는 급격한 산업화가 문화를 변화시키던 전간기에 등장했습니다. 주요 속성 중 하나는 기술을 수용하는 것입니다. 이는 전임자인 아르 누보가 선호했던 유기적 모티프와 데코를 구별 짓는 특징입니다.
+social_liberal_focus	1c60b28af7f3	가져옴	dc20166	사회자유주의에 대한 정당 충성도
+modern_infrastructure_invention	ae8acd5a505e	가져옴	dc20166	현대적 인프라
+modern_infrastructure_invention_desc	b90b53d30b12	가져옴	dc20166	도로와 고속도로보다 더 좋은 것이 무엇일까요? 더 많은 도로와 고속도로입니다. 언제나 말이죠!
+early_1930_army_armament	78d3beb44eab	가져옴	dc20166	1930년대 초반 육군 무장 (!)
+early_1930_army_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+mid_1930_army_armament	f927d85008ef	가져옴	dc20166	1930년대 중반 육군 무장 (!)
+mid_1930_army_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+late_1930_army_armament	c854ddc47f7e	가져옴	dc20166	1930년대 후반 육군 무장 (!)
+late_1930_army_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+early_1930_army_heavy_armament	151e0c050b12	가져옴	dc20166	1930년대 초반 육군 중무장 (!)
+early_1930_army_heavy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+mid_1930_army_heavy_armament	f36eca9fcda4	가져옴	dc20166	1930년대 중반 육군 중무장 (!)
+mid_1930_army_heavy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+late_1930_army_heavy_armament	44f36b490b48	가져옴	dc20166	1930년대 후반 육군 중무장 (!)
+late_1930_army_heavy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+early_1930_army_doctrine	be3ff78add9e	가져옴	dc20166	1930년대 초반 육군 교리 (!)
+early_1930_army_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+mid_1930_army_doctrine	a5f9011776a4	가져옴	dc20166	1930년대 중반 육군 교리 (!)
+mid_1930_army_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+late_1930_army_doctrine	64d45993b838	가져옴	dc20166	1930년대 후반 육군 교리 (!)
+late_1930_army_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+early_1930_army_leadership	77645499e75e	가져옴	dc20166	1930년대 초반 육군 지도력 (!)
+early_1930_army_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+mid_1930_army_leadership	a04492c08215	가져옴	dc20166	1930년대 중반 육군 지도력 (!)
+mid_1930_army_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+late_1930_army_leadership	8bb7e4de275b	가져옴	dc20166	1930년대 후반 육군 지도력 (!)
+late_1930_army_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+early_1930_navy_armament	78d3beb44eab	가져옴	dc20166	1930년대 초반 해군 무장 (!)
+early_1930_navy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+mid_1930_navy_armament	f927d85008ef	가져옴	dc20166	1930년대 중반 해군 무장 (!)
+mid_1930_navy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+late_1930_navy_armament	c854ddc47f7e	가져옴	dc20166	1930년대 후반 해군 무장 (!)
+late_1930_navy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+early_1930_navy_doctrine	be3ff78add9e	가져옴	dc20166	1930년대 초반 해군 교리 (!)
+early_1930_navy_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+mid_1930_navy_doctrine	a5f9011776a4	가져옴	dc20166	1930년대 중반 해군 교리 (!)
+mid_1930_navy_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+late_1930_navy_doctrine	64d45993b838	가져옴	dc20166	1930년대 후반 해군 교리 (!)
+late_1930_navy_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+early_1930_navy_leadership	77645499e75e	가져옴	dc20166	1930년대 초반 해군 지도력 (!)
+early_1930_navy_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+mid_1930_navy_leadership	a04492c08215	가져옴	dc20166	1930년대 중반 해군 지도력 (!)
+mid_1930_navy_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+late_1930_navy_leadership	8bb7e4de275b	가져옴	dc20166	1930년대 후반 해군 지도력 (!)
+late_1930_navy_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+early_1930_navy_logistics	d8b4395b3178	가져옴	dc20166	1930년대 초반 해군 군수 (!)
+early_1930_navy_logistics_desc	51cab174a1e8	가져옴	dc20166	시간은 흐르고 우리의 군수 개발도 계속됩니다.
+mid_1930_navy_logistics	1b2e199b3b8d	가져옴	dc20166	1930년대 중반 해군 군수 (!)
+mid_1930_navy_logistics_desc	51cab174a1e8	가져옴	dc20166	시간은 흐르고 우리의 군수 개발도 계속됩니다.
+late_1930_navy_logistics	7ce09d9bea1c	가져옴	dc20166	1930년대 후반 해군 군수 (!)
+late_1930_navy_logistics_desc	51cab174a1e8	가져옴	dc20166	시간은 흐르고 우리의 군수 개발도 계속됩니다.
+early_1940_army_armament	333aa1a2f605	가져옴	dc20166	1940년대 초반 육군 무장 (!)
+early_1940_army_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+mid_1940_army_armament	f039b19c4f7d	가져옴	dc20166	1940년대 중반 육군 무장 (!)
+mid_1940_army_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+late_1940_army_armament	dba7afb1a5be	가져옴	dc20166	1940년대 후반 육군 무장 (!)
+late_1940_army_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+early_1940_army_heavy_armament	4d3c390002ab	가져옴	dc20166	1940년대 초반 육군 중무장 (!)
+early_1940_army_heavy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+mid_1940_army_heavy_armament	e60f1f2bb72a	가져옴	dc20166	1940년대 중반 육군 중무장 (!)
+mid_1940_army_heavy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+late_1940_army_heavy_armament	51aa0639c398	가져옴	dc20166	1940년대 후반 육군 중무장 (!)
+late_1940_army_heavy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+early_1940_army_doctrine	4ba24431860a	가져옴	dc20166	1940년대 초반 육군 교리 (!)
+early_1940_army_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+mid_1940_army_doctrine	e009188a6e48	가져옴	dc20166	1940년대 중반 육군 교리 (!)
+mid_1940_army_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+late_1940_army_doctrine	58b8fa650857	가져옴	dc20166	1940년대 후반 육군 교리 (!)
+late_1940_army_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+early_1940_army_leadership	1e80bcc4ba38	가져옴	dc20166	1940년대 초반 육군 지도력 (!)
+early_1940_army_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+mid_1940_army_leadership	97ae50a18cf6	가져옴	dc20166	1940년대 중반 육군 지도력 (!)
+mid_1940_army_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+late_1940_army_leadership	f1205cceb3db	가져옴	dc20166	1940년대 후반 육군 지도력 (!)
+late_1940_army_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+early_1940_navy_armament	333aa1a2f605	가져옴	dc20166	1940년대 초반 해군 무장 (!)
+early_1940_navy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+mid_1940_navy_armament	f039b19c4f7d	가져옴	dc20166	1940년대 중반 해군 무장 (!)
+mid_1940_navy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+late_1940_navy_armament	dba7afb1a5be	가져옴	dc20166	1940년대 후반 해군 무장 (!)
+late_1940_navy_armament_desc	5ad63cc79aa6	가져옴	dc20166	시간은 흐르고 우리의 무기 개발도 계속됩니다.
+early_1940_navy_doctrine	4ba24431860a	가져옴	dc20166	1940년대 초반 해군 교리 (!)
+early_1940_navy_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+mid_1940_navy_doctrine	e009188a6e48	가져옴	dc20166	1940년대 중반 해군 교리 (!)
+mid_1940_navy_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+late_1940_navy_doctrine	58b8fa650857	가져옴	dc20166	1940년대 후반 해군 교리 (!)
+late_1940_navy_doctrine_desc	09da5d388418	가져옴	dc20166	시간은 흐르고 우리의 교리 개발도 계속됩니다.
+early_1940_navy_leadership	1e80bcc4ba38	가져옴	dc20166	1940년대 초반 해군 지도력 (!)
+early_1940_navy_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+mid_1940_navy_leadership	97ae50a18cf6	가져옴	dc20166	1940년대 중반 해군 지도력 (!)
+mid_1940_navy_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+late_1940_navy_leadership	f1205cceb3db	가져옴	dc20166	1940년대 후반 해군 지도력 (!)
+late_1940_navy_leadership_desc	79a58613318a	가져옴	dc20166	시간은 흐르고 우리의 지도력 개발도 계속됩니다.
+early_1940_navy_logistics	d76d11a58e5d	가져옴	dc20166	1940년대 초반 해군 군수 (!)
+early_1940_navy_logistics_desc	51cab174a1e8	가져옴	dc20166	시간은 흐르고 우리의 군수 개발도 계속됩니다.
+mid_1940_navy_logistics	a8290eafb634	가져옴	dc20166	1940년대 중반 해군 군수 (!)
+mid_1940_navy_logistics_desc	51cab174a1e8	가져옴	dc20166	시간은 흐르고 우리의 군수 개발도 계속됩니다.
+late_1940_navy_logistics	2f83a9bc9e40	가져옴	dc20166	1940년대 후반 해군 군수 (!)
+late_1940_navy_logistics_desc	51cab174a1e8	가져옴	dc20166	시간은 흐르고 우리의 군수 개발도 계속됩니다.
+disable_rgo_spread_events_title	7c2afb6bb49f	가져옴	dc20166	주 단위 RGO 개선 이벤트 비활성화
+disable_rgo_spread_events_desc	a8f99b4b215b	가져옴	dc20166	모든 주에서 전기가 들어왔다고 알려주는 것에 질리셨나요? 걱정 마세요. 이 결정을 내리면 RGO 발명품이 국가 전체로 확산되어 대규모 국가의 이벤트 도배를 크게 줄여줍니다.
+enable_rgo_spread_events_title	12dda8e0874a	가져옴	dc20166	주 단위 RGO 개선 이벤트 활성화
+enable_rgo_spread_events_desc	c842964d36ba	가져옴	dc20166	원래의 RGO 확산 방식을 원하시나요? 여기를 클릭하세요! \n\n (참고: 보상 없이 모든 초급 및 개선됨 수정치를 잃게 됩니다.)
+local_tractors_low	1e64908c9b9e	가져옴	dc20166	초기형 트랙터
+local_tractors_mid	53c8872c39ca	가져옴	dc20166	개선된 트랙터
+local_tractors_high	9922179bb726	가져옴	dc20166	트랙터
+local_electricity_low	c7ff0d910bd2	가져옴	dc20166	초기형 전기
+local_electricity_mid	d8f063bffec8	가져옴	dc20166	개선된 전기
+local_electricity_high	925cf7f28585	가져옴	dc20166	전기
+local_nitroglycerin_low	fe7b56b021a0	가져옴	dc20166	초기형 니트로글리세린
+local_nitroglycerin_mid	33f36405d801	가져옴	dc20166	개선된 니트로글리세린
+local_nitroglycerin_high	d366dbbdde9e	가져옴	dc20166	니트로글리세린
+local_distribution_channels_low	ad3025c4733c	가져옴	dc20166	초기형 유통망
+local_distribution_channels_mid	0d442ce707a7	가져옴	dc20166	개선된 유통망
+local_distribution_channels_high	58139b8e40ac	가져옴	dc20166	유통망
+local_machine_tools_low	8ed15a6a5555	가져옴	dc20166	초기형 공작 기계
+local_machine_tools_mid	6f81bb5b65ad	가져옴	dc20166	개선된 공작 기계
+local_machine_tools_high	a9c3d05bafaa	가져옴	dc20166	공작 기계
+shaft_mine_low	3ad51d147137	가져옴	dc20166	초기형 수직갱 채굴
+shaft_mine_mid	83d53e689e68	가져옴	dc20166	개선된 수직갱 채굴
+shaft_mine_high	20bea2a6d713	가져옴	dc20166	수직갱 채굴
+pit_mine_low	20292b3c8dc4	가져옴	dc20166	초기형 노천 채굴
+pit_mine_mid	a958b41975d8	가져옴	dc20166	개선된 노천 채굴
+pit_mine_high	fdaf2b4bea6f	가져옴	dc20166	노천 채굴
+strip_mine_low	d4786c050c89	가져옴	dc20166	초기형 박토 채굴
+strip_mine_mid	8e6d03755265	가져옴	dc20166	개선된 박토 채굴
+strip_mine_high	980ae515f50a	가져옴	dc20166	박토 채굴
+crop_rotation_low	95fd4cc545d2	가져옴	dc20166	초기형 윤작
+crop_rotation_mid	3d03124f2dd3	가져옴	dc20166	개선된 윤작
+crop_rotation_high	85b4ed4907fe	가져옴	dc20166	윤작
+phosphates_low	1b9421324c8c	가져옴	dc20166	초기형 인산염
+phosphates_mid	d102e395d65c	가져옴	dc20166	개선된 인산염
+phosphates_high	5ff6883da6dd	가져옴	dc20166	인산염
+nitrates_low	6aa447085969	가져옴	dc20166	초기형 질산염
+nitrates_mid	a517ce179111	가져옴	dc20166	개선된 질산염
+nitrates_high	547942ed51f1	가져옴	dc20166	질산염
+EVTNAME666900	71e0bc973357	가져옴	dc20166	$COUNTRYNAME$의 초기형 트랙터
+EVTDESC666900	2d0ff1f57162	가져옴	dc20166	어머니, 어머니! 존슨 할아버지가 새 기계를 샀어요! 밭을 갈고, 끌고, 찢고, 움직일 수 있고 그 위에 탈 수도 있어요! 할아버지는 그걸 '트랙터'라고 부른대요!'\n\n$COUNTRYNAME$에 트랙터가 등장하면서 현지 농업에 혁명이 일어났고, 농장 생산량은 불과 한 세대 전만 해도 상상할 수 없었던 규모로 증가했습니다. 진정으로 산업의 혜택이 $COUNTRY$에 가득합니다.
+EVTOPTA666900	033bc61cb7b7	가져옴	dc20166	진정 그러합니다.
+EVTNAME666901	ecc9b686545e	가져옴	dc20166	$COUNTRYNAME$의 개선된 트랙터
+EVTDESC666901	2d0ff1f57162	가져옴	dc20166	어머니, 어머니! 존슨 할아버지가 새 기계를 샀어요! 밭을 갈고, 끌고, 찢고, 움직일 수 있고 그 위에 탈 수도 있어요! 할아버지는 그걸 '트랙터'라고 부른대요!'\n\n$COUNTRYNAME$에 트랙터가 등장하면서 현지 농업에 혁명이 일어났고, 농장 생산량은 불과 한 세대 전만 해도 상상할 수 없었던 규모로 증가했습니다. 진정으로 산업의 혜택이 $COUNTRY$에 가득합니다.
+EVTOPTA666901	033bc61cb7b7	가져옴	dc20166	진정 그러합니다.
+EVTNAME666902	2f0497c47bc8	가져옴	dc20166	$COUNTRYNAME$의 트랙터
+EVTDESC666902	2d0ff1f57162	가져옴	dc20166	어머니, 어머니! 존슨 할아버지가 새 기계를 샀어요! 밭을 갈고, 끌고, 찢고, 움직일 수 있고 그 위에 탈 수도 있어요! 할아버지는 그걸 '트랙터'라고 부른대요!'\n\n$COUNTRYNAME$에 트랙터가 등장하면서 현지 농업에 혁명이 일어났고, 농장 생산량은 불과 한 세대 전만 해도 상상할 수 없었던 규모로 증가했습니다. 진정으로 산업의 혜택이 $COUNTRY$에 가득합니다.
+EVTOPTA666902	033bc61cb7b7	가져옴	dc20166	진정 그러합니다.
+EVTNAME666910	bc5a6b78b8b3	가져옴	dc20166	$COUNTRYNAME$의 초기형 전기
+EVTDESC666910	d19bbf37252d	가져옴	dc20166	어머니, 어머니! 메인 스트리트의 불빛 보셨어요? 가로등에 새 조명을 달고 있어요! 그게 '전기'로 작동하는 거래요!'\n\n가로등 형태의 전기가 $COUNTRYNAME$에 도착했습니다. 이 새로운 유형의 조명은 지금까지 꿈만 꾸던 방식으로 도시를 비추며, 현지 삶의 질뿐만 아니라 현지 산업의 효율성과 생산성을 높여줍니다.
+EVTOPTA666910	7bde3ce2a78a	가져옴	dc20166	훌륭하군요!
+EVTNAME666911	6a490d65a458	가져옴	dc20166	$COUNTRYNAME$의 개선된 전기
+EVTDESC666911	d19bbf37252d	가져옴	dc20166	어머니, 어머니! 메인 스트리트의 불빛 보셨어요? 가로등에 새 조명을 달고 있어요! 그게 '전기'로 작동하는 거래요!'\n\n가로등 형태의 전기가 $COUNTRYNAME$에 도착했습니다. 이 새로운 유형의 조명은 지금까지 꿈만 꾸던 방식으로 도시를 비추며, 현지 삶의 질뿐만 아니라 현지 산업의 효율성과 생산성을 높여줍니다.
+EVTOPTA666911	7bde3ce2a78a	가져옴	dc20166	훌륭하군요!
+EVTNAME666912	2ed49ebaf0da	가져옴	dc20166	$COUNTRYNAME$의 전기
+EVTDESC666912	d19bbf37252d	가져옴	dc20166	어머니, 어머니! 메인 스트리트의 불빛 보셨어요? 가로등에 새 조명을 달고 있어요! 그게 '전기'로 작동하는 거래요!'\n\n가로등 형태의 전기가 $COUNTRYNAME$에 도착했습니다. 이 새로운 유형의 조명은 지금까지 꿈만 꾸던 방식으로 도시를 비추며, 현지 삶의 질뿐만 아니라 현지 산업의 효율성과 생산성을 높여줍니다.
+EVTOPTA666912	7bde3ce2a78a	가져옴	dc20166	훌륭하군요!
+EVTNAME666920	bfa358b07fa8	가져옴	dc20166	$COUNTRYNAME$의 초기형 니트로글리세린
+EVTDESC666920	a357bece9ca8	가져옴	dc20166	어머니, 어머니! 광산에서 울려 퍼지는 소리와 굉음 들으셨어요? 새로운 종류의 폭발물이래요!'\n\n니트로글리세린의 도입과 함께 이전보다 더 깊은 광산 갱도를 팔 수 있게 된 $COUNTRYNAME$의 현지 광업 생산량은 수 배로 증가했습니다.
+EVTOPTA666920	3195c9f70a3e	가져옴	dc20166	콰광!
+EVTNAME666921	d523a2e88bbe	가져옴	dc20166	$COUNTRYNAME$의 개선된 니트로글리세린
+EVTDESC666921	a357bece9ca8	가져옴	dc20166	어머니, 어머니! 광산에서 울려 퍼지는 소리와 굉음 들으셨어요? 새로운 종류의 폭발물이래요!'\n\n니트로글리세린의 도입과 함께 이전보다 더 깊은 광산 갱도를 팔 수 있게 된 $COUNTRYNAME$의 현지 광업 생산량은 수 배로 증가했습니다.
+EVTOPTA666921	3195c9f70a3e	가져옴	dc20166	콰광!
+EVTNAME666922	2b5c2cbe674a	가져옴	dc20166	$COUNTRYNAME$의 니트로글리세린
+EVTDESC666922	a357bece9ca8	가져옴	dc20166	어머니, 어머니! 광산에서 울려 퍼지는 소리와 굉음 들으셨어요? 새로운 종류의 폭발물이래요!'\n\n니트로글리세린의 도입과 함께 이전보다 더 깊은 광산 갱도를 팔 수 있게 된 $COUNTRYNAME$의 현지 광업 생산량은 수 배로 증가했습니다.
+EVTOPTA666922	3195c9f70a3e	가져옴	dc20166	콰광!
+EVTNAME666930	87aa9193a16a	가져옴	dc20166	$COUNTRYNAME$의 초기형 유통망
+EVTDESC666930	aa40cb03f711	가져옴	dc20166	어머니! 어머니! 마을에 새 상점이 문을 열었대요!'\n\n19세기는 더 넓은 고객 집단에 상품을 전달하기 위해 크게 개선된 유통망의 발전을 목격했습니다. 전문화되고 산업화된 새로운 소매점의 개장은 공장에서 생산된 새로운 공업 제품을 소비자에게 전달하는 데 필수적이었습니다. $COUNTRYNAME$의 이 새로운 상점은 농부들이 시장을 오가는 시간을 줄여주어 현지 농장의 효율성을 높여줄 것입니다.
+EVTOPTA666930	80519cae3a2f	가져옴	dc20166	훌륭합니다!
+EVTNAME666931	69f536d1d02d	가져옴	dc20166	$COUNTRYNAME$의 개선된 유통망
+EVTDESC666931	aa40cb03f711	가져옴	dc20166	어머니! 어머니! 마을에 새 상점이 문을 열었대요!'\n\n19세기는 더 넓은 고객 집단에 상품을 전달하기 위해 크게 개선된 유통망의 발전을 목격했습니다. 전문화되고 산업화된 새로운 소매점의 개장은 공장에서 생산된 새로운 공업 제품을 소비자에게 전달하는 데 필수적이었습니다. $COUNTRYNAME$의 이 새로운 상점은 농부들이 시장을 오가는 시간을 줄여주어 현지 농장의 효율성을 높여줄 것입니다.
+EVTOPTA666931	80519cae3a2f	가져옴	dc20166	훌륭합니다!
+EVTNAME666932	87b36a9d565e	가져옴	dc20166	$COUNTRYNAME$의 유통망
+EVTDESC666932	aa40cb03f711	가져옴	dc20166	어머니! 어머니! 마을에 새 상점이 문을 열었대요!'\n\n19세기는 더 넓은 고객 집단에 상품을 전달하기 위해 크게 개선된 유통망의 발전을 목격했습니다. 전문화되고 산업화된 새로운 소매점의 개장은 공장에서 생산된 새로운 공업 제품을 소비자에게 전달하는 데 필수적이었습니다. $COUNTRYNAME$의 이 새로운 상점은 농부들이 시장을 오가는 시간을 줄여주어 현지 농장의 효율성을 높여줄 것입니다.
+EVTOPTA666932	80519cae3a2f	가져옴	dc20166	훌륭합니다!
+EVTNAME666940	de1331d75d0c	가져옴	dc20166	$COUNTRYNAME$의 초기형 공작 기계
+EVTDESC666940	14f77f0fa21c	가져옴	dc20166	어머니! 어머니! 아버지께서 광산에 새 도구들이 들어왔대요!'\n\n공작 기계의 발명으로 광산에는 지표면 아래 잠들어 있는 부를 발굴하는 데 도움이 될 새롭고 효율적인 도구들이 서서히 갖춰지고 있습니다. 이로 인해 $COUNTRYNAME$의 광산 효율과 규모가 증가했습니다.
+EVTOPTA666940	89ca5b635d2b	가져옴	dc20166	하지만 너무 깊고 탐욕스럽게 파지는 맙시다.
+EVTNAME666941	1a1020c155a1	가져옴	dc20166	$COUNTRYNAME$의 개선된 공작 기계
+EVTDESC666941	14f77f0fa21c	가져옴	dc20166	어머니! 어머니! 아버지께서 광산에 새 도구들이 들어왔대요!'\n\n공작 기계의 발명으로 광산에는 지표면 아래 잠들어 있는 부를 발굴하는 데 도움이 될 새롭고 효율적인 도구들이 서서히 갖춰지고 있습니다. 이로 인해 $COUNTRYNAME$의 광산 효율과 규모가 증가했습니다.
+EVTOPTA666941	89ca5b635d2b	가져옴	dc20166	하지만 너무 깊고 탐욕스럽게 파지는 맙시다.
+EVTNAME666942	c25e2a133d0d	가져옴	dc20166	$COUNTRYNAME$의 공작 기계
+EVTDESC666942	14f77f0fa21c	가져옴	dc20166	어머니! 어머니! 아버지께서 광산에 새 도구들이 들어왔대요!'\n\n공작 기계의 발명으로 광산에는 지표면 아래 잠들어 있는 부를 발굴하는 데 도움이 될 새롭고 효율적인 도구들이 서서히 갖춰지고 있습니다. 이로 인해 $COUNTRYNAME$의 광산 효율과 규모가 증가했습니다.
+EVTOPTA666942	89ca5b635d2b	가져옴	dc20166	하지만 너무 깊고 탐욕스럽게 파지는 맙시다.
+EVTNAME666950	d0130599f098	가져옴	dc20166	$COUNTRYNAME$의 초기형 수직갱 채굴
+EVTDESC666950	06cbd4dcfccd	가져옴	dc20166	수직갱 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666950	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666951	5152fa6c8aba	가져옴	dc20166	$COUNTRYNAME$의 개선된 수직갱 채굴
+EVTDESC666951	06cbd4dcfccd	가져옴	dc20166	수직갱 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666951	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666952	1a50cd082520	가져옴	dc20166	$COUNTRYNAME$의 수직갱 채굴
+EVTDESC666952	06cbd4dcfccd	가져옴	dc20166	수직갱 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666952	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666960	8940d942462e	가져옴	dc20166	$COUNTRYNAME$의 초기형 노천 채굴
+EVTDESC666960	0150d1e9eb12	가져옴	dc20166	노천 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666960	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666961	0aac61bad60f	가져옴	dc20166	$COUNTRYNAME$의 개선된 노천 채굴
+EVTDESC666961	0150d1e9eb12	가져옴	dc20166	노천 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666961	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666962	39423cee6609	가져옴	dc20166	$COUNTRYNAME$의 노천 채굴
+EVTDESC666962	0150d1e9eb12	가져옴	dc20166	노천 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666962	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666970	0e8940558fd2	가져옴	dc20166	$COUNTRYNAME$의 초기형 박토 채굴
+EVTDESC666970	e082dedd8ae6	가져옴	dc20166	박토 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666970	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666971	153733f6366e	가져옴	dc20166	$COUNTRYNAME$의 개선된 박토 채굴
+EVTDESC666971	e082dedd8ae6	가져옴	dc20166	박토 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666971	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666972	fbefa5527a9f	가져옴	dc20166	$COUNTRYNAME$의 박토 채굴
+EVTDESC666972	e082dedd8ae6	가져옴	dc20166	박토 채굴이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666972	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666980	b0631833b2df	가져옴	dc20166	$COUNTRYNAME$의 초기형 윤작
+EVTDESC666980	765c78e3a607	가져옴	dc20166	윤작이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666980	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666981	265dce251a8d	가져옴	dc20166	$COUNTRYNAME$의 개선된 윤작
+EVTDESC666981	765c78e3a607	가져옴	dc20166	윤작이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666981	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666982	4621fd82bca7	가져옴	dc20166	$COUNTRYNAME$의 윤작
+EVTDESC666982	765c78e3a607	가져옴	dc20166	윤작이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666982	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666990	7a3fc909199d	가져옴	dc20166	$COUNTRYNAME$의 초기형 인산염
+EVTDESC666990	51915e6c0b12	가져옴	dc20166	인산염이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666990	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666991	a58da55efbd2	가져옴	dc20166	$COUNTRYNAME$의 개선된 인산염
+EVTDESC666991	51915e6c0b12	가져옴	dc20166	인산염이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666991	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME666992	4b397d46e6de	가져옴	dc20166	$COUNTRYNAME$의 인산염
+EVTDESC666992	51915e6c0b12	가져옴	dc20166	인산염이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA666992	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME667000	718cce8f0d4b	가져옴	dc20166	$COUNTRYNAME$의 초기형 질산염
+EVTDESC667000	d3c321c7d1d8	가져옴	dc20166	질산염이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA667000	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME667001	0ba2f461c2d5	가져옴	dc20166	$COUNTRYNAME$의 개선된 질산염
+EVTDESC667001	d3c321c7d1d8	가져옴	dc20166	질산염이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA667001	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+EVTNAME667002	e06dd2ee4b5c	가져옴	dc20166	$COUNTRYNAME$의 질산염
+EVTDESC667002	d3c321c7d1d8	가져옴	dc20166	질산염이 $COUNTRYNAME$ 전역에 도입되었습니다.
+EVTOPTA667002	1aafbf548bd1	가져옴	dc20166	훌륭합니다
+military_horse_breeding	1d07959f73c7	가져옴	dc20166	군마 사육
+military_horse_breeding_desc	7a97af753cce	가져옴	dc20166	말 사육은 말의 번식, 특히 동물의 선택적 교배라는 인간 주도의 과정이며, 특히 특정 품종의 순종마를 생산하는 것을 의미합니다. 계획된 교배는 가축화된 말에게서 특별히 원하는 특성을 생산하는 데 사용될 수 있습니다. 나아가 현대적인 사육 관리 및 기술은 수태율, 건강한 임신 및 성공적인 망아지 생산 확률을 높일 수 있습니다.
+EVTNAME555000	add88c69ab03	가져옴	dc20166	인기 있는 보수주의 명목상 지도자
+EVTDESC555000	c26c981c4d69	가져옴	dc20166	보수당에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555000	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555001	75bebf0746be	가져옴	dc20166	인기 있는 자유주의 명목상 지도자
+EVTDESC555001	ec239db6009f	가져옴	dc20166	자유당에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555001	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555002	b1d36840ac24	가져옴	dc20166	인기 있는 반동주의 명목상 지도자
+EVTDESC555002	88cc108ddcdd	가져옴	dc20166	반동당에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555002	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555003	fd40cc8392ad	가져옴	dc20166	인기 있는 급진주의 명목상 지도자
+EVTDESC555003	e2c687ac62d9	가져옴	dc20166	급진당에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555003	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555004	9cabf28156fe	가져옴	dc20166	인기 있는 사회주의 명목상 지도자
+EVTDESC555004	76fe53393720	가져옴	dc20166	사회주의당에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555004	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555005	cc7efcc100ab	가져옴	dc20166	인기 있는 공산주의 명목상 지도자
+EVTDESC555005	0ec279bc2e83	가져옴	dc20166	공산당에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555005	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555006	6cf7d7509a10	가져옴	dc20166	인기 있는 파시스트 명목상 지도자
+EVTDESC555006	2cec3f009f2e	가져옴	dc20166	파시스트당에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555006	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555007	142ca2b3efe6	가져옴	dc20166	인기 있는 사회자유주의 명목상 지도자
+EVTDESC555007	0250ebdb8589	가져옴	dc20166	사회자유당에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555007	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555008	cfc55c296ce1	가져옴	dc20166	인기 있는 분리주의 명목상 지도자
+EVTDESC555008	e77c63a4bb9e	가져옴	dc20166	분리주의 정당 중 한 곳에서 대중을 자신의 대의로 결집할 준비가 된 인기 있는 인물이 권력을 잡았습니다.
+EVTOPTA555008	07c74f6f2a34	가져옴	dc20166	그를 주시하겠습니다
+EVTNAME555010	66c586df4077	가져옴	dc20166	카리스마 넘치는 보수주의 지도자
+EVTDESC555010	4ea41a9ced5e	가져옴	dc20166	거의 신성한 카리스마를 가진 위대한 인물이 보수당의 지휘봉을 잡았습니다.\n 보라 - 새로운 시대가 손짓합니다!
+EVTOPTA555010	8126c6e36231	가져옴	dc20166	이게 어떻게 될까요?
+EVTNAME555011	0dd81ea377ec	가져옴	dc20166	카리스마 넘치는 자유주의 지도자
+EVTDESC555011	c6e32d4cebe9	가져옴	dc20166	거의 신성한 카리스마를 가진 위대한 인물이 자유당의 지휘봉을 잡았습니다.\n 보라 - 새로운 시대가 손짓합니다!
+EVTOPTA555011	8126c6e36231	가져옴	dc20166	이게 어떻게 될까요?
+EVTNAME555012	e1af2e9aa120	가져옴	dc20166	카리스마 넘치는 반동주의 지도자
+EVTDESC555012	89e45b6462e3	가져옴	dc20166	거의 신성한 카리스마를 가진 위대한 인물이 반동당의 지휘봉을 잡았습니다.\n 보라 - 새로운 시대가 손짓합니다!
+EVTOPTA555012	8126c6e36231	가져옴	dc20166	이게 어떻게 될까요?
+EVTNAME555013	34d77c527be5	가져옴	dc20166	카리스마 넘치는 급진주의 지도자
+EVTDESC555013	44812f4a1fdc	가져옴	dc20166	거의 신성한 카리스마를 가진 위대한 인물이 급진당의 지휘봉을 잡았습니다.\n 보라 - 새로운 시대가 손짓합니다!
+EVTOPTA555013	8126c6e36231	가져옴	dc20166	이게 어떻게 될까요?
+EVTNAME555014	4b952d2e2fab	가져옴	dc20166	카리스마 넘치는 사회주의 지도자
+EVTDESC555014	287935fb6451	가져옴	dc20166	거의 신성한 카리스마를 가진 위대한 인물이 사회주의당의 지휘봉을 잡았습니다.\n 보라 - 새로운 시대가 손짓합니다!
+EVTOPTA555014	8126c6e36231	가져옴	dc20166	이게 어떻게 될까요?
+EVTNAME555015	2f3312c23e8d	가져옴	dc20166	카리스마 넘치는 공산주의 지도자
+EVTDESC555015	05f06aa40bc4	가져옴	dc20166	거의 신성한 카리스마를 가진 위대한 인물이 공산당의 지휘봉을 잡았습니다.\n 보라 - 새로운 시대가 손짓합니다!
+EVTOPTA555015	8126c6e36231	가져옴	dc20166	이게 어떻게 될까요?
+EVTNAME555016	50cea881f775	가져옴	dc20166	카리스마 넘치는 파시스트 지도자
+EVTDESC555016	28690a332493	가져옴	dc20166	세상은 그런 유인원에게 거의 정복당할 뻔했습니다! \n여러 국가가 그를 그의 동족들이 속한 곳에 가뒀습니다. \n하지만 당신의 탈출에 너무 일찍 기뻐하지 마십시오. \n그가 기어 나온 자궁은 여전히 건재하니까요.\n-베르톨트 브레히트: 아르투로 우이의 억제할 수 있는 승리
+EVTOPTA555016	f829e31c3897	가져옴	dc20166	신의 자비가 우리와 함께하기를!
+EVTNAME555017	c96295efaa76	가져옴	dc20166	카리스마 넘치는 사회자유주의 지도자
+EVTDESC555017	7b25be81df4f	가져옴	dc20166	거의 신성한 카리스마를 가진 위대한 인물이 사회자유당의 지휘봉을 잡았습니다.\n 보라 - 새로운 시대가 손짓합니다!
+EVTOPTA555017	8126c6e36231	가져옴	dc20166	이게 어떻게 될까요?
+EVTNAME555018	bb6f98fd8299	가져옴	dc20166	카리스마 넘치는 분리주의 지도자
+EVTDESC555018	7218e5ec1359	가져옴	dc20166	거의 신성한 카리스마를 가진 위대한 인물이 억압받는 소수자들을 위한 투쟁의 지휘봉을 잡았습니다.\n 보라 - 새로운 시대가 손짓합니다!
+EVTOPTA555018	8126c6e36231	가져옴	dc20166	이게 어떻게 될까요?
+EVTNAME555020	ffbd2f9b26de	가져옴	dc20166	인기 있는 명목상 지도자의 최후 - 자연사
+EVTDESC555020	5cbedbe5b650	가져옴	dc20166	오늘 신문들이 우리 인기 지도자의 사망 소식을 알렸습니다. 그는 자연사한 것으로 보이며, 슬퍼하는 미망인과 여러 자녀를 남겼습니다. 그의 추종자들은 그의 서거를 애도하며, 심지어 일부 적들조차 ''그 늙은 골칫덩이가 그리울 것''이라고 말했습니다.
+EVTOPTA555020	1159a845432b	가져옴	dc20166	고인의 명복을 빕니다
+EVTNAME555021	3d91c8e18b14	가져옴	dc20166	인기 있는 명목상 지도자의 최후 - 암살
+EVTDESC555021	425e61d368c3	가져옴	dc20166	호외! 인기 지도자 공개 장소에서 암살! 범인은 여전히 도주 중!\n\n오늘 $CAPITAL$ 근처의 작은 카페에서 신원 불명의 암살자가 우리 인기 지도자에게 여러 발의 총탄을 발사한 후 긴장이 최고조에 달했습니다. 그는 인근 병원으로 급히 옮겨졌으나 몇 시간 후 부상으로 사망했습니다.
+EVTOPTA555021	cd5430885c83	가져옴	dc20166	비극이군요!
+EVTNAME555022	fb78a01fd7bf	가져옴	dc20166	인기 있는 명목상 지도자의 최후 - 신뢰 상실
+EVTDESC555022	a619e99be765	가져옴	dc20166	오늘 우리는 우리의 인기 지도자가 겉보기만큼 성인이 아니라는 증거가 담긴 익명의 꾸러미를 받았습니다. 한편으로는 이를 이용해 그의 신뢰성을 파괴할 수 있지만, 많은 이들이 조작을 의심할 것이며 공공의 분노가 일어날 수도 있습니다. 다른 한편으로는 이 문제를 단순히 무시할 수도 있습니다. 어떻게 해야 할까요?
+EVTOPTA555022	f6a51e2dc4cf	가져옴	dc20166	증거를 사용하여 그를 제거합니다
+EVTOPTB555022	162723778de9	가져옴	dc20166	우리는 그런 비겁한 전술에 의지하지 않을 것입니다
+EVTNAME555023	b2976576b0aa	가져옴	dc20166	인기 있는 명목상 지도자의 최후 - 은퇴
+EVTDESC555023	e63399d9d291	가져옴	dc20166	나이와 건강 악화가 우리 인기 지도자에게 큰 타격을 주었습니다. 오늘 그는 정계에서 은퇴하고 남은 여생을 $CAPITAL$ 근처의 작은 저택에서 가족과 함께 보낼 것이라고 발표했습니다.
+EVTOPTA555023	9494deece0ac	가져옴	dc20166	그의 앞날에 행운이 가득하길 빕니다
+EVTNAME555024	da064783689f	가져옴	dc20166	카리스마 넘치는 지도자의 최후 - 자연사
+EVTDESC555024	9d66b90b757f	가져옴	dc20166	그러니 ''추방''은 세상에서 추방되는 것.\n 그리고 세상의 유배는 죽음인 것을.\n- 윌리엄 셰익스피어, 로미오와 줄리엣\n\n 마침내 우리 카리스마 넘치는 지도자가 세상을 떠났습니다. 그의 때이른 죽음은 정치 지형에 큰 공백을 남길 것입니다.
+EVTOPTA555024	7ceb8ec1535e	가져옴	dc20166	아아, 가련한 영혼이여! 내가 그를 알았거늘...
+EVTNAME555025	b85407489a1f	가져옴	dc20166	카리스마 넘치는 지도자의 최후 - 암살
+EVTDESC555025	0e5ad49f2775	가져옴	dc20166	호외! 카리스마 넘치는 지도자 암살! 범인들은 경찰에 의해 사살! 전국적인 항의와 폭동!\n\n우리 카리스마 넘치는 지도자가 오늘 밤 $CAPITAL$에서 산책하던 중 살해되었습니다. 여러 명의 습격자가 어두운 골목에서 그에게 총을 쏴 그 자리에서 숨지게 했습니다. 범행 현장 근처의 경찰 순찰대가 범인들을 은신처까지 추격했고, 장시간의 교전 끝에 습격자 전원이 사살되었습니다. 누가 이 자객들을 고용했는지는 알 수 없으나, 잠재적 용의자 명단이 매우 길다는 점은 말할 필요도 없습니다...
+EVTOPTA555025	cd5430885c83	가져옴	dc20166	비극이군요!
+EVTNAME555026	7050f2166209	가져옴	dc20166	카리스마 넘치는 지도자의 최후 - 신뢰 상실
+EVTDESC555026	22fc00f01631	가져옴	dc20166	오늘 우리는 우리의 카리스마 넘치는 지도자가 겉보기만큼 성인이 아니라는 증거가 담긴 익명의 꾸러미를 받았습니다. 한편으로는 이를 이용해 그의 신뢰성을 파괴할 수 있지만, 많은 이들이 조작을 의심할 것이며 공공의 분노가 일어날 수도 있습니다. 다른 한편으로는 이 문제를 단순히 무시할 수도 있습니다. 어떻게 해야 할까요?
+EVTOPTA555026	f6a51e2dc4cf	가져옴	dc20166	증거를 사용하여 그를 제거합니다
+EVTOPTB555026	162723778de9	가져옴	dc20166	우리는 그런 비겁한 전술에 의지하지 않을 것입니다
+EVTNAME555027	2d974327d8af	가져옴	dc20166	카리스마 넘치는 지도자의 최후 - 은퇴
+EVTDESC555027	954039330b28	가져옴	dc20166	나이와 건강 악화가 우리 카리스마 넘치는 지도자에게 큰 타격을 주었습니다. 오늘 그는 정계에서 은퇴하고 남은 여생을 $CAPITAL$ 근처의 작은 저택에서 가족과 함께 보낼 것이라고 발표했습니다.
+EVTOPTA555027	9494deece0ac	가져옴	dc20166	그의 앞날에 행운이 가득하길 빕니다
+popular_figurehead_conservative	ed5f756688d9	가져옴	dc20166	인기 있는 명목상 지도자: 보수당
+popular_figurehead_liberal	6ca262c278db	가져옴	dc20166	인기 있는 명목상 지도자: 자유당
+popular_figurehead_reactionary	14193f767ec7	가져옴	dc20166	인기 있는 명목상 지도자: 반동당
+popular_figurehead_radical	473c5ab40abc	가져옴	dc20166	인기 있는 명목상 지도자: 급진당
+popular_figurehead_socialist	383108d053c2	가져옴	dc20166	인기 있는 명목상 지도자: 사회주의당
+popular_figurehead_communist	795f7f580590	가져옴	dc20166	인기 있는 명목상 지도자: 공산당
+popular_figurehead_fascist	ffa2b14ab6c2	가져옴	dc20166	인기 있는 명목상 지도자: 파시스트당
+popular_figurehead_social_liberal	eaef6119c559	가져옴	dc20166	인기 있는 명목상 지도자: 사회자유당
+popular_figurehead_separatist	d439c3a24cf7	가져옴	dc20166	인기 있는 명목상 지도자: 분리주의 정당
+charismatic_leader_conservative	5b60b6889f9a	가져옴	dc20166	카리스마 넘치는 지도자: 보수당
+charismatic_leader_liberal	f5bc1f2b8ba3	가져옴	dc20166	카리스마 넘치는 지도자: 자유당
+charismatic_leader_reactionary	f9869e95c30e	가져옴	dc20166	카리스마 넘치는 지도자: 반동당
+charismatic_leader_radical	556316995997	가져옴	dc20166	카리스마 넘치는 지도자: 급진당
+charismatic_leader_socialist	98ea74e702dd	가져옴	dc20166	카리스마 넘치는 지도자: 사회주의당
+charismatic_leader_communist	91bdc015a9b5	가져옴	dc20166	카리스마 넘치는 지도자: 공산당
+charismatic_leader_fascist	db68beba1d3f	가져옴	dc20166	카리스마 넘치는 지도자: 파시스트당
+charismatic_leader_social_liberal	c0dbb8d2f6ec	가져옴	dc20166	카리스마 넘치는 지도자: 사회자유당
+charismatic_leader_separatist	32af88bd0abc	가져옴	dc20166	카리스마 넘치는 지도자: 분리주의 정당
+party_quarral_conservative	bb0bba42e6bf	가져옴	dc20166	당내 불화: 보수당
+party_quarral_liberal	14dc64504235	가져옴	dc20166	당내 불화: 자유당
+party_quarral_reactionary	6e8e3b9758c2	가져옴	dc20166	당내 불화: 반동당
+party_quarral_radical	9cab49d3ae1e	가져옴	dc20166	당내 불화: 급진당
+party_quarral_socialist	2f2989b2d6eb	가져옴	dc20166	당내 불화: 사회주의당
+party_quarral_communist	8e5d304f9122	가져옴	dc20166	당내 불화: 공산당
+party_quarral_fascist	673f26347d24	가져옴	dc20166	당내 불화: 파시스트당
+party_quarral_social_liberal	7886117bb856	가져옴	dc20166	당내 불화: 사회자유당
+party_quarral_separatist	aa6aae5f2b59	가져옴	dc20166	당내 불화: 분리주의 정당
+party_splinter_conservative	d9c6e03718b4	가져옴	dc20166	정당 분열: 보수당
+party_splinter_liberal	a1a2ad9af08c	가져옴	dc20166	정당 분열: 자유당
+party_splinter_reactionary	4eb76c967cdb	가져옴	dc20166	정당 분열: 반동당
+party_splinter_radical	acff9b226e2a	가져옴	dc20166	정당 분열: 급진당
+party_splinter_socialist	992f9a5a47e0	가져옴	dc20166	정당 분열: 사회주의당
+party_splinter_communist	07737916adfc	가져옴	dc20166	정당 분열: 공산당
+party_splinter_fascist	a48cd1f873f3	가져옴	dc20166	정당 분열: 파시스트당
+party_splinter_social_liberal	4f7d422f4ef9	가져옴	dc20166	정당 분열: 사회자유당
+party_splinter_separatist	db692153d9d4	가져옴	dc20166	정당 분열: 분리주의 정당
+popular_figurehead_conservative_desc	14a9da5b40ad	가져옴	dc20166	보수당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+popular_figurehead_liberal_desc	a86f05e94cc1	가져옴	dc20166	자유당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+popular_figurehead_reactionary_desc	22956bd7aa0b	가져옴	dc20166	반동당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+popular_figurehead_radical_desc	037b9fd9898c	가져옴	dc20166	급진당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+popular_figurehead_socialist_desc	0cd81b78cc05	가져옴	dc20166	사회주의당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+popular_figurehead_communist_desc	08914a99f6ce	가져옴	dc20166	공산당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+popular_figurehead_fascist_desc	535e36af2560	가져옴	dc20166	파시스트당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+popular_figurehead_social_liberal_desc	9619a048a09a	가져옴	dc20166	사회자유당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+popular_figurehead_separatist_desc	cecbfb7500f2	가져옴	dc20166	분리주의 정당에 대중적 지지를 약간 증가시키는 인기 있는 명목상 지도자가 있습니다.
+charismatic_leader_conservative_desc	44eafdb63f14	가져옴	dc20166	보수당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+charismatic_leader_liberal_desc	581230dd6ede	가져옴	dc20166	자유당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+charismatic_leader_reactionary_desc	318b9878b2b4	가져옴	dc20166	반동당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+charismatic_leader_radical_desc	51081c79e166	가져옴	dc20166	급진당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+charismatic_leader_socialist_desc	b0139f531991	가져옴	dc20166	사회주의당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+charismatic_leader_communist_desc	fc5a19d20e7b	가져옴	dc20166	공산당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+charismatic_leader_fascist_desc	022bd52273f0	가져옴	dc20166	파시스트당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+charismatic_leader_social_liberal_desc	d24da3acaefa	가져옴	dc20166	사회자유당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+charismatic_leader_separatist_desc	0cf5d5e085a7	가져옴	dc20166	분리주의 정당에 대중적 지지를 상당히 증가시키는 카리스마 넘치는 지도자가 있습니다.
+party_quarral_conservative_desc	d887725583e7	가져옴	dc20166	보수당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_quarral_liberal_desc	cf521e0e11e5	가져옴	dc20166	자유당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_quarral_reactionary_desc	7ced58776dfe	가져옴	dc20166	반동당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_quarral_radical_desc	9b61297ebdd7	가져옴	dc20166	급진당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_quarral_socialist_desc	f0af663e67c4	가져옴	dc20166	사회주의당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_quarral_communist_desc	8a36409d55b8	가져옴	dc20166	공산당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_quarral_fascist_desc	53b2713592fc	가져옴	dc20166	파시스트당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_quarral_social_liberal_desc	73eaa8615bf0	가져옴	dc20166	사회자유당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_quarral_separatist_desc	21fd2483339d	가져옴	dc20166	분리주의 정당 내부에 불화가 발생하여 대중적 지지가 약간 감소했습니다.
+party_splinter_conservative_desc	8242171abdbb	가져옴	dc20166	보수당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+party_splinter_liberal_desc	74e648976c11	가져옴	dc20166	자유당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+party_splinter_reactionary_desc	55e30ca752e2	가져옴	dc20166	반동당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+party_splinter_radical_desc	bc12929bb72b	가져옴	dc20166	급진당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+party_splinter_socialist_desc	d5474b182e1e	가져옴	dc20166	사회주의당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+party_splinter_communist_desc	df4b532d1986	가져옴	dc20166	공산당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+party_splinter_fascist_desc	244728a3f341	가져옴	dc20166	파시스트당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+party_splinter_social_liberal_desc	a8df98d6f0af	가져옴	dc20166	사회자유당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+party_splinter_separatist_desc	771f703674c1	가져옴	dc20166	분리주의 정당이 분열되었습니다! 대중적 지지가 상당히 감소할 것입니다.
+EVTNAME555030	bb0bba42e6bf	가져옴	dc20166	당내 불화: 보수당
+EVTNAME555031	14dc64504235	가져옴	dc20166	당내 불화: 자유당
+EVTNAME555032	6e8e3b9758c2	가져옴	dc20166	당내 불화: 반동당
+EVTNAME555033	9cab49d3ae1e	가져옴	dc20166	당내 불화: 급진당
+EVTNAME555034	2f2989b2d6eb	가져옴	dc20166	당내 불화: 사회주의당
+EVTNAME555035	8e5d304f9122	가져옴	dc20166	당내 불화: 공산당
+EVTNAME555036	673f26347d24	가져옴	dc20166	당내 불화: 파시스트당
+EVTNAME555037	7886117bb856	가져옴	dc20166	당내 불화: 사회자유당
+EVTNAME555038	aa6aae5f2b59	가져옴	dc20166	당내 불화: 분리주의 정당
+EVTNAME555040	d9c6e03718b4	가져옴	dc20166	정당 분열: 보수당
+EVTNAME555041	a1a2ad9af08c	가져옴	dc20166	정당 분열: 자유당
+EVTNAME555042	4eb76c967cdb	가져옴	dc20166	정당 분열: 반동당
+EVTNAME555043	acff9b226e2a	가져옴	dc20166	정당 분열: 급진당
+EVTNAME555044	992f9a5a47e0	가져옴	dc20166	정당 분열: 사회주의당
+EVTNAME555045	07737916adfc	가져옴	dc20166	정당 분열: 공산당
+EVTNAME555046	a48cd1f873f3	가져옴	dc20166	정당 분열: 파시스트당
+EVTNAME555047	4f7d422f4ef9	가져옴	dc20166	정당 분열: 사회자유당
+EVTNAME555048	db692153d9d4	가져옴	dc20166	정당 분열: 분리주의 정당
+EVTNAME555050	ad2a80fbc784	가져옴	dc20166	정당 동맹: 보수주의/반동주의
+EVTNAME555051	949bc86d81cb	가져옴	dc20166	정당 동맹: 보수주의/자유주의
+EVTNAME555052	2e418e968bb7	가져옴	dc20166	정당 동맹: 보수주의/사회주의
+EVTNAME555053	19ea920dab3d	가져옴	dc20166	정당 동맹: 자유주의/급진주의
+EVTNAME555054	3e750a288735	가져옴	dc20166	정당 동맹: 자유주의/사회주의
+EVTNAME555055	d0098a1e72d8	가져옴	dc20166	정당 동맹: 자유주의/사회자유주의
+EVTNAME555056	b37e3189811d	가져옴	dc20166	정당 동맹: 사회주의/공산주의
+EVTNAME555057	11c1b91f0edd	가져옴	dc20166	정당 동맹: 사회주의/사회자유주의
+EVTNAME555058	ed36bbad60e4	가져옴	dc20166	정당 동맹: 파시스트/보수주의
+EVTNAME555059	f14583ed9e99	가져옴	dc20166	정당 동맹: 파시스트/반동주의
+EVTNAME555060	1652937905b7	가져옴	dc20166	불화의 종결
+EVTNAME555061	a5939964e44a	가져옴	dc20166	상처 치유
+EVTNAME555062	073933d46938	가져옴	dc20166	각자의 길로
+EVTDESC555030	7d8a5ae5b9fe	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 보수당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 보수주의자들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555031	2ec83b204225	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 자유당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 자유주의자들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555032	27a9ef494ff5	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 반동당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 반동주의자들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555033	5a410c85b4d3	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 급진당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 급진주의자들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555034	d4abc70373aa	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 사회주의당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 사회주의자들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555035	9faf5fadb605	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 공산당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 공산주의자들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555036	1592e27149bb	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 파시스트당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 파시스트들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555037	af0c39f44de1	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 사회자유당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 사회자유주의자들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555038	476c1e1cb0cf	가져옴	dc20166	경쟁심과 상충하는 정치적 관점으로 인해 최대 분리주의 정당 내에서 유례없는 일련의 불화가 발생했습니다. 이제 갈등은 대중에게 알려졌고, 일부 골수당 지지자들조차 그들이 자신들의 이상을 지키는 것보다 서로 싸우는 데 더 많은 시간을 보낸다는 사실에 실망하고 있습니다.
+EVTDESC555040	b075d7acae87	가져옴	dc20166	보수당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 보수주의자들이 새로운 정치 조직을 만들기 위해 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 보수주의자에게 암울한 날입니다.
+EVTDESC555041	9bd30643d888	가져옴	dc20166	자유당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 자유주의자들이 새로운 정치 조직을 만들기 위해 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 자유주의자에게 암울한 날입니다.
+EVTDESC555042	8cddeb42b64f	가져옴	dc20166	반동당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 반동주의자들이 새로운 정치 조직을 만들기 위해 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 반동주의자에게 암울한 날입니다.
+EVTDESC555043	7d887fd380bb	가져옴	dc20166	급진당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 급진주의자들이 새로운 정치 조직을 만들기 위해 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 급진주의자에게 암울한 날입니다.
+EVTDESC555044	71be14dfa07b	가져옴	dc20166	사회주의당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 사회주의자들이 새로운 정치 조직을 만들기 위해 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 사회주의자에게 암울한 날입니다.
+EVTDESC555045	21f49939fbff	가져옴	dc20166	공산당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 공산주의자들이 새로운 정치 조직을 만들기 위해 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 공산주의자에게 암울한 날입니다.
+EVTDESC555046	241180e396b1	가져옴	dc20166	파시스트당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 파시스트들이 새로운 정치 조직을 만들기 위해 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 파시스트에게 암울한 날입니다.
+EVTDESC555047	d950874310c5	가져옴	dc20166	사회자유당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 사회자유주의자들이 새로운 정치 조직을 만들기 위해 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 사회자유주의자에게 암울한 날입니다.
+EVTDESC555048	6d33c310ab99	가져옴	dc20166	분리주의 정당 내부의 수개월에 걸친 갈등이 결국 대가를 치렀습니다: 오늘 몇몇 고위 분리주의자들이 새로운 정치 조직을 만들기 위해 자신들의 당을 떠나겠다고 발표했습니다. 이것은 의심할 여지 없이 $COUNTRYNAME$의 모든 분리주의자에게 암울한 날입니다.
+EVTDESC555050	73c93ade34ce	가져옴	dc20166	오늘 보수당과 반동당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555051	33123fb25096	가져옴	dc20166	오늘 보수당과 자유당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555052	0db29713379c	가져옴	dc20166	오늘 보수당과 사회주의당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555053	e4d495b66cf5	가져옴	dc20166	오늘 자유당과 급진당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555054	3271adadb937	가져옴	dc20166	오늘 자유당과 사회주의당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555055	ac032b11eb73	가져옴	dc20166	오늘 자유당과 사회자유당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555056	4c760a2bb46a	가져옴	dc20166	오늘 사회주의당과 공산당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555057	bc2899a173a3	가져옴	dc20166	오늘 사회주의당과 사회자유당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555058	184214b77b8e	가져옴	dc20166	오늘 파시스트당과 보수당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555059	82a40e3e1db1	가져옴	dc20166	오늘 파시스트당과 반동당이 정치적 협력을 시작하겠다는 노력을 발표하며 역사적인 사건이 일어났습니다. 두 정당은 지난 몇 년간 여러 사안에 대해 우호적인 관계를 유지해 왔지만, 그럼에도 불구하고 그들 사이의 협력 합의는 많은 이들에게 놀라움으로 다가왔습니다. 정치 전문가들은 이것이 아마도 단기에서 중기적으로 그들에게 이득이 될 것이라고 말합니다.
+EVTDESC555060	c644e0a42a96	가져옴	dc20166	많은 험담이 오가고 끔찍한 일들이 벌어졌지만, 당내 불화는 마침내 해결된 것 같습니다. 남은 당원들 대부분이 서로 합의에 도달했으며, 이제 당이 마침내 ''본업으로 돌아갈'' 수 있을 것으로 보입니다.
+EVTDESC555061	e46374d1746a	가져옴	dc20166	온 세상이 그러하듯 상처는 시간이 흐르면 치유될 것입니다. 희생이 뒤따랐습니다. 당원들이 증오를 버리고 공동의 정치적 적에 맞서 단결한 것처럼, 그들의 지지자들도 그림자를 영원히 몰아내기 위해 단결했습니다.
+EVTDESC555062	f10c6e9bfa1d	가져옴	dc20166	오늘 당 관계자들이 두 정당 간의 동맹 종료를 발표했습니다. 최근 여러 사안에 대해 상당한 의견 차이가 있었기에, 이는 대부분의 사람에게 전혀 놀라운 일이 아닙니다. 사실 많은 이가 두 정당 간의 협력 합의가 어떻게 그렇게 오래 지속될 수 있었는지 의아해하고 있습니다.
+EVTOPTA555030	28c4151818db	가져옴	dc20166	보수주의자들에게 힘든 시기군요
+EVTOPTA555031	14705979693e	가져옴	dc20166	자유주의자들에게 힘든 시기군요
+EVTOPTA555032	197ea5452da4	가져옴	dc20166	반동주의자들에게 힘든 시기군요
+EVTOPTA555033	79d8d27b7a3f	가져옴	dc20166	급진주의자들에게 힘든 시기군요
+EVTOPTA555034	a443c705f1de	가져옴	dc20166	사회주의자들에게 힘든 시기군요
+EVTOPTA555035	7537141e6cb4	가져옴	dc20166	공산주의자들에게 힘든 시기군요
+EVTOPTA555036	aa27415bb8c5	가져옴	dc20166	파시스트들에게 힘든 시기군요
+EVTOPTA555037	2499c692162b	가져옴	dc20166	사회자유주의자들에게 힘든 시기군요
+EVTOPTA555038	b1b7548921cd	가져옴	dc20166	어디 한번 계속해 보시지
+EVTOPTA555040	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555041	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555042	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555043	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555044	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555045	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555046	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555047	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555048	85cb2a3f977f	가져옴	dc20166	그들에게 좋은 징조는 아니군요...
+EVTOPTA555050	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555051	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555052	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555053	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555054	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555055	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555056	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555057	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555058	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555059	807a55f5a3e0	가져옴	dc20166	그게 얼마나 오래갈지 궁금하군요?
+EVTOPTA555060	6abab54e5c64	가져옴	dc20166	때가 되었군
+EVTOPTA555061	143e1b1697e6	가져옴	dc20166	그것은 과거의 전설들 사이에서 자리를 잡을 것이다
+EVTOPTA555062	fbcab2847a80	가져옴	dc20166	사실 내 예상보다 더 길었군
+EVTNAME555070	7825c300240d	가져옴	dc20166	$COUNTRYNAME$의 진보와 번영
+EVTNAME555071	7825c300240d	가져옴	dc20166	$COUNTRYNAME$의 진보와 번영
+EVTNAME555072	7825c300240d	가져옴	dc20166	$COUNTRYNAME$의 진보와 번영
+EVTNAME555073	7825c300240d	가져옴	dc20166	$COUNTRYNAME$의 진보와 번영
+EVTNAME555074	7825c300240d	가져옴	dc20166	$COUNTRYNAME$의 진보와 번영
+EVTDESC555070	438b4e270a33	가져옴	dc20166	시장 구조에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+EVTDESC555071	af6d3cad029c	가져옴	dc20166	사업 규제에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+EVTDESC555072	54530e0262e4	가져옴	dc20166	시장 규제에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+EVTDESC555073	d9d18041947c	가져옴	dc20166	경제적 책임에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+EVTDESC555074	8816293027b5	가져옴	dc20166	정부 개입주의에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+EVTOPTA555070	6ac9e40f8fd9	가져옴	dc20166	돈을 보여줘!
+EVTOPTA555071	6ac9e40f8fd9	가져옴	dc20166	돈을 보여줘!
+EVTOPTA555072	6ac9e40f8fd9	가져옴	dc20166	돈을 보여줘!
+EVTOPTA555073	6ac9e40f8fd9	가져옴	dc20166	돈을 보여줘!
+EVTOPTA555074	6ac9e40f8fd9	가져옴	dc20166	돈을 보여줘!
+improved_capitalist_and_worker_promotion_1	e14360ed271e	가져옴	dc20166	개선된 자본가 및 노동자 승진 I
+improved_capitalist_and_worker_promotion_1_desc	438b4e270a33	가져옴	dc20166	시장 구조에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+improved_capitalist_and_worker_promotion_2	f280f4bfa42b	가져옴	dc20166	개선된 자본가 및 노동자 승진 II
+improved_capitalist_and_worker_promotion_2_desc	af6d3cad029c	가져옴	dc20166	사업 규제에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+improved_capitalist_and_worker_promotion_3	32c7f35bdd53	가져옴	dc20166	개선된 자본가 및 노동자 승진 III
+improved_capitalist_and_worker_promotion_3_desc	54530e0262e4	가져옴	dc20166	시장 규제에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+improved_capitalist_and_worker_promotion_4	6369c42f4e76	가져옴	dc20166	개선된 자본가 및 노동자 승진 IV
+improved_capitalist_and_worker_promotion_4_desc	d9d18041947c	가져옴	dc20166	경제적 책임에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+improved_capitalist_and_worker_promotion_5	681e5ce18b7a	가져옴	dc20166	개선된 자본가 및 노동자 승진 V
+improved_capitalist_and_worker_promotion_5_desc	8816293027b5	가져옴	dc20166	정부 개입주의에 대한 우리의 깊은 이해는 자본가, 사무원 및 직공의 승진을 개선하는 데 도움이 될 것입니다.
+increased_difficulty	67bed76a7e00	가져옴	dc20166	난이도 상승
+increased_difficulty_desc	03d0464351d8	가져옴	dc20166	이걸 감당할 수 있겠나? -라이즈
+hardcore	0867282ad61d	가져옴	dc20166	하드코어
+hardcore_desc	2d25bd5a5294	가져옴	dc20166	도대체 뭐가 문제야?
+insane	72c9fc94e6b3	가져옴	dc20166	환청이 들리나? 나한테 말을 거는데?
+insane_desc	c367dc01a563	가져옴	dc20166	이 마지막 녀석은 테트리스 테마곡을 흥얼거리고 있어!
+EVTNAME555075	c6440d783e6d	가져옴	dc20166	민족주의의 시대
+EVTDESC555075	1fc15e29d279	가져옴	dc20166	자랑스러워할 만한 것이 아무것도 없는 가엾은 바보는 최후의 수단으로 자신이 속한 민족에 대한 자부심을 가집니다. 그는 민족의 모든 결점과 어리석음을 필사적으로 옹호할 준비가 되어 있고 그렇게 하면서 행복을 느끼는데, 이를 통해 자신의 열등감을 보상받으려 하기 때문입니다.\n -아르투어 쇼펜하우어
+EVTOPTA555075	f3a75109f2a4	가져옴	dc20166	조용히 해! 널 죽이겠다!
+increase_difficulty_title	81d511c7c592	가져옴	dc20166	난이도 높이기
+increase_difficulty_desc	768998ff82f6	가져옴	dc20166	더 큰 도전을 원하십니까? 용기가 있다면 여기를 클릭하세요!
+reduce_difficulty_title	10dfd8f5a325	가져옴	dc20166	난이도 낮추기
+reduce_difficulty_desc	cad09a7c6132	가져옴	dc20166	상황이 감당하기 힘들어지나요? 난이도 수준을 낮추려면 여기를 클릭하세요.
+go_hardcore_title	3683681d53f2	가져옴	dc20166	하드코어로 가기
+go_hardcore_desc	884211f53201	가져옴	dc20166	여전히 너무 쉽나요? 글쎄, 단 한 번의 클릭이 당신을 도와줄 수 있죠...
+no_more_please_title	cfc4f90b8452	가져옴	dc20166	제발 그만
+no_more_please_desc	f91022cd7c33	가져옴	dc20166	결국 그렇게 강하진 않았군, 안 그래?
+go_insane_title	3bd73d8e8fa7	가져옴	dc20166	광기 속으로
+go_insane_desc	425675d975c7	가져옴	dc20166	랄랄랄라, 라, 라, 랄랄랄라, 라, 라. 랄랄랄라, 라, 라?
+recover_sanity_title	98a1c5aecbc2	가져옴	dc20166	제정신 찾기
+recover_sanity_desc	4da85797a250	가져옴	dc20166	죽음이 가깝나? 당신은 이미 죽어 있다.\n용기는 꺾일 것이다.\n친구들은 당신을 버릴 것이다.
+EVTNAME555076	519df012138a	가져옴	dc20166	최초의 전위당
+EVTDESC555076	5fe2e6b8940b	가져옴	dc20166	세계 최초의 전위당이 $COUNTRY$에서 결성되었습니다. 다른 이들이 그들의 사례를 따를 것이기에, 그들의 존재는 전 세계적으로 공산주의의 성장을 불러올 것입니다.
+EVTOPTA555076	b4c68cc60f80	가져옴	dc20166	그들을 주시하겠습니다
+EVTNAME555077	19b11b2002f2	가져옴	dc20166	$COUNTRY$의 전위당
+EVTDESC555077	fe1be8a2959d	가져옴	dc20166	$COUNTRY$에서 전위당이 결성되어 공산주의 대의를 위해 더 많은 사람을 포섭하고자 지치지 않고 노력하고 있습니다. 그들은 우리 국민들을 공산주의 선전에 훨씬 더 취약하게 만들 전국적인 캠페인을 시작했습니다.
+EVTOPTA555077	b4c68cc60f80	가져옴	dc20166	그들을 주시하겠습니다
+EVTNAME555078	2d74c241c936	가져옴	dc20166	거대한 실험: 공산주의
+EVTDESC555078	81f28998f47c	가져옴	dc20166	구정부가 산산조각이 난 채로, $COUNTRY$는 지구상에서 공산주의자들이 통치하는 최초의 열강이 되었습니다. 이제 전 세계 사람들은 경외감 혹은 공포 속에 그들을 바라보고 있습니다. 이 위대한 실험이 어떤 결과를 낳을지 그 누구도 정말로 말할 수 없기 때문입니다.
+EVTOPTA555078	5195b6b35360	가져옴	dc20166	형세가 뒤집혔다
+EVTNAME555079	e9c06513dde7	가져옴	dc20166	거대한 실험: 파시즘
+EVTDESC555079	3708089fd512	가져옴	dc20166	구정부가 산산조각이 난 채로, $COUNTRY$는 지구상에서 파시스트들이 통치하는 최초의 열강이 되었습니다. 이제 전 세계 사람들은 경외감 혹은 공포 속에 그들을 바라보고 있습니다. 이 위대한 실험이 어떤 결과를 낳을지 그 누구도 정말로 말할 수 없기 때문입니다.
+EVTOPTA555079	5195b6b35360	가져옴	dc20166	형세가 뒤집혔다
+the_eye_of_the_storm	76b2327067d6	가져옴	dc20166	폭풍의 눈
+the_eye_of_the_storm_desc	3d8773a5b203	가져옴	dc20166	혁명의 목표는 달성되었지만, 이것은 단지 또 다른 폭풍 전의 고요함일 뿐인가요?
+synthetic_tropical_factory	e2ad1c3c7eb2	가져옴	dc20166	합성 열대목 공장
+synthetic_tropical_factory_desc	39961837c622	가져옴	dc20166	석유를 사용하여 합성 열대목 공장은 열대목을 생산합니다. 열대목을 쉽게 얻을 수 없는 국가들에 필수적입니다.
+import_substitution_industrialization_2	fbb09c836f72	가져옴	dc20166	합성 열대목 생산
+import_substitution_industrialization_2_desc	79157a8be769	가져옴	dc20166	19세기와 20세기 초 세계 경제의 성장은 비서구 사회의 공업 제품에 대한 수요 증가를 불러왔습니다. 그러나 산업 시대의 전쟁이라는 현실과 팽창 및 수축이 반복되는 시기의 경제적 불안정성 증대로 인해 비서구 사회는 때때로 서구의 전통적인 생산자들로부터 공업 제품에 대한 필요를 충족할 수 없었습니다. 그 결과, 비서구 사회의 생산자들이 서구에서 쉽게 구할 수 없는 공업 제품의 수요를 충족할 기회가 생겼고, 비서구 세계의 산업화가 성장하기 시작했습니다. 결국 이러한 신생 산업을 해외 경쟁으로부터 보호하려는 압력은 정치적 독립을 유지해 온 일부 국가들이 수입 대체 산업화 정책을 채택하게 하여, 자국 사회가 공업 제품에 대해 서구에 의존하는 것을 끊고 나아가 세계 경제 시스템 내에서 자국 사회를 강화하도록 독려했습니다.
+improved_synthetic_materials	6dda1c19900d	가져옴	dc20166	개선된 합성 재료
+improved_synthetic_materials_desc	9ffc63583c12	가져옴	dc20166	새로운 합성 재료의 발명 덕분에 우리는 이제 자원을 훨씬 더 효율적으로 사용할 수 있습니다.
+colonial_exploitation	b225bb2a29a9	가져옴	dc20166	식민지 착취
+colonial_exploitation_desc	d624c642d965	가져옴	dc20166	우리나라는 이 지역에서 가치가있는 물건을 모두 착취하고 있습니다.
+hide_extra_decisions_title	ce995c548385	가져옴	dc20166	추가 결정 숨기기
+hide_extra_decisions_desc	faf219f1b43a	가져옴	dc20166	어수선한 결정 탭은 상당히 짜증스럽습니다. 이 결정을 통해 다른 토글 방식의 결정들을 숨길 수 있습니다.
+show_extra_decisions_title	17b9190fd5f8	가져옴	dc20166	추가 결정 표시
+show_extra_decisions_desc	ef11595e0100	가져옴	dc20166	무언가를 전환하고 싶으신가요? 다른 결정들을 보려면 여기를 클릭하세요.
+synthetic_oil	0fa9ea0005b1	가져옴	dc20166	합성 석유 (+)
+synthetic_oil_desc	be6d4f0eabfe	가져옴	dc20166	석유는 어떤 형태로든 고대부터 사용되어 왔으며, 이제는 경제, 정치, 기술을 포함한 사회 전반에 걸쳐 중요해졌습니다. 이러한 중요성의 증대는 내연 기관의 발명, 상업용 항공의 부상, 그리고 공업 유기 화학, 특히 플라스틱, 비료, 용제, 접착제 및 살충제의 합성에 있어 석유가 가진 중요성 때문입니다.
+oversized_industry_1850	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1860	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1870	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1880	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1890	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1900	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1910	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1920	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1930	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1940	c272bcdc1d7a	가져옴	dc20166	과잉 산업
+oversized_industry_1850_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1860_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1870_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1880_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1890_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1900_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1910_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1920_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1930_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+oversized_industry_1940_desc	ed0fdb687b3f	가져옴	dc20166	우리의 급격한 산업 성장은 임계점에 도달하여 여러 가지 다양한 문제로 이어지고 있습니다.
+excessive_industry_1850	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1860	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1870	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1880	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1890	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1900	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1910	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1920	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1930	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1940	73ff31fcaf22	가져옴	dc20166	비대한 산업
+excessive_industry_1850_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1860_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1870_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1880_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1890_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1900_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1910_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1920_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1930_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+excessive_industry_1940_desc	d2bbe08ad21c	가져옴	dc20166	우리는 우리에게 유익한 수준보다 더 많은 자원을 집어삼키는 거대한 산업적 몰록(Moloch)이 되었습니다.
+naval_facilities	152653f004ad	가져옴	dc20166	해군시설
+naval_facilities_l	152653f004ad	가져옴	dc20166	해군시설
+naval_architecture	0c38a1be1e95	가져옴	dc20166	조선공학
+naval_architecture_l	0c38a1be1e95	가져옴	dc20166	조선공학
+disciplinary_reform	d504604592ce	가져옴	dc20166	규율개혁
+disciplinary_reform_l	d504604592ce	가져옴	dc20166	규율개혁
+diplomatic_reform	99d29b46b4d0	가져옴	dc20166	외교
+diplomatic_reform_l	99d29b46b4d0	가져옴	dc20166	외교
+taxation_reform	9e73d57d865e	가져옴	dc20166	세제개혁
+taxation_reform_l	9e73d57d865e	가져옴	dc20166	세제개혁
+medicine_reform	cd8c2df26c59	가져옴	dc20166	의료개혁
+medicine_reform_l	cd8c2df26c59	가져옴	dc20166	의료개혁
+academic_institutions	2a95381c0d2f	가져옴	dc20166	학술기관
+academic_institutions_l	2a95381c0d2f	가져옴	dc20166	학술기관
+army_command_principle	5a3170ca9beb	가져옴	dc20166	육군 체계화
+army_command_principle_desc	5a3170ca9beb	가져옴	dc20166	명령의 원칙
+the_command_principle	08608af0acd1	가져옴	dc20166	해군 지휘 원리
+the_command_principle_desc	08608af0acd1	가져옴	dc20166	명령의 원칙
+EVTNAME555081	fba4059b417b	가져옴	dc20166	반군 무장
+EVTDESC555081	13f3ebe15293	가져옴	dc20166	전 세계의 반군 군대가 새로운 무기와 전술을 채택했습니다.
+EVTOPTA555081	22e4ad275044	가져옴	dc20166	세상을 떨게 하라!
+EVTNAME555082	fba4059b417b	가져옴	dc20166	반군 무장
+EVTDESC555082	13f3ebe15293	가져옴	dc20166	전 세계의 반군 군대가 새로운 무기와 전술을 채택했습니다.
+EVTOPTA555082	22e4ad275044	가져옴	dc20166	세상을 떨게 하라!
+EVTNAME555083	fba4059b417b	가져옴	dc20166	반군 무장
+EVTDESC555083	13f3ebe15293	가져옴	dc20166	전 세계의 반군 군대가 새로운 무기와 전술을 채택했습니다.
+EVTOPTA555083	22e4ad275044	가져옴	dc20166	세상을 떨게 하라!
+professional_officers	12138031d212	가져옴	dc20166	직업 장교
+professional_officers_l	12138031d212	가져옴	dc20166	직업 장교
+professional_officers_desc	b79526e18d37	가져옴	dc20166	우리의 부대와 장교들은 세계 최고입니다. 이번엔 정말로요.
+professional_naval_officers	ab81e5aa80a9	가져옴	dc20166	직업 해군 장교
+professional_naval_officers_l	ab81e5aa80a9	가져옴	dc20166	직업 해군 장교
+professional_naval_officers_desc	24fca7156a91	가져옴	dc20166	우리 함장들은 잘 훈련된 전문가들입니다.
+advanced_foreign_training	a21a3424f7f0	가져옴	dc20166	선진 해외 훈련
+advanced_foreign_training_l	a21a3424f7f0	가져옴	dc20166	선진 해외 훈련
+advanced_foreign_training_desc	f2d6e011ccef	가져옴	dc20166	우리 부대는 현대적인 기술을 습득했습니다.
+advanced	4d064726954a	가져옴	dc20166	고급
+advanced_l	4d064726954a	가져옴	dc20166	고급
+advanced_desc	50941c4b35cb	가져옴	dc20166	정말로 진보된 선박 설계입니다. 빅토리아 시대의 로켓 과학과도 같죠.
+advanced_military_constructions	2092c8988679	가져옴	dc20166	현대적 요새
+advanced_military_constructions_l	2092c8988679	가져옴	dc20166	현대적 요새
+advanced_military_constructions_desc	f6ac1190c1e8	가져옴	dc20166	이 요새들은 실제로 적의 포격을 견뎌낼 수 있습니다.
+naval_infrastructure	4742af0ceba2	가져옴	dc20166	해군 인프라
+naval_infrastructure_l	4742af0ceba2	가져옴	dc20166	해군 인프라
+naval_infrastructure_desc	0eddf6ec9963	가져옴	dc20166	우리는 해군 기지와 전초 기지 네트워크를 구축했습니다.
+army_academies	385b95740ce2	가져옴	dc20166	육군 사관학교
+army_academies_l	385b95740ce2	가져옴	dc20166	육군 사관학교
+army_academies_desc	597e206c0f3e	가져옴	dc20166	우리는 장교들을 훈련시킬 국가 대학을 설립했습니다.
+naval_academies	53ba6944766d	가져옴	dc20166	해군 사관학교
+naval_academies_l	53ba6944766d	가져옴	dc20166	해군 사관학교
+naval_academies_desc	7bc8e8985708	가져옴	dc20166	대포를 준비해라 얘들아, 저기 배가 지나간다!
+advanced_agriculture	84a63dc99ff5	가져옴	dc20166	현대 농업
+advanced_agriculture_l	84a63dc99ff5	가져옴	dc20166	현대 농업
+advanced_agriculture_desc	0e2de402e8f5	가져옴	dc20166	새로운 기술을 적용하면 RGO 생산량이 크게 증가할 것입니다.
+advanced_admin_reform	f043de8523d1	가져옴	dc20166	현대적 행정
+advanced_admin_reform_l	f043de8523d1	가져옴	dc20166	현대적 행정
+advanced_admin_reform_desc	46d9c3abc7ab	가져옴	dc20166	우리의 행정은 이제 정말 현대적이고 효율적입니다. 그런데, A39 허가증을 어디서 얻을 수 있는지 아시나요?
+advanced_education_reform	3bf33b9a3d6d	가져옴	dc20166	현대화된 시스템
+advanced_education_reform_l	3bf33b9a3d6d	가져옴	dc20166	현대화된 시스템
+advanced_education_reform_desc	666273e0d215	가져옴	dc20166	모두를 위한 최신의 아이디어들.
+advanced_industrial_construction	b63c91cf026b	가져옴	dc20166	고급 건설
+advanced_industrial_construction_l	b63c91cf026b	가져옴	dc20166	고급 건설
+advanced_industrial_construction_desc	5a214905411f	가져옴	dc20166	우리는 모든 현대적인 기술을 채택했습니다.
+advanced_transport	4d064726954a	가져옴	dc20166	고급
+advanced_transport_l	4d064726954a	가져옴	dc20166	고급
+advanced_transport_desc	1aa6a082a3ce	가져옴	dc20166	운송 시스템이 현대적이고 효율적입니다.
+balanced_diplomacy	873d4b173426	가져옴	dc20166	숙련됨
+balanced_diplomacy_l	873d4b173426	가져옴	dc20166	숙련됨
+balanced_diplomacy_desc	d5b5ee36538c	가져옴	dc20166	우리 관리들은 실례(faux pas)를 피하는 법을 배웠습니다. (이 개혁을 채택하면 부정적인 이벤트의 발생 확률이 감소합니다.)
+winds_of_change	48f7e681a19b	가져옴	dc20166	변화의 바람
+winds_of_change_desc	31bca4520980	가져옴	dc20166	세상이 변하고 있습니다 - 바람에서 느낄 수 있죠.
+ai_income_boost	ec29b27c74b8	가져옴	dc20166	AI 소득 부스트
+ai_income_boost_desc	67df644ad2a7	가져옴	dc20166	은행을 터는 것이 은행을 설립하는 것에 비할 바인가?''\n -베르톨트 브레히트
+build_fort_level_1_title	aef81334f25a	가져옴	dc20166	요새 건설
+build_fort_level_1_desc	ce4bedc4da2c	가져옴	dc20166	요새를 건설하는 것은 거대 국가들에 악몽과도 같습니다. 이 결정은 당신의 모든 주에 1단계 요새를 건설합니다. 당신의 마우스 쥔 손이 고마워할 것입니다.\n\n신사답게 행동하세요! 값싼 즉석 방어를 위해 이를 남용하지 마십시오.
+fort_constructions	6fd894693ab3	가져옴	dc20166	요새 건설
+fort_constructions_desc	cad142c94569	가져옴	dc20166	국가 자원이 현재 요새를 건설하는 데 사용되고 있습니다.
+EVTNAME555084	8adcdb72181b	가져옴	dc20166	안타까운 상황
+EVTDESC555084	ddf4dfb92e65	가져옴	dc20166	솔직히 말해봅시다: 빅토리아 2의 AI는 괜찮은 플레이어에게 전혀 상대가 되지 않습니다. 최고 난이도에서도 국가를 효율적으로 운영하기 위해 내려야 하는 수많은 전략적 결정을 단순히 감당하지 못합니다. 당신에게는 뇌가 있지만, AI에게는 없습니다. 인공지능에게 몇 가지 추가적인 혜택을 주는 것이 공정할 것입니다.
+EVTOPTA555084	f7ebbcbe66f5	가져옴	dc20166	팝 승진과 세금 수입으로 AI를 보조함 (권장)
+EVTOPTB555084	e6023b31e3aa	가져옴	dc20166	팝 승진으로 AI를 보조함
+EVTOPTC555084	b0a9afdf176e	가져옴	dc20166	세금 수입으로 AI를 보조함
+EVTOPTD555084	91f19bd1e1bf	가져옴	dc20166	솔직히, 내 알 바 아닙니다 (심술쟁이!)
+colonial_rebels_title	edb0f9afad1a	가져옴	dc20166	식민지
+colonial_rebels_name	a6572575a827	가져옴	dc20166	식민지 반군
+colonial_rebels_desc	b55f7ac7e287	가져옴	dc20166	이 반군들은 식민지 종주국에 대항해 일어나 식민지 내에서 난동을 부릴 것입니다.
+colonial_rebels_army	a6572575a827	가져옴	dc20166	식민지 반군
+rule_of_terror	52a06f17115a	가져옴	dc20166	공포 정치
+rule_of_terror_desc	b89fc40b1f77	가져옴	dc20166	정부가 인민을 해산하고 다른 인민을 선출하는 것이 더 간단하지 않겠는가?'' -베르톨트 브레히트: ''해결책''
+railroad_transport_groups	4ac05fadc47c	가져옴	dc20166	철도수송전대
+synchronized_heavy_support	746d664a3c04	가져옴	dc20166	합동지원포격
+gas_attack_capability	e5763db692fd	가져옴	dc20166	독가스 공격
+gas_defense_capability	53a9fcb7fbe6	가져옴	dc20166	독가스 방어
+low_echelon_fire_support	8c8a128686f3	가져옴	dc20166	소대 화력지원
+tank_experiments	1e04c3766bcd	가져옴	dc20166	전차 실험
+tankette	332ead15e840	가져옴	dc20166	콩전차
+light_tank	6fab595fe765	가져옴	dc20166	경전차
+armoured_cars	603882488e3d	가져옴	dc20166	장갑차
+army_academic_training	c711ca2e10fc	가져옴	dc20166	사관 생도 훈련
+field_training	b6f6e6182c59	가져옴	dc20166	전장 훈련
+army_societal_status	f37b631823ad	가져옴	dc20166	사회적 지위
+army_independent_command	02a7a9fe24d8	가져옴	dc20166	독자적 지휘
+army_continuous_issuing_of_orders	4369df560269	가져옴	dc20166	지속적 명령체계
+army_delegated_power	f0ac3fe743c8	가져옴	dc20166	전권위임
+army_wargames	2c27f6838317	가져옴	dc20166	기동훈련
+army_alternative_plans	3bfa61987333	가져옴	dc20166	대안 계획
+army_literate_ncos	25e1b1789e82	가져옴	dc20166	부사관 교육
+nco_field_training	ea9925f04cb1	가져옴	dc20166	부사관 전장 훈련
+army_nco_tactical_training	371cf3e730ce	가져옴	dc20166	부사관 전술 훈련
+monopoly_structure	f0e8cc0891ee	가져옴	dc20166	독점구조
+oligopoly_structure	6969fe0c5bcc	가져옴	dc20166	과점구조
+polypoly_structure	06515a8e5e0c	가져옴	dc20166	경쟁구조
+nihilism_and_the_will	0500920ef290	가져옴	dc20166	허무주의와 의지
+futurism	7da2a7bc82d2	가져옴	dc20166	미래주의
+direct_current	352b472c082f	가져옴	dc20166	직류전류
+alternating_current	29b2de474adb	가져옴	dc20166	교류전류
+chainsaws	bc089a868b65	가져옴	dc20166	전기톱 (+)
+chainsaws_desc	453966683e0f	가져옴	dc20166	전기톱은 가이드 바를 따라 구동되는 회전 체인에 부착된 일련의 톱날로 절단하는 휴대용 가솔린, 전기 또는 배터리 구동 톱입니다. 나무 벌채, 가지치기, 통나무 자르기, 산불 진화 시 방화선 구축, 화목 수확 등의 활동에 사용됩니다. 임업에서 단순한 인력 톱을 대체하는 유용성을 가집니다.
+sharp_n_roberts_power_loom	4fbb3f6632a3	가져옴	dc20166	샤프와 로버트의 역직기
+jacquard_power_loom	32e43e000a74	가져옴	dc20166	자카드 역직기
+northrop_power_loom	ff2451ae00d4	가져옴	dc20166	노스롭 역직기
+mechanical_saw	d6276f4ba2ec	가져옴	dc20166	기계톱
+mechanical_precision_saw	dab12f581a02	가져옴	dc20166	정밀한 기계 톱
+hussey_n_mccormicks_reaping_machine	f0cfabce680d	가져옴	dc20166	허쉬와 맥코믹의 자동수확기
+pitts_threshing_machine	7c79ebaf7047	가져옴	dc20166	피트의 탈곡기
+brown_water_school	c762f612f79e	가져옴	dc20166	내해 학파
+blue_water_school	0be2fb748fd3	가져옴	dc20166	외해 학파
+offensive_attitude	81521f22492d	가져옴	dc20166	공격적 태세
+defensive_attitude	2511b32b96df	가져옴	dc20166	방어적 태세
+ironclads	f777f4354892	가져옴	dc20166	철갑선
+monitors	809acec23332	가져옴	dc20166	수색함
+protected_cruisers	30eeed934962	가져옴	dc20166	장갑순양함
+pre_dreadnought	2aba90be5aee	가져옴	dc20166	초기 노급전함
+dreadnoughts	d6286b3a127e	가져옴	dc20166	노급함대
+light_cruisers	5a8fd08b3030	가져옴	dc20166	경순양함
+battlecruisers	ed8773084ff7	가져옴	dc20166	순양함대
+ocean_going_submarines	21f19225d491	가져옴	dc20166	원양항행 잠수함
+advanced_cruisers	9331110691b6	가져옴	dc20166	개량 순양함
+modern_cruisers	d3131ce3eaa5	가져옴	dc20166	근대식 순양함
+advanced_battlecruisers	5a3eb81a387f	가져옴	dc20166	개량 순양함대
+modern_battleships	95d7f4538c70	가져옴	dc20166	근대식 함대
+advanced_submarines	1bfafd9a6eda	가져옴	dc20166	개량 잠수함
+modern_battlecruisers	04ff2185e8eb	가져옴	dc20166	근대식 순양전함
+firepower_doctrine	23f5b2e9aab5	가져옴	dc20166	화력 교리
+superior_mobility_doctrine	32f3ed2db72f	가져옴	dc20166	기동우선 교리
+Armoured_fist_doctrine	f41e739865c3	가져옴	dc20166	기갑주의
+motorised_infantry_doctrine	c63c5b279ab5	가져옴	dc20166	동력화 보병대교리
+heavy_support_doctrine	f452c16bb566	가져옴	dc20166	중화력 지원 교리 (*)
+siege_doctrine	a662b5cfc98b	가져옴	dc20166	포위 교리
+grand_battle_plan_doctrine	e8eb132ae264	가져옴	dc20166	대전략 교리
+human_wave_doctrine	cb71cee86641	가져옴	dc20166	인해전술 교리
+spearhead_doctrine	c62c9adb205a	가져옴	dc20166	선봉 교리
+Populism	7a5b51e8db9f	가져옴	dc20166	대중주의
+Establishment	34a06d1f8b56	가져옴	dc20166	지성주의
+Clericalism	748dbe16286d	가져옴	dc20166	교권주의
+Anticlericalism	479f5b81a25b	가져옴	dc20166	반교권주의
+Bureaucracy	5842d43ff72a	가져옴	dc20166	관료제
+Nepotism	84e053354ef0	가져옴	dc20166	족벌주의
+Aristocracy	bb218224b0a6	가져옴	dc20166	귀족정
+Meritocracy	880ba15071aa	가져옴	dc20166	실력주의
+jominian_attitude	c5a4d74090bc	가져옴	dc20166	조미니식 접근법
+clausewitzian_theory	4194974037e6	가져옴	dc20166	클라우제비츠 이론
+cinematographic_propaganda	b3c31e9be9f0	가져옴	dc20166	영화 선전
+luxury_focus	9b4f7ff866a7	가져옴	dc20166	사치품산업 육성
+necessity_focus	516ed9eb399e	가져옴	dc20166	필수산업 육성
+high_tech_focus	55327e883dad	가져옴	dc20166	첨단산업 육성
+tropical_lumber_mills	d090dd758bea	가져옴	dc20166	열대목재 제재소
+rubber_boot_factories	618416156c3c	가져옴	dc20166	고무장화 공장
+fashion_houses	9f7a94f116db	가져옴	dc20166	의류업의 집
+modernist_furnishing	aac9742b2196	가져옴	dc20166	현대주의자들의 복식
+fertilizer_plants	fa2cefc13ec7	가져옴	dc20166	비료 공장
+steamer_shipyards	9d371cac812c	가져옴	dc20166	증기선 조선소
+triode	328ff3e6ea65	가져옴	dc20166	3극진공관
+tetrode	4e8be9aa443f	가져옴	dc20166	4극진공관
+crystal_radio	d258dc5968b8	가져옴	dc20166	광석 라디오
+valve_radio_sets	077a08f3048d	가져옴	dc20166	밸브 라디오 수신기
+carbon_transmitter	a5056921e105	가져옴	dc20166	탄소 송신기
+candlestick_telephone	0b493993ac18	가져옴	dc20166	촛대형 전화기
+the_periodic_table	fc8190cfa14c	가져옴	dc20166	주기율표
+lenin	b44a15f7a2ca	가져옴	dc20166	블라디미르 레닌
+trotsky	649c389d52a2	가져옴	dc20166	레온 트로츠키
+mussolini	2dc44085803d	가져옴	dc20166	베니토 무솔리니
+louis_pasteur	3dd3114c5b09	가져옴	dc20166	루이 파스퇴르
+robert_koch	c52a89b49e18	가져옴	dc20166	로베르트 코흐 (*)
+cholera_vaccine	84afcb640475	가져옴	dc20166	독감 백신
+antitoxins	ab5d6e11ced5	가져옴	dc20166	항독소
+vitamins	63535987da20	가져옴	dc20166	비타민
+sanitation	85668ac5cb81	가져옴	dc20166	위생시설
+tractors	d4f4e0e44276	가져옴	dc20166	트랙터
+nitroglycerin	0dce347570d9	가져옴	dc20166	니트로글리세린
+distribution_channels	7da266b297a4	가져옴	dc20166	유동 체계
+machine_tools	a75725bd0277	가져옴	dc20166	기계 설비
+artificial_fertilizers	2ce00a7ccd35	가져옴	dc20166	인공비료
+carbon_soil_enrichment	77174801ff82	가져옴	dc20166	탄소 토양 비옥화
+synthetic_rubber	8233dd387b6d	가져옴	dc20166	합성고무
+Power_transformer	57ccd79579e1	가져옴	dc20166	변압기
+EVTNAME555090	fce77e57c199	가져옴	dc20166	식민지 유지 보수
+EVTDESC555090	3742f7b7a0c6	가져옴	dc20166	식민지를 정리할 시간입니다.
+EVTOPTA555090	97b4fb97105c	가져옴	dc20166	기꺼이
+colonial_maintenance	fce77e57c199	가져옴	dc20166	식민지 유지 보수
+colonial_maintenance_desc	7dfa79749fa0	가져옴	dc20166	연례 식민지 유지 보수가 발생했습니다.
+colonial_province	cc61451bac2f	가져옴	dc20166	식민지 주
+colonial_province_desc	df4b38f67140	가져옴	dc20166	이 주는 의식도가 감소했습니다.
+the_concert_of_europe	99e454bdf8db	가져옴	dc20166	초창기
+aerial_support	5035ea22b849	가져옴	dc20166	항공 지원 (+)
+aerial_support_desc	80424016c3f1	가져옴	dc20166	지상군에 대한 근접 항공 지원에 항공기를 사용하는 것은 전쟁에서 항공 부대가 유의미하게 사용된 최초의 사례인 제1차 세계 대전으로 거슬러 올라갑니다. 공중전, 그리고 항공 기술 자체도 아직 초기 단계였으며 제1차 세계 대전 항공기의 소총 구경 기관총과 가벼운 폭탄의 직접적인 효과는 예를 들어 제2차 세계 대전의 전투 폭격기 위력에 비하면 매우 제한적이었지만, 근접 지원 항공기는 여전히 강력한 심리적 영향을 미쳤습니다.
+crop_rotation_invention	6f72d1c5b691	가져옴	dc20166	윤작 (#)
+crop_rotation_invention_desc	29a516fff0cd	가져옴	dc20166	윤작은 토양에 다양한 영양분을 공급합니다. 윤작의 전통적인 요소는 곡물 및 기타 작물과 차례로 녹비를 사용하여 질소를 보충하는 것입니다. 또한 윤작은 한 종을 지속적으로 재배할 때 자주 발생하는 병원균과 해충의 축적을 완화하며, 뿌리가 깊은 식물과 얕은 식물을 교대로 재배함으로써 토양 구조와 비옥도를 개선할 수 있습니다.
+shaft_mining_invention	bc484ccfef62	가져옴	dc20166	수직갱 채굴 (#)
+shaft_mining_invention_desc	cfac1c450ad2	가져옴	dc20166	수직갱 굴착은 일반적인 활동을 지칭하지만, 주로 토목 공학 프로젝트를 위해 뚫는 얕은 수직갱은 광업 프로젝트를 위해 뚫는 깊은 수직갱과 실행 방법 면에서 크게 다릅니다. 굴착부의 상단이 지표면일 때는 샤프트(shaft)라고 부르며, 상단이 지하일 때는 윈즈(winze) 또는 보조 샤프트라고 부릅니다.
+pit_mining_invention	85f6e6771e36	가져옴	dc20166	노천 채굴 (#)
+pit_mining_invention_desc	f74ab2252d4c	가져옴	dc20166	노천 채굴은 지표면을 파내거나 빌려옴으로써 땅에서 암석이나 광물을 추출하는 표면 채굴 기술입니다. 이 형태의 채굴은 장벽 채굴(long wall mining)과 같이 땅속에 터널을 뚫어야 하는 추출 방식과는 다릅니다. 노천 광산은 상업적으로 유용한 광물이나 암석의 매장지가 지표 근처에 있을 때, 즉 덮개층(귀중한 매장지를 덮고 있는 표면 물질)이 상대적으로 얇거나 관심 물질이 구조적으로 터널을 뚫기에 부적합할 때(모래, 화산재, 자갈 등의 경우) 사용됩니다.
+strip_mining_invention	5a0aea98b213	가져옴	dc20166	박토 채굴 (#)
+strip_mining_invention_desc	6f6c3bbc0008	가져옴	dc20166	박토 채굴은 덮여 있는 흙과 바위(덮개층)를 긴 띠 모양으로 먼저 제거하여 광맥을 채굴하는 관행입니다. 석탄과 갈탄을 채굴하는 데 가장 흔히 사용됩니다. 박토 채굴은 굴착할 광체가 지표면에 상대적으로 가까울 때만 실용적입니다. 이 유형의 채굴에는 시간당 12,000세제곱미터의 흙을 옮길 수 있는 버킷 휠 굴착기를 포함하여 지구상에서 가장 거대한 기계 중 일부가 사용됩니다.
+social_dissent	01fa306ed525	가져옴	dc20166	사회적 불만
+social_tensions	58d643ed6480	가져옴	dc20166	사회적 긴장
+social_disorder	8e48bd9cbabe	가져옴	dc20166	사회적 무질서
+social_chaos	33d93658827e	가져옴	dc20166	사회적 혼돈
+populationsize_50k	a72a66c86f67	가져옴	dc20166	적은 인구
+populationsize_50k_desc	a7da42063b66	가져옴	dc20166	우리의 인구 규모는 믿기지 않을 정도로 적으며 주목할 가치가 없습니다.
+populationsize_250k	4249f1794285	가져옴	dc20166	인구 25만 명
+populationsize_250k_desc	b595e6888eca	가져옴	dc20166	우리 인구가 25만 명에 도달했습니다.
+populationsize_500k	9cb5589ffe9b	가져옴	dc20166	인구 50만 명
+populationsize_500k_desc	d96f52579cff	가져옴	dc20166	우리 인구가 50만 명에 도달했습니다.
+populationsize_2_5M	257f12d324a5	가져옴	dc20166	인구 250만 명
+populationsize_2_5M_desc	631550d2d321	가져옴	dc20166	우리 인구가 250만 명에 도달했습니다.
+populationsize_5M	92a935aea3f2	가져옴	dc20166	인구 500만 명
+populationsize_5M_desc	88f77e34f46c	가져옴	dc20166	우리 인구가 500만 명에 도달했습니다.
+populationsize_25M	3d5e6ce488bd	가져옴	dc20166	인구 2,500만 명
+populationsize_25M_desc	d3eba64bb311	가져옴	dc20166	우리 인구가 2,500만 명에 도달했습니다.
+populationsize_50M	2d554d79145a	가져옴	dc20166	인구 5,000만 명
+populationsize_50M_desc	1b176da94bde	가져옴	dc20166	우리 인구가 5,000만 명에 도달했습니다.
+populationsize_200M	8b9f8b398e17	가져옴	dc20166	인구 2억 명
+populationsize_200M_desc	77d860e695fd	가져옴	dc20166	우리 인구가 2억 명에 도달했습니다.
+army_1	186d837591ab	가져옴	dc20166	육군 I (+)
+army_2	8877a529698f	가져옴	dc20166	육군 II (+)
+army_3	e927890aa255	가져옴	dc20166	육군 III (+)
+army_4	f49cea4fa17b	가져옴	dc20166	육군 IV (+)
+army_5	7dff982d1af7	가져옴	dc20166	육군 V (+)
+army_6	4a80d1c5ea17	가져옴	dc20166	육군 VI (+)
+army_7	cd542a781435	가져옴	dc20166	육군 VII (+)
+navy_1	fedb40e4213f	가져옴	dc20166	해군 I (+)
+navy_2	951ef04860d2	가져옴	dc20166	해군 II (+)
+navy_3	ac4f4c6f830f	가져옴	dc20166	해군 III (+)
+navy_4	ef7da9a451f4	가져옴	dc20166	해군 IV (+)
+navy_5	459c4a258fad	가져옴	dc20166	해군 V (+)
+navy_6	f1c7eb74157d	가져옴	dc20166	해군 VI (+)
+navy_7	67ffa7fd46e8	가져옴	dc20166	해군 VII (+)
+commerce_1	8cd0e0fb74a5	가져옴	dc20166	상업 I (+)
+commerce_2	53cc2a782fd4	가져옴	dc20166	상업 II (+)
+commerce_3	a3e9b12a2a5f	가져옴	dc20166	상업 III (+)
+commerce_4	0e708b336e7a	가져옴	dc20166	상업 IV (+)
+commerce_5	07f213b00683	가져옴	dc20166	상업 V (+)
+commerce_6	12013b3d5f86	가져옴	dc20166	상업 VI (+)
+commerce_7	d690cbea28c5	가져옴	dc20166	상업 VII (+)
+culture_1	abbd192a59d3	가져옴	dc20166	문화 I (+)
+culture_2	640fb9f3e06e	가져옴	dc20166	문화 II (+)
+culture_3	7a4054d9d9f4	가져옴	dc20166	문화 III (+)
+culture_4	00f56c835259	가져옴	dc20166	문화 IV (+)
+culture_5	4dbb7ca0a1c2	가져옴	dc20166	문화 V (+)
+culture_6	f8e61c8b0983	가져옴	dc20166	문화 VI (+)
+culture_7	4306a1af0261	가져옴	dc20166	문화 VII (+)
+industry_1	268d2245c29a	가져옴	dc20166	산업 I (+)
+industry_2	b9bcac017f2c	가져옴	dc20166	산업 II (+)
+industry_3	cac3c9bf15e8	가져옴	dc20166	산업 III (+)
+industry_4	0153c055d88b	가져옴	dc20166	산업 IV (+)
+industry_5	ddd678aa577a	가져옴	dc20166	산업 V (+)
+industry_6	11f67ae7def7	가져옴	dc20166	산업 VI (+)
+industry_7	5e388dec998d	가져옴	dc20166	산업 VII (+)
+army_1_desc	0cbd197fac16	가져옴	dc20166	 ''양 한 마리가 이끄는 사자 군대는 두렵지 않으나, 사자 한 마리가 이끄는 양 군대는 두렵다.'' \n -알렉산드로스 대왕
+army_2_desc	5ab8d2313ccb	가져옴	dc20166	 ''적과 교전한 뒤에도 살아남는 계획은 없다.'' \n -헬무트 폰 몰트케
+army_3_desc	f6ea981f1847	가져옴	dc20166	 ''나는 의회를 보러 올라갔지만 그들은 땅콩을 먹고 담배를 씹는 것 외에는 아무것도 할 수 없는 것 같다. 그동안 내 군대는 굶주리고 있는데 말이다.'' \n -로버트 E. 리
+army_4_desc	694b66f11a67	가져옴	dc20166	 ''다수결의 연설과 결표가 아니라, 철과 피에 의해서만 시대의 중대한 문제들이 결정된다. 그것이 1848년과 1849년의 과오였다.'' \n -오토 폰 비스마르크
+army_5_desc	95d58c07f85f	가져옴	dc20166	 ''이것은 한 시대의 종말이자 시작이다. 이것은 프랑스 혁명이나 종교 개혁보다 훨씬 더 위대한 것이며 우리는 그 안에 살고 있다.'' \n -H.G. 웰스
+army_6_desc	e06108776a37	가져옴	dc20166	 ''유럽 전역의 등불이 꺼지고 있다. 우리는 생전에 그 불이 다시 켜지는 것을 보지 못할 것이다.'' \n -에드워드 그레이
+army_7_desc	2f0be52423ed	가져옴	dc20166	 ''이것은 평화가 아니다. 20년 동안의 휴전일 뿐이다.'' \n -페르디낭 포슈
+navy_1_desc	37e3d286b9ba	가져옴	dc20166	 ''나는 아직 싸움을 시작하지도 않았다!'' \n -존 폴 존스
+navy_2_desc	f75d038ddf0b	가져옴	dc20166	 ''갑판 아래에 모닥불을 피워 배가 바람과 조류를 거슬러 항해하게 하겠다고? 실례하겠네, 나는 그런 터무니없는 소리를 들을 시간이 없네.'' \n -나폴레옹 보나파르트
+navy_3_desc	e48b5c85894a	가져옴	dc20166	 ''두 장갑함이 무승부로 싸웠을지라도, 그 조우는 전투함으로서의 목선(木船)에 조종을 울렸다.'' \n -사무엘 그린
+navy_4_desc	65131922a3af	가져옴	dc20166	 ''내가 소총을 잃어버렸을 때 육군은 나에게 85달러를 청구했다. 그것이 해군에서 함장이 배와 운명을 같이하는 이유다.'' \n -딕 그레고리
+navy_5_desc	c0771325377d	가져옴	dc20166	 ''오늘 우리 빌어먹을 배들에 뭔가 문제가 있는 것 같군.'' \n -데이비드 비티
+navy_6_desc	574e03d42a39	가져옴	dc20166	 ''우리가 배를 ''그녀(she)''라고 부르는 이유는 배 한 척에 칠을 하고 단장하는 데 비용이 너무 많이 들기 때문이다.'' \n -체스터 W. 니미츠
+navy_7_desc	8bd6222cd2ea	가져옴	dc20166	 ''정복을 입은 일본 해군 장교들은 진주만 장교 식당의 단골 손님이며 매우 정중하다. 그들은 언제나 그랬다. 물론 1941년에서 1945년 사이의 그 짧은 간격을 제외하고 말이다.'' \n -윌리엄 맨체스터
+commerce_1_desc	f37c93f02a10	가져옴	dc20166	 ''상업은 국가의 운명과 천재성을 변화시킨다.'' \n -토마스 그레이
+commerce_2_desc	f45a79da0469	가져옴	dc20166	 ''모든 국가와의 상업, 어느 국가와도 맺지 않는 동맹이 우리의 좌우명이 되어야 한다.'' \n -토마스 제퍼슨
+commerce_3_desc	6a18a2be0e2a	가져옴	dc20166	 ''지배 계급으로 하여금 공산주의 혁명 앞에 떨게 하라. 프롤레타리아들이 잃을 것이라고는 그들의 쇠사슬뿐이다. 그들이 얻을 것은 온 세상이다. 만국의 노동자여, 단결하라!'' \n -카를 마르크스
+commerce_4_desc	13a33c528219	가져옴	dc20166	 ''어느 나라에서든 화폐의 양을 조절하는 자가 모든 산업과 상업의 절대적인 주인이다.'' \n -제임스 A. 가필드
+commerce_5_desc	ec1105c05440	가져옴	dc20166	 ''중국의 모든 사회적 변화는 새로운 상업 및 이동 수단이 처음으로 중국 인민을 서구인의 기이한 방식과 참신한 물건에 불가피하게 접촉하게 했던 초창기 시절로 거슬러 올라갈 수 있다.'' \n -후스
+commerce_6_desc	ce3a973dca21	가져옴	dc20166	 ''주식 시장의 주요 목적은 가능한 한 많은 사람을 바보로 만드는 것이다.'' \n -버나드 바루크
+commerce_7_desc	8529f9a5503e	가져옴	dc20166	 ''은행을 터는 것이 은행을 설립하는 것에 비할 바인가?'' \n -베르톨트 브레히트
+culture_1_desc	8b08c1f97385	가져옴	dc20166	 ''책은 주머니에 담긴 정원과 같다.'' \n -중국 격언
+culture_2_desc	9570547af143	가져옴	dc20166	 ''상업뿐만 아니라 생각의 세계에서도 우리 시대는 진정한 재고 정리 세일을 하고 있다. 모든 것을 너무나 헐값에 가질 수 있어서 결국 누군가 입찰을 원하기나 할지 의문이 들 정도다.'' \n -쇠렌 키르케고르
+culture_3_desc	6eccc89bda83	가져옴	dc20166	 ''1765년 빈 정부가 금서 목록을 편찬했을 때, 너무나 많은 오스트리아인이 이를 독서 가이드로 사용했기 때문에 합스부르크 검열관들은 금서 목록 자체를 금서로 포함해야만 했다.'' \n -크레이그 넬슨 & 토마스 페인: ''계몽주의, 혁명, 그리고 현대 국가의 탄생''
+culture_4_desc	934bc174ac0a	가져옴	dc20166	 ''미국 원숭이는 브랜디에 한 번 취하고 나면 다시는 그것에 손을 대지 않는데, 그런 면에서 대부분의 사람보다 훨씬 현명하다.'' \n -찰스 다윈
+culture_5_desc	f228e9533c4b	가져옴	dc20166	 ''우리가 얼마나 진보하고 있는지 보라. 중세 시대라면 그들은 나를 불태웠을 것이다. 이제 그들은 내 책을 불태우는 것으로 만족한다.'' \n -지그문트 프로이트
+culture_6_desc	a32e81a4fffd	가져옴	dc20166	 ''장난에 관해서라면, 죄를 지은 사람뿐만 아니라 그것을 막기 위해 아무것도 하지 않은 사람에게도 책임이 있다.'' \n -에리히 캐스트너
+culture_7_desc	316da5ae5c4c	가져옴	dc20166	 ''그래도 우리는 알고 있었다: \n 비천함에 대한 증오조차 \n 얼굴을 일그러뜨린다는 것을. \n 불의에 대한 분노조차 \n 목소리를 거칠게 만든다는 것을. \n 친절함의 토대를 마련하고자 했던 우리는 \n 정작 스스로 친절할 수 없었다. \n\n 하지만 마침내 때가 와서 \n 사람이 사람을 도울 수 있게 되거든, \n 우리를 기억해 주오 \n 관대함으로.'' \n -베르톨트 브레히트: ''후손들에게''
+industry_1_desc	de43a06b1d7e	가져옴	dc20166	 ''물레방아는 물을 받아들이고 돌며 눈물을 흘리며 그것을 보내준다.'' \n -잘랄루딘 무함마드 루미
+industry_2_desc	13afe4e0cbba	가져옴	dc20166	 ''철도는 거짓말과 같다. 그것을 유지하려면 계속해서 건설해야 한다.'' \n -마크 트웨인
+industry_3_desc	ec9f7dab21f9	가져옴	dc20166	 ''우리 시대의 미신은 가톨릭에 대한 공포, 빈곤에 대한 공포, 이민에 대한 공포, 제조 이익에 대한 공포, 급진주의나 민주주의에 대한 공포, 그리고 증기 기관에 대한 믿음이다.'' \n -랄프 왈도 에머슨
+industry_4_desc	9dbee4889c6f	가져옴	dc20166	 ''화학자가 되고 싶다면 건강을 망쳐야 할 것이다. 공부하면서 건강을 망치지 않는다면 요즘 화학 분야에서 아무것도 성취하지 못할 것이다.'' \n -유스투스 폰 리비히
+industry_5_desc	c3b68a625bb6	가져옴	dc20166	 ''산업가에게는 하나의 규칙이 있다. 가능한 가장 낮은 비용으로 최고의 품질을 가진 제품을 만들고, 가능한 가장 높은 임금을 지불하는 것이다.'' \n -헨리 포드
+industry_6_desc	a4fe42702db6	가져옴	dc20166	 ''탐욕은 인간의 영혼을 오염시켰고, 세상을 증오로 가로막았으며, 우리를 불행과 학살 속으로 몰아넣었다. 우리는 속도를 높였지만 정작 우리 자신을 가두었다. 풍요를 주는 기계는 우리를 궁핍하게 만들었다. 지식은 우리를 냉소적으로 만들었고, 영리함은 우리를 딱딱하고 불친절하게 만들었다. 우리는 너무 많이 생각하고 너무 적게 느낀다. 기계보다 우리에게 필요한 것은 인류애다. 영리함보다 우리에게 필요한 것은 친절함과 부드러움이다. 이러한 자질이 없다면 삶은 폭력적일 것이며 모든 것을 잃게 될 것이다.'' -찰리 채플린: ''위대한 독재자''
+industry_7_desc	7786f0563ce9	가져옴	dc20166	 ''학교에 다닌 적 없는 사람은 화물차에서 물건을 훔칠 수 있지만, 대학 교육을 받은 사람은 철도 전체를 훔칠 수 있다.'' \n -시어도어 루즈벨트
+EVTNAME555092	463656a8f93f	가져옴	dc20166	한 시대의 황혼
+EVTDESC555092	88fbf56c23df	가져옴	dc20166	\n ''몰다우 강바닥에는 돌들이 구르고 있고 \n 프라하에는 세 명의 황제가 묻혀 있다. \n 큰 것은 큰 대로 남지 않고, 작은 것 또한 작은 대로 남지 않는다. \n 밤은 12시간이며, 그러면 새로운 날이 밝아온다.'' \n -베르톨트 브레히트: ''몰다우 강 노래'' \n\n 포스트식민주의 시대가 밝았습니다: 식민지들은 더 이상 식민지 유지 보수를 통해 감소된 MIL(군사성) 및 CON(의식도) 수치를 받지 못합니다. 아프리카와 아시아 식민지들의 MIL 및 CON 수치가 상당히 증가할 것입니다.
+EVTOPTA555092	72f42a5af01d	가져옴	dc20166	하지만 내 제국은 해가 지지 않는다고 하지 않았나요?
+colonial_dawn	3ab39a505ee6	가져옴	dc20166	식민지의 여명
+colonial_dawn_desc	0a7d0b5177a6	가져옴	dc20166	억압받는 자들은 자유를 갈망합니다.
+disable_canal_events_title	49febd2fc4e2	가져옴	dc20166	운하 배당금 이벤트 비활성화
+disable_canal_events_desc	335ebf712225	가져옴	dc20166	운하가 배당금을 지급한다는 것은 좋은 일입니다. 하지만 솔직히 말해서, 충분히 부유해지고 나면 그런 사소한 금액 때문에 게임이 중단될 필요는 없습니다.
+enable_canal_events_title	d0cdc3b628f5	가져옴	dc20166	운하 배당금 이벤트 활성화
+enable_canal_events_desc	8eacddbecb88	가져옴	dc20166	운하 배당금 이벤트를 다시 보고 싶으신가요? 여기를 클릭해 활성화하세요!
+USS	ede749984aee	가져옴	dc20166	남미 연합
+USS_ADJ	fd2c09eb9d4b	가져옴	dc20166	남미의
+USS_proletarian_dictatorship	b28bff34d7a2	가져옴	dc20166	남미 인민 연맹
+USS_fascist_dictatorship	8747cf37dffb	가져옴	dc20166	남미 대연합
+USS_absolute_monarchy	05ba598d35f7	가져옴	dc20166	남미 제국
+USS_conservative	1b8cad7ba605	가져옴	dc20166	보수당
+USS_liberal	7efc75de6d63	가져옴	dc20166	자유당
+USS_reactionary	907f093abb52	가져옴	dc20166	민족주의당
+USS_radical	d4990125beb9	가져옴	dc20166	급진당
+USS_socialist	86c45cd4b342	가져옴	dc20166	사회주의당
+USS_communist	e49e27ed322d	가져옴	dc20166	공산당
+USS_fascist	28a7aae505e1	가져옴	dc20166	파시스트당
+steam_water_pumps	e3425babc363	가져옴	dc20166	증기 양수기
+steam_water_pumps_desc	72e96c64e2f2	가져옴	dc20166	기계적 운동을 생성하기 위해 끓는 물을 사용하는 것은 2,000년 전으로 거슬러 올라가지만, 초기 장치들은 실용적이지 않았습니다. 스페인 발명가 제로니모 데 아얀즈 이 베아우몬트가 1606년에 최초의 증기 기관을 특허 냈습니다. 1698년 토마스 세이버리는 펌핑되는 물과 직접 접촉하는 증기를 사용하는 증기 펌프를 특허 냈습니다. 세이버리의 증기 펌프는 응축되는 증기를 사용하여 진공을 만들어 챔버로 물을 끌어올린 다음, 가압된 증기를 가해 물을 더 펌핑했습니다. 토마스 뉴커먼의 대기압 기관은 피스톤을 사용하는 최초의 상업적 진정 증기 기관이었으며 1712년 광산에서 양수 작업에 사용되었습니다.
+cornish_engine	0aeffb7ca37a	가져옴	dc20166	코니시 엔진
+cornish_engine_desc	a0bd032526f4	가져옴	dc20166	코니시 엔진은 주로 광산에서 물을 퍼 올리기 위해 영국 콘월에서 개발된 증기 기관의 한 유형입니다. 제임스 와트가 설계한 초기 기관보다 더 높은 압력의 증기를 사용하는 빔 엔진의 형태입니다. 이 기관은 지하 광부들이 작업층을 오가는 것을 돕는 승강기(man engine)의 동력으로도 사용되었고, 광산 안팎으로 자재를 끌어 올리거나 광석 파쇄기에 동력을 공급하는 데에도 사용되었습니다.
+form_USSA_title	21370fff416f	가져옴	dc20166	남미 통일
+form_USSA_desc	f8988829c4a3	가져옴	dc20166	이제 우리가 남미에서 지배적인 위치에 올랐으니, 대륙을 하나의 깃발 아래 통일할 때가 되었습니다. USCA는 실패했을지 모르지만 우리는 그 멸망으로부터 많은 것을 배웠습니다. 우리는 똑같은 실수를 반복하지 않을 것입니다. 단결하라, 형제들이여! 영광을 향해 전진하라!
+EVTNAME555100	f006b8016475	가져옴	dc20166	남미 연합에 대한 촉구
+EVTDESC555100	a2936ac45b96	가져옴	dc20166	남미 국가 중 하나가 열강이 된 지금, 일부 사람들은 미국과 유사한 연합을 창설할 수 있을지 궁금해하기 시작했습니다. 오늘날 이 아이디어는 터무니없어 보일지 모르지만, 남미의 미래가 어떻게 될지 누가 알겠습니까?
+EVTOPTA555100	d1ee128d159d	가져옴	dc20166	우리는 이를 주시해야 할 것입니다
+call_for_south_american_union_title	982b0ab8dfa6	가져옴	dc20166	남미 연합에 대한 촉구
+call_for_south_american_union_desc	d4ba0f77653b	가져옴	dc20166	남미에서 우리의 지배적인 위치를 바탕으로 이제 모든 남미 민족의 연합을 위해 로비를 시작할 수 있습니다. 이것이 즉각적인 효과를 내지는 않겠지만, 남미 연합을 창설하기 위한 첫 번째 디딤돌이 될 것입니다.
+EVTNAME555102	141e9dd97507	가져옴	dc20166	남미의 미래
+EVTDESC555102	aa01ea6e3b9f	가져옴	dc20166	이제 우리가 남미를 하나의 깃발 아래 통일했으므로, 대륙의 정치적 미래를 결정해야 합니다. 인민은 중앙 정부의 영향력이 제한된 연방제를 요구합니다. 하지만 우리는 그들에게 우리만의 비전과 정치 시스템을 강요할 수도 있습니다.
+EVTOPTA555102	2cb42c7b2477	가져옴	dc20166	인민이 원하는 것을 주십시오!
+EVTOPTB555102	0f5636731d83	가져옴	dc20166	우리는 우리 마음대로 통치할 것이다!
+modern_army_leadership	c4a8368c182c	가져옴	dc20166	현대 육군 지도력
+modern_military_science	cb2b5b27fff6	가져옴	dc20166	현대 군사 과학
+modern_artillery	69999d5946ef	가져옴	dc20166	현대 포병
+modern_divisional_structure	ba464a9d99de	가져옴	dc20166	근대식 사단 편제
+modern_divisional_structure_1920	9aeb40934557	가져옴	dc20166	현대 사단 구조
+modern_army_doctrine	6131002a7bd6	가져옴	dc20166	근대적 육군 이론
+modern_army_doctrine_1920	fca6e959e2a7	가져옴	dc20166	현대 육군 교리
+modern_naval_doctrine	7f1803e861fc	가져옴	dc20166	근대식 해군교리
+modern_naval_doctrine_1920	b8296b5058f9	가져옴	dc20166	현대 해군 교리
+modern_ship_construction	2514fd3467a8	가져옴	dc20166	현대 선박 건설
+modern_naval_design	31f442edd90e	가져옴	dc20166	근대식 해군설계
+modern_naval_design_1920	8d16aa567280	가져옴	dc20166	현대 해군 설계
+modern_naval_science	3cc78d22de12	가져옴	dc20166	현대 해군 과학
+modern_naval_training	2cc2b98065e2	가져옴	dc20166	근대식 해군훈련
+modern_naval_training_1920	8c52dcca9be6	가져옴	dc20166	현대 해군 훈련
+modern_financial_institutions	1b94926625ea	가져옴	dc20166	현대 금융 기관
+modern_monetary_system	1eacd6022e33	가져옴	dc20166	현대 화폐 체계
+neoliberal_theory	67fb13388740	가져옴	dc20166	신자유주의 이론
+neoliberal_theory_desc	3bbd26142c08	가져옴	dc20166	원래 신자유주의는 1930년대 유럽의 자유주의 학자들 사이에서 등장한 경제 철학으로, 고전적 자유주의와 집단주의적 중앙 계획이라는 상충하는 철학들 사이에서 소위 '제3의 길' 또는 '중도'를 찾으려 했습니다. 이러한 발전의 동기는 대부분 고전적 자유주의의 경제 정책 탓으로 돌려졌던 1930년대 초의 경제적 실패를 반복하지 않으려는 욕구에서 비롯되었습니다. 이후 수십 년 동안 신자유주의라는 용어는 고전적 자유주의의 더 방임적인 교리와는 상충하는 이론들을 지칭하는 경향이 있었으며, 대신 강한 국가의 지도와 규칙 아래에 있는 시장 경제를 장려했는데, 이 모델은 사회적 시장 경제로 알려지게 되었습니다.
+globalized_markets	56cf7a2f1dfb	가져옴	dc20166	글로벌화된 시장
+globalized_markets_desc	dc47c33c8422	가져옴	dc20166	글로벌화는 세계관, 제품, 아이디어 및 문화의 다른 측면들의 교류에서 비롯되는 국제적 통합 과정입니다. 전신의 등장과 그 후손인 인터넷을 포함한 운송 및 통신 인프라의 발전은 글로벌화의 주요 요인이며, 경제 및 문화 활동의 상호 의존성을 더욱 촉진합니다. 학자들은 글로벌화의 기원을 현대에 두지만, 다른 이들은 그 역사를 유럽의 발견의 시대와 신세계 항해 훨씬 이전으로 거슬러 올라가기도 합니다. 대규모 글로벌화는 19세기에 시작되었으며, 19세기 말과 20세기 초에 세계 경제와 문화의 연결성은 매우 빠르게 성장했습니다.
+modern_business_management	29b2d4ccc96d	가져옴	dc20166	현대 비즈니스 경영
+modern_aesthetics	fa068127de58	가져옴	dc20166	현대 미학
+critical_theory	dca0d5ae868f	가져옴	dc20166	비판 이론
+critical_theory_desc	13e85150c6b1	가져옴	dc20166	비판 이론은 사회 과학과 인문학의 지식을 응용하여 사회와 문화를 성찰적으로 평가하고 비판하는 데 중점을 두는 학파입니다. 철학에서 비판 이론이라는 용어는 1930년대 독일에서 발전한 프랑크푸르트 학파의 신마르크스주의 철학을 설명합니다. 프랑크푸르트 이론가들은 카를 마르크스와 지그문트 프로이트의 비판적 방법론을 활용했습니다. 비판 이론은 이데올로기가 인간 해방의 주요 장애물이라고 주장합니다. 이 이론은 주로 허버트 마르쿠제, 테오도르 아도르노, 맥스 호르크하이머, 발터 벤야민, 에리히 프롬이라는 다섯 명의 프랑크푸르트 학파 이론가들에 의해 확립되었습니다.
+mathematical_sociology	da0b392fde3a	가져옴	dc20166	수리 사회학
+mathematical_sociology_desc	2cf27a1710bf	가져옴	dc20166	수리 사회학은 사회 이론을 구축하기 위해 수학을 사용하는 것입니다. 수리 사회학은 직관적인 내용은 강하지만 형식적인 관점에서는 약한 사회학 이론을 받아들여 이를 형식적인 용어로 표현하는 것을 목표로 합니다. 1940년대 초 니콜라스 라셰프스키를 시작으로, 이후 1940년대 후반에 아나톨 라포포트 등이 노드는 사람이고 링크는 아는 사람 관계인 대규모 사회 네트워크의 특성화를 위해 관계적 및 확률적 접근 방식을 개발했습니다. 1940년대 후반에는 접촉의 폐쇄성과 같은 국지적 매개변수를 연결하는 공식이 도출되었습니다.
+post_colonialism	dc648bfbb68f	가져옴	dc20166	포스트식민주의
+post_colonialism_desc	16943b03c94b	가져옴	dc20166	포스트식민주의 또는 포스트식민 연구는 식민주의와 제국주의의 문화적 유산, 그리고 한 국가를 통제하고 원주민과 그들의 땅을 경제적으로 착취하기 위해 정착민을 세운 것에 따른 인간적 결과물을 분석, 설명 및 대응하는 지적 담론 방법론을 특징으로 하는 학문 분야입니다. 포스트모던 학파의 사고방식에서 비롯된 포스트식민 연구는 식민주의와 신식민주의를 유지하는 사회적 및 정치적 권력의 기능적 관계를 분석함으로써 지식의 정치(생성, 통제 및 분배)를 분석합니다. 즉, 제국주의 체제가 제국주의 식민 지배자와 피식민 민족을 어떻게 그리고 왜 (사회적, 정치적, 문화적으로) 재현하는지를 다룹니다.
+humanistic_psychology	8c4b06067bf3	가져옴	dc20166	인본주의 심리학
+humanistic_psychology_desc	72cb39169f74	가져옴	dc20166	인본주의 심리학은 행동주의와 정신분석학 모두에 대한 반작용으로 1950년대에 발전했습니다. 현상학, 상호주관성, 그리고 1인칭 범주를 사용함으로써 인본주의적 접근 방식은 성격이나 인지 기능의 파편화된 부분이 아닌 인간 전체를 바라보고자 했습니다. 인본주의는 개인의 자유 의지, 개인적 성장, 자아 실현, 자아 정체성, 죽음, 고독, 자유, 그리고 의미와 같은 근본적이고 고유한 인간 문제에 초점을 맞췄습니다. 인본주의적 접근 방식은 주관적 의미를 강조하고 결정론을 거부하며 병리학보다는 긍정적 성장에 관심을 둔다는 점에서 구별되었습니다. 인본주의 학파의 창시자로는 인간 욕구 계층 구조를 공식화한 미국의 심리학자 에이브러햄 매슬로와 인간 중심 치료를 창안하고 발전시킨 칼 로저스가 있습니다.
+modern_power_generation	792bb0107fcc	가져옴	dc20166	현대식 발전
+mechanized_manufacture	22dd00c0df7b	가져옴	dc20166	기계화 제조
+mechanized_manufacture_desc	119467c3842f	가져옴	dc20166	20세기 초에 이르러 기계는 이전에는 숙련된 장인들이 수행했던 더 복잡한 작업을 수행하는 능력을 갖추게 되었습니다. 한 예로 1905년에 개발된 유리병 제조 기계가 있습니다. 이 기계는 고임금의 유리 직공과 아동 노동 조수를 대체했으며 유리병의 대량 생산으로 이어졌습니다. 1900년 이후 공장들은 전기화되었으며, 더 복잡한 기계 작업을 수행하기 위해 전기 모터와 제어 장치가 사용되었습니다. 이는 거의 모든 물품을 제조하는 공정의 기계화로 이어졌습니다.
+modern_metallurgy	353ab8019324	가져옴	dc20166	현대 금속 공학
+modern_infrastructure	ae8acd5a505e	가져옴	dc20166	현대적 인프라
+modern_chemistry	cafdb55abf80	가져옴	dc20166	현대 화학
+epic_theatre	dc078062cf21	가져옴	dc20166	서사극
+epic_theatre_desc	b8bc6d426ccd	가져옴	dc20166	서사극(독일어: episches Theater)은 에르빈 피스카토르, 블라디미르 마야콥스키, 프세볼로트 메이예르홀트, 그리고 가장 유명하게는 베르톨트 브레히트를 포함한 여러 연극인들의 이론과 실천으로부터 20세기 초중반에 발생한 연극 운동이었습니다. 서사극이라는 용어는 베를린 폴크스뷔네의 감독(1924-1927)으로서의 첫해에 이를 명명한 에르빈 피스카토르로부터 유래했습니다. 브레히트식 서사극과 관련된 많은 개념과 관행이 수년, 심지어 수 세기 동안 존재해 왔음에도 불구하고, 브레히트는 이를 통합하고 스타일을 발전시켜 대중화했습니다. 서사극은 그가 게스투스라고 부르는 것을 활용하는 연기 방식을 포함합니다. 서사 형식은 희곡의 한 유형과 연극 제작에 대한 방법론적 접근 방식을 모두 설명합니다.
+color_motion_picture	581e240647dd	가져옴	dc20166	컬러 영화
+color_motion_picture_desc	39cdb4216108	가져옴	dc20166	영화의 등장 이후, 천연색 사진 제작에 엄청난 에너지가 투자되었습니다. 초기 영화는 흑백으로 촬영된 후 나중에 수작업이나 기계로 색을 입혔기 때문에 실제 컬러 영화는 아니었습니다. 1902년 에드워드 레이먼드 터너는 채색 기술을 사용하는 대신 천연색 공정으로 첫 영화들을 제작했습니다. 1908년에는 키네마컬러가 도입되었습니다. 같은 해에 단편 영화인 '해변으로의 방문'은 공개적으로 상영된 최초의 천연색 영화가 되었습니다. 1917년에는 테크니컬러가 도입되었습니다.
+frankfurt_school	91fc50dafe52	가져옴	dc20166	프랑크푸르트 학파
+frankfurt_school_desc	b354681b8c30	가져옴	dc20166	프랑크푸르트 학파(독일어: Frankfurter Schule)는 독일 프랑크푸르트 괴테 대학교의 사회 조사 연구소와 부분적으로 연계된 사회 이론 및 철학 학파입니다. 이 학파는 초기에 독일의 전간기에 형성되었으며, 전간기에 형성된 기존의 자본주의, 파시즘, 공산주의 체제 어디에도 안주하지 못했던 반체제 인사들로 구성되었습니다. 한편, 이들 이론가 중 다수는 전통적인 이론이 20세기의 격동적이고 예상치 못한 자본주의 사회의 발전을 적절히 설명할 수 없다고 믿었습니다. 자본주의와 소련식 사회주의 모두에 비판적이었던 그들의 저작은 사회 발전의 대안적 경로에 대한 가능성을 제시했습니다.
+theodor_w_adorno	fb229b09d317	가져옴	dc20166	테오도르 W. 아도르노
+theodor_w_adorno_desc	22f4a15fc6f7	가져옴	dc20166	테오도르 W. 아도르노는 독일의 사회학자, 철학자이자 음악학자로 사회 비판 이론으로 잘 알려져 있습니다. 그는 비판 이론의 프랑크푸르트 학파의 주요 구성원이었으며, 그의 작업은 에른스트 블로흐, 발터 벤야민, 맥스 호르크하이머, 허버트 마르쿠제와 같은 사상가들과 연계되어 왔습니다. 이들에게 프로이트, 마르크스, 헤겔의 작업은 현대 사회 비판에 필수적이었습니다. 그는 미학과 철학에 관한 20세기의 가장 중요한 사상가 중 한 명이자 탁월한 수필가 중 한 명으로 널리 간주됩니다. 파시즘과 그가 문화 산업이라 부른 것 모두에 대한 비판자로서, '계몽의 변증법'(1947), '미니마 모랄리아'(1951), '부정의 변증법'(1966)과 같은 그의 저작은 유럽의 신좌파에 강력한 영향을 미쳤습니다.
+max_horkheimer	a9f2793c216b	가져옴	dc20166	맥스 호르크하이머
+max_horkheimer_desc	9aafb5d256db	가져옴	dc20166	맥스 호르크하이머는 독일계 유대인 철학자이자 사회학자로, 사회 조사 연구소인 '프랑크푸르트 학파'의 일원으로서 비판 이론 연구로 유명했습니다. 그의 가장 중요한 저작으로는 '이성의 일식'(1947), '철학과 사회 과학 사이'(1930-1938), 그리고 테오도르 아도르노와 협력한 '계몽의 변증법'(1947)이 있습니다. 프랑크푸르트 학파를 통해 호르크하이머는 다른 중요한 저작들을 계획하고 지원하며 가능하게 만들었습니다.
+walter_benjamin	4fcb295b3e5b	가져옴	dc20166	발터 벤야민
+walter_benjamin_desc	55254862741f	가져옴	dc20166	발터 벤딕스 쇤플리스 벤야민은 독일의 철학자이자 문화 비평가였습니다. 독일 관념론, 낭만주의, 역사 유물론, 유대 신비주의의 요소들을 결합한 절충주의 사상가였던 벤야민은 미학 이론과 서구 마르크스주의에 지속적이고 영향력 있는 기여를 했습니다. 그는 프랑크푸르트 학파와 연계되어 있습니다. 1930년대 그의 마르크스주의로의 전향은 소외 효과(Verfremdungseffekt)로 유명한 연극을 발전시킨 베르톨트 브레히트의 영향이 컸습니다. 그 이전의 영향으로는 카발라와 유대 신비주의에 대한 학문적 연구의 창시자인 친구 게르숌 숄렘이 있었습니다. 학자들은 종종 벤야민의 가장 유명한 작품들, 특히 에세이 '번역가의 과제'(1923)와 '기계 복제 시대의 예술 작품'(1936)을 인용합니다.
+erich_fromm	dbb3299ee586	가져옴	dc20166	에리히 프롬
+erich_fromm_desc	2a3f243798ef	가져옴	dc20166	에리히 셀리그만 프롬은 독일의 사회 심리학자, 정신분석학자, 사회학자, 인본주의 철학자이자 민주 사회주의자였습니다. 그는 비판 이론의 프랑크푸르트 학파와 연계되어 있었습니다. 프롬의 가장 잘 알려진 저작인 '자유로부터의 도피'는 개인의 진정한 욕구라고 생각되었던 자유에 도달했을 때 권위와 통제의 원천을 찾으려는 인간의 충동에 초점을 맞춥니다. 현대 정치 질서와 자본주의 체제에 대한 프롬의 비판은 그를 중세 봉건주의의 통찰력으로 이끌었습니다. '자유로부터의 도피'에서 그는 개인적 자유의 결여, 경직된 구조, 그리고 중세 사회 구성원들에게 요구된 의무에서 긍정적인 면을 발견했습니다. 프롬의 사회 및 정치 철학의 정점은 1955년에 출판된 그의 저서 '건전한 사회'로, 인본주의적이고 민주적인 사회주의를 옹호했습니다.
+nicolas_rashevsky	4942ffb9f91b	가져옴	dc20166	니콜라스 라셰프스키
+nicolas_rashevsky_desc	ea5750ad59fb	가져옴	dc20166	니콜라스 라셰프스키는 수리 생물학을 개척한 미국의 이론 물리학자로, 수리 생물 물리학과 이론 생물학의 아버지로도 간주됩니다. 그는 1917년 이전 우크라이나(당시 러시아 제국)의 키예프 대학교에서 이론 물리학을 공부했으며, 10월 혁명으로 인해 먼저 터키로, 그다음에는 폴란드, 프랑스로, 마지막으로 1924년에 미국으로 이민했습니다. 미국에서 그는 처음에 피츠버그의 웨스팅하우스 연구소에서 근무하며 세포 분열의 이론 물리학 모델링과 세포 분열의 수학에 집중했는데, 이 주제는 일화적으로 핵분열 관련 국방 이익을 끌어들였다고 전해집니다.
+anatol_rapoport	176440c58cd3	가져옴	dc20166	아나톨 라포포트
+anatol_rapoport_desc	42dafc6f4b23	가져옴	dc20166	아나톨 라포포트는 러시아 태생의 미국 수리 심리학자였습니다. 그는 일반 시스템 이론, 수리 생물학, 그리고 사회적 상호작용의 수학적 모델링과 전염의 확률적 모델에 기여했습니다. 라포포트는 수학, 심리학, 생물학, 게임 이론, 사회 네트워크 분석, 그리고 평화 및 갈등 연구 분야에서 활동하며 다재다능한 지성을 보여주었습니다. 예를 들어, 그는 사이버네틱 이론을 연구하며 기생과 공생의 모델링을 개척했습니다. 이는 그의 평생에 걸친 갈등과 협력에 관한 연구의 개념적 기초가 되었습니다.
+systems_theory	6dbeba89b1ce	가져옴	dc20166	시스템 이론
+systems_theory_desc	436fb49c00f6	가져옴	dc20166	시스템 이론은 모든 연구 분야의 모든 내포 단계에 있는 모든 유형의 시스템에 적용될 수 있는 원리를 규명하는 것을 목표로 하는 시스템 전반에 관한 학제간 연구입니다. 이 용어는 아직 잘 확립된 정밀한 의미를 가지고 있지는 않지만, 시스템 사고의 전문화로 간주되는 것이 타당합니다. 또는 광범위한 시스템 전반에 유용한 일반성을 강조하는 시스템 과학 및 시스템 공학의 목표 산출물(개별 분야의 특정 모델과 대조되는 것)로 볼 수도 있습니다.
+mahatma_gandhi	6365cc21747b	가져옴	dc20166	마하트마 간디
+mahatma_gandhi_desc	5b5e5a60faca	가져옴	dc20166	모한다스 카람찬드 간디는 영국이 통치하던 인도에서 인도 독립 운동의 탁월한 지도자였습니다. 비폭력 시민 불복종을 고용하여 간디는 인도를 독립으로 이끌었고 전 세계의 민권 및 자유 운동에 영감을 주었습니다. 간디는 1930년 영국이 부과한 소금세에 도전하는 400km의 단디 소금 행진을 이끌었으며, 이후 1942년에는 영국에게 인도를 떠나라는 '인도 철수 운동'을 촉구한 것으로 유명합니다. 그는 수년 동안 남아프리카 공화국과 인도 모두에서 여러 차례 투옥되었습니다. 간디는 모든 상황에서 비폭력과 진실을 실천하려 노력했으며 다른 이들도 그렇게 하도록 옹호했습니다. 그는 자급자족하는 공동체에서 검소하게 살았으며 물레(charkha)로 직접 짠 실로 만든 전통적인 인도식 도티와 숄을 입었습니다. 그는 단순한 채식 음식을 먹었으며 자기 정화와 사회적 항의의 수단으로 장기 단식을 하기도 했습니다. 힌두 민족주의자인 나투람 고드세는 1948년 1월 30일 간디의 가슴에 근거리에서 세 발의 총탄을 발사하여 그를 암살했습니다.
+mackinder_and_the_heartland_theory	62c99ee8a8e5	가져옴	dc20166	매킨더와 심장지대 이론
+mackinder_and_the_heartland_theory_desc	213ebd61d7f4	가져옴	dc20166	매킨더의 심장지대 이론은 결속을 유지하기 위해 해안이나 대양 횡단 운송을 사용할 필요가 없는 심장지대(Heartland)에 거대한 제국이 탄생할 것이라고 가설을 세웠습니다. 매킨더 교리의 기본 개념은 지구의 지리를 두 구역으로 나누어 고려하는 것입니다. 즉 유라시아와 아프리카를 포함하는 세계 섬(또는 핵심부)과 미대륙, 호주, 일본, 영국 제도 및 오세아니아를 포함하는 주변부 '섬들'입니다. 매킨더의 지정학적 개념은 그가 다음과 같이 말했을 때 요약되었습니다. '중앙 및 동유럽을 지배하는 자가 심장지대를 장악한다. 심장지대를 지배하는 자가 세계 섬을 장악한다. 세계 섬을 지배하는 자가 세계를 장악한다.' 그의 교리는 세계 대전과 냉전 기간 동안 독일과 이후 러시아가 각각 '심장지대'를 향해 영토적 진전을 이루면서 영향력을 발휘했습니다.
+appeasement	5644c254ff0c	가져옴	dc20166	융화 정책
+appeasement_desc	744ea09df1b8	가져옴	dc20166	정치적 문맥에서의 융화 정책은 갈등을 피하기 위해 적대 세력에게 정치적 또는 물질적 양보를 하는 외교 정책입니다. 이 용어는 가장 흔히 1937년에서 1939년 사이 나치 독일에 대한 영국 총리 네빌 체임벌린의 외교 정책에 적용됩니다. 독일과의 전쟁을 피하려는 그의 정책은 70년 동안 학계, 정치인, 외교관들 사이에서 격렬한 논쟁의 주제가 되었습니다. 역사학자들의 평가는 아돌프 히틀러의 독일이 너무 강해지도록 방치했다는 비난부터, 그에게 대안이 없었으며 영국의 최선의 이익을 위해 행동했다는 판단까지 다양합니다. 당시 이러한 양보들은 널리 긍정적으로 받아들여졌으며, 1938년 9월 30일 독일, 영국, 프랑스, 이탈리아 사이에 체결된 뮌헨 협정으로 체임벌린은 '우리 시대의 평화'를 확보했다고 선언했습니다.
+abraham_maslow	432d2d740c00	가져옴	dc20166	에이브러햄 매슬로
+abraham_maslow_desc	4c241c46cfd6	가져옴	dc20166	에이브러햄 해럴드 매슬로는 매슬로의 욕구 계층 구조를 만든 것으로 가장 잘 알려진 미국의 심리학자였습니다. 이 이론은 선천적인 인간 욕구를 우선순위에 따라 충족시켜 자아 실현에 이르게 된다는 심리적 건강 이론입니다. 매슬로는 브랜다이스 대학교, 브루클린 칼리지, 뉴스쿨 사회 조사 연구소 및 컬럼비아 대학교의 심리학 교수였습니다. 그는 사람들을 '증상 보따리'로 취급하는 대신 사람들의 긍정적인 자질에 집중하는 것의 중요성을 강조했습니다.
+otto_rank	4a26727bc60b	가져옴	dc20166	오토 랑크
+otto_rank_desc	e440fcdeb3d1	가져옴	dc20166	오토 랑크는 오스트리아의 정신분석학자이자 작가, 교사였습니다. 빈에서 오토 로젠펠트로 태어난 그는 20년 동안 지그문트 프로이트의 가장 가까운 동료 중 한 명이었으며, 정신분석적 주제에 관한 다작 작가이자 가장 중요한 두 정신분석 학술지의 편집자였고, 프로이트 출판사의 전무 이사이자 창의적인 이론가이자 치료사였습니다. 1926년 오토 랑크는 빈을 떠나 파리로 향했습니다. 남은 14년 동안 랑크는 프랑스와 미국에서 강연자, 작가 및 치료사로서 성공적인 경력을 쌓았습니다. 오늘날 랑크는 인본주의 심리학, 실존주의 심리 치료, 게슈탈트 요법 및 초개인 심리학 분야의 위대한 선구자 중 한 명으로 평가받습니다.
+carl_rogers	54c849c0d6b1	가져옴	dc20166	칼 로저스
+carl_rogers_desc	5143cec7d823	가져옴	dc20166	칼 랜섬 로저스는 영향력 있는 미국의 심리학자였으며 심리학에 대한 인본주의적 접근(또는 인간 중심 접근)의 창시자 중 한 명이었습니다. 로저스는 심리 치료 연구의 창시자 중 한 명으로 널리 간주되며 1956년 미국 심리학회(APA)로부터 탁월한 과학적 공로상을 받으며 그의 선구적인 연구를 인정받았습니다. 성격과 인간 관계를 이해하는 그만의 독특한 접근 방식인 인간 중심 접근 방식은 심리 치료 및 상담(인간 중심 치료), 교육(학생 중심 학습), 조직 및 기타 집단 환경과 같은 다양한 영역에서 널리 응용되었습니다.
+modern_public_transportation	a089d1a8eea6	가져옴	dc20166	현대적인 대중교통
+modern_public_transportation_desc	637b60622dc9	가져옴	dc20166	대중교통 수단에는 시내버스, 무궤도 전차, 노면 전차 및 여객 열차, 고속 대중교통(메트로/지하철 등) 및 페리가 포함됩니다. 도시 간 대중교통은 항공사, 고속버스 및 도시 간 철도가 주도합니다. 고속철도망이 세계 곳곳에서 개발되고 있습니다. 역사적 및 경제적 이유로 대중교통의 이용과 범위에 관해 국제적으로 차이가 있습니다. 구세계 국가들은 오래되고 밀집된 도시를 서비스하는 광범위하고 빈번한 시스템을 갖춘 경향이 있는 반면, 신세계의 많은 도시는 더 넓게 퍼져 있으며 대중교통의 종합성이 훨씬 떨어집니다.
+modern_synthetic_materials	fecdcb227c63	가져옴	dc20166	현대적인 합성 재료
+substitute_materials	6ac67ff132fc	가져옴	dc20166	대체 재료
+industrial_electrolysis	59adf90a9628	가져옴	dc20166	공업용 전기 분해
+electrometallurgy	0d0ec3231d93	가져옴	dc20166	전기 금속 공학
+mechanized_assembly_line	890968b991d2	가져옴	dc20166	기계화 조립 라인
+automated_production_processes	8e46a143ea16	가져옴	dc20166	자동화 생산 공정
+precision_machinery	9b7ec52f572b	가져옴	dc20166	정밀 기계
+modern_power_plants	fb3fb02097b8	가져옴	dc20166	현대식 발전소 (+)
+household_electrification	22cc5b36ad16	가져옴	dc20166	가정용 전기 보급 (+)
+hydroelectricity	3076daf0f745	가져옴	dc20166	수력 발전 (+)
+geothermal_energy	de83cab8c75f	가져옴	dc20166	지열 에너지 (+)
+modern_mining_equipment	12885f46c679	가져옴	dc20166	현대식 광산 장비
+hedgefonds	50cb5821573e	가져옴	dc20166	헤지 펀드
+credit_rating_agencies	0cf623d490a4	가져옴	dc20166	신용 평가 기관
+central_bank_interest_rates	7641185ee375	가져옴	dc20166	중앙은행 금리
+floating_exchange_rates	bd940ec45c63	가져옴	dc20166	변동 환율제
+milton_friedman	9d09c499a434	가져옴	dc20166	밀턴 프리드먼
+ludwig_erhard	b89651e57b4e	가져옴	dc20166	루트비히 에르하르트
+privatization	3fe39bf5a9ac	가져옴	dc20166	민영화
+market_deregulation	b3f6924033a1	가져옴	dc20166	시장 규제 완화
+wirtschaftswunder	91c85a3bdf61	가져옴	dc20166	라인강의 기적
+multinational_corporations	676d5db2980e	가져옴	dc20166	다국적 기업
+centers_of_commerce	73270b14afb5	가져옴	dc20166	상업의 중심지
+sustainable_business_practices	abb09fffae4a	가져옴	dc20166	지속 가능한 비즈니스 관행
+consumer_culture_theory	3231c83fb87c	가져옴	dc20166	소비 문화 이론
+just_in_time_production	6490189a6077	가져옴	dc20166	적기 생산 방식
+quality_management	ebdfba68a60d	가져옴	dc20166	품질 경영
+customer_service	a7ae52fcf05b	가져옴	dc20166	고객 서비스
+great_war_infantry	4715493fbbde	가져옴	dc20166	대전기 보병
+great_war_cavalry	71c7193b9695	가져옴	dc20166	대전기 기병
+military_industrial_complex	980b4bf332fa	가져옴	dc20166	군사 산업 복합체
+medium_tank	391ac715dc14	가져옴	dc20166	중형 전차 (+)
+heavy_tank	d2177946b88a	가져옴	dc20166	중전차 (+)
+modern_artillery_equipment	da3affb2ec9b	가져옴	dc20166	현대식 포병 장비
+modern_supply_system	2ede6fa968e0	가져옴	dc20166	현대식 보급 체계
+total_war_paradigm	8a9387466dff	가져옴	dc20166	총력전 패러다임
+guerrilla_warfare_doctrine	16544f5da0a3	가져옴	dc20166	게릴라전 교리
+frontline_heaquarters	2b1f91e9a3f2	가져옴	dc20166	전선 본부
+radio_coordination	1954e0901c38	가져옴	dc20166	무선 조정
+signals_intelligence	56c89f740ef6	가져옴	dc20166	신호 정보
+party_alliance_conservative_reactionary	96b3472d4137	가져옴	dc20166	정당 동맹: 보수주의자와 반동주의자
+party_alliance_conservative_reactionary_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_conservative_liberal	190b4cf1f950	가져옴	dc20166	정당 동맹: 보수주의자와 자유주의자
+party_alliance_conservative_liberal_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_conservative_socialist	b9be1335c158	가져옴	dc20166	정당 동맹: 보수주의자와 사회주의자
+party_alliance_conservative_socialist_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_liberal_radical	085cc1c28d52	가져옴	dc20166	정당 동맹: 자유주의자와 급진주의자
+party_alliance_liberal_radical_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_liberal_socialist	31ecf982323c	가져옴	dc20166	정당 동맹: 자유주의자와 사회주의자
+party_alliance_liberal_socialist_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_liberal_social_liberal	3f27d05c0b4e	가져옴	dc20166	정당 동맹: 자유주의자와 사회자유주의자
+party_alliance_liberal_social_liberal_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_socialist_communist	d0676bf3b335	가져옴	dc20166	정당 동맹: 사회주의자와 공산주의자
+party_alliance_socialist_communist_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_socialist_social_liberal	0dcb69645f37	가져옴	dc20166	정당 동맹: 사회주의자와 사회자유주의자
+party_alliance_socialist_social_liberal_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_fascist_conservative	67553eb4cbfe	가져옴	dc20166	정당 동맹: 파시스트와 보수주의자
+party_alliance_fascist_conservative_desc	ddf51750f4a1	가져옴	dc20166	 '뭉치면 살고, 흩어지면 죽는다.'
+party_alliance_fascist_reactionary	7888b9b37b66	가져옴	dc20166	정당 동맹: 파시스트와 반동주의자
+party_alliance_fascist_reactionary_desc	b8c9ed7abf9d	가져옴	dc20166	 '세상을 떨게 하라!'
+early_interwar_bombers	9690981f0811	가져옴	dc20166	양차대전 초기 폭격기
+late_interwar_bombers	492f89be72ae	가져옴	dc20166	양차대전 후기 폭격기
+early_interwar_fighters	4cc0355e7a3c	가져옴	dc20166	양차대전 초기 전투기
+late_interwar_fighters	e32378f9c2b2	가져옴	dc20166	양차대전 후기 전투기
+t_air_superiority	b00defd8caad	가져옴	dc20166	제공권
+flying_circus_doctrine	ec2f2c1105e0	가져옴	dc20166	공중전 교리
+force_substitution_doctrine	24a47b033d59	가져옴	dc20166	병력 교대 교리
+battlefield_destruction_doctrine	59ab35aa9861	가져옴	dc20166	전장 폭격
+operational_destruction_doctrine	280ed4b89985	가져옴	dc20166	전술폭격 교리
+strategic_destruction_doctrine	a29a7704e17e	가져옴	dc20166	전략폭격 교리
+postwar_society	37b9cb5a63d6	가져옴	dc20166	전후 사회
+main_armament	84c1f1b1b7f1	가져옴	dc20166	주포
+main_armament_desc	84c1f1b1b7f1	가져옴	dc20166	주포
+anti__rationalism_desc	0c05201c3776	가져옴	dc20166	비이성주의
+tank_exploits	204f29165851	가져옴	dc20166	전차 활용
+massed_tank_formations	970c25aee69a	가져옴	dc20166	밀집 전차 대형 (!)
+national_radio_networks	c9d9a40bb405	가져옴	dc20166	국가적 라디오 방송망
+military_aviation	8a5f436c5093	가져옴	dc20166	군용항공술
+daimlers_automobile	dc1045c5d0a4	가져옴	dc20166	다임러의 자동차
+wright_n_langleys_aeroplanes	0b4cac0036a5	가져옴	dc20166	라이트와 랭글리의 항공기
+advanced_battleships	76c734513d01	가져옴	dc20166	개량 함대
+WILL_GET	c2c4ecc5d3ba	가져옴	dc20166	앞으로\n
+POP_DOMINANT_IDEOLOGY_EFFECT	5d7fab8a4f2f	가져옴	dc20166	 주민의 §Y$PERCENTAGE$§W%가 §Y$IDEOLOGY$§W 성향으로 전향합니다.\n
+POP_DOMINANT_ISSUE_EFFECT	daa54eb7fde9	가져옴	dc20166	 주민의 §Y$PERCENTAGE$§W%가 §Y$ISSUE$§W에 관심을 갖습니다.\n
+INHERIT	f64b29e5663e	가져옴	dc20166	 §Y$WHO$§W(을)를 계승합니다.\n
+RELATION_CHANGE_SHORT	2a24f139d82e	가져옴	dc20166	 §Y$PASSIVE$§W(과)와의 관계가 $MUCH$ 바뀝니다.\n
+IDEOLOGY_ENABLED	a9b60df6debc	가져옴	dc20166	 §Y$NAME$§W(이)가 등장합니다.\n
+CHANGE_NATIONALVALUE	2cfa87cacf74	가져옴	dc20166	 기술학파이 §Y$NATIONALVALUE$§W(으)로 바뀝니다.\n
+ADD_ACCEPTED_CULTURE	c8fe6bd321c2	가져옴	dc20166	 §Y$CULTURE$§W(이)가 수용 문화가 됩니다.\n
+REMOVE_ACCEPTED_CULTURE	e7f563b789e0	가져옴	dc20166	 §Y$CULTURE$§W(이)가 수용 문화에서 빠집니다.\n
+CHANGE_RELIGION_EFFECT	51b3f8958174	가져옴	dc20166	 국교가 §Y$NAME$§W(으)로 바뀝니다.\n
+SET_SOCIAL_REFORM_EFFECT	aa9e43474330	가져옴	dc20166	 §Y$NAME$§W이 시행됩니다.\n
+SET_POLITICAL_REFORM_EFFECT	0bbd1108e725	가져옴	dc20166	 §Y$NAME$§W이 시행됩니다.\n
+CHANGE_POP_TYPE_EFFECT	d137bbc3e7f5	가져옴	dc20166	 주민들이 §Y$POPTYPE$§W(으)로 이직합니다.\n
+MOVE_POP_EFFECT	354432735564	가져옴	dc20166	 주민들이 §Y$WHERE$§W(으)로 이주합니다.\n
+MODIFY_STOCKPILE_EFFECT	8d0030193b1e	가져옴	dc20166	 §Y$GOODS$§W의 양이 §Y$VALUE$§W 바뀝니다.\n
+UPPER_HOUSE_EFFECT	7180c2592142	가져옴	dc20166	 상원에서 $NAME$(이)가 $VALUE$ $DIRECTION$합니다.\n
+SCAL_MILITANCY_EFFECT	ee0befdf3571	가져옴	dc20166	 §Y$CAT$§W(을)를 $VERB$하는 사람들의 불만도가 $VALUE$ $DIRECTION$합니다.\n
+SCAL_CON_EFFECT	264f188ad6b8	가져옴	dc20166	 §Y$CAT$§W(을)를 $VERB$하는 사람들의 의식도가 $VALUE$ $DIRECTION$합니다.\n
+TREASURY_EFFECT	80b5ee891d19	가져옴	dc20166	 돈이 $VALUE$ $DIRECTION$합니다.\n
+PRESTIGE_EFFECT	a4261bc11123	가져옴	dc20166	 위신이 $VALUE$ $DIRECTION$합니다.\n
+YEARS_OF_RESEARCH_EFFECT	dea23ed11379	가져옴	dc20166	 연구점이 $VALUE$ $DIRECTION$합니다.\n
+REDUCE_POP_EFFECT	fc69e654ff8f	가져옴	dc20166	 인구가 $PERC$% 바뀝니다\n
+RIP_EFFECT	1fa7dc9c4ca2	가져옴	dc20166	 $NAME$(이)가 새로운 여당이 됩니다..\n
+CREATE_ADMIRAL_EFFECT	d4e62d54cbfb	가져옴	dc20166	 새로운 §Y제독§W(을)를 임명합니다.\n
+CREATE_GENERAL_EFFECT	ac19682d3d17	가져옴	dc20166	 새로운 §Y장군§W(을)를 임명합니다.\n
+RESEARCH_POINTS_EFFECT	bab462923733	가져옴	dc20166	 연구점이 §G$VALUE$§W 증가합니다.\n
+RENAME_PROV_EFF	c251cc2e526c	가져옴	dc20166	 $OLD$(을)를 §Y$NEW$§W(으)로 개칭합니다.\n
+RENAME_REGION_EFF	c251cc2e526c	가져옴	dc20166	 $OLD$(을)를 §Y$NEW$§W(으)로 개칭합니다.\n
+LITERACY_EFFECT	1b96109ab1eb	가져옴	dc20166	 문해율이 $VALUE$ $DIRECTION$합니다.\n
+PLURALITY_EFFECT	6629b41c81af	가져옴	dc20166	 다양성이 $VALUE$ $DIRECTION$합니다.\n
+CONSCIOUSNESS_EFFECT	32ba0cc92e6f	가져옴	dc20166	 의식도가 $VALUE$ $DIRECTION$합니다.\n
+MILITANCY_EFFECT	899e5e6c8867	가져옴	dc20166	 불만도가 $VALUE$ $DIRECTION$합니다.\n
+CREATE_VASSAL_EFFECT	11e96124810e	가져옴	dc20166	 §Y$TARGET_COUNTRY$§W(은)는 §Y$COUNTRY$§W의 속국으로 세웁니다.\n
+CAPITAL_CHANGE	b20826d92322	가져옴	dc20166	 §Y$NEW$§W(으)로 천도합니다.\n
+NEW_CORE_EFFECT	48ab41040c45	가져옴	dc20166	 §Y$NEW$§W에 코어를 얻습니다.\n
+LOSE_CORE_EFFECT	5f84316a1726	가져옴	dc20166	 §Y$LOSE$§W에 코어를 잃습니다.\n
+GAIN_CB	09e44bfb1ce9	가져옴	dc20166	 §Y$WHO$§W에 대해 $TYPE$ 전쟁 명분을 획득합니다.\n
+REV_GAIN_CB	6c038f0917f2	가져옴	dc20166	 §Y$ACTIVE$§W(은)는 §Y$PASSIVE$§W에 대해 $TYPE$ 전쟁 명분을 획득합니다.\n
+RELATION_CHANGE	4245e6b4d734	가져옴	dc20166	 §Y$ACTIVE$§W-§Y$PASSIVE$§W 관계가 $MUCH$ 바뀝니다.\n
+GOV_CHANGE	1dac48b4d458	가져옴	dc20166	 정부가 §Y$GOV$§W(으)로 바뀝니다.\n
+CHANGE_TAG	572f1302aa94	가져옴	dc20166	 §Y$NEW$§W(이)가 됩니다.\n
+SECEDE_PROVINCE	44d1a0ed6b86	가져옴	dc20166	 §Y$WHO$§W(이)가 §Y$WHERE$§W을(를) 잃습니다.\n
+MODIFIER_ISSUE_CHANGE_SPEED	22b296abdbed	가져옴	dc20166	정치적 자각
+ADD_SUB_UNIT_EFFECT	132259a330ba	가져옴	dc20166	 §Y$WHERE$§W에서 $UNIT$(을)를 얻습니다.\n
+CHANGE_CONTROLLER_EFFECT	3b318d86d7a1	가져옴	dc20166	 §Y$WHO$§W(이)가 §Y$WHERE$§W에 통치권을 확립합니다.\n
+WAR_EFFECT	ad32d1a67c0e	가져옴	dc20166	 §Y$WHO$§W에 선전 포고를 합니다.\n
+ALLIANCE_EFFECT	b7908502ddf8	가져옴	dc20166	 §Y$WHO$§W(과)와 동맹을 맺습니다.\n
+KILL_RULER_EFFECT	bc7f53c33bfd	가져옴	dc20166	 현재의 통치자(§Y$NAME$§W)가 승하합니다.\n
+KILL_LEADER_EFFECT	2e7cae6a1fe0	가져옴	dc20166	 지휘관 §Y$NAME$§W(이)가 별세합니다.\n
+SPAWN_EVENT	ea6413fd8e73	가져옴	dc20166	 '$WHICH$'(이)가 발생합니다.\n
+MODIFIER_REMOVED	2f8411997bbf	가져옴	dc20166	 $WHAT$(이)가 $WHERE$에서 제거됩니다.\n
+THE_YEAR_IS_BEFORE	7597ba417a2a	가져옴	dc20166	다음 연도의 이전입니다: 
+THE_YEAR_IS_AFTER	5d3d4dbd9a79	가져옴	dc20166	다음 연도의 이후입니다: 
+HAS_NO_TRUCE_WITH	dac23ff88c6d	가져옴	dc20166	다음 국가와 휴전하지 않았습니다.: 
+HAVE_NO_UNITS_IN_BATTLE	1280c9c6e027	가져옴	dc20166	전투 중인 부대가 없습니다.: 
+HAVE_NO_UNITS_WITH_A_LEADER	cc56d6b14987	가져옴	dc20166	지휘관이 배속된 부대가 없습니다.
+HAVE_N0T_ALLIANCE_WITH	95585d473b60	가져옴	dc20166	다음 국가와 동맹이 아닙니다. :
+HAVE_NOT_ANY_NEIGHBOR	d44e01faa150	가져옴	dc20166	이웃이 없습니다
+HAVE_NOT_CASUS_BELLI_AGAINST	d4e5703f81b8	가져옴	dc20166	다음 국가에 대해 소유권을 주장하지 않고 있습니다: 
+EFFECT_AND	be0c6f203459	가져옴	dc20166	...그리고
+EFFECT_MORE	a45db0feeff7	가져옴	dc20166	더.
+IMMEDIATEEFFECT	edac38686d04	가져옴	dc20166	즉시 효과: \n
+IS_NOT_SUBJECT	c7c14d7a8457	가져옴	dc20166	다음 국가의 속국이 아닙니다: 
+TRIG_ISNOT	3806d91ede6a	가져옴	dc20166	(이)가 아닙니다: 
+ALWAYS_FALSE	f8ed30c20085	가져옴	dc20166	항상 아님
+yes_slavery	2c0339333e7b	가져옴	dc20166	허용
+appointed	15d9eb95525f	가져옴	dc20166	지정제
+party_appointed	fe7e2a3860a8	가져옴	dc20166	여당만
+state_equal_weight	b6c78897e6fe	가져옴	dc20166	양당제
+population_equal_weight	5fd673f961a1	가져옴	dc20166	득표에 기반
+none_voting	90588400e595	가져옴	dc20166	무투표
+landed_voting	fe104ef2fb05	가져옴	dc20166	지주만
+wealth_weighted_voting	a92b750beff5	가져옴	dc20166	일부 부유층만
+wealth_voting	4200fb095894	가져옴	dc20166	부유층만
+universal_weighted_voting	f1480f5081a9	가져옴	dc20166	부분 보통선거
+universal_voting	7f6a32a3cf62	가져옴	dc20166	보통선거
+first_past_the_post	36386714ae1a	가져옴	dc20166	최다 득표자 당선
+jefferson_method	a33acff1d4f4	가져옴	dc20166	제퍼슨 방법
+proportional_representation	f544718397ee	가져옴	dc20166	비례대표제
+no_trade_unions	8705e6ba40f1	가져옴	dc20166	불법
+state_controlled	aad14af7bcae	가져옴	dc20166	정부 통제
+non_socialist	7505825f2951	가져옴	dc20166	사회조합 금지
+all_trade_unions	8a31bf16e08e	가져옴	dc20166	모두 허용
+underground_parties	761ed6ad9601	가져옴	dc20166	지하운동만
+harassment	8fddd79e1918	가져옴	dc20166	탄압
+gerrymandering	a50423939474	가져옴	dc20166	선거구조작
+non_secret_ballots	58b0ddd56a0c	가져옴	dc20166	공개투표
+secret_ballots	d86c9d82bf30	가져옴	dc20166	비밀투표
+IS_NOT_IN_THE_REGION	c7dd9c042bc2	가져옴	dc20166	지역에 없습니다: 
+SHARED_PRESTIGE_TECH	87250c74826d	가져옴	dc20166	위신 상승(즉시)
+TECH_REBEL_ORG_GAIN	751c081e0a6c	가져옴	dc20166	반군 조직율 상승
+IS_NOT_RELIGION	50b8cf84c60e	가져옴	dc20166	비국교도
+IS_NOT_CULTURE	ff48ea6f626a	가져옴	dc20166	다음 문화에 속하지 않는 주민들:
+IS_CULTURE	8af56fbb189a	가져옴	dc20166	다음 문화에 속하는 주민들:
+HAS_NOT_TERRAIN	413d7096fb38	가져옴	dc20166	다음 지형에 속하지 않는 지역:
+IS_NOT_OF_POPTYPE	02a148482454	가져옴	dc20166	다음 직업이 아닌 주민들:
+IS_NOT_SLAVE_STATE	83b3f6304494	가져옴	dc20166	속국이 아닙니다.
+IS_NOT_COLONIAL_STATE	fff9a0282c72	가져옴	dc20166	식민지가 아닙니다.
+IS_COLONIAL_STATE	528d211c3283	가져옴	dc20166	식민지입니다.
+IS_NOT_UNION_CULTURE	e9b216275229	가져옴	dc20166	다음 문화권에 속하지 않습니다: 
+IS_NOT_CULTURE_GROUP	d96d62133c0a	가져옴	dc20166	문화권이 없습니다: 
+NOT_WORK_AVAILABLE	a00e3f59efbf	가져옴	dc20166	더는 일할 수 없습니다.
+POP_NOT_OF_CULTURE	7d713f0980eb	가져옴	dc20166	$WHAT$에 속하지 않습니다.
+POP_NOT_OF_RELIGION	7d713f0980eb	가져옴	dc20166	$WHAT$(을)를 믿지 않습니다.
+MODIFIER_ADDED	9946894348c4	가져옴	dc20166	$WHERE$(은)는 §Y$DATE$§W까지 '§Y$WHAT$§W' 모디파이어를 갖습니다, 해당 모디파이어는 다음의 효과를 가져옵니다:\n$EFFECT$\n\n
+ALL_POPS_IN	c64bd510dc99	가져옴	dc20166	 $LOC$의 모든 인구는 다음 효과를 받습니다
+ALL_POPS_IN_THAT	88a6140d18f6	가져옴	dc20166	 $LOC$의 모든 인구는 다음 효과를 받습니다\n
+ALL_COUNTRIES_THAT_EFF	fa824f297ab7	가져옴	dc20166	 전체 국가:
+AND_TRIGGER_STARTS	2a95a5cc623d	가져옴	dc20166	다음 조건을 충족 
+OR_TRIGGER_STARTS	7ab87729ec18	가져옴	dc20166	다음 중 하나에 해당하는 경우
+OR_TRIG_SHORT	b1685263465e	가져옴	dc20166	 어느 하나
+IS_CIVILIZED	7dbdd2ee25ce	가져옴	dc20166	 문명국
+IS_NOT_CIVILIZED	00a6d8d738bc	가져옴	dc20166	 비문명국
+HAVE_PRESTIGE_LESS_THAN	6570072ad67c	가져옴	dc20166	위신이 다음보다 낮습니다: 
+HAVE_PRESTIGE_MORE_THAN	52bbf5f40a88	가져옴	dc20166	위신이 다음보다 높습니다: 
+WARSCORE_MORE_THAN	baa9f8555123	가져옴	dc20166	# 승점이 최소 다음 이상임: 
+WARSCORE_LESS_THAN	acb581115d36	가져옴	dc20166	# 승점이 다음보다 낮음: 
+HAVE_LESS_DIPLOMATIC_RELATION	f26223678860	가져옴	dc20166	관계가 다음보다 낮습니다:: 
+LIFERATING_EFFECT	504965568387	가져옴	dc20166	 생활등급: $DIRECTION$ $VALUE$합니다.
+BADBOY_EFFECT	3d9100592167	가져옴	dc20166	 악명: $DIRECTION$ $VALUE$합니다.\n
+SCHOOL_EFFECT	38c9550e1fa7	가져옴	dc20166	 학파를 §Y$NAME$§W(으)로 변경합니다!\n
+TECHNOLOGYVIEW_ADMINISTRATION	e7342eacdc72	가져옴	dc20166	행정: 
+ENABLE_BUILDING_TECH	67d569dbe5ef	가져옴	dc20166	허용됨:
+ANY_OWNED_LIMITED	91b835b126bd	가져옴	dc20166	 임의 지역\n
+ACTIVATE_GOODS	6d2432aa82f7	가져옴	dc20166	활성화: 
+INFLUENCE_CHANGE_SHORT	80be7151870e	가져옴	dc20166	 §Y$PASSIVE$§W에게 영향력을 $MUCH$ 투사합니다.\n
+HAVE_DIPLOMATIC_RELATION	78dcbebb22b9	가져옴	dc20166	다음 관계: 
+IS_NOT_SPHERELEADER_OF	afe2872e5e18	가져옴	dc20166	$ADJ$(이)가 영향권에 속하지 않습니다.
+IS_SPHERELEADER_OF	6f356c80a158	가져옴	dc20166	$ADJ$(이)가 영향권에 속합니다.
+NEW_CORE_EFFECT_TAG	8422afea0cb2	가져옴	dc20166	 $TAG$이(가) §Y전역§W에 코어를 얻습니다.\n
+NEW_CORE_EFFECT_TAG2	3b1e39927730	가져옴	dc20166	 $TAG$이(가) §Y$NEW$§W에 코어를 얻습니다.\n
+ADD_BUILDING_EFFECT	13cb41d16401	가져옴	dc20166	 §Y$PROVINCE$§W의 §Y$BUILDING$§W(이)가 §Y$VALUE$§W 변합니다.\n
+RELEASE_VASSAL_EFFECT	9934aacbeb67	가져옴	dc20166	 §Y$TARGET$§W을(를) 속국에서 해방합니다.\n
+ENABLE_UNIT_TECH	f200b2e62928	가져옴	dc20166	다음 부대가 허용됨:
+TECH_DAILY_RESEARCHPOINTS_TOTAL_TOOLTIP	6073fffbe505	가져옴	dc20166	일일 연구점: §G+$VALUE$§W
+TECH_DAILY_LEADERSHIP_TOTAL_TOOLTIP	d396e5b9c734	가져옴	dc20166	월간 지휘력: §G+$VALUE$§W
+TECH_INVENTIONS_TOOLTIP	cf88bd11a7c7	가져옴	dc20166	다음 기술들을 발명할 수 있습니다.
+ENABLE_CRIME_TECH	bbd6ec34fce8	가져옴	dc20166	발동 
+GRANT_MILITARY_ACCESS_EFFECT	5e865e68a5ac	가져옴	dc20166	 §Y$TARGET_COUNTRY$§W(이)가 §Y$COUNTRY$§W의 군사 통행권을 허락합니다.§W\n
+REVOKE_MILITARY_ACCESS_EFFECT	d086f51549f5	가져옴	dc20166	 §Y$COUNTRY$§W(이)가 §Y$TARGET_COUNTRY$§W의 군사 통행권을 취소합니다.\n
+LOSE_CORE_EFFECT_2	c61aab6c9b70	가져옴	dc20166	 §Y$WHO$§W이(가) $LOSE$에 코어를 잃습니다.\n
+serfdom_emigration_cooldown	a2335d2ff127	가져옴	dc20166	이민 대기 시간
+serfdom_emigration_cooldown_desc	57b56ea360ff	가져옴	dc20166	무시하십시오. 일부 이주 관련 버그를 수정합니다.

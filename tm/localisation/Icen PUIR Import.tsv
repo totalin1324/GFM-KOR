@@ -1,0 +1,57 @@
+key	hash	status	source	ko
+minor_conquest_desc	fb0dd7082cf7	가져옴	dc20166	작고 인구가 적은 국가를 정복하여 병합
+minor_conquest_setup	f115ce39e0d5	가져옴	dc20166	$RECIPIENT$의 소국 병합
+minor_conquest_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 병합
+make_puppet_small	d64d9f6d9049	가져옴	dc20166	소규모 괴뢰국 만들기
+make_puppet_small_desc	f6c32af91c40	가져옴	dc20166	작고 인구가 적은 §Y국가§W를 침략하여 괴뢰국으로 만들기
+make_puppet_small_setup	dbd35d9655ad	가져옴	dc20166	$RECIPIENT$의 소국을 괴뢰국으로 만들기
+make_puppet_small_short	377c8d2a4802	가져옴	dc20166	$RECIPIENT$를 괴뢰국으로 만들기
+make_puppet_large	0937336ede26	가져옴	dc20166	대규모 괴뢰국 만들기
+make_puppet_large_desc	37802da6ec13	가져옴	dc20166	상당한 규모와 인구를 가진 §Y국가§W를 침략하여 괴뢰국으로 만들기
+make_puppet_large_setup	563b50564a99	가져옴	dc20166	$RECIPIENT$ 국가를 괴뢰국으로 만들기
+make_puppet_large_short	377c8d2a4802	가져옴	dc20166	$RECIPIENT$를 괴뢰국으로 만들기
+demand_concession_casus_belli_player_early_for_puppet	6a91d44d1765	가져옴	dc20166	초기 괴뢰국 영토 요구
+demand_concession_casus_belli_player_early_for_puppet_short	a918200743eb	가져옴	dc20166	괴뢰국을 위해 $STATE$를 100% 더 많은 전쟁 점수로 요구
+demand_concession_casus_belli_player_early_for_puppet_desc	092a71f7bcc1	가져옴	dc20166	§Y비서구 국가§W가 괴뢰국에 영토를 할양하도록 100% 더 많은 전쟁 점수로 강제
+demand_concession_casus_belli_player_early_for_puppet_setup	8c7004b4b5ae	가져옴	dc20166	$RECIPIENT$가 괴뢰국에 영토를 할양하도록 요구
+demand_concession_casus_belli_ai_early_for_puppet	6a91d44d1765	가져옴	dc20166	초기 괴뢰국 영토 요구
+demand_concession_casus_belli_ai_early_for_puppet_short	70d3519cab49	가져옴	dc20166	괴뢰국을 위해 $STATE$를 10% 더 많은 전쟁 점수로 요구
+demand_concession_casus_belli_ai_early_for_puppet_desc	092a71f7bcc1	가져옴	dc20166	§Y비서구 국가§W가 괴뢰국에 영토를 할양하도록 100% 더 많은 전쟁 점수로 강제
+demand_concession_casus_belli_for_puppet	3314346afa1e	가져옴	dc20166	괴뢰국 영토 요구
+demand_concession_casus_belli_for_puppet_short	f2a06b9109df	가져옴	dc20166	괴뢰국을 위해 $STATE$를 요구
+demand_concession_casus_belli_for_puppet_desc	09218d6babe7	가져옴	dc20166	§Y비서구 국가§W가 괴뢰국에 영토를 할양하도록 강제
+demand_concession_casus_belli_for_puppet_setup	8c7004b4b5ae	가져옴	dc20166	$RECIPIENT$가 괴뢰국에 영토를 할양하도록 요구
+place_in_the_sun_for_puppet	249bf26980d5	가져옴	dc20166	괴뢰국을 위한 식민지 획득
+place_in_the_sun_for_puppet_short	c6b2a29dd632	가져옴	dc20166	괴뢰국을 위해 $STATE$ 획득
+place_in_the_sun_for_puppet_desc	c0d5ac2d297a	가져옴	dc20166	괴뢰국을 위해 적대 §Y식민지 국가§W 획득
+place_in_the_sun_for_puppet_setup	444f0474f5a4	가져옴	dc20166	괴뢰국을 위해 $RECIPIENT$로부터 식민지 $STATE$ 획득
+acquire_state_for_puppet	cec8e2b18c9c	가져옴	dc20166	초기 괴뢰국 영토 획득
+acquire_state_for_puppet_desc	3af9d1d3eae3	가져옴	dc20166	적대 §Y국가§W 획득
+acquire_state_for_puppet_short	c6b2a29dd632	가져옴	dc20166	괴뢰국을 위해 $STATE$ 획득
+acquire_state_for_puppet_setup	e99973c12a0c	가져옴	dc20166	괴뢰국을 위해 $RECIPIENT$로부터 $STATE$ 획득
+acquire_state_midgame_for_puppet	d77662c65cd5	가져옴	dc20166	중기 괴뢰국 영토 획득
+acquire_state_midgame_for_puppet_short	697327302971	가져옴	dc20166	괴뢰국을 위해 $STATE$를 33% 적은 전쟁 점수로 획득
+acquire_state_midgame_for_puppet_desc	39bb5db7753f	가져옴	dc20166	괴뢰국을 위해 적대 §Y국가§W를 33% 적은 전쟁 점수로 획득
+acquire_state_midgame_for_puppet_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
+acquire_state_late_for_puppet	fcc6b6b718de	가져옴	dc20166	후기 괴뢰국 영토 획득
+acquire_state_late_for_puppet_short	384658fd105e	가져옴	dc20166	괴뢰국을 위해 $STATE$를 55% 적은 전쟁 점수로 획득
+acquire_state_late_for_puppet_desc	0883e23f3214	가져옴	dc20166	괴뢰국을 위해 적대 §Y국가§W를 55% 적은 전쟁 점수로 획득
+acquire_state_late_for_puppet_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
+total_war_state_for_puppet	3f9d2822b6ab	가져옴	dc20166	전면전 괴뢰국 영토 획득
+total_war_state_for_puppet_short	3a5b27dc3574	가져옴	dc20166	$RECIPIENT$의 존재 자체를 역사에서 완전히 지울 때가 왔다
+total_war_state_for_puppet_desc	0efc5bc3630b	가져옴	dc20166	적국의 주를 0 전쟁 점수 및 0 불명예로 획득합니다.
+total_war_state_for_puppet_setup	33f23f0db859	가져옴	dc20166	$RECIPIENT$ 국민들은 더 나은 세상의 길을 막고 있습니다
+total_war_place_in_the_sun_for_puppet	0da534050ca6	가져옴	dc20166	총력전 식민지 획득으로 속국화
+total_war_place_in_the_sun_for_puppet_short	3a5b27dc3574	가져옴	dc20166	$RECIPIENT$라는 개념 자체를 역사에서 지워버릴 때가 왔습니다
+total_war_place_in_the_sun_for_puppet_desc	b12bf1ce50b5	가져옴	dc20166	적국의 식민지를 0 전쟁 점수 및 0 불명예로 속국화하여 획득합니다.
+total_war_place_in_the_sun_for_puppet_setup	33f23f0db859	가져옴	dc20166	$RECIPIENT$ 국민들은 더 나은 세상의 길을 막고 있습니다
+negotiated_transfer_for_puppet	32a592bb307b	가져옴	dc20166	협상에 의한 속국 이전
+negotiated_transfer_for_puppet_desc	50d43bf6ea90	가져옴	dc20166	낮은 불명예, 0 명성, 제국주의 감정 없이 주 또는 식민지 지역을 다른 나라의 속국으로 이전합니다
+negotiated_transfer_for_puppet_short	9c87b14ebcba	가져옴	dc20166	$RECIPIENT$가 우리로부터 $STATE$를 받습니다
+negotiated_transfer_for_puppet_setup	2385b0ad5822	가져옴	dc20166	$STATE$를 $RECIPIENT$에게 이전합니다
+take_capital_for_puppet	2bf2b4b177c2	가져옴	dc20166	속국을 위한 수도 점령
+take_capital_for_puppet_desc	daf3cc023dbd	가져옴	dc20166	§Y국가§W의 수도 지역을 속국으로 점령하고 수도를 다른 곳으로 이전하도록 강제합니다
+take_capital_for_puppet_setup	bed46890d98e	가져옴	dc20166	$RECIPIENT$의 수도 지역 $STATE$를 속국으로 점령합니다.
+take_capital_for_puppet_short	432a442f9d57	가져옴	dc20166	$RECIPIENT$로부터 수도를 빼앗습니다
+finnish_more_assimilation	3a2d0cbf2f81	가져옴	dc20166	핀란드 교육
+finnish_more_assimilation_desc	76a066033e06	가져옴	dc20166	핀란드 교육이 지원되어 우리 주 전역에 핀란드어가 널리 퍼지게 됩니다.

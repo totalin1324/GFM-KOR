@@ -1,0 +1,182 @@
+key	hash	status	source	ko
+DIPLOMACY_AI_ACCEPTANCE	29c614fd7953	가져옴	dc20166	§Y$COUNTRY$§W의 응답: §Y$ODDS$§W
+TOO_SOON_FOR_REFORM	265ac9bf17de	가져옴	dc20166	개혁은 한달에 한번만 가능합니다. 다음 개혁안은 §Y$DATE$§W 이후에 가능합니다.
+SIEGE_EXTRA_ATTR	c1a31701ffd4	가져옴	dc20166	점령 저항으로 인한 소모율: §R+$VAL$%§W
+NO_SEPARATE_PEACE_CRISIS	6a0b9473b222	가져옴	dc20166	분쟁으로 인한 전쟁에서는 개별적으로 협상할 수 없습니다.
+CRISIS_RESOLUTION_EFFECTS	5eedf09671e2	가져옴	dc20166	해당 중재안으로 분쟁을 해소하면 위신이 $VAL$ 증가합니다.
+CRISIS_RESOLUTION_RELATIONS	f2ac2ced2753	가져옴	dc20166	관계도 변동: 
+flintlock_rifle_armament	a0c6ee9ffd86	가져옴	dc20166	수발식 소총
+flintlock_rifle_armament_desc	2b20b058fff0	가져옴	dc20166	17세기 초에 도입된 부싯돌은 이전의 화기 점화기들을 빠르게 대체했고, 19세기 중반에야 종이뇌관과 탄약통으로 대체됐습니다. 이미 대부분의 화기가 현대식으로 대체됐지만, 사격광들 사이에서는 여전히 부싯돌 화기가 지속적인 인기를 누리고 있습니다.
+post_napoleonic_army_doctrine	2e433105cae4	가져옴	dc20166	나폴레옹시대 이후의 교리
+post_napoleonic_army_doctrine_desc	bb1016244f3b	가져옴	dc20166	프랑스 혁명과 나폴레옹 전쟁을 통해 대변혁을 맞은 군사전략의 영향은 미국 남북전쟁과 제1차 세계대전의 초반까지 이어졌습니다. 싸구려 소형무기의 출현과 징병된 시민병사의 부상과 함께 군대는 빠르게 대규모화됐습니다. 이로 인해 병력을 역할에 따라 잘게 쪼개기 시작했으며, 이와 함께 사단 포병, 사거리와 화력이 뛰어난 경량식/이동식 포병 등이 출현했습니다. 창병들과 총병들의 경직된 진형은 경보병들에게 자리를 내줬습니다.'
+muzzle_loaded_rifle_armament	62a19785c75b	가져옴	dc20166	전장식 소총
+muzzle_loaded_rifle_armament_desc	598c6b89786c	가져옴	dc20166	전장식 소총은 후장식 소총과는 달리 발사체와 추진체가 총의 앞쪽 끝에 적재된 총입니다. 전장식 소총은 1740년대에 개발됐으며, 눈에 띄는 형태의 '전장총'은 펜실베니아에서 독일제 소총을 개량해 개발했습니다.
+breech_loaded_rifle_armament	34197da91dce	가져옴	dc20166	후장식 소총
+breech_loaded_rifle_armament_desc	2114a02443d4	가져옴	dc20166	후장식 무기는 탄약통이나 포탄을 총열의 후면 부분에 통합된 약식에 삽입하거나 장전하는 화기입니다. 14세기 후반에 첫 후장식 무기가 개발됐지만, 19세기에는 정밀 공학과 기계 가공이 개선되면서 후장식 무미가 더욱 성공했습니다.
+machine_gun_armament	71e8799c844e	가져옴	dc20166	기관총
+machine_gun_armament_desc	0b4fdc0ab8ab	가져옴	dc20166	1861년 리처드 조던 개틀링이 개발하고 특허를 받은 개틀링 기관총은 자동 장전으로 순차적인 화력을 내뿜는 최초의 총입니다. 처음에는 미국 남북전쟁에서 매우 제한적으로 쓰였으며, 이후 개선되어 프랑스-프로이센 전쟁과 남아프리카 반란에서 쓰였습니다. 19세기 후반부터 다른 국가에도 팔린 개틀링 기관총은 20세기 초까지 계속 쓰였습니다. 최초의 자력 기관총은 1885년 히람 맥심 경이 발명했습니다. '맥심포'는 이전에 발사한 총알의 반동력을 자동으로 재장전하는데 사용했으므로 노든펠트나 개틀링 기관총과 같은 초기작보다 훨씬 높은 화력을 보였습니다.
+cuirassier_activation	b8225415d34e	가져옴	dc20166	흉갑기병
+cuirassier_activation_desc	f4f1eb886eb3	가져옴	dc20166	흉갑기병은 15세기 후반에 나타난 갑옷과 화기를 갖춘 기병입니다. 첫 흉갑기병은 중기병, 창기병과 같은 중무장한 기병이었으나, 시대가 흐르면서 창을 버리고 권총을 주 무기로 사용하기 시작했습니다. 나폴레옹 전쟁을 거치면서 그 중요성이 증대됐고, 약 100년이 지난 제1차 세계대전까지 투입됐습니다. 그 후에도 수많은 국가에서 의장대로서 존재했습니다.
+dragoon_activation	3121fb1c2bce	가져옴	dc20166	용기병
+dragoon_activation_desc	5f8e2ddb4078	가져옴	dc20166	용기병이란 단어의 유래는 단지 승마술을 익힌 승마한 보병을 뜻했으나, 18세기를 지나면서는 기존의 경기병대를 부르는 말로 변했습니다. 17세기 후반부터 18세기 초반까지 대부분의 유럽국가가 용기병대를 창설했습니다. 나폴레옹 전쟁 동안 용기병은 중무장한 흉갑기병과 함께 경기병의 역할을 훌륭하게 해냈습니다.
+hussar_activation	c0ae03e31503	가져옴	dc20166	경기병
+hussar_activation_desc	c87f78c595f7	가져옴	dc20166	15세기 헝가리에서 후사르가 등장한 이후 여러 유럽 국가들에서 후사르라는 칭호와 독특한 차림의 기사들을 널리 이용했고, 후사르는 곧 경기병을 뜻하게 됐습니다. 후사르들은 나폴레옹 전쟁에서도 중책을 맡았습니다. 이 빠른 말에 탄 경기병들은 소규모 전투나 정찰에서 탁월한 능력을 발휘했습니다.
+military_aviation_desc	2149c603f0f2	가져옴	dc20166	군용항공술은 전쟁을 수행하거나 수행가능하게 하기 위해 항공기와 다른 기타 비행기계들를 이용하는 것입니다. 공기보다 비중이 큰 항공기는 일찍부터 군사용으로 적합한 것으로 인정받았습니다. 1909년 미국 육군 처음으로 라이트 모델 A를 구입했고, 1911년 이탈리아는 이탈리아-터키 전쟁의 일환으로 정찰, 사진 재생, 폭격 역할에 다양한 항공기 유형을 사용했습니다. 제1차 세계대전은 군용항공술이 정찰병, 포병 감시병, 전투기, 폭격기와 같은 많은 전문화된 유형을 빠르게 수용하는 것을 보았습니다.
+SIEGE	c76a88b60ccf	가져옴	dc20166	포위
+TRANSFER_SUB_ALL	5fafd246f621	가져옴	dc20166	§G쉬프트 + 마우스 좌클릭§W으로 같은 병종에 전속합니다.
+OBSOLETE_UNIT_TECH	fa379c96fd2a	가져옴	dc20166	§Y$TECH$§W이(가) 등장하면서 §Y$UNIT$§W은(는) 구식이 됐습니다.
+ARMY_RECON_TOOLTIP	4ea8da1c456e	가져옴	dc20166	정찰 효율: §Y$VAL$§W%
+ARMY_RECON_DELAYED_TOOLTIP	7dd4915ed8d2	가져옴	dc20166	정찰 효율은 적군의 추가 침입을 줄이고 포위 효율을 높일 수 있는 정찰대의 능력입니다.\n\n 이 부대에 필요한 정찰대의 양은 정찰 효율을 §Y$VAL$§W 제공하는 §Y$RECONMAXUNITS$§W이며, 현재 배치된 양은 §Y$RECONUNITS$§W입니다.
+ARMY_ENGINEER_TOOLTIP	386d690b8e41	가져옴	dc20166	포위 효율: §Y$VAL$§W%
+ARMY_ENGINEER_DELAYED_TOOLTIP	551ef3d97380	가져옴	dc20166	포위 효율은 공병대와 기병의 능력으로 공격 또는 포위 시 적 요새의 효율을 감소시킵니다.\n\n 이 부대에 필요한 공병대와 기갑부대의 양은 포위 효율을 §Y$VAL$§W 제공하는 §Y$ENGINEERMAXUNITS$§W이며, 현재 배치된 양은 §Y$ENGINEERUNITS$§W입니다.
+TENSION_DECAY	fc638e0280ae	가져옴	dc20166	기본 감소: §Y$VAL$§W
+TENSION_FROM_GP_WARS	03a0a7dd55e1	가져옴	dc20166	강대국 교전국: §Y$VAL$§W
+TENSION_FROM_GP_DISARMED	68c4beb7142b	가져옴	dc20166	강대국 군비제한: §Y$VAL$§W
+TENSION_FROM_GP_RANK	cc9c568d2f25	가져옴	dc20166	강대국 순위: §Y$VAL$§W
+HAS_NOT_CULTURAL_SPHERE	8bc4b007f65b	가져옴	dc20166	 문화권 없음
+HAS_CULTURAL_SPHERE	b5cafaeb71a6	가져옴	dc20166	 문화권 있음
+LOAD_SAVEGAME_FAIL	2e3276970718	가져옴	dc20166	저장한 게임을 불러오지 못했습니다.
+NEWS_TOOLTIP_UNREAD	386f19084a1d	가져옴	dc20166	§G$MAX$§W부의 신문 중에 §G$NUM$§W부를 읽었습니다.
+NEWS_TOOLTIP_NO_NEW	fcaa4adab26b	가져옴	dc20166	읽을 신문이 없습니다.
+become_independent_desc	a4e6adaf455e	가져옴	dc20166	무력을 통해 종주국에게 독립을 선포합니다.
+CRISIS_DAYS_UNTIL_WAR	d52fb113ec3c	가져옴	dc20166	§Y$DAYS$§W일 동안 외교적 중재안을 찾지 못하면 전쟁이 발발합니다.
+REMOVEFROMSPHERE_COST_NO_INFAMY	1e813830c936	가져옴	dc20166	위신이 §R$PRESTIGE$§W 소모합니다.
+REMOVEFROMSPHERE_COST	b4d621b6cfea	가져옴	dc20166	위신이 §R$PRESTIGE$§W 감소하며 악명을 악명이 §R$INFAMY$§W 증가합니다.
+REMOVEFROMSPHERE_DESC	c9bcba8b9d03	가져옴	dc20166	해당 국가를 §Y강대국§W의 영향권에서 이탈시킵니다.
+CRISIS_INTEREST	f72baeb6287d	가져옴	dc20166	관심도: §Y$VAL$§W
+CRISIS_MAKE_OFFER_INVALID	db78bb8887c5	가져옴	dc20166	무언가를 제안해야 합니다!
+CRISIS_MAKE_OFFER_NOT_LEADER	a87a8f539e88	가져옴	dc20166	분쟁의 주도국이어야 합니다.
+CRISIS_MAKE_OFFER	1b029b9cfcd3	가져옴	dc20166	§Y$COUNTRY$§W에게 원하는 것을 제안하고 세력에 합류시킵니다.
+CRISIS_AI_WANTS_TO_BACK_1	e5edc491547d	가져옴	dc20166	- 어느 세력을 후원할지 결정하지 않았습니다.
+CRISIS_AI_WANTS_TO_BACK_2	fca56ef4e69b	가져옴	dc20166	- 합류로 기울었습니다.:
+CRISIS_AI_WANTS_TO_BACK_3	c95e5d1640a6	가져옴	dc20166	- 합류로 강하게 기울었습니다.:
+CRISIS_AI_INTEREST	6e5e44dccd0f	가져옴	dc20166	합류에 대한 관심 -
+unification_release_puppet_cb_setup	e8e4da569b69	가져옴	dc20166	$RECIPIENT$에 속한 $THIRD$을(를) 해방하고 영향권에 편입합니다.
+unification_release_puppet_cb_desc	51a27bdfee92	가져옴	dc20166	외세의 통제를 받는 동포를 해방하고 영향권에 편입합니다.
+unification_release_puppet_cb	64ef200568ec	가져옴	dc20166	동포 해방
+unification_release_puppet_cb_short	05f24f1863c0	가져옴	dc20166	$THIRD$ 해방
+AIREASON_STRATEGIC_INTERESTS	12bae0f3fe25	가져옴	dc20166	전략적 이익
+AIREASON_BACKED_BY_ALLY	769f7428d9e5	가져옴	dc20166	동맹 후원국
+AIREASON_ALLY	c4c29e7aed76	가져옴	dc20166	동맹국
+AIREASON_TOO_EARLY_IN_CRISIS	842d27592fb2	가져옴	dc20166	분쟁 초기
+AIREASON_ATTACKING_ALLY	110dcd5c784a	가져옴	dc20166	동맹국 공격중
+AIREASON_ATTACKING_FRIENDS	5f4db9661d74	가져옴	dc20166	우방국 공격중
+AIREASON_ATTACKING_ENEMIES	7c3d54dd6c18	가져옴	dc20166	적국 공격중
+AIREASON_COMMON_FOE	4a4b08e930ca	가져옴	dc20166	공공의 적
+AIREASON_WAR_WITH_SPHERE_LEADER	33b3457a4641	가져옴	dc20166	영향권 맹주와 전쟁
+AIREASON_CONSTRUCTING_CB	12bae0f3fe25	가져옴	dc20166	전략적 이익
+AIREASON_HELD_CORES	4559807d0838	가져옴	dc20166	코어 지역 점유
+AIREASON_NEGATIVE_RELATIONS	83a9d9c65af4	가져옴	dc20166	부정적 관계(100 필요)
+AIREASON_THREATS	b228606ae426	가져옴	dc20166	위협
+AIREASON_TOO_MANY_GP_ALLIES	12b10d1feb3f	가져옴	dc20166	너무 많은 동맹 강대국
+AIREASON_DESIRES_GP_ALLY	5a77ea713e66	가져옴	dc20166	강대국과의 동맹 염원
+AIREASON_ALLY_OF_ALLY	22c857e80994	가져옴	dc20166	동맹국의 동맹국
+AIREASON_TOO_MANY_ALLIANCES	a46eff59595a	가져옴	dc20166	너무 많은 동맹국
+AIREASON_RELATIVE_ARMY_STRENGTH	ddf2c33f8926	가져옴	dc20166	육군 군사력
+AIREASON_RELATIVE_NAVY_STRENGTH	a958d5425a7b	가져옴	dc20166	해군 군사력
+AIREASON_CURRENT_WARS	3804aa72ec24	가져옴	dc20166	현재 전쟁
+AIREASON_OUR_CASUS_BELLI	b0b39c9b9f33	가져옴	dc20166	우리 세력의 전쟁명분
+AIREASON_YOUR_CASUS_BELLI	6ef1358686e7	가져옴	dc20166	우리나라의 전쟁명분
+AIREASON_CIV_VS_UNCIV	61232ae4681c	가져옴	dc20166	문명 대 비문명
+AIREASON_DIPLOMATIC_GOALS	37641498a266	가져옴	dc20166	정치적 고려
+AIREASON_DISTANCE	423208095dd7	가져옴	dc20166	거리
+AIREASON_DIFFERENT_GOVTYPES	af0e919897d8	가져옴	dc20166	서로 다른 체제
+AIREASON_OUR_SPHERE	c3c80bea3a53	가져옴	dc20166	우리 영향권
+AIREASON_OTHER_SPHERE_LEADER	d6c740444da1	가져옴	dc20166	다른 영향권 맹주
+AIREASON_OTHER_SPHERE	1d1391622a34	가져옴	dc20166	다른 영향권
+AIREASON_OVERLORD	386aa46e25b9	가져옴	dc20166	종주국
+AIREASON_BADBOY	b1642c6daf22	가져옴	dc20166	악명
+AIREASON_RELATIONS	6519fe11ef74	가져옴	dc20166	관계
+AIREASON_GP_RELATIONS	b75aaa30df1d	가져옴	dc20166	발언력
+AIREASON_BASE_RELUCTANCE	87fbc5a39a8f	가져옴	dc20166	기본 저항
+AI_DIPLOMATIC_VALUE	fbc92d089203	가져옴	dc20166	외교적 가치
+AI_DIPLO_NO	470a91c628df	가져옴	dc20166	거절할 것입니다.
+AI_DIPLO_YES	3a313b0ce11b	가져옴	dc20166	수락할 것입니다.
+SHIP_BUILD_MIN_BASE_LEVEL_WARNING	92c1dda35953	가져옴	dc20166	§R해당 해군기지에서는 편제할 수 없습니다. §Y$LVL$§R단계 이상이어야 합니다.§W
+NAVAL_BASE_OVERSEAS_LIMIT	d17ff0675ddd	가져옴	dc20166	§R주력함은 해외 지역에서 건조할 수 없습니다.§W
+NAVAL_COMBAT_DAMAGE_DESC_TITLE	eef6f04df45d	가져옴	dc20166	예상 화력은 §G$POWER$§W입니다:
+NAVAL_COMBAT_DAMAGE_DESC_BASE	b891aa886d11	가져옴	dc20166	§Y$UNIT$§W 기본 공격력: §G$VAL$§W
+NAVAL_COMBAT_DAMAGE_DESC_TORP	9df5f3d76983	가져옴	dc20166	뇌격: §G$VAL$§W
+NAVAL_COMBAT_DAMAGE_DESC_LUCK	f6dc3a572799	가져옴	dc20166	행운과 결정: §Y$VAL$%§W
+NAVAL_COMBAT_DAMAGE_DESC_HULL	d38ac9ad7dd7	가져옴	dc20166	적군 선체(§R$HULL$§W)로 인한 감소량: §R$VAL$%§W
+NAVAL_COMBAT_DAMAGE_DESC_EXP	3ca3a8029e8f	가져옴	dc20166	적군 숙련도(§R$EXP$%§W)로 인한 감소량: §R$VAL$%§W
+NAVAL_COMBAT_DAMAGE_DESC_NOORG	f824505350d2	가져옴	dc20166	적군의 조직력: §Y$VAL$%§W
+NAVAL_COMBAT_DAMAGE_DESC_STR	e2d8c8c43c9f	가져옴	dc20166	우리 내구도로 인한 감소량: §Y$VAL$%§W
+NAVAL_COMBAT_HIT_CHANCE_DESC	64c93fcadfd4	가져옴	dc20166	명중률: §Y$VAL$%§W
+NAVAL_COMBAT_HIT_CHANCE_DESC_EVA	f5d0065cea81	가져옴	dc20166	(적군의 회피로 인한 감소량: §R$VAL$%§W)
+MOBILIZATION_PROGRESS_PAUSED	eee96477a98c	가져옴	dc20166	§Y$PROV$§W에서의 동원을 곧 시작합니다.
+MOBILIZATION_PROGRESS_PENDING	ce19eb93cdbf	가져옴	dc20166	동원령 진행률: §Y$PROG$%§W
+MOBILIZATION_PROGRESS_NOT_MOBILIZED	f4cb55dfd745	가져옴	dc20166	동원에 다소 시간이 소요되겠지만, 첨단 철도망이 그 속도를 가속화합니다.
+COLONY_ADD_INFLUENCE	070bddd93b57	가져옴	dc20166	식민지 영향력 투사
+EVTNAME20100	14a1c15c1b47	가져옴	dc20166	$STATE$ 긴장
+EVTDESC20100	539daaba52b0	가져옴	dc20166	최근 국제사회에서 $STATE$의 억압받는 이들의 역경에 대한 이야기가 퍼지고 있습니다. 이 이야기들은 우리가 오랫동안 자신들을 억압했다고 주장합니다. 그리고 자신들이 현재의 자애로운 통치에서 벗어나야 한다고 지껄입니다. 물론 $STATE$ 통치에 대한 방해를 결코 용납하면 안됩니다.
+EVTOPTA20100	10e72e564193	가져옴	dc20166	물론 안되지!
+EVTOPTB20100	4b53bfbe8cbf	가져옴	dc20166	이 일에 대해 이야기해봐야 할것 같군...
+EVTNAME20101	14a1c15c1b47	가져옴	dc20166	$STATE$ 긴장
+EVTDESC20101	0bd7cf75faef	가져옴	dc20166	최근 국제사회에서 $STATE$의 억압받는 이들의 역경에 대한 이야기가 퍼지고 있습니다. 이 이야기들은 우리가 타당한 근거없이 해당 지역을 불법으로 통치하고 있다고 주장합니다. 이윽고 인근의 강대국들이 이 주장에 관심을 가지기 시작했습니다.
+EVTOPTA20101	eb74bf6b47dd	가져옴	dc20166	틀림없이 $STATE$은(는) 우리의 것이다!
+EVTOPTB20101	799b3c089a3e	가져옴	dc20166	그들의 입장을 이해하자.
+EVTNAME20102	c3fcf907ccb4	가져옴	dc20166	$CRISISAREA$ 분쟁
+EVTDESC20102	010261c41938	가져옴	dc20166	$CRISISAREA$을(를) 둘러싼 분쟁이 결국 국제적 분쟁으로 심화됐습니다. $CRISISTARGET$이(가) $CRISISTAKER$에겐 이 지역을 통치할 어떠한 근거도 없다고 부인하며, 당연히 자신들이 통치해야 할 지역이라 주장했습니다. 반면에 $CRISISTAKER$은(는) 당연하고 적법한 자신들의 영토라고 주장합니다. 한편 최근의 해당 분쟁에 관한 국제회의에서 우리 외교관의 무례하고 도발적인 언행이 다른 국가들의 심기를 건드렸습니다.\n그 외교관의 입장을 지지하거나, 그 경솔한 언행에 사과하고 그의 발언을 부정해야 합니다.
+EVTOPTA20102	0d033caefd91	가져옴	dc20166	그의 말이 옳다, 오직 전쟁만이 해결책이다!
+EVTOPTB20102	0b16c2ff8cad	가져옴	dc20166	그의 말을 귀기울여 듣지마라!
+EVTNAME20103	f052f467c45e	가져옴	dc20166	$CRISISTAKER$의 운명
+EVTDESC20103	3e1c877228ee	가져옴	dc20166	$CRISISTAKER$인들의 운명은 새로운 국제적 분쟁으로 부상했습니다. $CRISISTARGET$이(가) 해당 지역을 통치하는 동안, $CRISISTAKER$인 반군과 애국자들은 $CRISISTARGET$의 통치로부터 벗어나려 노력해왔습니다. 우리나라도 강대국으로서 $CRISISTAKER$의 운명을 논의하는 회의에 대사를 보내는것이 마땅합니다만, 불행하게도 그 대사는 최근의 정상회담에서 평소보다 술을 더마시고선 우리를 지지하지 않는 모든 참가국을 박살내버리고 분쟁을 종결시킬 준비가 돼있다고 발언했습니다. 당연히 이 사건은 문제가 됐습니다. 이제라도 그 발언을 철회할 수 있지만, 만약 그러한다면 국제사회의 망신거리가 될 것입니다.
+EVTOPTA20103	85430ace96af	가져옴	dc20166	칼을 뽑아라!
+EVTOPTB20103	96dd25f6cdfc	가져옴	dc20166	그 멍청한 놈을 쫓아내!
+EVTNAME20104	c3fcf907ccb4	가져옴	dc20166	$CRISISAREA$ 분쟁
+EVTDESC20104	092a2c4cbdd2	가져옴	dc20166	$CRISISAREA$을 둘러싼 분쟁이 국제적 분쟁으로 심화됐습니다. 강대국들이 그 분쟁에 관해서 한쪽 편을 들어주는 경향이 강해졌습니다. 우리도 자신만의 주장을 강력하게 밀어붙이거나, 상황을 진정시키려 노력해야 합니다.
+EVTOPTA20104	a5ae64853b04	가져옴	dc20166	그 지역은 우리 것이야!
+EVTOPTB20104	f3b907050b4a	가져옴	dc20166	협상할 준비가 됐다.
+EVTNAME20105	c3fcf907ccb4	가져옴	dc20166	$CRISISAREA$ 분쟁
+EVTDESC20105	67e344824a23	가져옴	dc20166	$CRISISTAKER$ 반군이 자유를 위해 우리에게 저항하고 있고, $CRISISATTACKER$이(가) 이들을 지지하고 있습니다. $CRISISDEFENDER$의 군대가 우리를 지원해주기를 바랄 뿐입니다. 우리 대사가 $CRISISDEFENDER$에게 그들과 후원국들을 묵살내달라고 요청하거나, 협상할 준비가 되어있다고 넌지시 말해볼수도 있습니다.
+EVTOPTA20105	089ca90b319c	가져옴	dc20166	그대로 밀어붙여!
+EVTOPTB20105	cea22c50d8cc	가져옴	dc20166	이런 일로 싸우지 말자고.
+COLONIZE_PHASE_INTEREST	cbab8e57fd97	가져옴	dc20166	관심사 설정
+COLONIZE_PHASE_INTEREST_DESC	2ef7ef2e4bca	가져옴	dc20166	식민력을 이용한 투자를 통해 경쟁합니다. $LEVELS$단계를 먼저 달성한 두 국가가 다음 단계로 넘어갑니다.
+COLONIZE_PHASE_INFLUENCE	39a9edc9109c	가져옴	dc20166	식민지 경쟁
+COLONIZE_PHASE_INFLUENCE_DESC	a56d1f58320b	가져옴	dc20166	두 국가가 한 쪽이 영향력을 미치지 못할 때까지 식민력을 갖고 싸웁니다. 투자가 이루어질 때마다 주에서 긴장이 고조되며, 긴장이 너무 뜨거워지면 분쟁으로 번집니다.
+COLONIZE_PHASE_COLONIZATION	a0e2a4694c1c	가져옴	dc20166	식민화
+COLONIZE_PHASE_COLONIZATION_DESC	0268c8af60c3	가져옴	dc20166	이전의 승리자가 $MONTHS$개월 안에 식민지를 설립하지 않으면 투자했던 것들이 사라집니다.
+TICKING_WARSCORE_DESC_GRACE	c43fe3d5ea95	가져옴	dc20166	필요 전쟁점수: $VAL$ (§Y$DAY$§W일 남음)
+TICKING_WARSCORE_DESC_GRACE_EXPLAIN	0654f7fcf7f1	가져옴	dc20166	영토적 전쟁목표가 §G$MIN$%§W 이상일 경우 청구국에게 점차적으로 전쟁점수를 추가합니다.\n§Y$DAYS$일§W 안에 전쟁목표를 달성하지 못하면, 반대로 피청구국에게 전쟁점수가 추가됩니다. 청구국이 점령했던 전쟁목표를 피청구국이 탈환하는 경우에는 점수가 점차적으로 §Y0§W으로 되돌아갑니다.
+TICKING_WARSCORE_FULFILL_TERRITORY_WG	b25bcced1f3f	가져옴	dc20166	§G전쟁목표 지역의 $MIN$% 이상을 점령했습니다.§W
+TICKING_WARSCORE_FULFILL_TERRITORY_ANY	5cc896410f38	가져옴	dc20166	§G피청구국 영토의 $MIN$% 이상을 점령했습니다.§W
+TICKING_WARSCORE_FULFILL_BATTLE	3833a407fd95	가져옴	dc20166	§G§G$BAT$§W번 이상의 전투를 통해 전쟁점수를 충족했습니다.§W
+CREATE_PROTECTORATE	bfca02486f4d	가져옴	dc20166	보호령 설립
+JAN	b6b237de15c9	가져옴	dc20166	얀마웬
+JAN_ADJ	b6b237de15c9	가져옴	dc20166	얀마웬
+JAN_liberal	eb387b9004b3	가져옴	dc20166	자유당
+JAN_conservative	7ba14ee15fdb	가져옴	dc20166	보수당
+JAN_socialist	e3aa3010bbfb	가져옴	dc20166	사회당
+JAN_communist	6b12ee4e1108	가져옴	dc20166	공산당
+JAN_fascist	922d99c70528	가져옴	dc20166	국민전선
+COUNTRYALERT_NO_Colonial	b9b5e64f5013	가져옴	dc20166	식민지가 평화롭습니다.
+COUNTRYALERT_NO_Crisis	f9b2f8a60f79	가져옴	dc20166	분쟁이 없습니다.
+COUNTRYALERT_Crisis	126429f20bfb	가져옴	dc20166	분쟁 강도: §Y$TEMPERATURE$§W
+HAS_GOODS_IN_STATE	416c5b268399	가져옴	dc20166	 $GOODS$을(를) 생산합니다.
+HAS_NO_GOODS_IN_STATE	d04d5c386bbf	가져옴	dc20166	 $GOODS$을(를) 생산하지 않습니다.
+MILITARY_MOBILIZE_CRISIS_IMPACT	94e423273e5e	가져옴	dc20166	§R분쟁 상황에서 동원령을 선포하면 분쟁 강도가 증가합니다!!§W
+NORMAL_WAR_LIBERATE_NAME	b8553b82d536	가져옴	dc20166	$ORDER$$COUNTRY$ 해방전쟁
+AGRESSION_WAR_LIBERATE_NAME	2aa7b6f9dcb3	가져옴	dc20166	$ORDER$$COUNTRY$ 해방전쟁
+CANT_COLONIZE	dd14d30faf88	가져옴	dc20166	§R식민화 불가능:§W
+COLONIZE_LAST_INVESTMENT	524bb66e10af	가져옴	dc20166	이미 이 지방에 투자했습니다. 다음 투자는 §Y$DATE$§W 이후에 가능합니다.
+COLONY_INVEST_COST	c4a62c9859b7	가져옴	dc20166	투자 비용: §Y$COST$§W 식민력
+COLONY_INVEST_COST_LACK	b8b97907d734	가져옴	dc20166	투자 비용: §Y$COST$§W 식민력
+COLONIAL_INVESTMENT	16a310349825	가져옴	dc20166	투자한 식민력: §R$VALUE$§W
+COLONIAL_MAINTENANCE	fbf0cb9e8b09	가져옴	dc20166	유지에 필요한 식민력: §R$VALUE$§W
+AVAILABLE_COLONIAL_POWER	d4cc957952f2	가져옴	dc20166	사용 가능: §Y$VALUE$§W
+PW_PROTECTORATE	675ba875c6ff	가져옴	dc20166	보호령
+dominion_conservative	784e00dcfd75	가져옴	dc20166	보수당
+dominion_reactionary	73edc556ddd2	가져옴	dc20166	구위대
+dominion_liberal	206d868270cb	가져옴	dc20166	자유당
+dominion_radical	640e9236adba	가져옴	dc20166	자유당
+dominion_socialist	dbb179bc6491	가져옴	dc20166	사회당
+dominion_communist	e8f1e1f5d128	가져옴	dc20166	공산당
+dominion_fascist	bc26ed6f7235	가져옴	dc20166	국민전선
+PW_UPGRADE_TO_COLONY	4fc4919ffa62	가져옴	dc20166	클릭해 식민지로 승격합니다. 식민력이 §Y$VALUE$§W 필요합니다.
+PW_CANT_UPGRADE_TO_COLONY	eef9b504647f	가져옴	dc20166	식민력을 §R$VALUE$§W 소모해 식민지를 확장하고 있습니다.
+PW_CANT_UPGRADE_TO_STATE	01548ea4ffca	가져옴	dc20166	식민력을 §R$VALUE$§W 소모해 통합하고 있습니다.
+CREATE_DOMINION	76bc6b64d3f7	가져옴	dc20166	자치령 해방
+CANT_CREATE_PROTECTORATE_COST	92dbec738a66	가져옴	dc20166	보호령을 설립하려면 식민력이 §R$VALUE$§W 필요합니다.
+torpedo_attacks_desc	cbdb381ced59	가져옴	dc20166	어뢰는 폭발성 탄두를 탑재한 자주포로 수면 위나 아래로 발사해 목표물을 향해 수중으로 추진하며 목표물과 접촉하거나 근접해 폭발하도록 설계됐습니다. 작은 배에서 발사되어, 가장 큰 군함에도 치명적일 수 있습니다.

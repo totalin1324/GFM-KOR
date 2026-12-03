@@ -1,0 +1,324 @@
+key	hash	status	source	ko
+news1	2015ca155530	가져옴	dc20166	$TAG_2_0$ 정부는 다음과 같은 조건의 평화제의를 해왔다. : $STRING_0_1$
+battle_we_win_title_large	68ff1e9b6712	가져옴	dc20166	$STRING_0_3$ 의 영광스러운 승리!
+battle_we_win_large	9e0fa213bb83	가져옴	dc20166	$DATE_LONG_0$, 우리 무적의 군대는 다시 한번, $STRING_0_3$ 의 전투에서 승리했다! $VALUE_INT_0_1$ 의 우리의 병사들은 용감하게 $VALUE_INT_0_3$ $TAG_0_3$ 군대에 지축을 뒤흔들며 격돌하여, 우리의 두려움을 모르는 병사들은 $VALUE_INT_0_2$ 명 전사하였고, $VALUE_INT_0_4$ $TAG_0_3$ 조무래기들은 전장에서 우리 군에게 도륙되었다. $TAG_0_3$ 국은 이같은 패배 후, 빠른 시일내에 반드시 평화를 구걸하게 될 것이다!
+battle_we_win_title_medium	3fe201ef0172	가져옴	dc20166	$STRING_0_3$ 승리!
+battle_we_win_medium	37d95d333a7c	가져옴	dc20166	$DATE_LONG_0$, 우리는 $VALUE_INT_0_3$ $TAG_0_3$ 군대를 맞아 $STRING_0_3$ 에서 승리했으며, $VALUE_INT_0_2$ 명이 전사 하였다.
+battle_we_win_title_small	25296a531b53	가져옴	dc20166	승리!
+battle_we_win_small	87f8e5faea14	가져옴	dc20166	$DATE_LONG_0$, 우리는 $VALUE_INT_0_3$ $TAG_0_3$ 군대를 맞아 $STRING_0_3$ 에서 승리했다.
+battle_we_lose_title_large	3df8d5cd2af0	가져옴	dc20166	$STRING_0_3$ 군 작전 실패로 패배!
+battle_we_lose_large	f2fe7581a3fe	가져옴	dc20166	$DATE_LONG_0$, 기가막히게도 무능한 사령부가 $STRING_0_3$ 에서 $TAG_0_2$ 군을 맞아 $VALUE_INT_0_4$ 명의 용감한 아군 병사들을 전사 시켰다. $DATE_LONG_0$, 기가막히게도 무능한 사령부가 $STRING_0_3$ 에서 $TAG_0_2$ 군을 맞아 $VALUE_INT_0_4$ 명의 용감한 아군 병사들을 전사 시켰다. 우리는 $VALUE_INT_0_3$ 명의 질좋은 $VALUE_INT1$ $TAG_0_2$ 병사들을 맞아, 서툰 지휘수완과 적의 비열한 전술 운용에도 불구하고 거센 저항을 하여 $VALUE_INT_0_2$ 명의 사상자가 발생하고 말았다. 본지에서는 사령부가 전쟁을 수행하는 방식에 심각한 우려를 표하고 있으며, 너무 늦기 전에 문제를 해결하기 위한 조치를 취하도록 정부에 강력히 촉구한다!
+battle_we_lose_title_medium	7d68b90b4a34	가져옴	dc20166	$STRING_0_3$ 패배
+battle_we_lose_medium	2a2429abc6dd	가져옴	dc20166	$DATE_LONG_0$, $STRING_0_3$ 전투에서 졌다. $VALUE_INT_0_4$ 명의 병사들이 $TAG_0_2$ 에게 전장에서 목숨을 빼앗겼다.
+battle_we_lose_title_small	8cdcc2e1c8ee	가져옴	dc20166	$STRING_0_3$ 패배
+battle_we_lose_small	2a2429abc6dd	가져옴	dc20166	$DATE_LONG_0$, $STRING_0_3$ 전투에서 졌다. $VALUE_INT_0_4$ 명의 병사들이 $TAG_0_2$ 에게 전장에서 목숨을 빼앗겼다.
+war_we_win_large_desc	c2a53c5710a1	가져옴	dc20166	$DATE_LONG_1$, $TAG_0_0$ 대 $TAG_1_0$ 전쟁에서 우리는 영광스러운 승리를 했다. $STRING_0_0$ 전쟁이라고 알려진 이 전쟁은 $DATE_SHORT_0$ 동안 $STRING_9_0$ 에서 격렬하게 싸웠고, 그 결과 $STRINGS_LIST_4$ 한 것으로 종전을 맞이했다.
+war_we_win_medium_title	f89e408090f4	가져옴	dc20166	종전 서명! \n 승리!
+war_we_win_medium_desc	e37287ac6fd5	가져옴	dc20166	$DATE_LONG_1$, $TAG_0_0$ 대 $TAG_1_0$ 전쟁에서 우리는 영광스러운 승리를 했다. $STRING_0_0$ 전쟁이라고 알려진 이 전쟁은 $DATE_SHORT_0$ 동안 $STRING_9_0$ 에서 격렬하게 싸웠다.
+war_we_win_small_title	5659c3c52d9f	가져옴	dc20166	$TAG_3_0$ 전쟁 승리!
+war_we_win_small_desc	a1a25e523fa1	가져옴	dc20166	$STRING_0_0$ 전쟁은 $TAG_3_0$ 의 패배로 끝났다.
+war_we_lose_large_title	1d9634f4533c	가져옴	dc20166	수치스러운 날.\n $TAG_2_0_UPPER$ 평화조약 서명!
+war_we_lose_large_desc	75e33b539cb6	가져옴	dc20166	$DATE_LONG_1$, $TAG_2_0$ 과의 대 전쟁에서 우리는 수치스런 패배를 당하고 말았다. $STRING_0_0$ 전쟁이라고 알려진 이 전쟁은 $DATE_SHORT_0$ 동안 $STRING_9_0$ 에서 격렬하게 싸웠고, 그 결과 $STRINGS_LIST_4$ 한 것으로 종전을 맞이했다.
+war_we_lose_medium_title	cafa6233f08c	가져옴	dc20166	수치스러운 평화조약!
+war_we_lose_medium_desc	f743191399e7	가져옴	dc20166	$DATE_LONG_1$, $TAG_2_0$ 과의 대 전쟁에서 우리는 수치스런 패배를 당하고 말았다. $STRING_0_0$ 전쟁이라고 알려진 이 전쟁은 $DATE_SHORT_0$ 동안 $STRING_9_0$ 에서 격렬하게 싸웠고, 그 결과 $TAG_2_0$ 의 승리로 종전을 맞이하고 말았다.
+war_we_lose_small_title	4b6efda6fce7	가져옴	dc20166	$TAG_2_0$ 전쟁 종전
+war_we_lose_small_desc	4f7a17c724de	가져옴	dc20166	$STRING_0_0$ 전쟁은 $TAG_2_0$ 에게 우리의 패배로 끝났다.
+rebels_win_small_title	6d9acc580139	가져옴	dc20166	봉기!
+rebels_win_small_desc	2d8847050d58	가져옴	dc20166	$STRING_0_0$ 세력은 $TAG_0_0$ 정부군을 패배시키고 나라를 전복 시켰다. $STRING_0_3$ $STRING_0_4$ 측은 이제 무엇을 할 것인가?
+KEYNAME	7d4e42ef9d04	가져옴	dc20166	텍스트
+some_fake_1836_title_1	877949032285	가져옴	dc20166	아편 소식!
+some_fake_1836_title_2	f70b59f3738b	가져옴	dc20166	에테르 열풍
+some_fake_1836_title_3	e478019c9459	가져옴	dc20166	달콤한 꿈
+some_fake_1836_3	9bf95fdb4f81	가져옴	dc20166	수술 중 전신 마취의 첫 사용, 미국 외과의가 종양 제거를 위해 환자를 잠들게 했습니다.
+some_fake_1836_title_4	12b134d19e2c	가져옴	dc20166	암호 단어
+some_fake_1836_title_5	9a11d02016fe	가져옴	dc20166	우표 수집가들이여 기뻐하라!
+some_fake_1836_title_6	a59b26f776ee	가져옴	dc20166	지금 출간!
+some_fake_1836_title_7	f850417ea929	가져옴	dc20166	목관인가 금관인가?
+some_fake_1836_title_8	84dbc50272cc	가져옴	dc20166	골드러시!
+some_fake_1836_8	12d8e5955c03	가져옴	dc20166	캘리포니아에서 금 발견, 해당 지역으로 탐광자들의 대규모 유입!
+some_fake_1836_title_9	492de815fbb1	가져옴	dc20166	'더 레이븐' 출간
+some_fake_1836_title_10	0cb007607f80	가져옴	dc20166	풍만한 여성의 몸매
+some_fake_1836_10	811dd2106fa4	가져옴	dc20166	(독자의 주의가 필요함) 여성의 허리와 엉덩이 사이즈가 각각 역대 최소와 최대를 기록하고 있는 것으로 보입니다. 5페이지에 계속
+some_fake_1836_title_11	a58b1ef1f0bf	가져옴	dc20166	사설
+some_fake_1836_11	f813426e1900	가져옴	dc20166	이러한 자유주의는 서구 문명을 파괴할 것입니다. 강력한 정부 없이는 사람들은 굶주릴 것이며, 자녀를 먹여 살리기 위해 야만 상태로 회귀할 것입니다. (10페이지 참조)
+some_fake_1850_title_1	8dae4a3fd0d4	가져옴	dc20166	우리의 조상?
+some_fake_1850_1	975536643cd0	가져옴	dc20166	"독일에서 발견된 ""네안데르탈인"" 화석에 과학계가 경악했습니다."
+some_fake_1850_title_2	a7567db2cbea	가져옴	dc20166	사설:
+some_fake_1850_2	ae8431e287ed	가져옴	dc20166	본지의 확신하건대 동물성 지방은 총탄 탄약통에 기름칠을 하는 데 완벽한 물질입니다. 우리가 어떻게 이 흔들리지 않는 결론에 도달했는지 확인해 보십시오. (10페이지 참조)
+some_fake_1850_title_3	33c1f99c60b8	가져옴	dc20166	운하의 쇠퇴
+some_fake_1850_3	8501415c9ccb	가져옴	dc20166	한때 자랑스러웠던 우리 나라의 운하 시스템이 급격히 쇠퇴하고 있는 것으로 보입니다. 무엇을 할 수 있을까요? 4페이지에 계속
+some_fake_1860_title_1	abde2f6409df	가져옴	dc20166	링컨 암살
+some_fake_1860_title_2	b457cd6e7fe3	가져옴	dc20166	링컨 무사
+some_fake_1860_title_3	d94e077bfdcf	가져옴	dc20166	비신사적
+some_fake_1860_title_4	bb6cad876369	가져옴	dc20166	의료 서비스
+some_fake_1860_4	2c847a53bb7a	가져옴	dc20166	플로렌스 나이팅게일이 런던 세인트 토마스 병원에 간호 학교를 설립했습니다.
+some_fake_1860_title_5	0db82cb96642	가져옴	dc20166	원소 정리
+some_fake_1860_5	f9e807cf14f6	가져옴	dc20166	드미트리 멘델레예프가 당시 알려진 56개의 원소를 모두 나열한 주기율표를 발명했습니다.
+some_fake_1860_title_6	5ac0da849dd6	가져옴	dc20166	자전거 유행 확산
+some_fake_1860_6	7ed8e6f9ffba	가져옴	dc20166	서구 세계를 휩쓰는 자전거 열풍, 벨로시페드는 필수 아이템입니다!
+some_fake_1860_title_7	4195d38be09b	가져옴	dc20166	솜브레로 너비 역대 최고 기록
+some_fake_1860_title_8	52582b687f05	가져옴	dc20166	소방대 창설
+some_fake_1860_8	2e5edf3ab6e2	가져옴	dc20166	그들은 신생 조직이지만 실력이 뛰어납니다. 
+some_fake_1860_title_9	19b7955147bf	가져옴	dc20166	축구의 인기 상승
+some_fake_1860_9	74fabf621a33	가져옴	dc20166	최근 축구 협회 경기의 관중 수가 증가했으며, 이 볼거리는 특히 노동자층과 빈민층 사이에서 인기가 있는 것으로 입증되었습니다. 
+some_fake_1860_title_10	a7567db2cbea	가져옴	dc20166	사설:
+some_fake_1860_10	eb3dce2da8e9	가져옴	dc20166	여성 자전거 운전자를 주의하십시오. 기계 위에 걸터앉아 바람에 부주의하게 흩날리는 속치마와 모두에게 노출된 발목은 남성들을 미친 광분 상태로 몰아넣을 것입니다. (10페이지)
+some_fake_1860_title_11	3c12c54431ae	가져옴	dc20166	폼페이와 헤르쿨라네움이 다시 빛을 보다
+some_fake_1860_11	de51a8997305	가져옴	dc20166	새로운 발굴 방법으로 기원후 79년 베수비오 화산에 의해 파괴된 도시들이 세상에 다시 나타났습니다.
+some_fake_1870_title_1	a7567db2cbea	가져옴	dc20166	사설:
+some_fake_1870_1	09e1ebd15a46	가져옴	dc20166	낙후된 아프리카 민족들은 우리의 자비로운 통치를 갈망합니다. 아일랜드인들이 영국의 종주권을 정중히 환영했듯이, 흑인 인종은 백인의 인도하는 손길을 갈구합니다. (10페이지)
+some_fake_1870_title_2	7cb9c1b09bc2	가져옴	dc20166	문학:
+some_fake_1870_2	64d570b0bd4e	가져옴	dc20166	80일간의 세계 일주, 독자의 즐거움과 교육을 위해 리뷰했습니다.
+some_fake_1870_title_3	d238abbd9ee1	가져옴	dc20166	코르셋으로 인한 실신
+some_fake_1880_title_1	b7a7d3524a26	가져옴	dc20166	항공의 성공!
+some_fake_1880_1	d0929fa11e8d	가져옴	dc20166	프랑스 군용 비행선인 라 프랑스호가 성공적인 왕복 비행을 마친 최초의 동력 비행선이 되었습니다.
+some_fake_1880_title_2	e70b99b67fdc	가져옴	dc20166	고층 빌딩
+some_fake_1880_title_3	dded8a490e24	가져옴	dc20166	민트 줄렙이 구원받다!
+some_fake_1880_title_4	6fcf07b0a8e9	가져옴	dc20166	여기선 아무것도 잘못될 리 없습니다
+some_fake_1880_4	59846f4e033b	가져옴	dc20166	미국에서 모르핀 중독 치료제 발견: 코카 와인!
+some_fake_1880_title_5	ea4270fdfdc7	가져옴	dc20166	비스마르크 사임
+some_fake_1880_5	a4e957d36b88	가져옴	dc20166	독일 총리 비스마르크 사임, 국가라는 배가 조타수를 잃었습니다.
+some_fake_1880_title_6	a7567db2cbea	가져옴	dc20166	사설:
+some_fake_1880_6	b0ff719aa5e2	가져옴	dc20166	이 사회주의는 서구 문명을 파괴할 것입니다. 왜냐하면 그것은 노동자 계급에게 권력을 부여하여 그들이 부자들만큼 훌륭하고 가치 있다고 믿게 만들 것이기 때문입니다. 말도 안 되는 소리! (10페이지) 
+some_fake_1880_title_7	87864ed62fe4	가져옴	dc20166	미국 정부가 행동해야 할까요?
+some_fake_1880_7	b48c3f5168f2	가져옴	dc20166	아프리카계 미국인에 대한 린치가 미국 중심부 전역에서 흔한 일이 되었습니다. 본지의 편집 위원회는 묻습니다: 국가가 이 관행을 멈추기 위해 개입해야 할까요? 
+some_fake_1890_title_1	892b53a727a8	가져옴	dc20166	이륙!
+some_fake_1890_1	d02d56840984	가져옴	dc20166	증기 동력을 사용하는 공기보다 무거운 비행체인 아데르 에올이 파리 근처에서 짧은 동력 비행에 성공했습니다.
+some_fake_1890_title_2	d849d6d24854	가져옴	dc20166	비행 성공!
+some_fake_1890_2	bd62f6b72496	가져옴	dc20166	데르비처 글라이더가 브란덴부르크의 데르비츠 근처에서 최대 약 80피트의 비행 거리를 기록하며 세계 최초의 성공적인 유인 항공기가 되었습니다.
+some_fake_1890_title_3	8870974d7361	가져옴	dc20166	활동 사진!
+some_fake_1890_3	7cd1d36bead0	가져옴	dc20166	키네토스코프가 브루클린 예술 과학 연구소에서 활동 사진을 보여줌으로써 관객들을 놀라게 했습니다.
+some_fake_1890_title_4	e588b007d74c	가져옴	dc20166	만세! 즐거운 90년대입니다
+some_fake_1890_title_5	1ce593d319a5	가져옴	dc20166	인간이 언젠가 하늘을 날 수 있을까요?
+some_fake_1890_5	8e20e1ebec1e	가져옴	dc20166	우리 나라 전역에서 몽상가들은 인간이 언젠가 기계 장치를 사용하여 하늘로 날아오를 수 있을 것이라고 추측하고 있습니다.
+some_fake_1890_title_6	a7567db2cbea	가져옴	dc20166	사설:
+some_fake_1890_6	fe38983cac7c	가져옴	dc20166	만약 그분께서 인간이 날기를 원하셨다면, 우리에게 날개를 주셨을 것입니다 - 본지의 대주주이자 선박 거물인 찰스 O. 리가크의 기고문. (10페이지 참조)
+some_fake_1890_title_7	dc019ebf107c	가져옴	dc20166	머리와 꼬리가 뒤바뀌다
+some_fake_1890_7	c92491ba1418	가져옴	dc20166	저명한 고생물학자 O.C. 마쉬는 오늘 코프 교수가 조립한 유명한 엘라스모사우루스가 사실 꼬리 끝에 머리가 붙어 있다고 폭로했습니다. 교수는 논평을 위해 연락이 닿지 않았습니다.
+some_fake_1900_title_1	6d35b8884a85	가져옴	dc20166	공기보다 가벼운
+some_fake_1900_1	75f4a787a927	가져옴	dc20166	독일 프리드리히스하펜 근처의 보덴호 상공에서 최초의 제플린 비행이 이루어졌습니다.
+some_fake_1900_title_2	c3d8b2747a77	가져옴	dc20166	참사!
+some_fake_1900_2	3da20bc27cf1	가져옴	dc20166	강력한 허리케인이 미국 텍사스 주 갤버스턴을 강타하여 약 8,000명이 사망했습니다.
+some_fake_1900_title_3	c3d8b2747a77	가져옴	dc20166	참사!
+some_fake_1900_3	bbd662cc99e8	가져옴	dc20166	마르티니크에서 펠레 산이 폭발하여 생피에르 마을을 파괴하고 30,000명 이상이 사망했습니다.
+some_fake_1900_title_4	c3d8b2747a77	가져옴	dc20166	참사!
+some_fake_1900_4	3d2b658c1ce4	가져옴	dc20166	베수비오 화산이 폭발하여 나폴리를 황폐화했습니다.
+some_fake_1900_title_6	c3d8b2747a77	가져옴	dc20166	참사!
+some_fake_1900_6	ad34e3ce9684	가져옴	dc20166	지진과 쓰나미가 시칠리아의 메시나와 칼라브리아를 강타하여 70,000명 이상이 사망했습니다.
+some_fake_1900_title_7	cc0d4279522b	가져옴	dc20166	쾨페니크의 대위
+some_fake_1900_7	4baad514906b	가져옴	dc20166	독일 군교로 위장한 사기꾼이 베를린에서 병사들을 속이고 소위 장부 조작 의혹을 구실로 4,000마르크 이상을 훔쳤습니다. 그는 영수증까지 써주었습니다. 
+some_fake_1910_title_1	c3d8b2747a77	가져옴	dc20166	참사!
+some_fake_1910_1	68294c5a81b3	가져옴	dc20166	역대 최대 규모의 선박인 RMS 타이타닉호가 북대서양에서 처녀 항해 중 빙산과 충돌하여 침몰했습니다. 이 참사로 1,500명 이상이 목숨을 잃은 것으로 추정됩니다.
+some_fake_1910_title_2	c3d8b2747a77	가져옴	dc20166	참사!
+some_fake_1910_2	2edd5d946c27	가져옴	dc20166	북해 폭풍이 네덜란드를 강타하여 저지대를 침수시켰습니다. 10,000명이 사망한 것으로 추정됩니다.
+some_fake_1910_title_3	a59df0346b38	가져옴	dc20166	발견!
+some_fake_1910_3	5421314fdc6e	가져옴	dc20166	하이럼 빙엄이 이전에 알려지지 않았던 잉카 도시인 마추픽추를 재발견했습니다.
+some_fake_1910_title_4	cfa46d6ddd7c	가져옴	dc20166	흡연자들이여 기뻐하라!
+some_fake_1910_4	7ebf478682e8	가져옴	dc20166	기드온 선드백에 의해 지퍼가 발명되었습니다.
+some_fake_1910_title_5	5d6204f42625	가져옴	dc20166	아침 식사가 구원받다
+some_fake_1910_5	edea13773add	가져옴	dc20166	찰스 스트라이트가 팝업식 토스터를 발명했습니다.
+some_fake_1910_title_6	7edfbea39714	가져옴	dc20166	대륙 이동설 제기
+some_fake_1910_6	981bc644713b	가져옴	dc20166	저명한 독일 과학자 알프레트 베게너가 우리가 서 있는 바로 이 대륙들이 지구 표면에서 이동하고 있을 수 있다는 이론을 제기했습니다.
+some_fake_1910_title_7	ce7cd86e692b	가져옴	dc20166	일반 상대성 이론
+some_fake_1910_7	b1e07703e77d	가져옴	dc20166	알베르트 아인슈타인이 공간, 시간, 중력 및 수많은 다른 힘 사이의 관계를 설명하려는 혼란스럽고 복잡한 공식 체계인 일반 상대성 이론을 발표했습니다.
+some_fake_1910_title_8	a7567db2cbea	가져옴	dc20166	사설:
+some_fake_1910_8	c3ee204e3ab7	가져옴	dc20166	이 페미니즘은 서구 문명을 파괴할 것입니다. 양성의 평등은 어떤 문명화된 민족도 고려하지 않을 타락입니다. 페미니즘은 심지어 여성 운전자로 이어질 수도 있습니다. (10페이지)
+some_fake_1910_title_9	44d86636e05d	가져옴	dc20166	무료 부록:
+some_fake_1910_9	38e74d536991	가져옴	dc20166	독자가 자신의 통찰력을 증명할 수 있게 해줄 기발한 소일거리인 '크로스워드 퍼즐'입니다. 
+some_fake_1910_title_10	28ab53fbc1ed	가져옴	dc20166	셜록 홈즈 엔딩 논란
+some_fake_1910_10	1647041b15f8	가져옴	dc20166	유명 탐정의 가슴 아픈 죽음으로 인한 팬들의 거센 항의에 따라, 작가 아서 코난 도일 경은 그를 죽음에서 부활시켜 해명과 결말을 제공하기로 결정했습니다.
+some_fake_1920_title_1	1848f423fb89	가져옴	dc20166	비행 기록
+some_fake_1920_1	37e23797c17c	가져옴	dc20166	찰스 린드버그가 뉴욕에서 파리까지 무착륙으로 대서양을 단독 횡단한 최초의 인물이 되었습니다. (1927년 5월 20-21일)
+some_fake_1920_title_2	6a1e69ada6af	가져옴	dc20166	별을 향해!
+some_fake_1920_title_3	deb7cda20b57	가져옴	dc20166	수염의 종말?
+some_fake_1920_3	b4acf17be58d	가져옴	dc20166	미국 제조업체 제이콥 쉬크 대령에 의해 최초의 전기 면도기가 특허를 받았습니다.
+some_fake_1920_title_4	e89263c5be9b	가져옴	dc20166	음악의 미래
+some_fake_1920_4	03772fed26f7	가져옴	dc20166	자동 악기 회사(Automated Musical Instrument Company)에 의해 최초의 선택형 주크박스가 도입되었습니다.
+some_fake_1920_title_5	09aa38a14730	가져옴	dc20166	이유는 알 수 없습니다
+some_fake_1920_5	aa513853c6d9	가져옴	dc20166	서구 세계를 휩쓰는 장대 위에 앉기 유행.
+some_fake_1920_title_6	a7567db2cbea	가져옴	dc20166	사설:
+some_fake_1920_6	b20b4caa1dd8	가져옴	dc20166	이 '텔레비전'은 진심으로 서구 문명을 파괴할 것입니다. 오늘은 끔찍한 나무 인형이지만, 내일은 술에 취해 방탕한 끔찍한 20대들이 나오지 않겠습니까? (10페이지 참조)
+some_fake_1920_title_7	a7567db2cbea	가져옴	dc20166	사설:
+some_fake_1920_7	9930410be562	가져옴	dc20166	이 '재즈'는 서구 문명을 파괴할 것입니다. 음악 역사상 이토록 타락한 리듬은 들린 적이 없습니다. 정글의 비트는 우리 억제된 사회에 발붙일 곳이 없습니다. (10페이지) 
+some_fake_1920_title_8	6a4358da4815	가져옴	dc20166	재즈 열풍!
+some_fake_1920_8	4a291b8d761c	가져옴	dc20166	새로운 유행이 이 나라의 음악 청취자들의 열정을 깨우고 있습니다. 광란의 춤, 보호자 없는 방탕함, 그리고 인종 혼합은 이 파격적이고 잘못된 음악 형식의 자연스러운 부산물입니다.
+some_fake_1920_title_9	5592f284799a	가져옴	dc20166	문학 요약: 율리시스
+some_fake_1920_9	6020ec00b231	가져옴	dc20166	명망 있는 아일랜드인 제임스 조이스가 집필한 율리시스는 평범한 방식으로 삶을 살아가며 고군분투하는 더블린 주인공의 하루를 묘사합니다... (19페이지에 계속)
+some_fake_1920_title_10	0aad61ada651	가져옴	dc20166	이집트로!
+some_fake_1920_10	98db8b95ba7b	가져옴	dc20166	나일 지역에서 오늘 더 많은 놀라운 고고학적 발견이 이루어졌으며, 동양적인 모든 것에 대한 국제적인 매혹을 심화시키고 있습니다... (2페이지에 계속)
+some_fake_1920_title_11	83a0470c9aca	가져옴	dc20166	바우하우스 건축
+some_fake_1920_11	2302d592b0ae	가져옴	dc20166	바우하우스로 알려진 미래주의적인 새로운 예술적 건축 양식이 바이마르, 베를린, 데사우 시에서 두각을 나타내고 있습니다.
+some_fake_1920_title_12	f247cff28873	가져옴	dc20166	기괴한 듀오가 혼란을 일으키다
+some_fake_1920_12	c8a98ba5899e	가져옴	dc20166	한 명은 뚱뚱하고 한 명은 마른 두 남자가 소동과 일반적인 익살 행위 혐의로 법정에 섰습니다. 가옥 파괴와 나귀 절도가 포함된 범죄의 심각성으로 인해 검찰은 사형을 구형할 것으로 예상됩니다.
+some_fake_ANY_title_1	0ba832828a3a	가져옴	dc20166	개가 아이를 물다.
+some_fake_ANY_1	43b9b474435e	가져옴	dc20166	잔인한 동물의 공격으로 지역 사회가 충격에 빠졌으며, 자녀의 안전을 걱정하는 부모들이 대책 마련을 요구하고 있습니다. 
+some_fake_ANY_title_2	0b661d221e99	가져옴	dc20166	지구 냉각화.
+some_fake_ANY_2	e4c776d7aaa2	가져옴	dc20166	기온이 매년 하락함에 따라 과학자들은 또 다른 빙하기가 시작될 수 있다고 경고합니다.
+some_fake_ANY_title_3	0f903c733bf6	가져옴	dc20166	실종된 아이 발견
+some_fake_ANY_3	870adec207a2	가져옴	dc20166	그는 헛간에 숨어 있었습니다! 지역 자원봉사자들의 광범위한 수색 끝에 근처의 버려진 건물에 숨어 있던 아이를 발견하면서 실종 사건이 해결되었습니다.
+some_fake_ANY_title_5	2a216b1d9ed4	가져옴	dc20166	잔인하게 살해된 처녀
+some_fake_ANY_5	229e8c578a5b	가져옴	dc20166	기차 선로에 묶인 채 끔찍하게 훼손된 처녀의 시신이 어제 발견되었습니다. 대중은 큰 콧수염과 실크햇, 검은색 오페라 망토를 착용한 남성을 주의 깊게 살필 것을 권고받습니다.
+some_fake_ANY_title_6	31e2b67e2ca6	가져옴	dc20166	모자에서 토끼가 나오다
+some_fake_ANY_6	cc783cf9e480	가져옴	dc20166	신비한 힘을 가졌다고 주장하는 한 남자가 어제 실크햇에서 토끼를 꺼내는 모습이 목격되었습니다. 그는 현재 부자연스러운 행위 혐의로 조사받고 있습니다.
+some_fake_ANY_title_7	27d3ca31fbb1	가져옴	dc20166	2000년의 모습 엿보기
+some_fake_ANY_7	ccf1fbc287ea	가져옴	dc20166	"저명한 미래학자가 먼 미래인 서기 2000년에 대한 통찰을 제공했습니다. 본지의 미래학 통신원과의 인터뷰에서 그는 ""2000년이 되면 각 지주 신사들은 적어도 5개의 열기구를 소유하게 될 것""이라고 말했습니다."
+some_fake_ANY_title_8	7b7ca486b1b6	가져옴	dc20166	뉴스 위조!
+some_fake_ANY_8	bcc62cc1fd6c	가져옴	dc20166	뉴스 기사를 조작하여 사실인 것처럼 제시한 비밀 결사에 대한 수사 과정에서 어제 아일랜드인, 폴란드인, 그리고 프로이센인이 체포되었습니다.
+some_fake_ANY_title_9	e776038ae3a8	가져옴	dc20166	12명 뿔에 찔리다!
+some_fake_ANY_9	cf134997538c	가져옴	dc20166	격분한 황소 한 마리가 어제 남성 5명과 여성 7명을 뿔로 찔러 죽였습니다. 이전에는 온순한 성격이었던 이 황소는 지나가던 굴뚝 청소부에 의해 참수되었습니다.
+some_fake_ANY_title_10	7a91a910005a	가져옴	dc20166	교량 붕괴!
+some_fake_ANY_10	5072bfec9290	가져옴	dc20166	우리 나라 수도 바로 외곽에서 정육점 주인의 목숨을 앗아갔습니다. 해당 지역에서 어느 정도 평판이 있던 이 정육점 주인은 제빵사인 형제와 촛대를 제조해 판매하는 아들을 유족으로 남겼습니다.
+some_fake_ANY_title_11	3c612b383cc1	가져옴	dc20166	평온한 발칸 반도
+some_fake_ANY_11	557296ded413	가져옴	dc20166	세르비아인, 크로아티아인, 보스니아인, 튀르키예인, 불가리아인, 루마니아인, 알바니아인, 그리스인들이 지난 일요일에 모여 현재 발칸 반도가 누리고 있는 위대한 평화를 축하했습니다.
+some_fake_ANY_title_12	07cd1de4be70	가져옴	dc20166	편집자에게 보내는 편지
+some_fake_ANY_12	4a4286b31cf4	가져옴	dc20166	한 독자가 무모한 전속력 주행과 위험한 기동으로 승객의 생명을 위험에 빠뜨리는 부주의한 페리 조종사들에 대한 주의를 환기시켰습니다. 
+some_fake_ANY_title_13	834da4e9b18d	가져옴	dc20166	날씨
+some_fake_ANY_13	6521f58ab5d5	가져옴	dc20166	다음 주 예보: 북풍 및 북동풍과 기온 하락을 동반한 흐리고 비오는 날씨. 
+some_fake_ANY_title_14	b141fc42119d	가져옴	dc20166	비극적인 도시 화재
+some_fake_ANY_14	2b82f5a93153	가져옴	dc20166	소방서의 기강 해이와 비효율성으로 인해 불길이 여러 구역으로 번져 현재까지 가장 크고 비극적인 도시 화재가 발생했다는 비난이 일고 있습니다. 
+some_fake_ANY_title_15	89693eeb7b2f	가져옴	dc20166	낚싯바늘 강도!
+some_fake_ANY_15	9ab18f01e350	가져옴	dc20166	경찰은 한 강도가 공범이 창구 직원의 주의를 분산시키는 동안 낚싯바늘과 막대기를 사용하여 지역 은행의 창구 책상에서 상당한 양의 돈을 훔치는 데 성공했다고 알려왔습니다.
+some_fake_ANY_title_16	590c52ff85af	가져옴	dc20166	그들이 뛰어놀게 하라!
+some_fake_ANY_16	2e8f8111bc98	가져옴	dc20166	아이들이 가만히 있어야 한다면 그것은 고문이라고 과학자들은 주장합니다. 아주 어린 나이에 기쁨을 표현하는 올바른 방식인 신체의 빠른 움직임은 제재할 것이 아니라 장려해야 합니다. 
+some_fake_ANY_title_17	411cd8b7f7a9	가져옴	dc20166	나무 보도
+some_fake_ANY_17	1ad7521bc8a5	가져옴	dc20166	전통적인 건축 자재 이상의 내구성을 높이기 위해 나무를 단단하게 만드는 화학적 공정을 설명하는 새로운 연구가 발표되었습니다. 시 의회는 거리에 나무 패널을 깔기 시작해야 할까요?
+some_fake_ANY_title_18	90e8aadc8cab	가져옴	dc20166	음식 없는 삶?
+some_fake_ANY_18	a4eee54a6ef7	가져옴	dc20166	적어도 30일 동안 음식 없이 지내면서도 완전한 신체적, 정신적 건강을 유지할 수 있다고 주장하는 한 남성이 의사들에게 자신의 능력을 시험해 볼 것을 제안했습니다. 
+some_fake_ANY_title_19	ce93824b1c8a	가져옴	dc20166	치명적인 열병
+some_fake_ANY_19	e29c55790f35	가져옴	dc20166	열대 지역에서 돌아온 브리그선에서 내린 두 명의 선원이 원인 불명의 열병으로 사망한 것으로 보고되었습니다. 그들은 심한 오한에 이어 극심한 갈증과 망상을 겪다가 결국 두 명 모두 숨졌습니다.
+some_fake_ANY_title_20	dd84da435225	가져옴	dc20166	인조 다이아몬드
+some_fake_ANY_20	2ff9440a1e6b	가져옴	dc20166	한 유럽 화학자가 자신만이 알고 있는 공정을 통해 일반 크리스탈에 모든 면에서 실제 다이아몬드와 흡사한 표면을 입히는 데 성공했다고 주장합니다. 
+some_fake_ANY_title_22	dbf9b7667042	가져옴	dc20166	하나님으로부터 온 편지
+some_fake_ANY_22	594bbf258137	가져옴	dc20166	"""하나님으로부터""라고 표시된 자선 편지를 받은 우리 사회의 한 빈곤층 일원이 받은 돈에 대해 감사를 표하면서도, 세금 징수와 우체국 절도에 대해 신에게 주의를 주었습니다."
+some_fake_ANY_title_23	6988f1465a12	가져옴	dc20166	의학 뉴스
+some_fake_ANY_23	a0703b5ce24e	가져옴	dc20166	유럽의 최고 수준 의사들은 공장 굴뚝에서 나오는 연기가 아이들 사이에서 나타나는 호흡기 질환 수준 증가의 원인일 수 있다고 추측했습니다.
+some_fake_ANY_title_24	5923f23a38db	가져옴	dc20166	흡혈귀 히스테리
+some_fake_ANY_24	e2247c7ad2e5	가져옴	dc20166	루마니아 땅에서 또 다른 흡혈귀 히스테리가 발생했습니다. 미신을 믿는 농민들이 사악한 구울들을 물리치기 위해 목에 마늘을 바르고 있습니다.
+some_fake_ANY_title_25	263b1930b6ad	가져옴	dc20166	늑대가 4명을 살해
+some_fake_ANY_25	ad4b480756f0	가져옴	dc20166	지난주 시베리아의 한 마을을 늑대 무리가 습격하여 주민 4명을 살해했습니다. 이 늑대 짐승들을 사냥하기 위해 무장 경찰이 해당 지역으로 파견되었습니다.
+some_fake_ANY_title_26	ce9a7531c69c	가져옴	dc20166	끔찍한 인형
+some_fake_ANY_title_27	22d5d3a6a226	가져옴	dc20166	술 마시기 대회
+some_fake_ANY_title_28	5d415960c04a	가져옴	dc20166	최장수 노인
+some_fake_ANY_title_29	337eb1209cf9	가져옴	dc20166	은행 강도!
+some_fake_ANY_29	fe2fbcb0118b	가져옴	dc20166	$ANYPROVINCE$의 한 지역 은행에 복면을 쓴 불한당 무리가 침입했습니다. 경찰은 범인들을 추적 중이며 그들을 검거하는 데 도움이 되는 정보에 대해 포상금을 지급할 예정입니다.
+some_fake_ANY_title_30	37553cfc1a2e	가져옴	dc20166	피아노 고양이 순회 공연
+some_fake_ANY_30	fe05c7be94b9	가져옴	dc20166	단순히 '피아노 고양이'로 알려진 유명한 고양이 피아니스트가 이번 주 $OURCAPITAL$에 도착할 예정입니다. 이 고양이 예술가는 일련의 클래식 곡들을 연주할 것으로 기대됩니다.
+some_fake_ANY_title_31	087fb979e98b	가져옴	dc20166	특별 강연
+some_fake_ANY_31	4e6418661800	가져옴	dc20166	$OURCAPITAL$의 과학 위원회가 '비옥한 초승달 지대'에서의 문명의 기원에 대한 일련의 특별 강연을 개최합니다. 티레에서 발굴된 도자기 파편의 특별 전시가 계획되어 있습니다.
+some_fake_ANY_title_32	7743448ab7a3	가져옴	dc20166	주의! 주의!
+some_fake_ANY_32	f16c5be1dc0c	가져옴	dc20166	거대한 규모의 폭풍이 다가오고 있습니다. 공공 안전 당국의 지침은 다음과 같습니다: 폭풍이 몰아치는 동안 굴뚝 청소를 하지 마십시오. 이 경고를 무시할 경우 사고가 발생할 수 있습니다.
+some_fake_ANY_title_34	e7134a75882b	가져옴	dc20166	무역 정상 회담
+some_fake_ANY_34	41410b874647	가져옴	dc20166	현재의 유럽 및 국제 관세와 보호무역 관행이 다음 주 목요일 $OURCAPITAL$에서 논의될 예정입니다.
+some_fake_ANY_title_35	d5d6cb4c2b7b	가져옴	dc20166	우편 협약
+some_fake_ANY_35	3fa75b8f97a3	가져옴	dc20166	오늘 $OURCOUNTRY_ADJ$령 당국과 외국 당국이 모여 해외로 발송되는 모든 편지의 우편 요금을 논의합니다.
+some_fake_ANY_title_36	b365ef474402	가져옴	dc20166	현대적 석탄 무역
+some_fake_ANY_36	4cbfb0a804d0	가져옴	dc20166	철도 기관차와 궁극적으로 서구 세계의 해상 선박을 위한 석탄 자유 무역이 오늘 지역 상공회의소에서 논의되고 있습니다.
+some_fake_ANY_title_37	6e1de293bd16	가져옴	dc20166	추기경 서임 가능성 낮음
+some_fake_ANY_37	8d14f063d041	가져옴	dc20166	바티칸의 교황 측근으로부터 나온 비공식 논평은 대주교의 조기 승격 소문을 시기상조라며 부정했습니다.
+some_fake_ANY_title_38	bb9585cb438d	가져옴	dc20166	장군의 장례식.
+some_fake_ANY_38	bdfa70cc3fc2	가져옴	dc20166	지난주 자택에서 사망한 전직 장군이자 은행가가 오늘 안치됩니다. 장례식에는 그의 친한 친구들만 참석할 예정입니다.
+some_fake_ANY_title_39	fe44fd686f39	가져옴	dc20166	산 정상에서의 출산
+some_fake_ANY_39	921f0e84d7f0	가져옴	dc20166	산 정상으로 올라가던 중 진통이 시작된 여성이 동행하던 두 명의 일행에 의해 해발 4,000피트의 대피소로 옮겨져 건강한 아들을 출산했습니다.
+some_fake_ANY_title_40	fbeeec6aa66b	가져옴	dc20166	도덕적 확장?
+some_fake_ANY_40	b5ea3c828086	가져옴	dc20166	외국 민족들을 우리 정부에 예속시킴으로써 그들의 자유에 대한 꿈을 짓밟았다고 역사가 기록하게 할 수 있을까요? 그들의 동의 없이 그들을 다스릴 수 있습니까?
+some_fake_ANY_title_41	11c368d665f3	가져옴	dc20166	공갈 협박범 체포.
+some_fake_ANY_41	654a160dec7f	가져옴	dc20166	유명 여배우에게 돈을 요구하며 괴롭힌 전직 배우이자 군 탈영 혐의자가 오늘 투옥되었습니다.
+some_fake_ANY_title_42	712330998439	가져옴	dc20166	불길한 치마자락
+some_fake_ANY_42	f17fde059d91	가져옴	dc20166	패션이 보도의 먼지를 집 안으로 끌어들이도록 강요해서는 안 된다고 한 의사가 주장하며, 건강상의 이유로 여성들이 뒤로 길게 늘어지는 치마를 입는 새로운 트렌드를 포기할 것을 요구했습니다.
+some_fake_ANY_title_43	acf066181ec4	가져옴	dc20166	신앙 치료가 아이를 죽이다
+some_fake_ANY_43	72c474939234	가져옴	dc20166	이질에 걸린 12세 소녀가 부모가 가족 주치의 대신 신앙 치료사를 부른 후 지역 병원에서 사망했습니다.
+some_fake_ANY_title_44	5b31849e99da	가져옴	dc20166	불량배들의 존경을 얻다!
+some_fake_ANY_44	84d5a90a5c8d	가져옴	dc20166	$ANYPROVINCE$ 출신의 한 현지인이 지역 술집에서 소총으로 무장한 수많은 남성들을 때려눕혔다고 보고했습니다. 그 남성은 습격자들이 무기를 사용함으로써 스스로를 불리한 상황에 빠뜨렸다고 주장했습니다.
+some_fake_ANY_title_45	1a862027a88e	가져옴	dc20166	기사 검토
+some_fake_ANY_45	62274765f515	가져옴	dc20166	모든 신문 기사는 정확성과 진실성을 확인하기 위해 특별 위원회의 검토를 거쳐야 합니다. 관련 없는 소식: 나무 보도에 대해 기사를 썼던 기자가 실종되었습니다.
+some_fake_ANY_title_46	067aa6714065	가져옴	dc20166	법안 논의
+some_fake_ANY_46	8caa366dbe1a	가져옴	dc20166	전국 각지의 변호사들이 오늘 $OURCAPITAL$에 모여 민법 및 형법 분야에서 국가 사법 시스템의 가능한 업데이트를 논의했습니다.
+some_fake_ANY_title_48	be44cc457259	가져옴	dc20166	$OURCOUNTRY$의 역사
+some_fake_ANY_48	0b9bc32246ee	가져옴	dc20166	$OURCOUNTRY_ADJ$령 문명의 역사에 대한 결정적인 다권작 저술이 마침내 완성되었습니다. 저명한 역사학자들은 이것이 우리의 영웅적인 업적에 충실한 역대 최고의 참고 문헌이라고 선언했습니다.
+some_fake_ANY_title_49	46da11668f34	가져옴	dc20166	바흐 콘서트
+some_fake_ANY_49	eb657f183418	가져옴	dc20166	모든 음악 애호가들에게 향수를 불러일으킬 소식입니다. 바흐의 가장 유명한 곡들을 모은 연주회가 다음 주 $OURCAPITAL$의 대콘서트홀에서 $OURCOUNTRY_ADJ$령 국립 오케스트라에 의해 연주될 예정입니다. 
+some_fake_ANY_title_50	f6512b7b3d64	가져옴	dc20166	석재 배달
+some_fake_ANY_50	d4d714d147c7	가져옴	dc20166	$ANYPROVINCE$의 주민들은 해외에서 배달된 거대한 대리석 조각들을 보고 어리둥절해하고 있습니다. 수도의 메인 광장에 새롭고 웅장한 기념비가 세워질 것이라는 소문이 돌고 있습니다.
+some_fake_ANY_title_51	d895062bce68	가져옴	dc20166	기계 장치
+some_fake_ANY_51	1145c4d42475	가져옴	dc20166	$OURCAPITAL$ 대학교의 공학부를 이끄는 최고 전문가에 따르면, 다양한 종류의 기기들이 일상 생활에서 점점 더 큰 부분을 차지하게 될 것이라고 합니다.
+some_fake_ANY_title_52	19912ba845a3	가져옴	dc20166	대장장이 사망
+some_fake_ANY_52	40632096e299	가져옴	dc20166	$ANYPROVINCE$에서 어제 편자를 박으려던 말에게 차여 대장장이 한 명이 사망했습니다.
+some_fake_ANY_title_53	7944f99ef1bf	가져옴	dc20166	일식
+some_fake_ANY_53	31d2c650be93	가져옴	dc20166	독자 여러분께서는 이번 주 금요일에 일식이 일어날 예정임을 정중히 기억해 주시기 바랍니다. 이 일시적인 현상은 공포를 느끼거나 업무를 중단할 이유가 되지 않습니다.
+some_fake_ANY_title_54	667a0ee25a0c	가져옴	dc20166	단안경 판매 정체
+some_fake_ANY_54	d6cacfaea85f	가져옴	dc20166	수십 년 동안 상승해 온 단안경 판매량이 평준화된 것으로 보입니다. 지난 분기 동안 주문량이 일정하게 유지되었습니다.
+some_fake_ANY_title_55	534f97124263	가져옴	dc20166	시간 여행
+some_fake_ANY_55	0d28f5cf9d97	가져옴	dc20166	한 유명한 저가형 대중 소설 작가가 인간이 과거와 현재의 다양한 시점에 나타나며 시간을 앞뒤로 이동할 수 있다는 아이디어를 제시했습니다.
+some_fake_ANY_title_56	60e14e8bf2af	가져옴	dc20166	문해율
+some_fake_ANY_56	1e60bb420970	가져옴	dc20166	새로운 수치에 따르면 전 세계적으로 문해율이 역대 최고치를 기록했습니다. 이전에는 성직자와 귀족 계층의 전유물이었으나, 이제는 일반 노동자와 여성들 사이에서도 나타나고 있습니다.
+some_fake_ANY_57	91362b582830	가져옴	dc20166	자연 철학 지망생들께서는 지질학, 즉 암석 형성에 관한 연구에 대한 강연이 다음 주 화요일 $OURCAPITAL$ 강당에서 열릴 예정임을 알려드립니다. 입장료는 ?입니다.
+some_fake_ANY_title_58	210d111abee7	가져옴	dc20166	모임 중단
+some_fake_ANY_58	3a1aca02baa1	가져옴	dc20166	어제 한 정치 클럽에 양성 평등 운동가들이 들이닥쳤습니다. 해당 여성들의 남편들은 아내를 제대로 통제하지 못한 점에 대해 경찰로부터 훈계를 받았습니다.
+some_fake_ANY_title_59	43bff9ad7ed2	가져옴	dc20166	영국인
+some_fake_ANY_59	5bad22cf3278	가져옴	dc20166	영국인은 감정을 잘 드러내지 않으며(Stiff upper lip), 공정한 경기에 대한 강한 의식을 가지고 있고 자유의 옹호자입니다. 독창적이고 우아하며 위트 있는 그는 여러 민족들 사이에서 눈에 띄는 모습입니다.
+some_fake_ANY_title_60	8cdfe98cbe48	가져옴	dc20166	독감의 물결
+some_fake_ANY_60	e194ecc8869a	가져옴	dc20166	독감이 $OURCOUNTRY$을(를) 휩쓸고 있습니다. 이미 전국적으로 많은 감염 사례가 보고되었습니다. 비전문가들은 팬데믹이 올 것을 두려워하고 있지만, 전문가들은 이것이 그저 계절적인 현상일 뿐이라고 장담합니다.
+some_fake_ANY_title_61	5d6628603055	가져옴	dc20166	보물 발견
+some_fake_ANY_61	da764ca959c3	가져옴	dc20166	이번 주 $ANYPROVINCE$에서 오래된 동전 보물의 잔해가 발견되었습니다. 당국은 폭우 후 밭을 갈던 농부에 의해 수많은 금화 조각들이 발견되었다고 언급했습니다.
+some_fake_ANY_title_62	75ff09af1bdf	가져옴	dc20166	미터법 헛소리
+some_fake_ANY_62	053762a002a4	가져옴	dc20166	"한 영국 정치가에 따르면, 제국 단위계(야드파운드법)가 미래의 방식입니다. 그는 ""이 프랑스식 미터법 헛소리는 절대 유행하지 않을 것이다""라고 주장합니다."
+GOODS_PRICE_UP_TITLE_LARGE	5831b55bdeec	가져옴	dc20166	물가 상승!
+GOODS_PRICE_UP_LARGE	192241869db7	가져옴	dc20166	$VALUE_INT_0_0$ 년 마지막 달, $STRING_0_1$ 의 물가가 지속적으로 상승했다. 자본가들과 장인들은 전 세계적으로 늘어나는 수요를 충족시키기 위해 더 많은 $STRING_0_1$ 의 생산에 박차를 가했다.
+GOODS_PRICE_UP_TITLE_MEDIUM	5831b55bdeec	가져옴	dc20166	물가 상승!
+GOODS_PRICE_UP_MEDIUM	192241869db7	가져옴	dc20166	$VALUE_INT_0_0$ 년 마지막 달, $STRING_0_1$ 의 물가가 지속적으로 상승했다. 자본가들과 장인들은 전 세계적으로 늘어나는 수요를 충족시키기 위해 더 많은 $STRING_0_1$ 의 생산에 박차를 가했다.
+GOODS_PRICE_UP_TITLE_SMALL	5831b55bdeec	가져옴	dc20166	물가 상승!
+GOODS_PRICE_UP_SMALL	f13be043dd60	가져옴	dc20166	$VALUE_INT_0_0$ 년 마지막 달, $STRING_0_1$ 의 물가가 지속적으로 상승했다!
+GOODS_PRICE_DOWN_TITLE_LARGE	445bc1bc81de	가져옴	dc20166	물가 붕괴!
+GOODS_PRICE_DOWN_LARGE	809e17c7be82	가져옴	dc20166	$VALUE_INT_0_0$ 년 마지막 달, $STRING_0_1$ 의 물가가 바위처럼 추락했다! 전 세계적으로 $STRING_0_1$ 의 물가가 추락하자 자본가들과 장인들은 자신들의 손실을 만회하기 위해 제품군을 옮겨 다른 상품을 생산하기 위해 노력하고 있다.
+GOODS_PRICE_DOWN_TITLE_MEDIUM	445bc1bc81de	가져옴	dc20166	물가 붕괴!
+GOODS_PRICE_DOWN_MEDIUM	5c313c685877	가져옴	dc20166	$VALUE_INT_0_0$ 년 마지막 달, $STRING_0_1$ 의 물가가 바위처럼 추락했다! 전 세계적으로 $STRING_0_1$ 의 물가가 추락하자 자본가들과 장인들은 자신들의 손실을 만회하기 위해 제품군을 옮겨 다른 상품을 생산하기 위해 노력하고 있다.
+GOODS_PRICE_DOWN_TITLE_SMALL	445bc1bc81de	가져옴	dc20166	물가 붕괴!
+GOODS_PRICE_DOWN_SMALL	5d362a6e92d0	가져옴	dc20166	$VALUE_INT_0_0$ 년 마지막 달, $STRING_0_1$ 의 물가가 바위처럼 추락했다!
+REVOLUTION_NEWS_TITLE_LARGE	4cb8cb17a36a	가져옴	dc20166	$TAG_0_0_UPPER$ 혁명!
+REVOLUTION_NEWS_LARGE	98c7a0561414	가져옴	dc20166	$TAG_0_0$ 혁명이 성공했다! $STRING_0_0$ 세력은 정부군을 물리치고 국가를 전복시켰다. 이제 $TAG_0_0$ 국가는 $STRING_0_4$ 의 통제 하에 있게 되었다. '우리는 정부를 인수하여, 시민들이 기대하는 $STRING_0_3$ 개혁안을 즉각 반영할 것'이라고 발표했다. '우리는 불량국가가 되지 않으며, 우리의 국제적인 동반자들과 더 평등한 관계를 추구할 계획 입니다.' 정부 관계자는 이전 정부가 발행한 계약과 보증을 인정하는 것이 새 여당의 장애물이 되고 있다고 언급했다.
+REVOLUTION_NEWS_TITLE_MEDIUM	4cb8cb17a36a	가져옴	dc20166	$TAG_0_0_UPPER$ 혁명!
+REVOLUTION_NEWS_MEDIUM	27c6e6182483	가져옴	dc20166	$TAG_0_0$ 혁명이 성공했다! $STRING_0_0$ 세력은 정부군을 물리치고 국가를 전복시켰다. 이제 $TAG_0_0$ 국가는 $STRING_0_4$ 의 통제 하에 있게 되었다. '우리는 정부를 인수하여, 시민들이 기대하는 $STRING_0_3$ 개혁안을 즉각 반영할 것'이라고 발표했다.
+REVOLUTION_NEWS_TITLE_SMALL	7b1e2b6f694d	가져옴	dc20166	혁명!
+REVOLUTION_NEWS_SMALL	f67c6d0b33d7	가져옴	dc20166	$TAG_0_0$ 혁명이 성공했다! $STRING_0_0$ 세력은 정부군을 물리치고 국가를 전복시켰다.
+INVENTION_NEWS_TITLE_LARGE	ac7d6f6e105c	가져옴	dc20166	발명!
+INVENTION_NEWS_LARGE	2a46f3918ad8	가져옴	dc20166	$TAG_0_0$ 과학자와 기술자들이 $STRING_0_1$ 의 발명에 성공했음을 보고했다. 
+INVENTION_NEWS_TITLE_MEDIUM	ac7d6f6e105c	가져옴	dc20166	발명!
+INVENTION_NEWS_MEDIUM	2a46f3918ad8	가져옴	dc20166	$TAG_0_0$ 과학자와 기술자들이 $STRING_0_1$ 의 발명에 성공했음을 보고했다. 
+INVENTION_NEWS_TITLE_SMALL	7e4fd2ff363d	가져옴	dc20166	발명!
+INVENTION_NEWS_SMALL	2a46f3918ad8	가져옴	dc20166	$TAG_0_0$ 과학자와 기술자들이 $STRING_0_1$ 의 발명에 성공했음을 보고했다. 
+INVENTION_SUFFIX1	a41d7c745f1a	가져옴	dc20166	계속 앞으로 나아갈 것이다!
+INVENTION_SUFFIX2	192f30ab2f00	가져옴	dc20166	미래의 진정한 빛이다!
+INVENTION_SUFFIX3	2cafabf56d31	가져옴	dc20166	우리 모두를 파멸시킬 것이다!
+INVENTION_SUFFIX4	2d63bfeca23e	가져옴	dc20166	여러분, 희소식입니다!
+INVENTION_SUFFIX5	fb187da0b982	가져옴	dc20166	새로운 시대의 새벽이다!
+INVENTION_SUFFIX6	eb654d79be06	가져옴	dc20166	오늘의 진보는 어제의 계획이었다.
+INVENTION_SUFFIX7	dc47efd34603	가져옴	dc20166	우리는 그들이 좋은 일에 사용하길 바란다.
+INVENTION_SUFFIX8	a4de5e035702	가져옴	dc20166	과학은 잠들지 않는다!
+INVENTION_SUFFIX_LONG1	03d22be4c760	가져옴	dc20166	 허나 그 비용은?
+INVENTION_SUFFIX_LONG2	09f96591cccb	가져옴	dc20166	 그들은 다음엔 어떤 것을 구상할까?
+INVENTION_SUFFIX_LONG3	8a9fe7475cb7	가져옴	dc20166	 이해하기 쉽지 않다.
+INVENTION_SUFFIX_LONG4	d44b9fa37f94	가져옴	dc20166	 그들은 분명히 우리 발상을 훔쳤다.
+PARTY_NEWS_TITLE_LARGE	5921129334f6	가져옴	dc20166	새 정당 $TAG_0_0_UPPER$ 창당
+PARTY_NEWS_LARGE	a51435ddce63	가져옴	dc20166	$STRING_0_2$ 의 $STRING_0_0$ 정당이 $TAG_0_0$ 에서 새롭게 창당되었다. '우리는 현재 새 당원을 모집하고 있는 중이며, 조직화의 구조적지지는 모든 근대 정당에서 요구되고 있습니다.'라고 당 관계자는 언급했다. 불만가득한 운동가들과 다른 집단에 환멸을 느끼는 구성원들을 통합한 새 정당은 전국 대회를 일정에 잡았으며, 그곳에서 그들의 대표 선출과 정견을 합의 할 계획이다. 그들은 모든 가능성에도 불구하고 집권 가능성에 대해 여전히 긍정적이라고 주장했다.
+PARTY_NEWS_TITLE_MEDIUM	5921129334f6	가져옴	dc20166	새 정당 $TAG_0_0_UPPER$ 창당
+PARTY_NEWS_MEDIUM	d60bdc80e2be	가져옴	dc20166	$STRING_0_2$ 의 $STRING_0_0$ 정당이 $TAG_0_0$ 에서 새롭게 창당되었다. '우리는 현재 새 당원을 모집하고 있는 중이며, 조직화의 구조적지지는 모든 근대 정당에서 요구되고 있습니다.'라고 당 관계자는 언급했다. 불만가득한 운동가들과 다른 집단에 환멸을 느끼는 구성원들을 통합한 새 정당은 전국 대회를 일정에 잡았다.
+PARTY_NEWS_TITLE_SMALL	af715f836d5f	가져옴	dc20166	새 정당
+PARTY_NEWS_SMALL	e85b40502797	가져옴	dc20166	$STRING_0_2$ 의 $STRING_0_0$ 정당이 $TAG_0_0$ 에서 새롭게 창당되었다. 그들은 모든 가능성에도 불구하고 집권 가능성에 대해 여전히 긍정적이라고 주장했다.
+PROVINCE_NEWS_TITLE_LARGE	8e2067c5d4ac	가져옴	dc20166	$TAG_0_1_UPPER$ 편입!
+PROVINCE_NEWS_LARGE	f9718fd0ff7a	가져옴	dc20166	$STRING_0_0$ 지역은 이제 $TAG_0_1$ 에 속하게 되었다. $TAG_0_1$ 의 외무부 장관은 '$STRING_0_0$ 지역은 $TAG_0_1$ 의 필수적인 부분'이라며 '$TAG_0_0$ 측이 어떤 주장을 하던간에 이제 우리의 손을 떠나지 않을 것'이라고 밝혔다.
+PROVINCE_NEWS_TITLE_MEDIUM	8e2067c5d4ac	가져옴	dc20166	$TAG_0_1_UPPER$ 편입!
+PROVINCE_NEWS_MEDIUM	a8aded38dd98	가져옴	dc20166	$STRING_0_0$ 지역은 이제 $TAG_0_1$ 에 속하게 되었다. $TAG_0_1$ 의 외무부 장관은 '$STRING_0_0$ 지역은 $TAG_0_1$ 의 필수적인 부분'이라고 말했다.
+PROVINCE_NEWS_TITLE_SMALL	e051e70703f6	가져옴	dc20166	$TAG_0_1$ 편입!
+PROVINCE_NEWS_SMALL	acbba9f0c339	가져옴	dc20166	$STRING_0_0$ 지역은 이제 $TAG_0_1$ 에 속하게 되었다. $TAG_0_1$ 의 외무부 장관은 인터뷰에서 만족감을 표했다.
+RESEARCH_NEWS_TITLE_LARGE	983e14cee9c7	가져옴	dc20166	$TAG_0_0$ 연구 완료!
+RESEARCH_NEWS_LARGE	fef60555f294	가져옴	dc20166	$TAG_0_0$ 과학자는 최근 $STRING_0_1$ 에 대한 연구를 완료 했다. 이 획기적인 연구는 $TAG_0_0$ 에 많은 이점을 가져다 주었다. 획기적인 발명품이 이 분야에서 계속 나오기 위해선 $TAG_0_0$ 에서 이후에도 지속적인 투자를 해야 할 것이다.
+RESEARCH_NEWS_TITLE_MEDIUM	983e14cee9c7	가져옴	dc20166	$TAG_0_0$ 연구 완료!
+RESEARCH_NEWS_MEDIUM	fef60555f294	가져옴	dc20166	$TAG_0_0$ 과학자는 최근 $STRING_0_1$ 에 대한 연구를 완료 했다. 이 획기적인 연구는 $TAG_0_0$ 에 많은 이점을 가져다 주었다. 획기적인 발명품이 이 분야에서 계속 나오기 위해선 $TAG_0_0$ 에서 이후에도 지속적인 투자를 해야 할 것이다.
+RESEARCH_NEWS_TITLE_SMALL	983e14cee9c7	가져옴	dc20166	$TAG_0_0$ 연구 완료!
+RESEARCH_NEWS_SMALL	96758ea45155	가져옴	dc20166	$TAG_0_0$ 과학자는 최근 $STRING_0_1$ 에 대한 연구를 완료 했다.
+WAR_NEWS_TITLE_LARGE	bb10b38e307c	가져옴	dc20166	$TAG_0_0_UPPER$ 대 $TAG_0_1_UPPER$ 전쟁 발발!
+WAR_NEWS_LARGE	6f7655a7a6d8	가져옴	dc20166	$DATE_LONG_0$, $TAG_0_0$ 측은 $TAG_0_1$ 측과 전쟁에 돌입했음을 선포했다. $TAG_0_0$ 의 외무부 장관은 기자들의 질문에 $STRING_0_1$ 의 이유를 들어 전쟁을 해야할 필요성을 언급했다. '우리는 이전에 부당하게 요구당했던 것을 되찾고, 이 지역에 평화와 질서를 회복하기 위함' 이라고 답했다. $TAG_0_1$ 에서는 '이 불법적인 침략에 가만히 당하지는 않을 것'이라며 침략을 비난했으며, 국제 사회에 침략자를 규탄하기를 호소했다.
+WAR_NEWS_TITLE_MEDIUM	331df5f6dc38	가져옴	dc20166	$TAG_0_0_UPPER$ 전쟁 선포!
+WAR_NEWS_MEDIUM	34807f9b5688	가져옴	dc20166	$DATE_LONG_0$, $TAG_0_0$ 측은 $TAG_0_1$ 측과 전쟁상태에 돌입했음을 발표했다. $STRING_0_1$ 의 이유로 전쟁을 선포하였다. $TAG_0_1$ 의 외무부 장관은 '이 불법적인 침략에 가만히 당하지는 않을 것'이라고 답했다.
+WAR_NEWS_TITLE_SMALL	8a64d958fe01	가져옴	dc20166	$TAG_0_0_$ 전쟁!
+WAR_NEWS_SMALL	e5505b1cf1ac	가져옴	dc20166	$DATE_LONG_0$, $TAG_0_0$ 측은 $TAG_0_1$ 측과 전쟁상태에 돌입했음을 발표했다.

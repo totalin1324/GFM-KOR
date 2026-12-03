@@ -1,0 +1,62 @@
+key	hash	status	source	ko
+HAS_NOT_RECENTLY_LOST_WAR	06dc11c37882	가져옴	dc20166	최근 5년간 패전하지 않았습니다.
+IN_SAME_SPHERE	5228a249352e	가져옴	dc20166	같은 영향권에 속합니다.
+NOR_reactionary	892c438d6f3f	가져옴	dc20166	근왕당
+ATJ_reactionary	d27ad87651c6	가져옴	dc20166	민족주의자
+ATJ_liberal	e34c663a429a	가져옴	dc20166	자유당
+ATJ_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진당
+ATJ_socialist	f122827f9f6c	가져옴	dc20166	사회당
+ATJ_communist	c839c54a1cb9	가져옴	dc20166	공산당
+ATJ_fascist	cee531114d99	가져옴	dc20166	파시스트당
+CAL_conservative	e9ef116cf614	가져옴	dc20166	캘리포니아 공화당
+KHI_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진당
+KHI_fascist	cee531114d99	가져옴	dc20166	파시스트당
+MAD_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
+MAD_liberal	e34c663a429a	가져옴	dc20166	자유당
+MAD_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+MAD_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진당
+MAD_socialist	f122827f9f6c	가져옴	dc20166	사회당
+MAD_communist	c839c54a1cb9	가져옴	dc20166	공산당
+MAD_fascist	cee531114d99	가져옴	dc20166	파시스트당
+TRI_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
+TRI_liberal	e34c663a429a	가져옴	dc20166	자유당
+TRI_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+TRI_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진당
+TRI_socialist	f122827f9f6c	가져옴	dc20166	사회당
+TRI_communist	c839c54a1cb9	가져옴	dc20166	공산당
+TRI_fascist	cee531114d99	가져옴	dc20166	파시스트당
+TEX_communist	e49e27ed322d	가져옴	dc20166	공산당
+BAD_fascist	2e0c3d944695	가져옴	dc20166	나치당
+BAV_fascist	2e0c3d944695	가져옴	dc20166	나치당
+WEI_fascist	2e0c3d944695	가져옴	dc20166	나치당
+NEW_fascist	28a7aae505e1	가져옴	dc20166	파시스트당
+DIPLOMACY_CHANCE_JOIN_WAR	12664b109b71	가져옴	dc20166	참전 가능성: §Y$VAL$§W
+PO_ISBETTER	55cddb0e8bd0	가져옴	dc20166	제안을 거부할 경우:\n 불만도 §R+$MIL$§W, 염전도 §R+$WE$§W
+NEW_PARTY_AVAIL_SETUP	feeceaeb721f	가져옴	dc20166	새로운 정당이 창당됐을 때
+NEW_PARTY_AVAIL_HEADER	b015df5fac6b	가져옴	dc20166	새 정당의 창당
+NEW_PARTY_AVAIL_1	1074297f2e04	가져옴	dc20166	$PARTY$ 창당
+NEW_PARTY_AVAIL_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+NEW_PARTY_AVAIL_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+NEW_PARTY_AVAIL_BTN3	8a68d90802fa	가져옴	dc20166	참조
+NEW_PARTY_AVAIL_LOG	feeceaeb721f	가져옴	dc20166	새로운 정당이 창당됐습니다.
+PARTY_UNAVAIL_SETUP	d10f36430069	가져옴	dc20166	정당이 해산됐습니다.
+PARTY_UNAVAIL_HEADER	d10f36430069	가져옴	dc20166	정당 해산
+PARTY_UNAVAIL_1	860031af4606	가져옴	dc20166	$PARTY$ 해산
+PARTY_UNAVAIL_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+PARTY_UNAVAIL_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+PARTY_UNAVAIL_BTN3	8a68d90802fa	가져옴	dc20166	참조
+PARTY_UNAVAIL_LOG	d5c5e1b0f9a6	가져옴	dc20166	정당이 해산됐습니다.
+PRODUCTION_FACTORY_DAYSRED_TOOLTIP	faaffc04172b	가져옴	dc20166	채무 초과 일수: §R$DAYS$§W일
+EXPENSE_NO_AFFORD	e26399a38cd7	가져옴	dc20166	지불할 양이 §R$VAL$§W 밖에 없습니다!
+EVTNAME16451	5ef13f4f787b	가져옴	dc20166	주둔지 습격
+EVTDESC16451	26d99ec107eb	가져옴	dc20166	텍사스 혁명의 초기에서 텍사스 사람들은 여러 멕시코 군 주둔지의 습격에 성공했다. 이를 텍사스 군은 절실히 필요로 했었고 자금과 보급 물자를 손에 넣을 수 있었다.
+CB_ALLOWED_GUNBOAT	e1f19857740b	가져옴	dc20166	차관 상환
+po_gunboat	1e090f1b88b1	가져옴	dc20166	차관 상환
+gunboat	f3ac237b9c05	가져옴	dc20166	차관 상환
+gunboat_desc	89156dabb0b1	가져옴	dc20166	적국에게 차관의 상환을 요구합니다.
+gunboat_setup	72da530561c5	가져옴	dc20166	적국에게 차관의 상환을 요구합니다.
+gunboat_short	f3ac237b9c05	가져옴	dc20166	차관 상환
+USE_LEADER	43bd6acf2668	가져옴	dc20166	지휘관 등용
+SHORTCUT	02a3f22bcc32	가져옴	dc20166	§W단축키: §Y
+SM_SHORTCUT	ff637107d20c	가져옴	dc20166	단축키 도움말
+move_capital_to_moscow_title	fddc376d49dd	가져옴	dc20166	제3로마로의 귀환

@@ -1,0 +1,518 @@
+key	hash	status	source	ko
+MULTI_SEL_DESC	99fd4147ce76	가져옴	dc20166	§G쉬프트+마우스 좌클릭§W으로 여러 부대를 선택합니다
+SM_DETAILS	dc3decbb9384	가져옴	dc20166	세부사항
+DISBAND_ALL	c5a9110764ab	가져옴	dc20166	선택 부대 해산
+DISBAND_ALL_TITLE	7cdb0af0e027	가져옴	dc20166	전체 부대 해산
+DISBAND_ALL_DESC	0d12e5da9763	가져옴	dc20166	§Y$NUM$§W개 부대를 §R해산§W합니다.
+DATE_DIFF_A	8303df9b0794	가져옴	dc20166	$Y$년 $M$개월 $D$일
+DATE_DIFF_B	cd04b4bad636	가져옴	dc20166	$M$개월 $D$일
+DATE_DIFF_C	2c87ce91f55b	가져옴	dc20166	$D$일
+torpedo_attacks	71969ff42c25	가져옴	dc20166	뇌격
+TORPEDO_ATTACK	ae294c40d488	가져옴	dc20166	뇌격
+TORPEDO_ATTACK_DESC	f072ce659a8c	가져옴	dc20166	뇌격은 더 큰 전함에게 추가 피해를 입힙니다.
+NAVAL_COMBAT_STACK_PENALTY_DESC	37f2ef730ab1	가져옴	dc20166	함대의 통신 불량으로 인한 불이익: §R$PEN$%§Y\n목표물을 찾기가 더욱 어려워집니다. 전함의 수와 잠재적 목표물의 영향을 받습니다.
+BP_TAB_CURRENT	6c1511e65e17	가져옴	dc20166	현재 전투계획
+BP_TAB_HISTORICAL	fe442cd71fda	가져옴	dc20166	역사적 전투계획
+BP_TOOL_COLOR_RED	cc9db3a79557	가져옴	dc20166	빨간색
+BP_TOOL_COLOR_GREEN	933bf21afdd5	가져옴	dc20166	초록색
+BP_TOOL_COLOR_BLUE	7d44bc449c2a	가져옴	dc20166	파란색
+BP_TOOL_COLOR_YELLOW	3526f607bcd4	가져옴	dc20166	노란색
+BP_TOOL_ARROW_SLIM	56a2c3189e2a	가져옴	dc20166	얇은 화살표
+BP_TOOL_ARROW_MEDIUM_1	113d3ccc532a	가져옴	dc20166	중간 화살표 1
+BP_TOOL_ARROW_MEDIUM_2	1057d170f233	가져옴	dc20166	중간 화살표 2
+BP_TOOL_ARROW_MEDIUM_3	4f9114ba93e4	가져옴	dc20166	중간 화살표 3
+BP_TOOL_ARROW_THICK	2ac78b7c762c	가져옴	dc20166	굵은 화살표
+BP_TOOL_BORDER_1	391e227f8834	가져옴	dc20166	테두리 1
+BP_TOOL_BORDER_2	a9ae2556147c	가져옴	dc20166	테두리 2
+BP_TOOL_BORDER_3	df8e2976aef5	가져옴	dc20166	테두리 3
+BP_TOOL_BORDER_4	c55ff43e483f	가져옴	dc20166	테두리 4
+BP_TOOL_BORDER_5	86970397ca77	가져옴	dc20166	테두리 5
+BP_TOOL_ICON_AIRPLANE	79267205d7bd	가져옴	dc20166	전투기
+BP_TOOL_ICON_TANK	43ecac7f83da	가져옴	dc20166	전차
+BP_TOOL_ICON_BOMB_1	9b54842e911f	가져옴	dc20166	소형폭탄
+BP_TOOL_ICON_BOMB_2	0ffb245631ad	가져옴	dc20166	대형폭탄
+BP_SAVE_PLAN_CONFIRM	53e337d44c38	가져옴	dc20166	저장
+BP_SAVE_PLAN_CANCEL	77dfd2135f4d	가져옴	dc20166	취소
+BP_SAVE_PLAN_PROMPT	a0daadff1716	가져옴	dc20166	전투계획이 이미 존재합니다!\n기존 파일에 덮어씁니다.
+BP_DELETE_SAVED_PLAN_PROMPT	3de591e9a9f0	가져옴	dc20166	저장한 전투계획을 지웁니다.
+BP_DELETE_CURRENT_PLAN_PROMPT	75318675b1e9	가져옴	dc20166	현재 전투계획을 지웁니다.
+BP_SHARED_WITH	9a6e3259b70c	가져옴	dc20166	공유:
+BP_NEW_PLAN	f46c50bebf0b	가져옴	dc20166	새 전투계획
+BP_TOOLTIP_TAB_CURRENT	8563d5ed38c2	가져옴	dc20166	현재 전투계획 목록
+BP_TOOLTIP_TAB_HISTORICAL	4268ab5870aa	가져옴	dc20166	역사적 전투계획 목록\n§Y불러오기§W를 클릭해 선택한 계획을 현재 계획에 추가할 수 있습니다.
+BP_TOOLTIP_TAB_SAVED	4dc974420c87	가져옴	dc20166	저장한 전투계획 목록\n§Y불러오기§W를 클릭해 선택한 계획을 현재 계획에 추가할 수 있습니다.
+BP_TOOLTIP_NEW_PLAN	4592c60be740	가져옴	dc20166	새 계획을 만듭니다.
+BP_TOOLTIP_REMOVE_PLAN	c30751abcdcf	가져옴	dc20166	선택한 전투계획을 지웁니다.
+BP_TOOLTIP_SHARE_PLAN	64ae03dff9b0	가져옴	dc20166	선택한 전투계획의 §Y동맹국§W과의 §Y공유§W/§Y비공유§W를 전환합니다.
+BP_TOOLTIP_SAVE_PLAN	3005b9b85560	가져옴	dc20166	선택한 전투계획을 파일로 저장합니다.
+BP_TOOLTIP_RENAME_PLAN	593c9f0ac865	가져옴	dc20166	선택한 전투계획의 이름을 변경합니다.
+BP_TOOLTIP_IMPORT_PLAN	a41d8fcad220	가져옴	dc20166	선택한 전투계획을 현재 계획에 추가합니다.
+BP_TOOLTIP_TOOL_SELECT	aa19608bccf8	가져옴	dc20166	개체를 클릭해 선택합니다.
+BP_TOOLTIP_TOOL_ARROW	b3da01ddd674	가져옴	dc20166	화살표 유형을 선택하고 §Y마우스 좌클릭§W으로 지도에 그립니다.\n§Y쉬프트§W + §Y마우스 좌클릭§W으로 화살을 다른 화살에 맞출 수 있습니다.
+BP_TOOLTIP_TOOL_BORDER	b5f115c41e4b	가져옴	dc20166	테두리 유형을 선택하고 §Y마우스 좌클릭§W으로 지도에 그립니다.
+BP_TOOLTIP_TOOL_ICON	ee1453c02d2f	가져옴	dc20166	아이콘 유형을 선택하고 §Y마우스 좌클릭§W으로 지도에 그립니다.\n§Y쉬프트§W + §Y마우스 휠§W로 회전시킬 수 있습니다.
+BP_TOOLTIP_TOOL_COLOR	c9d6830c810e	가져옴	dc20166	화살표와 아이콘의 색 유형을 선택합니다.\n현재 선택한 화살표와 아이콘에도 적용됩니다.
+BP_TOOLTIP_TOOL_TEXT	bd6bde4915aa	가져옴	dc20166	지도에 글자를 씁니다.\n아무것도 선택하지 않으면 새 글을 만듭니다.\n 화살표를 선택하면 화살표에 글씨를 씁니다.\n글씨가 선택된 경우 - 글씨를 편집합니다.\n§Y쉬트프§W + §Y마우스 휠§W로 회전시킬 수 있습니다.\n§Y컨트롤§W + §Y마우스 휠§W로 크기를 조정할 수 있습니다.
+BP_TOOLTIP_TOOL_ERASE	d188ffacba63	가져옴	dc20166	선택한 개체 삭제
+BP_TOOLTIP_VISIBILITY	59e374f5af81	가져옴	dc20166	지도에서 전투계획의 표시를 전환합니다.
+MILITARY_SPENDINGS_LAND	dbc95cbbe2ab	가져옴	dc20166	§Y육군비§W
+MILITARY_SPENDINGS_NAVAL	5c4ca18d0b7c	가져옴	dc20166	§Y해군비§W:
+MILITARY_SPENDINGS_PROJECTS	2207f7d059f1	가져옴	dc20166	§Y건설비§W:
+STOCKPILE_COST_ACTUAL	c3bb9a3f62e1	가져옴	dc20166	오늘 §Y실제§W 비축비:
+NAVAL_COMBAT_DETAILS_APPROACH	8f06ecd5a218	가져옴	dc20166	§Y$WHO$§W에게 접근하고 있습니다. 현재 거리: §Y$DIST$§W
+NAVAL_COMBAT_DETAILS_DESTROYED	3f4812617aa2	가져옴	dc20166	§Y$WHO$§W이(가) §R파괴§W함
+NAVAL_COMBAT_DETAILS_DISENGAGED	6dceccb9b974	가져옴	dc20166	전투에서 철수했으므로 더이상 전투에 참여할 수 없습니다.
+NAVAL_COMBAT_DETAILS_RETREAT	279fdf2021a3	가져옴	dc20166	퇴각하고 있습니다.
+NAVAL_COMBAT_DETAILS_SEEKING	a7c75ea2b3c8	가져옴	dc20166	최고의 목표물을 찾고 있습니다.
+NAVAL_COMBAT_DETAILS_SHOOTING	41d136480231	가져옴	dc20166	발사 주체: §Y$WHO$§W.\n- 조직력 피해: §G$ORG$§W\n- 내구도 피해: §Y$STR$§W
+NAVAL_COMBAT_DETAILS_FILTERING	3f3085d5a5c3	가져옴	dc20166	§G마우스 좌클릭§W으로 해당 전함을 목표물로 하는 모든 전함을 표시합니다.
+MAPMODE_NAVAL_TOOLTIP_LEVEL	a4cbb23f5638	가져옴	dc20166	해군기지 수준: §G$LVL$§W단계
+MAPMODE_NAVAL_TOOLTIP_NO_BASE	5a38b539784e	가져옴	dc20166	해군기지가 없습니다.
+MAPMODE_NAVAL_TOOLTIP_CAP	26ee6cb9f9b5	가져옴	dc20166	§Y해군 보급 처리량§W: §G$CAP$§W/§G$TOT$§W
+MAPMODE_NAVAL_TOOLTIP_IN_OTHER	42554baf5669	가져옴	dc20166	같은 주인 §Y$PROV$§W에 이미 해군기지가 있습니다.
+MAPMODE_NAVAL_TOOLTIP_UNDER_CON	76c1058537e1	가져옴	dc20166	이미 해군기지를 건설하고 있습니다.
+NAVAL_SUPPLY_PENALTY_DESC	4c6f6322656f	가져옴	dc20166	§Y해군 보급 처리량§W으로 인해 영향을 §R$PEN$%§W 받습니다.
+COMBAT_LEADER_MOD_ATTACK	6691d9692364	가져옴	dc20166	지휘관 공격
+COMBAT_LEADER_MOD_DEFENSE	6c0ac22c9284	가져옴	dc20166	지휘관 방어
+OCCUPATION_SCORE_ATTACKER	2ac174e1489a	가져옴	dc20166	공격측 점령
+OCCUPATION_SCORE_DEFENDER	386e142bbc68	가져옴	dc20166	방어측 점령
+BLOCKADE_SCORE_ATTACKER	a83c64998819	가져옴	dc20166	공격측 봉쇄: 
+BLOCKADE_SCORE_DEFENDER	e81302355b32	가져옴	dc20166	방어측 봉쇄: 
+TICKING_WARSCORE_HEAD	f0e32bcbfd08	가져옴	dc20166	§Y§Y$VAL$§W일 경과에 따른 점수§W:
+TICKING_WARSCORE_DESC_SCORE	c0bf6d2756f8	가져옴	dc20166	현재 전쟁점수: $VAL$ (일일 변동: $CHANGE$).
+TICKING_WARSCORE_DESC_SCORE_MAX	568dc9b74624	가져옴	dc20166	현재 전쟁점수: $VAL$ (최대)
+TICKING_WARSCORE_DESC_SCORE_SHORT	2280fd6270b2	가져옴	dc20166	전쟁점수: $VAL$ (일일 변동: $CHANGE$).
+TICKING_WARSCORE_DESC_SCORE_MAX_SHORT	6ee40df53881	가져옴	dc20166	전쟁점수: $VAL$ (최대)
+CB_DESTROY_FORTS	46d9565029a3	가져옴	dc20166	방어시설 철거
+CB_DESTROY_NAVAL_BASES	b42f9f04d5d7	가져옴	dc20166	해군기지 철거
+po_destroy_forts	fdec0a53a6bc	가져옴	dc20166	$STATE$에 속한 모든 방어시설을 파괴합니다.
+po_destroy_naval_bases	824da4a92929	가져옴	dc20166	$STATE$에 속한 모든 해군기지를 파괴합니다.
+ALL_CORE_PROVINCES	498a513db432	가져옴	dc20166	코어 지역이 속한 전체 주
+ALL_SATES	5f7d8c2afe69	가져옴	dc20166	 전체 주
+dismantle_forts_desc	6339d497d0a1	가져옴	dc20166	적국에 속한 주의 방어시설과 해군기지를 철거합니다.
+dismantle_forts	ba6e4294bc16	가져옴	dc20166	요새 철거
+dismantle_forts_short	5bf06048f11b	가져옴	dc20166	$STATE$ 요새 철거
+dismantle_forts_setup	26d8c61a87a0	가져옴	dc20166	$STATE$의 방어시설과 해군지기를 철거합니다.
+liberate_country_desc	4803520afaee	가져옴	dc20166	적국에 속한 §Y국가§W를 해방합니다.
+liberate_country	6ef24ee61b45	가져옴	dc20166	국가 해방
+liberate_country_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ $STATE$ 탈환
+liberate_country_setup	8489e9821316	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) $THIRD$에게 반환합니다.
+FIRE_RANGE	b4eb1b62ebdb	가져옴	dc20166	사거리
+EVASION	bce8cf990550	가져옴	dc20166	회피
+SORT_BY	9bb640e5a014	가져옴	dc20166	정렬:
+STANCE	c3aa4989c905	가져옴	dc20166	태세
+STR_ORG	fb1d106e1e5b	가져옴	dc20166	병력/조직력
+SORT_BY_TYPE_DESC	7835b67b103b	가져옴	dc20166	§Y병종§W 순서대로 정렬합니다.Sort ships by their §Ytype§W.
+SORT_BY_STANCE_DESC	be31cbd3d30d	가져옴	dc20166	전함의 §Y현재 행동§W 순서대로 정렬합니다.
+SORT_BY_STR_ORG_DESC	355782396944	가져옴	dc20166	전함의 §Y평균 병력과 조직력§W 순서대로 정렬합니다.
+TARGETED_BY	498907aedc61	가져옴	dc20166	목표로 지정됨:
+MAY_NOT_RETREAT_NAVAL	8352ecf2c2ec	가져옴	dc20166	현재 상태를 완벽하게 이해하기 전에는 퇴각할 수 없습니다.
+REMAINING_NAVAL_RETREAT	d5164102de0f	가져옴	dc20166	자진해서 퇴각하기 전에, 그 가능성을 알아내려면 §Y$OPT$§W에 더 가까워야 합니다.
+NAVAL_COMBAT_STATUS_APPROACH	25425777e869	가져옴	dc20166	접근
+NAVAL_COMBAT_STATUS_SEEKING	3a99e4c4e964	가져옴	dc20166	목표물 탐색
+NAVAL_COMBAT_STATUS_FIRING	ac3f14f0290a	가져옴	dc20166	피해: §G$ORG$§W/§R$STR$§W
+NAVAL_COMBAT_STATUS_RETREAT	91946481a395	가져옴	dc20166	퇴각
+NAVAL_COMBAT_STATUS_DISENGAGED	5ff625840ba3	가져옴	dc20166	철수
+SUPPLY_LOAD	42da153e0e2e	가져옴	dc20166	보급량
+SUPPLY_LOAD_STATUS_DESC_BASIC	856d93f09ec2	가져옴	dc20166	§Y해군기지§W의 총§Y보급 처리량§W: $TOT$\n전함 필요량: $REQ$척
+SUPPLY_LOAD_STATUS_DESC_PENALTY	14b47ebf1925	가져옴	dc20166	이들을 보급함으로 인한 다른 전함들의 피해량: $PEN$
+SUPPLY_LOAD_STATUS_DESC_HINT	df1c5655829f	가져옴	dc20166	해군기지를 건설하거나 전함 일부를 해산해야 합니다.
+SUPPLY_LOAD_STATUS_DESC_UPCOMING_PENALTY	cf605a6b780a	가져옴	dc20166	새 전함을 건조하고 있으며, 해당 전함이 건조되면 보급 한도를 $EXC$ 초과하게 됩니다.
+SUPPLY_LOAD_STATUS_DESC_DETAILED_LIST	23e831dac34a	가져옴	dc20166	보급 처리량 수요에 대한 보고서:
+SHIP_BUILD_MIN_BASE_LEVEL	a5165a55b842	가져옴	dc20166	§Y$LVL$§W단계 이상의 해군기지가 필요합니다.
+SHIP_BUILD_LIMIT_PER_BASE	d10047c4f20e	가져옴	dc20166	각 항구가 지원할 수 있는 전함은 §Y$LIM$§W척입니다.
+SHIP_BUILD_LIMIT_PER_BASE_HINT	c61f2bffbb64	가져옴	dc20166	§R§G$LVL$§R단계 이상의 해군기지를 건설하는게 좋습니다.§W
+SHIP_BUILD_LIMIT_MAX	7ef9c5d0820f	가져옴	dc20166	§Y(한계: $LIM$)§W
+BUILDING_ONE_PER_STATE	acb0331c5471	가져옴	dc20166	각 주당 하나
+DIPLOMACY_CRISIS_INFO	778654924952	가져옴	dc20166	분쟁
+CRISIS_CANT_DECLARE_WAR	de9eea2ece73	가져옴	dc20166	분쟁에 참가하고 있으면 전쟁을 선포할(또는 선포당할) 수 없습니다.
+HAS_FLASHPOINT	33de9396adb7	가져옴	dc20166	 발화점 있음
+HAS_NO_FLASHPOINT	6edc6943d2d1	가져옴	dc20166	 발화점 없음
+TENSION_LESS_THAN	8d83b5b2ea4c	가져옴	dc20166	긴장 발화점 < 
+TENSION_MORE_THAN	0ac1cb95a2a4	가져옴	dc20166	긴장 발화점 > 
+CRISIS_TEMPERATURE_LESS_THAN	3e451cf9f0e2	가져옴	dc20166	분쟁 강도< 
+CRISIS_TEMPERATURE_MORE_THAN	ccc7e88c37af	가져옴	dc20166	분쟁 강도> 
+FLASHPOINT_TENSION_EFFECT	2b2ae020be5b	가져옴	dc20166	 긴장 발화점: $DIRECTION$ $VALUE$합니다.\n
+diplomatic_focus	99d29b46b4d0	가져옴	dc20166	외교
+increase_tension	cd7ef9e4871b	가져옴	dc20166	긴장 고조
+increase_tension_focus_desc	aca61219d74a	가져옴	dc20166	매달마다 긴장 발화점이 §Y$VAL$§W% 증가합니다.
+NOT_A_FLASHPOINT	66822267989f	가져옴	dc20166	§R비발화점§W
+FLASHPOINT_TENSION	7fa150096d22	가져옴	dc20166	긴장 발화점: §Y$VALUE$§W%
+EXECUTING_HISTORY	0b921a5db57b	가져옴	dc20166	기록 실행 중
+CRISIS_TEMPERATURE	2b01adcf2ec6	가져옴	dc20166	분쟁 강도: §R$VALUE$%§W
+HAS_CRISIS	bf15edce8e3d	가져옴	dc20166	 분쟁 지역
+HAS_NO_CRISIS	eec6ade4aa02	가져옴	dc20166	 비분쟁 지역
+CRISIS_TEMPERATURE_EFFECT	15f57ac8e7e8	가져옴	dc20166	 분쟁 강도: $DIRECTION$ $VALUE$합니다.\n
+BACKERS_LABEL	1260dc44b29f	가져옴	dc20166	후원국:
+SUPPORT_SIDE	e7a2234ac355	가져옴	dc20166	세력 합류
+ON_THE_FENCE_LABEL	e1c0b629780a	가져옴	dc20166	관망국:
+vacuum_tube	2fd4b52376eb	가져옴	dc20166	진공관
+vacuum_tube_desc	0121e6833d6f	가져옴	dc20166	진공관은 진공을 통해 전류의 흐름을 활용하는 장치입니다. 진공관에서 전자는 열전극 방출(에디슨 효과)을 통해 진공을 통과하여 열전극(음극)으로 이동합니다. 이후 양극과 음극 사이에 추가 전극이 삽입되어 증폭 및 신호 전환이 가능해지는 원리입니다. 진공관은 라디오, 전화, TV, 전파탐지기, 초기 컴퓨터의 생산과 상업화에 필수적으로 쓰였습니다.
+electrical_coffee_grinder	d0d110051b4d	가져옴	dc20166	전기 커피 그라인더
+electrical_coffee_grinder_desc	2d2b4359df9c	가져옴	dc20166	커피를 생산하기 위해서는 원두를 가루로 갈아야만 물을 여과할 수 있습니다. 15세기 이래로 사람들은 커피를 손으로 갈았는데, 이는 종종 힘들고 시간이 많이 걸리는 작업이었습니다. 이제 전기의 출현과 함께, 새로운 기술을 통해 수작업 없이 훨씬 짧은 시간 안에 같은 작업을 수행하는 휴대용 장치를 만들 수 있게 되었습니다.
+tulls_seed_drill	4bb5a7f6385a	가져옴	dc20166	튤의 파종기
+tulls_seed_drill_desc	51ffb76f4532	가져옴	dc20166	이 시대까지만 해도 농민들은 씨앗을 가방에 담아 밭을 오르내리며 씨앗을 던지거나 놓는 방식으로 파종했습니다. 제쓰로 툴은 말 뒤에 다는 파종기를 발명했습니다. 그의 파종기는 곡물로 가득찬 상자가 든 바퀴달린 차량으로 구성됐습니다. 파종기가 밭을 가로질러 당겨지면서 씨를 골고루 뿌리는 원리입니다.
+rotherham_plough	87eca386468f	가져옴	dc20166	로더럼 쟁기
+rotherham_plough_desc	288969ea5344	가져옴	dc20166	디즈니 스터니포스와 조셉 폴잠베가 발명한 로더럼 또는 요크셔 쟁기는 전통적인 쟁기의 개선판입니다. 기존 쟁기와 같은 나무로 만들어졌지만, 부속품과 날은 철로 만들어졌으며, 판과 쟁기날은 철판으로 덮여 있었습니다. 전통적인 쟁기보다 가벼웠고 말 한 쌍으로도 쉽게 작업할 수 있었습니다.
+telephone_switchboard	d143ce2befd9	가져옴	dc20166	전화교환대
+telephone_switchboard_desc	6617ad2cb127	가져옴	dc20166	전화 교환기는 전화통화를 연결하는 구성요소입니다. 최초의 전화교환기는 1877년 토마스 에디슨 밑에서 일하던 헝가리인 티바다르 푸스크가 만들었습니다. 1881년까지 교환전화는 미국 동부와 서유럽으로 확대됐습니다. 교환전화는 수백 개의 '교환대'에서 직원이 전화를 수동으로 '교환'해 연결해줬습니다. 1891년 알몬 브라운 스트로거라는 사람이 계전기라는 특허를 내면서 교환전화가 자동화됐습니다.
+BRZ_2446	862e4be872f8	가져옴	dc20166	미나스제라이스
+CLM_2259	857333ca86fe	가져옴	dc20166	카우카
+ANN_1371	bfb808e6f44c	가져옴	dc20166	통킹
+ANN_1374	6c519ef49ecf	가져옴	dc20166	안남
+ANN_1383	be6c303b9364	가져옴	dc20166	코친차이나
+ENG_1343	198755ad9222	가져옴	dc20166	테나세림
+BUR_1339	16102f654b23	가져옴	dc20166	카친
+BUR_1330	43c343b7a474	가져옴	dc20166	페구
+NEP_1327	0ae21bd9c371	가져옴	dc20166	히말라야
+ENG_1247	491c233a6550	가져옴	dc20166	비하르
+ENG_1261	588f41b5a7d0	가져옴	dc20166	오리사
+PAN_1227	f54fc7f1a09c	가져옴	dc20166	펀자브
+PAN_1224	7fb409c35888	가져옴	dc20166	카슈미르
+KAL_1221	633875219ad1	가져옴	dc20166	발루치스탄
+SIN_1288	a17347166581	가져옴	dc20166	신드
+ENG_1291	4afa08181a7e	가져옴	dc20166	구자라트
+ENG_1264	9e0ba2e9a11d	가져옴	dc20166	라즈푸타나
+ENG_1275	02d3e8fbf6cf	가져옴	dc20166	중부인도
+NAG_1277	a61121b11e70	가져옴	dc20166	나그푸르
+ENG_1305	950e10a290aa	가져옴	dc20166	시르카르스
+HYD_1283	b8f7b1222400	가져옴	dc20166	하이데라바드
+ENG_1297	dbb73e36ec52	가져옴	dc20166	봄베이
+MYS_1314	498d0f50100d	가져옴	dc20166	마이소르
+ENG_1317	f920e61ea99e	가져옴	dc20166	트레번코르
+PER_1141	37e4ec608720	가져옴	dc20166	라레스탄-시스탄
+PER_1148	0eca838ad3ff	가져옴	dc20166	호라산
+PER_1138	fceec5d916e2	가져옴	dc20166	후제스탄
+PER_1135	3d6e45670a3c	가져옴	dc20166	파르스케르먼
+AFG_1217	2ecfc2e493ae	가져옴	dc20166	동아프가니스탄
+BUK_1207	279c771ae60c	가져옴	dc20166	타지키스탄
+RUS_1182	896144741b1d	가져옴	dc20166	우랄스크
+RUS_1184	3177afdc7387	가져옴	dc20166	아크몰린스크
+CHI_1581	06b37da34a6c	가져옴	dc20166	중경
+CHI_1494	ffe994cf09fa	가져옴	dc20166	소주
+CHI_1611	6438aadc67ef	가져옴	dc20166	절강
+CHI_1516	bb503f03f1fa	가져옴	dc20166	동호북
+CHI_1523	b5b9b0bd1670	가져옴	dc20166	서호북
+CHI_1476	d0ba3c654026	가져옴	dc20166	강소
+CHI_1539	019adcce91ec	가져옴	dc20166	소주
+CHI_1553	4d57ddf29123	가져옴	dc20166	만주
+CHI_1086	7abd6157cb00	가져옴	dc20166	사할린
+KOR_1635	12f1efc9dca0	가져옴	dc20166	전라-경상
+KOR_1627	9df7433a1542	가져옴	dc20166	황해-강원
+KOR_1619	10df5385dd6e	가져옴	dc20166	평안-함경
+RUS_2685	327a2b8cad2b	가져옴	dc20166	우랄
+RUS_1064	4c3821a7406d	가져옴	dc20166	토볼스크
+RUS_1469	c01a32b37065	가져옴	dc20166	톰스크
+RUS_1079	f10efa2056b7	가져옴	dc20166	트랜스바이칼
+RUS_1069	05d92b4ec8da	가져옴	dc20166	서야쿠츠크
+RUS_1071	0613e23b051c	가져옴	dc20166	야쿠츠크
+RUS_2668	b200d2a61581	가져옴	dc20166	북야쿠츠크
+TUR_885	6ab847007826	가져옴	dc20166	카르스
+TUR_884	6bb93b3d1978	가져옴	dc20166	트라브존
+TUR_881	2efc37d5b5b2	가져옴	dc20166	카스타모누
+TUR_869	ebc091d2a96c	가져옴	dc20166	아이딘
+TUR_923	13a5ec8a8217	가져옴	dc20166	모술
+TUR_931	3d5e74238f68	가져옴	dc20166	바그다드
+TUR_935	55e8eb734e2c	가져옴	dc20166	바스라
+EGY_910	42e8998e3c96	가져옴	dc20166	트란스요르단
+EGY_903	fbe0ea650fb9	가져옴	dc20166	시리아
+EGY_1746	f2f22b84eb12	가져옴	dc20166	시나이
+EGY_1750	aa8328239e54	가져옴	dc20166	하이집트
+EGY_1834	9ed183eaa1ec	가져옴	dc20166	동골라
+ENG_1843	77bf0912ab8b	가져옴	dc20166	에콰토리아
+ENG_1848	9900165395f6	가져옴	dc20166	에리트레아
+ETH_1854	ae018de4ce4d	가져옴	dc20166	곤다르-티그레이
+MOR_1686	31c07cbd31d0	가져옴	dc20166	페즈
+FRA_1923	2f245dcbff01	가져옴	dc20166	요루바
+FRA_1927	51f522d18e3f	가져옴	dc20166	하우사랜드
+FRA_1939	ece7c697e830	가져옴	dc20166	동하우사랜드
+FRA_1930	373616e39fb4	가져옴	dc20166	베냉
+FRA_1931	2af84a769756	가져옴	dc20166	니제르 삼각주
+FRA_1937	9742d008c420	가져옴	dc20166	나이지리아
+FRA_1816	1bf22e7a9e53	가져옴	dc20166	보르누
+ENG_1818	1e9c9c7107d1	가져옴	dc20166	와다이
+ENG_2029	8659e5b740a2	가져옴	dc20166	잔지바르
+ENG_2034	b4f87e4bfd07	가져옴	dc20166	탕카니카
+ENG_2039	6af36adcab9a	가져옴	dc20166	린디
+ENG_2016	19628dd30a17	가져옴	dc20166	카젬베
+POR_2053	5eba86690e70	가져옴	dc20166	잠베지아
+ENG_2078	67f4e27fcaae	가져옴	dc20166	헤레로란트
+ENG_2132	e3d7a6663937	가져옴	dc20166	남부대서양제도
+ENG_2125	f0fd4cb96be4	가져옴	dc20166	인도양지역
+MAD_2117	79dbb0719e25	가져옴	dc20166	남마다가스카르
+MAD_2121	11e403208ef6	가져옴	dc20166	북마다가스카르
+sioux_nation_title	1b8be7c0f603	가져옴	dc20166	수족 부족연합
+sioux_nation_name	1b8be7c0f603	가져옴	dc20166	수족 부족연합
+sioux_nation_desc	f96529be5ffe	가져옴	dc20166	수족은 미국 정착민들과 군인들의 침략에게서 조상들의 땅을 지키려 합니다. 이들은 워싱턴과의 약속이 깨졌다는 사실에 분노하며, 서방의 식민화를 저지하기 위해 격렬하게 싸울 것입니다.
+sioux_nation_army	581781934abf	가져옴	dc20166	수족 무리
+apache_title	0b5958b0f53c	가져옴	dc20166	아파치
+apache_name	0b5958b0f53c	가져옴	dc20166	아파치족
+apache_desc	3f31d90fed4b	가져옴	dc20166	아파치족은 미국 정착민들과 군인들의 침략에게서 조상들의 땅을 지키려 합니다. 이들은 워싱턴과의 약속이 깨졌다는 사실에 분노하며, 서방의 식민화를 저지하기 위해 격렬하게 싸울 것입니다.
+apache_army	61021dfa93e2	가져옴	dc20166	아파치족 무리
+EVTOPTA160001	283c774ba6b8	가져옴	dc20166	박살내버려!
+EVTOPTB160001	f421d1b5cb57	가져옴	dc20166	멸만흥한!
+EVTOPTA160502	b6b71f09d986	가져옴	dc20166	군사력을 과시하라 
+EVTOPTB160502	5f973034107c	가져옴	dc20166	말도 안되는 소리로 내 시간을 뺏지마라!
+EVTNAME90902	3992a42b7986	가져옴	dc20166	중국 붕괴
+EVTDESC90902	c05dc7c6a543	가져옴	dc20166	중국이 분열되었습니다.
+EVTOPTA90902	695dbe6eaaf2	가져옴	dc20166	해방이다! 
+EVTOPTA90040	a2eceb05de8e	가져옴	dc20166	문제가 생겼군.
+CRISIS_DESCRIPTION_LIBERATION	5044beb285d2	가져옴	dc20166	$COUNTRY$의 해방을 둘러싼 분쟁입니다.
+CRISIS_DESCRIPTION_RECLAIM	e37044b97b6b	가져옴	dc20166	$COUNTRY$의 영토 반환을 둘러싼 분쟁입니다.
+CRISIS_ALREADY_TAKEN_SIDE	13bfb895dc28	가져옴	dc20166	이미 한 세력에 합류했습니다.
+CRISIS_WAITING_ON_BACKER	feca938373ba	가져옴	dc20166	후원국 물색 중
+MUST_BE_CRISIS_SIDE_LEADER	59fa4ebd8c34	가져옴	dc20166	분쟁에서 한 세력의 주도국이어야 합니다.
+CRISIS_OFFERTITLE	b2977c7332f3	가져옴	dc20166	거래 제안
+CRISIS_OFFER_OFFER	b710599a8007	가져옴	dc20166	$ACTOR$이(가) §Y$WARGOAL$§W을(를) 대가로 분쟁 참여를 제안했습니다.
+CRISIS_OFFER_WE_ACCEPT_SETUP	39b9e022b238	가져옴	dc20166	우리나라가 분쟁 참여 제안을 수락했을 때
+CRISIS_OFFER_WE_ACCEPT_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+CRISIS_OFFER_WE_ACCEPT_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+CRISIS_OFFER_WE_ACCEPT_2	9ab4aef069af	가져옴	dc20166	$ACTOR$의 솔깃한 분쟁 참여 제안을 수락했습니다.
+CRISIS_OFFER_WE_ACCEPT_3	3bc854be9863	가져옴	dc20166	제안: $WARGOAL$
+CRISIS_OFFER_WE_ACCEPT_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_WE_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_WE_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
+CRISIS_OFFER_WE_ACCEPT_LOG	71492d9bd84c	가져옴	dc20166	우리나라가 분쟁 참여 제안을 수락했습니다.
+CRISIS_OFFER_THEY_ACCEPT_SETUP	b65154f3465a	가져옴	dc20166	한 국가가 우리나라의 분쟁 참여 제안을 수락했을 때
+CRISIS_OFFER_THEY_ACCEPT_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+CRISIS_OFFER_THEY_ACCEPT_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+CRISIS_OFFER_THEY_ACCEPT_2	ea3784ba5cfc	가져옴	dc20166	$RECIPIENT$이(가) 우리나라의 솔깃한 분쟁 참여 제안을 수락했습니다.
+CRISIS_OFFER_THEY_ACCEPT_3	3bc854be9863	가져옴	dc20166	제안: $WARGOAL$
+CRISIS_OFFER_THEY_ACCEPT_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_THEY_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_THEY_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
+CRISIS_OFFER_THEY_ACCEPT_LOG	c18728b9f9cd	가져옴	dc20166	$RECIPIENT$이(가) 우리나라의 분쟁 참여 제안을 수락했습니다.
+CRISIS_OFFER_OTHER_ACCEPT_SETUP	31133142a8e4	가져옴	dc20166	한 국가가 분쟁 참여 제안을 수락했을 때
+CRISIS_OFFER_OTHER_ACCEPT_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+CRISIS_OFFER_OTHER_ACCEPT_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+CRISIS_OFFER_OTHER_ACCEPT_2	44765ef97c2c	가져옴	dc20166	$RECIPIENT$이(가)
+CRISIS_OFFER_OTHER_ACCEPT_3	29158f0e007a	가져옴	dc20166	$ACTOR$의
+CRISIS_OFFER_OTHER_ACCEPT_4	64a8af8b2ea2	가져옴	dc20166	세력 합류 제안을
+CRISIS_OFFER_OTHER_ACCEPT_5	a58339856fdf	가져옴	dc20166	수락했다고 합니다.
+CRISIS_OFFER_OTHER_ACCEPT_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_OTHER_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_OTHER_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
+CRISIS_OFFER_OTHER_ACCEPT_LOG	f2732ab25cd2	가져옴	dc20166	$RECIPIENT$이(가) 분쟁 참여 제안을 수락했습니다.
+CRISIS_OFFER_WE_DECLINE_SETUP	09ab7dc06230	가져옴	dc20166	우리나라가 분쟁 참여 제안을 거부했을 때
+CRISIS_OFFER_WE_DECLINE_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+CRISIS_OFFER_WE_DECLINE_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+CRISIS_OFFER_WE_DECLINE_2	abe50d0244f3	가져옴	dc20166	$ACTOR$의 분쟁 참여 제안을 거부했습니다.
+CRISIS_OFFER_WE_DECLINE_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_WE_DECLINE_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_WE_DECLINE_BTN3	8a68d90802fa	가져옴	dc20166	참조
+CRISIS_OFFER_WE_DECLINE_LOG	2e1b28e295c9	가져옴	dc20166	우리나라가 분쟁 참여 제안을 거부했습니다.
+CRISIS_OFFER_THEY_DECLINE_SETUP	26ff38bd568a	가져옴	dc20166	한 국가가 우리나라의 분쟁 참여 제안을 거부했을 때
+CRISIS_OFFER_THEY_DECLINE_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+CRISIS_OFFER_THEY_DECLINE_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+CRISIS_OFFER_THEY_DECLINE_2	58150c2db67f	가져옴	dc20166	괘씸하게도 $RECIPIENT$이(가) 우리의 솔깃한 분쟁 참여 제안을 거부했습니다.
+CRISIS_OFFER_THEY_DECLINE_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_THEY_DECLINE_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_THEY_DECLINE_BTN3	8a68d90802fa	가져옴	dc20166	참조
+CRISIS_OFFER_THEY_DECLINE_LOG	f445340819df	가져옴	dc20166	$RECIPIENT$이(가) 우리나라의 분쟁 참여 제안을 거부했습니다.$RECIPIENT$ declined to join the current crisis.
+CRISIS_OFFER_OTHER_DECLINE_SETUP	f6d3d92e3d58	가져옴	dc20166	한 국가가 분쟁 참여 제안을 거부했을 때
+CRISIS_OFFER_OTHER_DECLINE_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+CRISIS_OFFER_OTHER_DECLINE_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+CRISIS_OFFER_OTHER_DECLINE_2	6782783e77eb	가져옴	dc20166	계산하지 못했던 일이 일어났습니다.
+CRISIS_OFFER_OTHER_DECLINE_3	29158f0e007a	가져옴	dc20166	$RECIPIENT$이(가)
+CRISIS_OFFER_OTHER_DECLINE_4	e6edac21de82	가져옴	dc20166	$ACTOR$의 분쟁 참여 제안을
+CRISIS_OFFER_OTHER_DECLINE_5	a58339856fdf	가져옴	dc20166	거부했다고 합니다.
+CRISIS_OFFER_OTHER_DECLINE_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_OTHER_DECLINE_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CRISIS_OFFER_OTHER_DECLINE_BTN3	8a68d90802fa	가져옴	dc20166	참조
+CRISIS_OFFER_OTHER_DECLINE_LOG	f445340819df	가져옴	dc20166	$RECIPIENT$이(가) 분쟁 참여 제안을 거부했습니다.
+BACK_CRISISTITLE	4a5e7a6e29e9	가져옴	dc20166	분쟁 후원국
+BACK_CRISIS_OFFER	7156a7d2565e	가져옴	dc20166	$ACTOR$이(가) 분쟁 후원을 요청합니다.
+BACK_CRISIS_WE_ACCEPT_SETUP	2157dade0537	가져옴	dc20166	우리나라가 세력 합류 요청을 수락했을 때
+BACK_CRISIS_WE_ACCEPT_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+BACK_CRISIS_WE_ACCEPT_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+BACK_CRISIS_WE_ACCEPT_2	633fbc4f3623	가져옴	dc20166	$ACTOR$ 세력의 합류 요청을 수락했습니다.
+BACK_CRISIS_WE_ACCEPT_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_WE_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_WE_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
+BACK_CRISIS_WE_ACCEPT_LOG	c71b5e6c3be2	가져옴	dc20166	우리나라가 $ACTOR$ 세력의 합류 요청을 수락했습니다.
+BACK_CRISIS_THEY_ACCEPT_SETUP	2bd3157261a4	가져옴	dc20166	한 국가가 분쟁에서 우리 세력의 합류 요청을 수락했을 때
+BACK_CRISIS_THEY_ACCEPT_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+BACK_CRISIS_THEY_ACCEPT_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+BACK_CRISIS_THEY_ACCEPT_2	6ddc43b4fef2	가져옴	dc20166	$RECIPIENT$이(가) 우리 세력의 합류 요청을 수락했습니다.
+BACK_CRISIS_THEY_ACCEPT_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_THEY_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_THEY_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
+BACK_CRISIS_THEY_ACCEPT_LOG	37a2f215551d	가져옴	dc20166	$RECIPIENT$이(가) 분쟁에서 우리 세력의 합류 요청을 수락했습니다.
+BACK_CRISIS_OTHER_ACCEPT_SETUP	d3628dded99a	가져옴	dc20166	한 국가가 분쟁에서 상대 세력의 합류 요청을 수락했을 때
+BACK_CRISIS_OTHER_ACCEPT_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+BACK_CRISIS_OTHER_ACCEPT_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+BACK_CRISIS_OTHER_ACCEPT_2	44765ef97c2c	가져옴	dc20166	문제가 생겼습니다.
+BACK_CRISIS_OTHER_ACCEPT_3	29158f0e007a	가져옴	dc20166	$RECIPIENT$이(가)
+BACK_CRISIS_OTHER_ACCEPT_4	745b51950a27	가져옴	dc20166	$ACTOR$ 세력의 합류 요청을 수락했습니다.
+BACK_CRISIS_OTHER_ACCEPT_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_OTHER_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_OTHER_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
+BACK_CRISIS_OTHER_ACCEPT_LOG	f2732ab25cd2	가져옴	dc20166	$RECIPIENT$이(가) 분쟁에서 $ACTOR$ 세력의 합류 요청을 수락했습니다.
+BACK_CRISIS_WE_DECLINE_SETUP	8cfb3606c2d2	가져옴	dc20166	우리나라가 세력 합류 요청을 거부했을 때
+BACK_CRISIS_WE_DECLINE_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+BACK_CRISIS_WE_DECLINE_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+BACK_CRISIS_WE_DECLINE_2	cce0a1d3bb42	가져옴	dc20166	$ACTOR$ 세력의 합류 요청을 거부했습니다.
+BACK_CRISIS_WE_DECLINE_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_WE_DECLINE_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_WE_DECLINE_BTN3	8a68d90802fa	가져옴	dc20166	참조
+BACK_CRISIS_WE_DECLINE_LOG	2e1b28e295c9	가져옴	dc20166	우리나라가 $ACTOR$ 세력의 합류 요청을 거부했습니다.
+BACK_CRISIS_THEY_DECLINE_SETUP	ce34b07b794e	가져옴	dc20166	한 국가가 분쟁에서 우리 세력의 합류 요청을 거부했을 때
+BACK_CRISIS_THEY_DECLINE_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+BACK_CRISIS_THEY_DECLINE_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+BACK_CRISIS_THEY_DECLINE_2	7a7e03710805	가져옴	dc20166	$RECIPIENT$이(가) 우리 세력의 합류 요청을 거부했습니다.
+BACK_CRISIS_THEY_DECLINE_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_THEY_DECLINE_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_THEY_DECLINE_BTN3	8a68d90802fa	가져옴	dc20166	참조
+BACK_CRISIS_THEY_DECLINE_LOG	e39b789a13df	가져옴	dc20166	$RECIPIENT$이(가) 분쟁에서 우리 세력의 합류 요청을 거부했습니다
+BACK_CRISIS_OTHER_DECLINE_SETUP	f6d3d92e3d58	가져옴	dc20166	한 국가가 분쟁에서 상대 세력의 합류 요청을 거부했을 때
+BACK_CRISIS_OTHER_DECLINE_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
+BACK_CRISIS_OTHER_DECLINE_1	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$ 님
+BACK_CRISIS_OTHER_DECLINE_2	6782783e77eb	가져옴	dc20166	상황이 아주 나쁘지만은 않은 것 같습니다.
+BACK_CRISIS_OTHER_DECLINE_3	29158f0e007a	가져옴	dc20166	$RECIPIENT$이(가)
+BACK_CRISIS_OTHER_DECLINE_4	8af237d7c6c3	가져옴	dc20166	$ACTOR$ 세력의 합류 요청을 거부했습니다.
+BACK_CRISIS_OTHER_DECLINE_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_OTHER_DECLINE_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+BACK_CRISIS_OTHER_DECLINE_BTN3	8a68d90802fa	가져옴	dc20166	참조
+BACK_CRISIS_OTHER_DECLINE_LOG	e39b789a13df	가져옴	dc20166	$RECIPIENT$이(가) 분쟁에서 $ACTOR$ 세력의 합류 요청을 거부했습니다.
+CRISIS_PROGRESS_DESC	1425bb7223fe	가져옴	dc20166	해당 막대가 최대치에 도달하면 철의 대화를 시작합니다.
+CRISIS_WAITING_DESC	54c8b8c28ca4	가져옴	dc20166	하나 이상의 강대국이 후원해야 합니다.
+EVTNAME20000	28f54f9fc52c	가져옴	dc20166	국제 분쟁 조짐!
+EVTDESC20000	eb2a447a23c1	가져옴	dc20166	강대국으로서 입장을 명확히 밝혀야 합니다.
+EVTOPTA20000	c90b520890ba	가져옴	dc20166	분쟁에 관심이 있다.
+EVTOPTB20000	4d5c36bbe97f	가져옴	dc20166	관계없는 일이다.
+CRISIS_BACK_DOWN	9bb0a88aa2d8	가져옴	dc20166	중재안 제안
+CRISISOFFERDESC	794ecccbf5db	가져옴	dc20166	$COUNTRY$이(가) 우리에게 유리하게 해결할 것을 제안합니다. 중재안:
+CRISISDEMANDDESC	46dcef5034e2	가져옴	dc20166	$COUNTRY$이(가) 자신들에게 유리하게 해결할 것을 요구합니다. 중재안:
+crisis_free_peoples	983910f89ed4	가져옴	dc20166	인민 해방
+crisis_free_peoples_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ $STATE$ 회복
+crisis_free_peoples_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) $THIRD$에게 반환합니다.
+CRISIS_BACK_DOWN_WE_ACCEPT_SETUP	d59098083c9a	가져옴	dc20166	우리나라가 다른 국가의 분쟁 중재안을 수락했을 때
+CRISIS_BACK_DOWN_WE_ACCEPT_2	26437782d6e7	가져옴	dc20166	관대함을 베풀어
+CRISIS_BACK_DOWN_WE_ACCEPT_3	41f36586dea4	가져옴	dc20166	$ACTOR$의 분쟁 중재안을
+CRISIS_BACK_DOWN_WE_ACCEPT_4	90aa21894155	가져옴	dc20166	수락했습니다.
+CRISIS_BACK_DOWN_WE_ACCEPT_5	07dc47cbfcb5	가져옴	dc20166	중재안: $TERMS$
+CRISIS_BACK_DOWN_WE_ACCEPT_LOG	2cef32ee57c2	가져옴	dc20166	우리나라가 $ACTOR$의 분쟁 중재안을 수락했습니다.
+CRISIS_BACK_DOWN_WE_ACCEPT_BTN1	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_WE_ACCEPT_BTN2	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_WE_ACCEPT_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+CRISIS_BACK_DOWN_WE_ACCEPT_MAP	20d5439c1891	가져옴	dc20166	평화!
+CRISIS_BACK_DOWN_THEY_ACCEPT_SETUP	42ce78ac703b	가져옴	dc20166	한 국가가 우리나라의 분쟁 중재안을 수락했을 때
+CRISIS_BACK_DOWN_THEY_ACCEPT_2	0efe911e93c2	가져옴	dc20166	$RECIPIENT$이(가)
+CRISIS_BACK_DOWN_THEY_ACCEPT_3	1ddd3c5cde56	가져옴	dc20166	우리나라의 분쟁 중재안을 수락했습니다.
+CRISIS_BACK_DOWN_THEY_ACCEPT_6	9837965a88d3	가져옴	dc20166	중재안: $TERMS$
+CRISIS_BACK_DOWN_THEY_ACCEPT_LOG	6310028d3c0e	가져옴	dc20166	$RECIPIENT$이(가) 우리나라의 분쟁 중재안을 수락했습니다.
+CRISIS_BACK_DOWN_THEY_ACCEPT_BTN1	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_THEY_ACCEPT_BTN2	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_THEY_ACCEPT_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+CRISIS_BACK_DOWN_OTHER_ACCEPT_SETUP	53fae80ce819	가져옴	dc20166	한 국가가 다른 국가의 분쟁 중재안을 수락했을 때
+CRISIS_BACK_DOWN_OTHER_ACCEPT_2	0efe911e93c2	가져옴	dc20166	$RECIPIENT$이(가)
+CRISIS_BACK_DOWN_OTHER_ACCEPT_3	33700a51930f	가져옴	dc20166	$ACTOR$의 분쟁 중재안을
+CRISIS_BACK_DOWN_OTHER_ACCEPT_4	41f36586dea4	가져옴	dc20166	수락했습니다.
+CRISIS_BACK_DOWN_OTHER_ACCEPT_6	9837965a88d3	가져옴	dc20166	중재안: $TERMS$
+CRISIS_BACK_DOWN_OTHER_ACCEPT_LOG	2a6c9113502e	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 분쟁 중재안을 수락했습니다.
+CRISIS_BACK_DOWN_OTHER_ACCEPT_BTN1	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_OTHER_ACCEPT_BTN2	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_OTHER_ACCEPT_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+CRISIS_BACK_DOWN_WE_DECLINE_SETUP	c38553b22d6a	가져옴	dc20166	우리나라가 다른 국가의 분쟁 중재안을 거부했을 때
+CRISIS_BACK_DOWN_WE_DECLINE_3	41f36586dea4	가져옴	dc20166	분쟁 중재안을
+CRISIS_BACK_DOWN_WE_DECLINE_4	90aa21894155	가져옴	dc20166	거부했습니다.
+CRISIS_BACK_DOWN_WE_DECLINE_LOG	850de9f96122	가져옴	dc20166	우리나라가 $ACTOR$의 분쟁 중재안을 거부했습니다.
+CRISIS_BACK_DOWN_WE_DECLINE_BTN1	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_WE_DECLINE_BTN2	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_WE_DECLINE_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+CRISIS_BACK_DOWN_THEY_DECLINE_SETUP	262b58528b0e	가져옴	dc20166	한 국가가 우리나라의 분쟁 중재안을 거부했을 때
+CRISIS_BACK_DOWN_THEY_DECLINE_2	0efe911e93c2	가져옴	dc20166	$RECIPIENT$이(가)
+CRISIS_BACK_DOWN_THEY_DECLINE_3	9b42e739f6bb	가져옴	dc20166	우리나라의 분쟁 중재안을 거부했습니다.
+CRISIS_BACK_DOWN_THEY_DECLINE_LOG	d0139bc37420	가져옴	dc20166	$RECIPIENT$이(가) 우리나라의 분쟁 중재안을 거부했습니다.
+CRISIS_BACK_DOWN_THEY_DECLINE_BTN1	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_THEY_DECLINE_BTN2	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_THEY_DECLINE_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+CRISIS_BACK_DOWN_OTHER_DECLINE_SETUP	cf154ef59fbe	가져옴	dc20166	한 국가가 다른 국가의 분쟁 중재안을 거부했을 때
+CRISIS_BACK_DOWN_OTHER_DECLINE_2	0efe911e93c2	가져옴	dc20166	$RECIPIENT$이(가)
+CRISIS_BACK_DOWN_OTHER_DECLINE_3	4bc90f222eef	가져옴	dc20166	$ACTOR$의 분쟁 중재안을
+CRISIS_BACK_DOWN_OTHER_DECLINE_4	41f36586dea4	가져옴	dc20166	거부했습니다
+CRISIS_BACK_DOWN_OTHER_DECLINE_LOG	36780444a309	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 분쟁 중재안을 거부했습니다.
+CRISIS_BACK_DOWN_OTHER_DECLINE_BTN1	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_OTHER_DECLINE_BTN2	8a17e5d0b469	가져옴	dc20166	좋아!
+CRISIS_BACK_DOWN_OTHER_DECLINE_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+CRISIS_BACK_DOWN_DI	da1e8f549f31	가져옴	dc20166	분쟁 중재안 제안
+CRISIS_OFFER_DI	9fedeb545ab5	가져옴	dc20166	분쟁 참여 권유
+CRISIS_BACK_DOWNTITLE	778654924952	가져옴	dc20166	분쟁
+OFFER_CRISIS_PEACE	96e1aeab5cb8	가져옴	dc20166	양보안 제안
+DEMAND_CRISIS_PEACE	8518164cf2a9	가져옴	dc20166	양보안 요구
+COLONIAL_POINTS	26bc61c485a3	가져옴	dc20166	식민력
+COLONIAL_POINTS_TECH	76ab2a957cc1	가져옴	dc20166	식민력 점수
+CRISIS_TITLE_COUNTRY	a083f420e02f	가져옴	dc20166	$COUNTRY$ 분쟁
+CRISIS_DESCRIPTION_INFLUENCE	276485c17837	가져옴	dc20166	$COUNTRY$의 통제를 둘러싼 분쟁입니다.
+NAVAL_SORT_LABEL	9bb640e5a014	가져옴	dc20166	정렬:
+NAVAL_SORT_TYPE	3deb74565196	가져옴	dc20166	병종
+NAVAL_SORT_STANCE	c3aa4989c905	가져옴	dc20166	태세
+NAVAL_SORT_STR_ORG	fb1d106e1e5b	가져옴	dc20166	병력/조직력
+battleship	bf3238796ad9	가져옴	dc20166	전함
+UNCOLONIZED_WITHDRAW	47e564194604	가져옴	dc20166	철수
+UNCOLONIZED_INVEST_LVL1	c7bfee111a04	가져옴	dc20166	탐험대
+UNCOLONIZED_INVEST_LVL2	0d835c13890a	가져옴	dc20166	개척대
+UNCOLONIZED_INVEST_LVL3	85b353889de5	가져옴	dc20166	전초기지
+UNCOLONIZED_INVEST_LVL4	45eaad8b8ce8	가져옴	dc20166	정착촌
+UNCOLONIZED_INVEST_LVL5	aef7be4704d1	가져옴	dc20166	경비초소
+UNCOLONIZED_DO_INVEST_LVL1	b6bc9b26f1c9	가져옴	dc20166	탐험대 파견
+UNCOLONIZED_DO_INVEST_LVL2	a60f0017125c	가져옴	dc20166	개척대 파견
+UNCOLONIZED_DO_INVEST_LVL3	b4427350c08c	가져옴	dc20166	전초기지 건설
+UNCOLONIZED_DO_INVEST_LVL4	644d6a02e6a5	가져옴	dc20166	정착촌 건설
+UNCOLONIZED_DO_INVEST_LVL5	adfddc0d7096	가져옴	dc20166	경비초소 강화
+CB_TENSION	e99f05220786	가져옴	dc20166	전쟁명분: §Y$VAL$§W
+TENSION_FROM_ACTIVE_CRISIS	332f597744d5	가져옴	dc20166	분쟁 발생: §Y$VAL$§W
+AT_WAR_TENSION_DECAY	e700663feff3	가져옴	dc20166	$COUNTRY$ 전쟁: §Y$VAL$§W
+TRIGGER_FLASHPOINT_TAG	dabbfce32b6a	가져옴	dc20166	발화점 공격자
+CRISIS_NO_SIDE_PICKED_SETUP	c5dbf8538a88	가져옴	dc20166	우리나라가 분쟁이 끝나기 전까지 피후원국을 결정하지 못했을 때
+CRISIS_NO_SIDE_PICKED_1	d008b9920ee5	가져옴	dc20166	외교적 우유부단
+CRISIS_NO_SIDE_PICKED_2	5e282705a7a9	가져옴	dc20166	우유부단한 행동으로 인한 실패 때문에
+CRISIS_NO_SIDE_PICKED_3	10448d45133e	가져옴	dc20166	위신이 §R$PENALTY$§W 감소했습니다.
+CRISIS_NO_SIDE_PICKED_4	3ea384832309	가져옴	dc20166	앞으로는 국제 정치에서 무시당할 위험을 감수하거나 맞서야 합니다.
+CRISIS_NO_SIDE_PICKED_LOG	a3342e0cfe0c	가져옴	dc20166	우리나라가 분쟁이 끝나기 전까지 피후원국을 결정하지 못했습니다.
+CRISIS_NO_SIDE_PICKED_BTN1	b0a98216a324	가져옴	dc20166	확인
+CRISIS_STARTED_SETUP	987df68c47b2	가져옴	dc20166	분쟁이 시작됐을 때
+CRISIS_STARTED_1	7fa9ac395e51	가져옴	dc20166	국제 분쟁
+CRISIS_STARTED_2	32e6d86fee3c	가져옴	dc20166	$CRISISTARGET$에서의 국제적 분쟁이
+CRISIS_STARTED_3	554e32b157a4	가져옴	dc20166	외교적 긴장을 불러일으켰습니다.
+CRISIS_STARTED_4	b8ea249ec4dd	가져옴	dc20166	하지만 염려할 필요는 없습니다. 신사적 방법으로 해소할 수 있습니다.
+CRISIS_STARTED_LOG	d374fd6d70d3	가져옴	dc20166	분쟁이 시작됐습니다.
+CRISIS_STARTED_BTN1	b0a98216a324	가져옴	dc20166	확인
+CRISIS_BECAME_WAR_SETUP	f2a870180572	가져옴	dc20166	분쟁이 전쟁으로 확대됐을 때
+CRISIS_BECAME_WAR_1	7fa9ac395e51	가져옴	dc20166	국제 분쟁
+CRISIS_BECAME_WAR_2	710648a5a6aa	가져옴	dc20166	분쟁을 해결하려던 외교적 협상이 실패했습니다.
+CRISIS_BECAME_WAR_3	e511aa8a540d	가져옴	dc20166	누가 옳은지를 전장에서 확인하려는 것 같습니다.
+CRISIS_BECAME_WAR_LOG	d740a7a9ea15	가져옴	dc20166	분쟁이 전쟁으로 확대됐습니다.
+CRISIS_BECAME_WAR_BTN1	b0a98216a324	가져옴	dc20166	확인
+IS_IN_CRISIS	9ad39b5b0929	가져옴	dc20166	 분쟁 참여국
+IS_NOT_IN_CRISIS	b9c2e385857c	가져옴	dc20166	 분쟁 비참여국
+BACK_CRISIS_DI	6051f0296713	가져옴	dc20166	후원 제안
+CRISIS_NOBODY_BACKED_SETUP	887d04fa560e	가져옴	dc20166	어떤 국가도 분쟁을 후원하지 않았을 때
+CRISIS_NOBODY_BACKED_1	a15d3d605797	가져옴	dc20166	분쟁 소멸
+CRISIS_NOBODY_BACKED_2	506d345c0eae	가져옴	dc20166	§Y$CRISISTARGET$§W에서의
+CRISIS_NOBODY_BACKED_3	f3aef6626b80	가져옴	dc20166	분쟁이
+CRISIS_NOBODY_BACKED_4	b83025a4a1b3	가져옴	dc20166	국제적 관심을 받지 못했습니다.
+CRISIS_NOBODY_BACKED_LOG	5d4ff0d9ac4e	가져옴	dc20166	아무도 분쟁을 후원하지 않았습니다.
+CRISIS_NOBODY_BACKED_BTN1	b0a98216a324	가져옴	dc20166	확인
+BP_TOOL_ICON_INFANTRY	cf684deb95dd	가져옴	dc20166	보병
+BP_TOOL_ICON_COMBAT	67c68e4e8586	가져옴	dc20166	전투
+BP_TOOL_ICON_CAVALRY	c444b65d4969	가져옴	dc20166	기병대
+BP_TOOL_ICON_ARTILLERY	e3d3d285fd9c	가져옴	dc20166	포병
+BP_TOOL_ICON_NAVAL	01ff058eec5d	가져옴	dc20166	해군기지
+BP_TOOL_ICON_INVASION	cb8b61b6c896	가져옴	dc20166	침공
+BP_TOOL_ICON_WOODEN_SHIP	a53435f0ceb1	가져옴	dc20166	전함
+BP_TOOL_ICON_IRONCLAD	9aa74e1e8496	가져옴	dc20166	장갑함
+BP_TOOL_ICON_INDUSTRY	8b088b81bd7b	가져옴	dc20166	산업
+BP_TOOL_ICON_COLONY	1050b2d43353	가져옴	dc20166	식민지
+BP_TOOL_ICON_WARGOAL_1	659b84be7321	가져옴	dc20166	전쟁목표
+BP_TOOL_ICON_WARGOAL_2	659b84be7321	가져옴	dc20166	전쟁목표
+NO_CALL_ALLY_CRISIS	969ac7b1186c	가져옴	dc20166	세계대전이 활성화되기 전에는 분쟁으로 인한 전쟁에 동맹국을 참전시킬 수 없습니다.
+PRODUCTION_BONUS	79e1188d19db	가져옴	dc20166	추가량($BON$):
+espresso_machine	6b414dc34667	가져옴	dc20166	에스프레소 머신
+espresso_machine_desc	39dab51d7437	가져옴	dc20166	"커피를 내리는 것은 꽤 시간이 많이 걸리는 작업이기에, 이른바 ""에스프레소""라 불리는 새로운 기계가 발명되었습니다. 고압 하에서 물과 증기의 조합을 사용하는 이 대형 증기 구동 기계는 빠른 속도로 커피를 추출합니다. ""에스프레소""라는 이름은 이탈리아어로 ""짜낸 것""을 의미합니다."
+maughans_geyser	1316f27429c6	가져옴	dc20166	모건의 가이저
+maughans_geyser_desc	a18babf9cbe1	가져옴	dc20166	"발명가 벤자민 와디 모건이 아이슬란드의 솟구치는 온천의 이름을 따서 ""가이저(간헐천)""라고 명명한 이 발명품은 고체 연료 없이도 가정용 물을 즉석에서 가열할 수 있게 해줍니다. 이는 목욕에서부터 뜨거운 음료를 마시는 것에 이르기까지 가정 활동에 유용합니다."
+instant_tea	cea87cd475f0	가져옴	dc20166	인스턴트 티
+instant_tea_desc	5ed4de85ea6b	가져옴	dc20166	인스턴트 티는 물을 부어 한 잔의 차로 재구성할 수 있는 가루입니다. 농축된 차 추출물, 설탕, 무당연유로 만든 페이스트 형태를 띠며, 뜨거운 물을 부으면 차가 됩니다.
+instant_coffee	360d8ada95a5	가져옴	dc20166	인스턴트 커피
+instant_coffee_desc	5445cc77daf1	가져옴	dc20166	인스턴트 커피는 볶은 원두에서 추출한 음료로, 가루나 결정 형태의 커피 고형물에 뜨거운 물이나 우유를 붓고 저어줌으로써 사람들이 뜨거운 커피를 빠르게 준비할 수 있게 해줍니다. 이 고형물들은 탈수 및 포장되어 소매점에서 판매되며 인스턴트 커피를 만드는 데 사용됩니다. 인스턴트 커피 고형물은 상업적으로 분무 건조 방식으로 준비되며, 이후 재수화되어 커피가 됩니다.

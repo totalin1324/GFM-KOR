@@ -1,0 +1,32 @@
+key	hash	status	source	ko
+STRATA_NEED_LESS_THAN	72b74333385b	가져옴	dc20166	욕구 충족 < 
+STRATA_NEED_MORE_THAN	782520cf33e6	가져옴	dc20166	욕구 충족 ≥ 
+HAVE_LESS_POPS_WANTING_POLITICAL_REFORM_THAN	631e1beb41bf	가져옴	dc20166	 정치개혁 지지자 < $VAL$
+HAVE_MORE_POPS_WANTING_POLITICAL_REFORM_THAN	0ddacf456eaf	가져옴	dc20166	 정치개혁 지지자 ≥ $VAL$
+HAVE_LESS_POPS_WANTING_SOCIAL_REFORM_THAN	8091a3c9de83	가져옴	dc20166	 사회개혁 지지자 < $VAL$
+HAVE_MORE_POPS_WANTING_SOCIAL_REFORM_THAN	f0f1cf05067d	가져옴	dc20166	 사회개혁 지지자 ≥ $VAL$
+TECH_DAILY_LEADERSHIP_BASE_TOOLTIP	be74528e2d21	가져옴	dc20166	월간 기본 지휘력: §Y$VALUE$§W
+TECH_DAILY_LEADERSHIP_TOOLTIP	e09c6b119f9a	가져옴	dc20166	$POPTYPE$ 주민들이 지휘력을 §G$VALUE$§W 제공합니다.\n (전체 인구의 §Y$FRACTION$%§W이며, $OPTIMAL$%가 최적임)
+MODIFIER_CORE_POP_MILITANCY_MODIFIER	f1fb8effbaf0	가져옴	dc20166	비식민주민 불만도
+MODIFIER_CORE_POP_CONSCIOUSNESS_MODIFIER	3d14d7898c74	가져옴	dc20166	비식민주민 의식도
+MODIFIER_NON_ACCEPTED_POP_MILITANCY_MODIFIER	d20884fe9ad6	가져옴	dc20166	소수 문화 불만도
+MODIFIER_NON_ACCEPTED_POP_CONSCIOUSNESS_MODIFIER	5fdcbc138797	가져옴	dc20166	소수 문화 의식도
+AUS_734	17ed55e7f6c8	가져옴	dc20166	남티롤
+EVTNAME23212	ff0cdbff4871	가져옴	dc20166	혜성 발견
+EVTDESC23212	05c5de49c8e6	가져옴	dc20166	혜성이 하늘에 나타났습니다. 일부는 혜성을 머지않은 재앙의 전조로 믿습니다. 한편 혜성을 하늘을 나는 요정의 모습으로 믿는 사람도 있습니다. 혜성은 거대한 얼음덩어리이며 긴 꼬리는 태양열로 인해 만들어지는 것이라 생각하는 사람도 있습니다. 이들 모두 우리나라의 지적 추구를 자극하겠지요.
+EVTOPTA23212	86c7e7752621	가져옴	dc20166	이렇게 계몽된 시대에 살고 있다니 다행이니다.
+EVTNAME60140	c7c6b8616f13	가져옴	dc20166	입헌 회의
+EVTOPTA60140	3e5ae3f1ed13	가져옴	dc20166	그렇지 않으면 사람들이 상황을 악용할 것이다.
+BUDGET_STOCKPILE_YESTERDAYS	09c84580d749	가져옴	dc20166	어제 비축품 구매:
+MOR_1683	62f605a7ae55	가져옴	dc20166	타자
+LAG_PAUSE	7aab57837206	가져옴	dc20166	$PLAYER$이(가) 뒤쳐져 게임을 일시정지합니다.
+LAG_DECREASE_SPEED	9dd30d7517f8	가져옴	dc20166	$PLAYER$이(가) 뒤쳐져 속도가 감소합니다.
+PAUSED_BY	1c5a9a46018b	가져옴	dc20166	§Y$PLAYER$§W이(가) 게임을 일시정지했습니다.
+WARGOAL_OTHER_ACCEPT_SETUP	846a086afe16	가져옴	dc20166	한 국가가 다른 국가에 대해 전쟁목표를 추가했을 때
+WARGOAL_THEY_ACCEPT_SETUP	bfb914650b7e	가져옴	dc20166	우리나라가 전쟁목표를 추가했을 때
+WARGOAL_WE_ACCEPT_SETUP	b449bd801d62	가져옴	dc20166	다른 국가가 우리나라에 대해 전쟁목표를 추가했을 때
+PROV3041	8b4786ead027	가져옴	dc20166	아르헨티네 리세
+TUR_819	ea3f2d9d8db8	가져옴	dc20166	서마케도니아
+GUNBOAT_OTHER_ACCEPT_LOG	365a55ac9bd7	가져옴	dc20166	$ACTOR$이(가) $RECIPIENT$에게 포함 외교를 행했습니다!
+GUNBOAT_THEY_ACCEPT_LOG	9c178bb20dae	가져옴	dc20166	우리나라가 $RECIPIENT$에게 포함 외교를 행했습니다!
+GUNBOAT_WE_ACCEPT_LOG	af1117c6c92d	가져옴	dc20166	$ACTOR$이(가) 우리나라에게 포함 외교를 행했습니다!

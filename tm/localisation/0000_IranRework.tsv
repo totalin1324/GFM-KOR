@@ -1,0 +1,218 @@
+key	hash	status	source	ko
+PER_absolute_monarchy_ADJ	a59bee4c9493	가져옴	dc20166	카자르령
+PER_prussian_constitutionalism	1f26d8ccac3c	가져옴	dc20166	이란 숭고국
+PER_prussian_constitutionalism_ADJ	1ab65965d820	가져옴	dc20166	페르시아령
+PER_hms_government	1f26d8ccac3c	가져옴	dc20166	이란
+PER_hms_government_ADJ	1ae6b39fd69d	가져옴	dc20166	페르시아령
+PER_absolute_empire	30e050162e24	가져옴	dc20166	카자르 제국
+PER_absolute_empire_ADJ	a59bee4c9493	가져옴	dc20166	카자르령
+PER_semi_constitutional_empire	1f26d8ccac3c	가져옴	dc20166	이란 숭고국
+PER_semi_constitutional_empire_ADJ	1ab65965d820	가져옴	dc20166	페르시아령
+PER_constitutional_empire	1f26d8ccac3c	가져옴	dc20166	이란 숭고국
+PER_constitutional_empire_ADJ	1ae6b39fd69d	가져옴	dc20166	이란
+PER_democracy	889224e3fca2	가져옴	dc20166	이란
+PER_presidential_dictatorship	889224e3fca2	가져옴	dc20166	이란 이슬람공화국
+PER_proletarian_dictatorship	330575ad7f7c	가져옴	dc20166	이란 소비에트 사회주의 공화국
+PER_proletarian_dictatorship_ADJ	1ae6b39fd69d	가져옴	dc20166	이란령
+PER_fascist_dictatorship	889224e3fca2	가져옴	dc20166	숭고한 이란국
+PER_radical_republic	a7510cf16104	가져옴	dc20166	이란 공화국
+PER_ADJ	1ae6b39fd69d	가져옴	dc20166	페르시아령
+AFG_absolute_empire	58107b2aaaa6	가져옴	dc20166	두라니 제국
+AFG_absolute_empire_ADJ	945b08ef2c79	가져옴	dc20166	두라니령
+AFG_semi_constitutional_empire	58107b2aaaa6	가져옴	dc20166	두라니 제국
+AFG_semi_constitutional_empire_ADJ	945b08ef2c79	가져옴	dc20166	두라니령
+AFG_constitutional_empire	58107b2aaaa6	가져옴	dc20166	두라니 제국
+AFG_constitutional_empire_ADJ	945b08ef2c79	가져옴	dc20166	두라니령
+KND	019d416a5219	가져옴	dc20166	칸다하르
+KND_ADJ	16f33dc66382	가져옴	dc20166	칸다하르령
+MYN	8513be7ed4c5	가져옴	dc20166	차하르 빌라예트
+MYN_ADJ	f835185fdf9c	가져옴	dc20166	차하르령
+KHT	7d919fdf1f36	가져옴	dc20166	카이나트
+KHT_ADJ	9a47995138f0	가져옴	dc20166	카이나트령
+KHT_colonial_company	16a4dda59b24	가져옴	dc20166	코제이메 아미르령
+KHT_colonial_company_ADJ	61504c739a49	가져옴	dc20166	코제이메령
+MKU	9c74eb821899	가져옴	dc20166	젤랄리
+MKU_ADJ	9c74eb821899	가져옴	dc20166	젤랄리령
+SHD	06e40dfea3e6	가져옴	dc20166	쿠아이티
+SHD_ADJ	06e40dfea3e6	가져옴	dc20166	쿠아이티령
+SHD_colonial_company	7d46a86c4ca2	가져옴	dc20166	샤들루
+SHD_colonial_company_ADJ	b5181fb6bf4e	가져옴	dc20166	샤들루령
+MLN_colonial_company	90b5d11de357	가져옴	dc20166	밀리
+MLN_colonial_company_ADJ	90b5d11de357	가져옴	dc20166	밀리령
+BSR	387665508a3f	가져옴	dc20166	알 마즈쿠르 셰이크령
+BSR_ADJ	29b4100b8313	가져옴	dc20166	마즈쿠르령
+KGN	8ea516aa956a	가져옴	dc20166	캉간 셰이크령
+KGN_ADJ	ddd2263d7e1c	가져옴	dc20166	캉간령
+KHN	fe3ed24caca4	가져옴	dc20166	카란
+KHN_ADJ	a06896f904ea	가져옴	dc20166	카라니령
+WKH	e741ed74f564	가져옴	dc20166	와칸
+WKH_ADJ	052f3fcd7f8a	가져옴	dc20166	와칸령
+QSM	b0c6ca7a7c79	가져옴	dc20166	카시미 연방
+QSM_ADJ	d05de3463a88	가져옴	dc20166	카시미령
+SIN	7759735e1263	가져옴	dc20166	신드
+SIN_ADJ	e0330c530209	가져옴	dc20166	신드령
+SIN_absolute_monarchy	7ab8ba563c58	가져옴	dc20166	봄베이 관할구
+SIN_prussian_constitutionalism	7ab8ba563c58	가져옴	dc20166	봄베이 관할구
+SIN_hms_government	7ab8ba563c58	가져옴	dc20166	봄베이 관할구
+KAL	d6fcda10b0f6	가져옴	dc20166	칼라트
+KAL_ADJ	b9658224c01e	가져옴	dc20166	칼라트령
+KAL_absolute_monarchy	8cc3e6ed81c1	가져옴	dc20166	칼라트 칸국
+KAL_prussian_constitutionalism	8cc3e6ed81c1	가져옴	dc20166	칼라트 칸국
+KAL_hms_government	8cc3e6ed81c1	가져옴	dc20166	칼라트
+KAL_democracy	06ec1e98ec56	가져옴	dc20166	칼라트
+KAL_democracy_ADJ	b9658224c01e	가져옴	dc20166	브라후이령
+DUB	478d1f419256	가져옴	dc20166	두바이 토후국
+DUB_ADJ	91310be76f85	가져옴	dc20166	두바이령
+BZD_colonial_company	56720db5d256	가져옴	dc20166	바야지드
+BZD_colonial_company_ADJ	72483eb4afc0	가져옴	dc20166	바야지드령
+BHT	99a240d15f5b	가져옴	dc20166	보탄
+BHT_ADJ	2bc75f92ca79	가져옴	dc20166	보탄령
+BHT_absolute_monarchy	5b07f0b9a2fb	가져옴	dc20166	보탄 공국
+BHT_hms_government	4bd2985af130	가져옴	dc20166	보탄 제국
+BHT_prussian_constitutionalism	4bd2985af130	가져옴	dc20166	보탄 공국
+BHT_fascist_dictatorship	5272c8ae48e7	가져옴	dc20166	보탄 쿠르드국
+BHT_proletarian_dictatorship	247c80750b3a	가져옴	dc20166	보탄 인민공화국
+BHT_proletarian_dictatorship_ADJ	ea4c157a381d	가져옴	dc20166	상하이령
+BHT_democracy	5cba7645ac27	가져옴	dc20166	보탄
+BHT_democracy_ADJ	ea4c157a381d	가져옴	dc20166	상하이령
+BHT_presidential_dictatorship	be3b1ded6ba8	가져옴	dc20166	보탄 공화국
+KHL_colonial_company	f0cf64486f63	가져옴	dc20166	지르칸
+KHL_colonial_company_ADJ	2771a9e58048	가져옴	dc20166	지르칸령
+TSI_colonial_company	1f181d58dd04	가져옴	dc20166	타시니
+TSI_colonial_company_ADJ	1f181d58dd04	가져옴	dc20166	타시니령
+TSI	f6ab255f7355	가져옴	dc20166	아부 아리시
+TSI_ADJ	d480548b0e5d	가져옴	dc20166	아시리령
+SRN_colonial_company	c7523872668b	가져옴	dc20166	소란
+SRN_colonial_company_ADJ	43a48f645422	가져옴	dc20166	소란령
+KSN	84c6b9acefa0	가져옴	dc20166	디르
+KSN_ADJ	f916f4fe8877	가져옴	dc20166	디르령
+RSH	45d8c4686e97	가져옴	dc20166	파미르
+RSH_ADJ	97f052ce1de8	가져옴	dc20166	파미르령
+SMD	279c771ae60c	가져옴	dc20166	타지키스탄
+SMD_ADJ	76cec55d73ab	가져옴	dc20166	타지크령
+SMD_absolute_monarchy	5378ec104921	가져옴	dc20166	사만 제국
+ILK	f58e82d010e1	가져옴	dc20166	이란자민
+ILK_absolute_monarchy	d8b09b5d176d	가져옴	dc20166	일 칸국
+PROV921	0e4ab77a7b9c	가져옴	dc20166	베에르셰바
+PROV934	47f7dc2c354a	가져옴	dc20166	나자프
+PROV1099	40f0c8d2dcec	가져옴	dc20166	기우므리
+PROV1105	2d5bbd50a93a	가져옴	dc20166	간자
+PROV1119	6748cc41c8ef	가져옴	dc20166	일람
+PROV1127	30e08a2db6fe	가져옴	dc20166	이스파한
+PROV1128	c8b208d978b3	가져옴	dc20166	아라크
+PROV1136	751bad4f7d3e	가져옴	dc20166	부시르
+PROV1137	7e894c85a5fc	가져옴	dc20166	야수지
+PROV1138	b4174a287f64	가져옴	dc20166	캉간
+PROV1141	00372e1b6886	가져옴	dc20166	렝게
+PROV1142	7e23757d75a8	가져옴	dc20166	반다르압바스
+PROV1144	3de49f5adefc	가져옴	dc20166	자헤단
+PROV1145	5984e5035834	가져옴	dc20166	자스크
+PROV1168	bec93f38b9c9	가져옴	dc20166	두바이
+PROV1204	ebdbb53082b4	가져옴	dc20166	아슈하바트
+PROV1206	113acf76a111	가져옴	dc20166	메르브
+PROV1207	864f3260dbac	가져옴	dc20166	쿨롭
+PROV1208	eec110bcdb9f	가져옴	dc20166	호루그
+PROV1211	718fca8a361f	가져옴	dc20166	발흐
+PROV1214	0af0fd1b5f06	가져옴	dc20166	파라
+PROV1215	44a7329f3c39	가져옴	dc20166	칸다하르
+PROV1219	94ce0b60c069	가져옴	dc20166	퀘타
+PROV1225	51eb219af556	가져옴	dc20166	길기트
+PROV2643	bd1ebd4f6aa0	가져옴	dc20166	호누
+PROV2664	063e140750c5	가져옴	dc20166	오요투니
+PROV3279	da038f4eeb3c	가져옴	dc20166	투즈호
+PROV3292	ed85d8772139	가져옴	dc20166	아가일호
+PROV3316	49cd26997d71	가져옴	dc20166	오울루호
+PROV3323	c20713658989	가져옴	dc20166	청주
+PROV3325	29b9a1f7d62a	가져옴	dc20166	강계
+PROV3348	a1b2b1a74f47	가져옴	dc20166	마쿠
+PROV3350	08be36d78f31	가져옴	dc20166	카인
+PROV3352	24444858e1e3	가져옴	dc20166	사르폴레 자하브
+PROV3355	7a55bcdd6070	가져옴	dc20166	라시 와 주와인
+PROV3356	b8359413f0c6	가져옴	dc20166	고리안
+PROV3386	4ef86865d9ce	가져옴	dc20166	샤마키
+PROV3389	a537e305adb1	가져옴	dc20166	아나
+PROV3406	4a0253d048e5	가져옴	dc20166	알자라
+PROV3428	a658562ba650	가져옴	dc20166	아라카
+PROV3495	4ec640133b09	가져옴	dc20166	케르만샤
+PROV3496	b94e66d80cd9	가져옴	dc20166	지로프트
+PROV3497	b03cdd4f4b2d	가져옴	dc20166	타바스
+PROV3498	6cd664984482	가져옴	dc20166	아비바르드
+PROV3499	5153fc7d907d	가져옴	dc20166	콰콰니
+PROV3500	2557f4562aeb	가져옴	dc20166	쿠찬
+PROV3501	5ca721a79bdc	가져옴	dc20166	자르자란
+PROV3502	3e65d3d993ca	가져옴	dc20166	데헤스탄
+PROV3503	8f06864fb6a4	가져옴	dc20166	아슬란두즈
+PROV3504	6298f274aa21	가져옴	dc20166	마란드
+PROV3505	e286644a8dc3	가져옴	dc20166	발칸
+PROV3506	fe3ed24caca4	가져옴	dc20166	카란
+PROV3507	00583fd30b4f	가져옴	dc20166	판주르
+PROV3508	46206dd867fa	가져옴	dc20166	피슈칸
+PROV3509	402faef94baf	가져옴	dc20166	산다크
+PROV3510	857ff0bec15d	가져옴	dc20166	카치
+PROV3511	aeb23f91af4c	가져옴	dc20166	자란지
+PROV3512	0cc98c738a17	가져옴	dc20166	도즈다브
+PROV3513	c3acb3517ab5	가져옴	dc20166	라슈카르가
+PROV3514	8e795c753542	가져옴	dc20166	판즈데
+PROV3515	91310be76f85	가져옴	dc20166	두바이
+PROV3516	ab2e906abc53	가져옴	dc20166	마자르이샤리프
+PROV3517	311ea6062d42	가져옴	dc20166	칼라이판제
+PROV3518	ec01e92841b8	가져옴	dc20166	칼라이와마르
+PROV3519	c40305e5eb28	가져옴	dc20166	쿨라브
+PROV3520	e1a5655a10b2	가져옴	dc20166	가름
+PROV3521	b9ee987bbe68	가져옴	dc20166	칼라이쿰브
+PROV3522	8b28a1d592a0	가져옴	dc20166	히사르
+PROV3523	67911a6fda4d	가져옴	dc20166	카피리스탄
+PROV3524	661216294d5f	가져옴	dc20166	코히스탄
+PROV3525	cde2df9df288	가져옴	dc20166	길기트
+PROV3526	316aa10b4635	가져옴	dc20166	바그란
+PROV3527	48966698b877	가져옴	dc20166	타슈쿠르간
+PROV3537	8f7fa01585a7	가져옴	dc20166	무슈
+PROV3536	1f28c0cc5440	가져옴	dc20166	바야지트
+PROV3535	1c73cd2c3227	가져옴	dc20166	리제
+PROV3534	cc33f9e53e67	가져옴	dc20166	요즈가트
+PROV3533	274273cb1f8a	가져옴	dc20166	칼란
+PROV3532	d641dfd593db	가져옴	dc20166	신자르
+PROV3531	a0b3ac7b6fd7	가져옴	dc20166	폴라츠크
+PROV3530	6745ea6b7c19	가져옴	dc20166	시이르트
+PROV3529	22d55d47aaf6	가져옴	dc20166	사르에폴
+PROV3528	df4360c94224	가져옴	dc20166	구르
+PROV3538	cef79f74797a	가져옴	dc20166	퀘타
+PROV3390	746ef60dfecd	가져옴	dc20166	그로즈니
+PROV1055	86a615b71ce2	가져옴	dc20166	그로즈니
+RUS_1102	5149adfeb41b	가져옴	dc20166	아제르바이잔
+AZB_1105	a7422a4caa7d	가져옴	dc20166	아란
+PER_1112	0bd3c075fab0	가져옴	dc20166	타브리즈
+PER_3353	7d919fdf1f36	가져옴	dc20166	카이나트
+PER_3350	615aa89ef48f	가져옴	dc20166	서아제르바이잔
+PER_1122	c815bdf8f3de	가져옴	dc20166	루리스탄
+PER_1127	7035ee51d403	가져옴	dc20166	이스파한
+PER_1121	99c2d2bf66f8	가져옴	dc20166	이라카제미
+PER_1130	9dee2b90ef4e	가져옴	dc20166	야즈드와 셈난
+EGY_897	9c936390882e	가져옴	dc20166	알레포
+TUR_3300	77caa58f014d	가져옴	dc20166	데이르 에즈조르
+TUR_863	03d7db2bd941	가져옴	dc20166	휘다벤디가르
+AFG_1215	4c96a13c989f	가져옴	dc20166	시스탄
+AFG_1213	7dfa0f77ff43	가져옴	dc20166	하자리스탄
+AFG_1218	7fd7a53445c9	가져옴	dc20166	동 파슈투니스탄
+AFG_1209	b78a74302c9e	가져옴	dc20166	파슈투니스탄
+nuristani	2855eac330ae	가져옴	dc20166	누리스탄인
+azerbaijani	36fe9112d35b	가져옴	dc20166	아제르바이잔
+talysh	52dd13b5816c	가져옴	dc20166	타트
+chechen	f77062625722	가져옴	dc20166	체첸
+burushaki	af06a8b9a7b5	가져옴	dc20166	부루쇼
+kashmiri	afda9be86ad0	가져옴	dc20166	카슈미르
+lazi	e2c4164d142c	가져옴	dc20166	라즈
+hatt_i_gulhane_title	25488f31eeee	가져옴	dc20166	귈하네 칙령
+hatt_i_gulhane_desc	9f5024f75155	가져옴	dc20166	"§R악명 +2§! 1839년 선포된 ""장미의 집의 최고 칙령""은 탄지마트 개혁의 시작을 알렸습니다. 칙령의 내용은 훨씬 복잡했지만, 크게 세 가지 주요 요구 사항으로 요약할 수 있습니다. 첫째는 모든 신민의 생명에 대한 안전 보장이었습니다. 둘째는 세금, 병력, 복무 기간을 평가하고 징수하는 정규 체계를 제안하는 것이었습니다. 셋째는 인권과 사법 체계 분야의 개혁을 다루었습니다. 그러나 근대 국민 국가로의 개혁과 제국의 세속화는 길고도 험난한 과정이었으며, 이는 1876년 최초의 오스만 헌법으로 결실을 맺었습니다. 국가의 중앙집권화, 특히 동아나톨리아에서의 중앙집권화는 대부분의 쿠르드 토후국을 쇠퇴하게 만들었습니다. 이들은 아이유브 왕조와 같은 과거 쿠르드 왕조의 잔재였거나, 투르크-이란 국경 지대의 끊임없는 전쟁을 틈타 자리를 잡은 세력이었습니다. 이러한 개혁은 이란과의 명확한 국경 확립과 맞물려 이 작은 에미레이트들을 시대에 뒤떨어진 존재로 만들었습니다."
+nuristani_group	2855eac330ae	가져옴	dc20166	누리스탄인
+burushaki_group	af06a8b9a7b5	가져옴	dc20166	부루쇼
+restore_samanids_title	6556cc12f408	가져옴	dc20166	사만 제국 복원
+restore_samanids_desc	b6577f983373	가져옴	dc20166	우즈베크인들은 격퇴되었고 위대한 도시 부하라는 다시 타지크인의 통제하에 들어왔습니다. 이제 이란인에 대한 투르크의 지배를 끝내고 새로운 타지크 국가를 건설할 때입니다!
+restore_ilkhanate_title	6d5d8d8d0b02	가져옴	dc20166	일 칸국 복원
+restore_ilkhanate_desc	895d9f8957ef	가져옴	dc20166	일 칸국에 대한 우리의 주장은 외부인들에게 의심스러워 보일지 모르지만, 우리의 상황을 개선할 수 있다면 그들이 틀렸음을 증명할 수 있을 것입니다!
+PROV3588	4adea403b39a	가져옴	dc20166	루이도소
+PROV3589	762de390aca2	가져옴	dc20166	라스크루세스
+protect_the_shiite_title	1eab36c0e6fd	가져옴	dc20166	시아파 아랍인의 보호자 선언
+protect_the_shiite_desc	5d4ad045f378	가져옴	dc20166	§R악명 5 획득§! 이라크 내 우리의 영유권 지역에 대한 통제권을 회복하고 울라마의 지지를 얻었으니, 이제 이라크의 나머지 지역에 있는 시아파 영토에 대한 권위를 주장할 수 있습니다. 전진합시다! 우리는 신앙의 형제들을 보호하고 카르발라의 복수를 해야 합니다.
+iran_natural_borders_title	b4da3f480dd9	가져옴	dc20166	이란의 자연 국경 실현
+iran_natural_borders_desc	7e2d0b632ee5	가져옴	dc20166	§R악명 15 획득§! 쿠르드족은 그들의 이동이 터키 이웃들과의 수많은 국경 분쟁의 원인이 되어온 유목 민족입니다. 모술, 카르발라, 바그다드 도시들이 우리의 확고한 통제하에 들어왔으므로, 이제 티그리스강과 유프라테스강 동쪽의 쿠르드 영토로 우리의 영유권을 확장하고 쿠르드족을 우리 제국에 완전히 편입할 수 있는 위치에 섰습니다!

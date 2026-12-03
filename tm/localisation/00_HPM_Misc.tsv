@@ -1,0 +1,718 @@
+key	hash	status	source	ko
+BRIGADES_COMPARE_GREATER	ab1ea08cc3ad	가져옴	dc20166	두 국가의 여단 수 차이 > §Y$VAL$§W입니다.\n
+BRIGADES_COMPARE_SMALLER	49fc6f522066	가져옴	dc20166	두 국가의 여단 수 차이 < §Y$VAL$§W입니다.\n
+jefferson_method_desc	94ac839a8ae0	가져옴	dc20166	"""돈트 방식""은 의석을 배분하기 위한 최고 평균 방식의 하나입니다."
+precious_goods	35108c677eff	가져옴	dc20166	귀금속
+precious_goods_RGO_SIZE	e0a435de38b3	가져옴	dc20166	귀금속 광산 규모
+PARTY_LOYALTY_EFFECT_DESC	17a1dd60c9a4	가져옴	dc20166	 §Y$PROV$§W의 §Y$PARTY$§W 지지도: $OPERATOR$ §Y$VALUE$§W합니다.\n
+MODIFY_RELATION_EFFECT	4eb4975c1f5f	가져옴	dc20166	 §Y$SOURCE$§W-§Y$TARGET$§W 관계가 $VALUE$ 변합니다.\n
+IS_NOT_ACCEPTED_CULTURE	226a6745d105	가져옴	dc20166	수용 문화가 아닙니다.
+canned_food_factory	c1a894c553eb	가져옴	dc20166	통조림 공장
+ALL_CORE_PROVINCE_THAT	b7c9261c1d90	가져옴	dc20166	 전체 코어 지역\n
+TOPBAR_POPULATION	c84618591026	가져옴	dc20166	성인 남성 인구: $CURR$명, 최근 §Y$DAYS$§W일 동안의 인구 변동: $CHANGE$명
+precious_metal	8697f432058b	가져옴	dc20166	귀금속
+precious_metal_RGO_SIZE	72b5c349e312	가져옴	dc20166	귀금속 광산 규모
+cattle	d17858483509	가져옴	dc20166	가축
+cattle_RGO_SIZE	f86cb52bfffa	가져옴	dc20166	가축 목장 규모
+no_health_care_desc	a1d69549f5d2	가져옴	dc20166	의료 보험 제도는 없습니다.
+trinket_health_care	ecafa9c1f85f	가져옴	dc20166	최소한의 보건복지
+trinket_health_care_desc	294bf56f35b3	가져옴	dc20166	의료 보험 제도는 최소한의 수준입니다.
+low_health_care	14cd1aedd6e0	가져옴	dc20166	낮은 보건복지
+low_health_care_desc	d9f9a7accc00	가져옴	dc20166	의료 보험 제도는 낮은 수준입니다.
+acceptable_health_care	188648bfd106	가져옴	dc20166	적당한 보건복지
+acceptable_health_care_desc	25ade83e1d34	가져옴	dc20166	의료 보험 제도는 상당한 수준입니다.
+good_health_care	5406e0885638	가져옴	dc20166	높은 보건복지
+good_health_care_desc	450fa5d79389	가져옴	dc20166	의료 보험 제도는 높은 수준입니다. 
+school_reforms	2a95381c0d2f	가져옴	dc20166	교육제도
+RULE_RICH_ONLY	aa89c957b98d	가져옴	dc20166	부유층만
+RULE_SAME_AS_RULING_PARTY	944292cbac21	가져옴	dc20166	여당만
+RULE_STATE_VOTE	cd23911e66f8	가져옴	dc20166	지역에 투표권
+RULE_POPULATION_VOTE	85507307b7bf	가져옴	dc20166	시민에게 투표권
+ISSUE_MOVE_EFFECT	757d7efa18b7	가져옴	dc20166	 §Y$FROM$§W 주민의 §Y$PERCENTAGE$%§W가 §Y$TO$§W(으)로 쟁점을 변경합니다.\n
+social_policy	e5d31e376d40	가져옴	dc20166	복지정책
+colonial_spending_policy	edb0f9afad1a	가져옴	dc20166	식민지
+colonial_spending_policy_l	edb0f9afad1a	가져옴	dc20166	식민지
+colonial_spending_policy_desc	9c2fa24b4483	가져옴	dc20166	정부가 식민지 정책을 수립했습니다. 그렇지만 식민지 주민의 복지에는 관심이 없습니다.
+no_state_interference	29b233ca5762	가져옴	dc20166	복지 반대
+no_state_interference_l	29b233ca5762	가져옴	dc20166	복지 반대
+no_state_interference_desc	81cc3f391b6f	가져옴	dc20166	복지 지출이 불필요하며 개인은 자신을 스스로 돌봐야 한다고 생각합니다.
+no_position_set	26af752a2a5d	가져옴	dc20166	공식정책 없음
+no_position_set_l	31bff07dbc17	가져옴	dc20166	공식정책 없음
+no_position_set_desc	57621f962044	가져옴	dc20166	복지정책에 대해 공식 입장을 밝히지 않았습니다.
+populist_welfare	36895b701812	가져옴	dc20166	온정주의 정책
+populist_welfare_l	24ea9a8cfb57	가져옴	dc20166	온정주의 정책
+populist_welfare_desc	454a82b88270	가져옴	dc20166	온정주의인 특성을 가지고 있어 대중주의적 정책을 지지합니다.
+welfare_state	6ea79c8914e5	가져옴	dc20166	완전한 복지국가
+welfare_state_l	6ea79c8914e5	가져옴	dc20166	완전한 복지국가
+welfare_state_desc	911279067e03	가져옴	dc20166	불우한 사람들의 복지를 가장 중요하다고 여깁니다.
+colonial_immigration	e103c873f642	가져옴	dc20166	식민지 이주 장려
+encourage_agriculture	796158bb9ded	가져옴	dc20166	농업 장려
+encourage_mining	7c0db63cbba9	가져옴	dc20166	채굴 장려
+encourage_business	80ff17236ede	가져옴	dc20166	상업 장려
+militancy_appeasement	7edd87c6affd	가져옴	dc20166	식민지 유화책
+consciousness_appeasement	ba66084f64b7	가져옴	dc20166	식민지 선전
+native_enslavement	f79d1930b1c9	가져옴	dc20166	원주민 노예화
+NO_RAIL_YET	5cd8e9f2f3c9	가져옴	dc20166	철도 건설법을 모르므로 철도를 육성할 수 없습니다.
+CAN_NOT_BUILD_FACTORY	a4a35005d971	가져옴	dc20166	공장을 건설할 수 없습니다.\n
+CAN_BUILD_FACTORY	6ba8c1411eee	가져옴	dc20166	공장을 건설할 수 있습니다.\n
+no_safety	a88568088b03	가져옴	dc20166	안전규제 없음
+no_safety_desc	936dcc3f88a6	가져옴	dc20166	안전 규제는 없습니다.
+trinket_safety	32970452555d	가져옴	dc20166	최소한의 안전규제
+trinket_safety_desc	0a5c9e9f7465	가져옴	dc20166	치명적인 위험이 있는 작업에만 안전 규제가 존재합니다.
+low_safety	78eaea3c0198	가져옴	dc20166	낮은 안전규제
+low_safety_desc	ff61b8f40035	가져옴	dc20166	위험한 작업에만 안전 규제가 존재합니다.
+acceptable_safety	e95112792e86	가져옴	dc20166	적당한 안전규제
+acceptable_safety_desc	8074bc64a99b	가져옴	dc20166	모든 육체 노동에 대한 안전 규칙이 정해져 있습니다.
+good_safety	9e050af42fb0	가져옴	dc20166	높은 안전규제
+good_safety_desc	a3f9e4b6bfe6	가져옴	dc20166	충분한 노동 안전 보건 체제가 갖추어져있습니다.
+no_work_hour_limit_desc	7ca426b0c0e0	가져옴	dc20166	1일당 근로 시간은 무제한입니다.
+fourteen_hours_desc	35cd52a9db37	가져옴	dc20166	1일당 근로 시간은 최대 14시간입니다.
+twelve_hours_desc	159da57de18f	가져옴	dc20166	1일당 근로 시간은 최대 12시간입니다.
+ten_hours_desc	92fe4c0f9f3e	가져옴	dc20166	1일당 근로 시간은 최대 10시간입니다.
+eight_hours_desc	fec330a3f170	가져옴	dc20166	1일당 근로 시간은 최대 8시간입니다.
+work_hours	095cef152548	가져옴	dc20166	최대 근로시간
+movement_fourteen_hours	797c7b98bf41	가져옴	dc20166	노동시간 단축 운동
+movement_twelve_hours	797c7b98bf41	가져옴	dc20166	노동시간 단축 운동
+movement_ten_hours	797c7b98bf41	가져옴	dc20166	노동시간 단축 운동
+movement_eight_hours	797c7b98bf41	가져옴	dc20166	노동시간 단축 운동
+POLITICS_SUPPORT_REFORM	487f2280a970	가져옴	dc20166	$IDEOLOGY$: 찬성표$POSITIVE$% ,반대표 $NEGATIVE$%.(상원의 $PERCENT$%)\n
+POLITICS_IN_FAVOR_TOOLTIP	3141e7bf7da8	가져옴	dc20166	(상원의 $PERCENT$%가 개혁에 찬성)
+POLITICS_UPPERHOUSE_CHART_TOOLTIP	07b7ad109a64	가져옴	dc20166	상원의 $PERCENT$%(이)가 $IDEOLOGY$입니다 \n
+POLITICS_UPPERHOUSE	d9bd9501cb1d	가져옴	dc20166	상원
+HAVE_INDUSTRIAL_SCORE_LESS_THAN	a30d2f036aeb	가져옴	dc20166	산업력 <
+CHANGE_GOODS	42e742e8629f	가져옴	dc20166	 §Y$PROV$§W의 자원이 §Y$GOOD$§W(으)로 바뀝니다.\n
+HAVE_LESS_TOTAL_PORTS_THAN	9b08ecc8d6c6	가져옴	dc20166	보유 항구 < 
+HAVE_MORE_TOTAL_PORTS_THAN	440d512716c8	가져옴	dc20166	보유 항구 > 
+TOTAL_AMOUNT_OF_SHIPS	a5e7e74eb13c	가져옴	dc20166	보유 전함: $COUNT$척\n
+LESS_AMOUNT_OF_SHIPS	9fd25a9dba86	가져옴	dc20166	보유 전함 < $COUNT$\n
+ibadi	d6109c0f7678	가져옴	dc20166	이바디파
+HAS_RECENTLY_LOST_WAR	bfbf51361233	가져옴	dc20166	최근 5년간 패전했었습니다.
+NOT_IN_ELECTION_CAMPAIGN	0b3e0da51f65	가져옴	dc20166	선거 중이 아닙니다.
+PEACE_WE_DECLINE_2	8b4426925924	가져옴	dc20166	우리나라는 
+PEACE_WE_ACCEPT_2	2cfcb37fcfca	가져옴	dc20166	우리나라는 $ACTOR$의
+CALCULATED_WARSCORE	9cedc7ac5575	가져옴	dc20166	강화 점수 합계 : $VAL$
+CRISIS_BACK_DOWN_WE_DECLINE_2	8b4426925924	가져옴	dc20166	$ACTOR$의 무례한
+HAVE_LESS_VASSALS_THAN	28e338b6ce72	가져옴	dc20166	보유 속국 < 
+BUDGET_ADMIN_EFFICIENCY_DESC2	2b628367f530	가져옴	dc20166	§Y국가 행정 효율§W은 사회개혁과 세금의 효율을 결정합니다. 예산이 늘어날수록 범죄조직 검거력도 강해집니다.
+ADM_DESC	393cf0687891	가져옴	dc20166	행정비는 관료제를 건강하게 운영하고 유지하는데 도움을 주는 동시에 세금 효율을 올리는데 쓰입니다.
+NO_POPS_OF_TYPE	b6920af599b0	가져옴	dc20166	이 종류의 주민이 없습니다
+NAT_STOCK_DESC	afbbbf0ba98d	가져옴	dc20166	국가비축품의 비축량을 가득 채우는데 쓰입니다.
+IND_SUP_DESC	60f899417139	가져옴	dc20166	공장이 원자재를 구매하거나 노동자들에게 봉급을 지급하는 비용을 국가가 대신 부담합니다.
+DIST_DEFENCE	7c81abb68db5	가져옴	dc20166	군비
+DEFENCE_DESC	2a23aea8db3c	가져옴	dc20166	군비는 군인의 급여를 충당합니다.
+SOCIAL_DESC2	81deaeaff78f	가져옴	dc20166	사회보장비는 사회개혁의 자금으로 쓰입니다. 이때 분배할 돈의 양은 §Y국가 행정 효율§W에 따라 다릅니다.
+TAX_MIDDLE_DESC	0be4f88d083c	가져옴	dc20166	중류층의 소득 중 얼마를 세금으로 징수할지를 조절합니다. 세금이 너무 높다면 수요를 충족하거나 사업에 쓸 돈을 줄일 것입니다.
+TARIFFS_DESC	92098a573621	가져옴	dc20166	수입품에 대해 추가 비용을 부과하고, 그렇게 생산한 수익금을 국고에 귀속합니다. 음수(-) 관세를 통해 모든 국민들의 수입품 구매를 보조할 수도 있습니다.
+precious_metal_desc	c67970fe4446	가져옴	dc20166	귀금속은 다른 상품과 달리 곧바로 국고로 환전됩니다.
+GOLD	35108c677eff	가져옴	dc20166	금
+BUDGET_GOLD_INCOME_DESC	89f020a47bbf	가져옴	dc20166	귀금속 수입
+BUDGET_GOLD	9a4e60093546	가져옴	dc20166	귀금속 수입: §Y$VAL$§W
+EDU_DESC	f535fe7cc362	가져옴	dc20166	교육비는 지식인에게 봉급을 주고 연구점을 획득하는데 쓰입니다.
+MIL_COST_DESC	153dba81aae4	가져옴	dc20166	군대에 보급하는데 쓰입니다.
+STOCKPILE_COST_ESTIMATED	a17245e3720d	가져옴	dc20166	육군, 해군, 건설비, 해외 지역 유지비 등에 쓰입니다.\n내일 §Y예상§W 비축비:
+BUDGET_OVERSEAS	98677eca73e2	가져옴	dc20166	해외유지비
+BUDGET_CONSUMED_OVERSEAS	d49bddecf826	가져옴	dc20166	해외유지비는 국가비축품으로로 계산하며 내릴 수 없습니다.\n어제 해외상품 소비 예상치:
+BUDGET_CONSUMED_MILITARY	9eb7a5c14fbc	가져옴	dc20166	어제 군수품 소비 예상 비용:
+BUDGET_DIPL_DESC	fc37b98f439f	가져옴	dc20166	외교 및 평화조약을 통한 다양한 지출/소득
+congo_master	84b2b88b8913	가져옴	dc20166	콩고의 지배자
+DOMINION_OF_NOCOLOR	3562bd0bd0e4	가져옴	dc20166	종주국
+SATELLITE_OF_NOCOLOR	46b296ff8b5f	가져옴	dc20166	종주국
+SUBSTATE_OF_NOCOLOR	546efe6c15c7	가져옴	dc20166	종주국
+HAVE_MORE_NATIONAL_PROVINCES_OCCUPIED_THAN	a1cb780d7260	가져옴	dc20166	 국민지역 점령 비율 ≥ 
+HAVE_LESS_NATIONAL_PROVINCES_OCCUPIED_THAN	9c890895b988	가져옴	dc20166	국민지역 점령 비율 < 
+NEED_POSITIVE_WARSCORE	99ba0c702c89	가져옴	dc20166	전쟁이 순조롭다고는 말하기 어렵습니다.
+WARGOAL_LACK_JINGO	be053c68b678	가져옴	dc20166	주전주의에 대한 지지를 $REQUIRED$ 필요로 하고 있습니다만 현재 상태로서는 $VALUE$ 밖에 없습니다 
+enforce_conference_decision	a26bc5d85074	가져옴	dc20166	회담 집행
+enforce_conference_decision_desc	125de8a4cce6	가져옴	dc20166	상대국에게 강대국의 결정에 따르도록 요구합니다.
+enforce_conference_decision_short	5641f2b87edb	가져옴	dc20166	강대국의 결정에 따릅니다.
+enforce_conference_decision_setup	125de8a4cce6	가져옴	dc20166	상대국에게 강대국의 결정에 따르도록 요구합니다.
+yes_to_congo	a7d1be4919f1	가져옴	dc20166	콩고 자유국 찬성
+no_to_congo	53e96c5b2ee0	가져옴	dc20166	콩고 자유국 반대
+abstained_to_congo	335071b054d9	가져옴	dc20166	투표 기권
+admin_spen	22908247b91f	가져옴	dc20166	인공지능 행정비
+educational_spen	51b25c9c2bf3	가져옴	dc20166	인공지능 교육비
+has_siege	4209e15cabda	가져옴	dc20166	포위됨
+debt_default_to	5fad3d184efe	가져옴	dc20166	채무불이행
+radical_republic_ruler	75367ef400b6	가져옴	dc20166	의장
+radical_republic	9806abcd112b	가져옴	dc20166	급진 공화국
+democracy	bd997569c169	가져옴	dc20166	민주공화제
+MAPMODE_3	c74257eb5575	가져옴	dc20166	반란 지도
+MAPMODE_11	f42fe4c71793	가져옴	dc20166	천연자원
+MAPMODE_12	025b54d937ec	가져옴	dc20166	인구
+MAPMODE_13	200ce93992a0	가져옴	dc20166	문화
+MAPMODE_14	5a6a7b30da81	가져옴	dc20166	영향권
+MAPMODE_15	2dd5fabd8f2a	가져옴	dc20166	보급 한계
+MAPMODE_16	119b2a64cdd4	가져옴	dc20166	정당 지지도
+MAPMODE_17	702de26b42d6	가져옴	dc20166	순위
+MAPMODE_18	61ef71c0d24f	가져옴	dc20166	이민
+MAPMODE_20	87b2029b9bfc	가져옴	dc20166	관계
+MAPMODE_21	628027829bde	가져옴	dc20166	분쟁
+MAPMODE_22	54e8957c95c5	가져옴	dc20166	해군기지
+PV_POP_NATIONALITY	1db19285e437	가져옴	dc20166	민족
+POPV_SORT_BY_RR	270ef73bb068	가져옴	dc20166	반군 세력
+NATIONALITY_DISTTITLE	1db19285e437	가져옴	dc20166	민족
+TERM_FOR_LIFE	7d20679cf79b	가져옴	dc20166	이 정부 형태는 선거 불가.
+HAVE_LESS_BADBOY_THAN	b28777a86129	가져옴	dc20166	악명이 다음보다 낮습니다: 
+HAVE_AT_LEAST_ONE_OWNED_NEIGHBORING_PROVINCE	1ec9c9892a9b	가져옴	dc20166	 다음 인접 지역:
+DONT_HAVE_THE_PROVINCE_MODIFIER	00d35e709634	가져옴	dc20166	 지역 변경사항 없음
+HAS_NO_NATIONAL_MINORITY	8fc794ce8034	가져옴	dc20166	 소수 문화 존재
+HAS_NOT_NATIONAL_MINORITY	8fc794ce8034	가져옴	dc20166	 소수 문화 존재
+HAS_NATIONAL_MINORITY	8fc794ce8034	가져옴	dc20166	 소수 문화 존재
+control_1	aa70c8772284	가져옴	dc20166	구식 피스톤 증기기관
+control_1_desc	169111a7f203	가져옴	dc20166	노후화는 물체가 더 이상 제대로 작동하지 않는 현상을 뜻하는 용어입니다. 피스톤 증기기관은 구식으로 전락해 일부 장점을 상실했습니다.
+control_2	8bc2019b9d9e	가져옴	dc20166	구식 고압력 증기기관
+control_2_desc	ed4eb9b5eb06	가져옴	dc20166	노후화는 물체가 더 이상 제대로 작동하지 않는 현상을 뜻하는 용어입니다. 고압력 증기기관은 구식으로 전락해 일부 장점을 상실했습니다.
+control_3	9294de32d7d3	가져옴	dc20166	구식 복합 증기기관
+control_3_desc	05964fb6e37d	가져옴	dc20166	노후화는 물체가 더 이상 제대로 작동하지 않는 현상을 뜻하는 용어입니다. 복합 증기기관은 구식으로 전락해 일부 장점을 상실했습니다.
+control_4	ceaf77188abb	가져옴	dc20166	구식 증기터빈
+control_4_desc	7694ff89936b	가져옴	dc20166	노후화는 물체가 더 이상 제대로 작동하지 않는 현상을 뜻하는 용어입니다. 증기터빈은 구식으로 전락해 일부 장점을 상실했습니다.
+acceptable_subsidies_l	9802d4d4dc21	가져옴	dc20166	적당한 보조금
+MONEY_IS_ATLEAST_TRIGGER	55c18360991b	가져옴	dc20166	 자본이 §Y$VALUE$§W보다 많습니다.\n
+EFFECT_BUILD_IN_CAPITAL_DESC	f6076782b04d	가져옴	dc20166	 §Y$PROVS$§W에 §Y$BLD$§W을(를) 건설합니다.\n
+ADD_WARGOAL_PRESTIGE	d4280cbee398	가져옴	dc20166	해당 전쟁목표를 달성하면 §Y위신§W이 $COST$ 증가합니다.
+ADD_WARGOAL_MILITANCY	daa0b69ab1b1	가져옴	dc20166	해당 전쟁목표를 달성하지 못하면 평균 §Y불만도§W가 $MILITANCY$ 증가합니다.
+ADD_WARGOAL_EFFECT	1c54ef88b5fd	가져옴	dc20166	해당 전쟁목표를 추가했을 때:
+ADD_WARGOAL_SUCCESS	59d4227e0fad	가져옴	dc20166	해당 전쟁목표 달성했을 때:
+ADD_WARGOAL_FAILURE	8fd7a6568fbd	가져옴	dc20166	해당 전쟁목표를 달성하지 못했을 때:
+BUY_FROM_STOCKPILE_DESC	88ba9a89a84a	가져옴	dc20166	주민/공장의 비축품 구매를 허용합니다.\n\n§Y경고: 구매 및 판매를 수동화한 경우에는 §R절대§W 해당 단추를 사용하지 마세요. §R오직§W §R모든§W 상품에 대해 자동무역을 §R켠§W 상태에서만 사용해야 합니다. 그렇게 하지 않으면 국내와 전세계적인 경제 붕괴가 일어날 것입니다. 위험을 감수하고 사용하세요.§W
+military_political_decision_making	e606b6a1d723	가져옴	dc20166	군사 의사결정
+army_military_political_decision_making	e606b6a1d723	가져옴	dc20166	군-정치적 정책입안
+army_military_political_decision_making_desc	6316dd78fec5	가져옴	dc20166	오랫동안 정치적 주도권을 장악하기 위해 정치 공작을 해 온 육군은 개전에 따라 전쟁 수행에 관련된 사항뿐만 아니라 국가 경영에 관한 전권까지 장악하게 되었습니다 . 현재 이 나라에서 참모 본부에 의해 통치되는 군부 독재 체제가 시작되었다고 할 수 있을 것입니다.
+COALITION_WIN	f94873ec7ab7	가져옴	dc20166	§Y$IDE$§W 연합이 $VAL$%를 득표해 차기 정부의 기초를 다질 것입니다.
+RULE_PRIMARY_CULTURE_VOTING	f1f78cdb33e1	가져옴	dc20166	핵심 문화에 속하는 사람들은 투표 허용
+RULE_CULTURE_VOTING	a8c2ff9f2bc7	가져옴	dc20166	핵심 문화에 속하는 사람들은 투표 허용
+RULE_ALL_VOTING	d8d3e0eb509f	가져옴	dc20166	어떤 문화에 속한 사람들도 투표 가능
+lacking_writing_system	390082b6de66	가져옴	dc20166	표준 표기법 부재
+clay_and_douglas_draft_enacted	189e4a7fb04a	가져옴	dc20166	클레이와 더글라스의 초안 서명
+wilmot_proviso_providing	8a41988e2e59	가져옴	dc20166	윌못 조항 서명
+timber	b3b5a34500ef	가져옴	dc20166	목재
+timber_RGO_SIZE	63b7453433b8	가져옴	dc20166	적재장 규모
+aeroplane_factory_desc	3c720657362f	가져옴	dc20166	기계 부품, 전기 부품과 고무가 항공기를 제조하기 위해서 필요합니다.
+barrel_factory_desc	76a5ac4fe760	가져옴	dc20166	전차는 차대에 대포를 탑재한 것에 지나지 않았습니다. 그러므로, 전차의 제조에는 자동차와 대포가 필요합니다. Therefore, automobiles and artillery are required to produce tanks.
+automobile_factory_desc	8e7cd945c4b8	가져옴	dc20166	기계 부품, 전기 부품과 고무가 자동차를 제조하기 위해서 필요합니다.
+telephone_factory_desc	d7bec74366a6	가져옴	dc20166	전화는 통신기술의 큰 발전의 상징입니다.유리와 전기 부품이 이 공장에 필요합니다.
+electric_gear_factory_desc	c584e4ecc8a1	가져옴	dc20166	고무, 석탄과 철을 사용하여 전기 부품은 제조됩니다.전기 부품은 여러가지 물건 특히 자동차와 항공기의 제조에 필요합니다.
+machine_parts_factory_desc	86eb47599470	가져옴	dc20166	기계 부품은 모든 산업설비에 있어서 매우 중요한 부품입니다.강철과 석탄등이 제조에 필요합니다.
+fuel_refinery	13df627cec70	가져옴	dc20166	정제소
+fuel_refinery_desc	d7b7851347ab	가져옴	dc20166	제유소는 석유를 자동차용의 연료에 정제 합니다.
+radio_factory_desc	9a2209cedeb0	가져옴	dc20166	라디오는 20 세기에 있어 최초로 대량생산 된 소비재의 하나입니다.유리와 전기 부품이 라디오를 제조하기 위해서 필요합니다.
+synthetic_oil_factory	a696ec296337	가져옴	dc20166	석유화학 공장
+synthetic_oil_factory_desc	c526fe67f43f	가져옴	dc20166	합성석유 공장은 석탄으로부터 석유를 생산합니다.석유의 입수가 곤란한 나라에 있어서는 필요한 시설입니다.
+steamer_shipyard_desc	ae2fbf5437c6	가져옴	dc20166	기선은 풍향을 신경쓰지 않고 항행할 수 있고 게다가 대형으로 튼튼한 배를 건조할 수 있는 등, 범선에 비해 크게 진보하고 있습니다.강철과 석탄이 기선의 건조에 필요합니다.
+clipper_shipyard_desc	d130c85f7b4c	가져옴	dc20166	범선은 돛과 바람을 사용해서 운행되는 단순한 상용 선박입니다.직물과 목재가 범선 조선소에서는 필요합니다.
+luxury_clothes_factory_desc	4c3730469b0c	가져옴	dc20166	이 공장에서는 부유층이 사용하는 고급 의류를 제조하기 위해 비단을 사용하여 의류를 다시 만듭니다.
+luxury_furniture_factory_desc	b692cf98e8c1	가져옴	dc20166	이 공장은 열대나무를 사용하여, 보통 가구를 고급품으로 다시 태어나게 합니다.여기서 제조된 고급 가구는, 부유층이 사용합니다.
+steel_factory	cf9aac922ab6	가져옴	dc20166	제철소
+steel_factory_desc	d180f7ba943c	가져옴	dc20166	이 공장에서는 강철을 생산하기 위해, 철과 석탄이 소비됩니다.강철은 무기, 철도나 그 외의 폭넓은 분야의 건축물, 상품을 생산하기 위해서 사용됩니다.
+artillery_factory_desc	4416c1f8d120	가져옴	dc20166	강철과 화약을 소비하여 중화기를 생산합니다.중화기는 군의 화력을 많이 강화합니다.
+small_arms_factory_desc	1c4717afa4f8	가져옴	dc20166	강철과 탄약이 소형화기의 제조에 필요합니다.소형화기는 새로운 육군 부대의 기본적인 장비입니다.
+furniture_factory_desc	bcf4289185bb	가져옴	dc20166	가구는 목재를 사용해 제조합니다.가구는 모든 가정에 있어서 필요한 것입니다.그 때문에 일반 대중이 사용하고 있습니다.
+paper_mill_desc	5683488d8248	가져옴	dc20166	제지 공장은 종이를 생산하기 위해서 목재를 소비합니다.종이는 책, 신문이나 그 외의 여러가지 정보 매체에 사용됩니다.
+regular_clothes_factory	6316098c2205	가져옴	dc20166	의류 공장
+regular_clothes_factory_desc	0c5187ad3f1b	가져옴	dc20166	일반 대중용의 의류를 제조하고 있는 이 공장에는 직물과 염료가 필요합니다.
+explosives_factory_desc	1b5d70c6c597	가져옴	dc20166	비료와 탄약을 소비하여 화약을 제조합니다.화약은 주로 중화기의 생산에 필요합니다.
+ammunition_factory_desc	0679ff372939	가져옴	dc20166	이 공장에서는 다양한 탄약이 제조되고 있습니다.제조에 필요한 것은 철, 석탄과 유황입니다.
+canned_food_factory_desc	521172eee3aa	가져옴	dc20166	통조림의 제조에는 철과 쇠고기가 필요합니다. 통조림은 주로 근거지에서 떨어져 장기간 활동하는 군대의 휴대 식량으로 이용됩니다.
+dye_factory	dc90ef621fd5	가져옴	dc20166	염료 공장
+dye_factory_desc	e71bfefd6416	가져옴	dc20166	염료는 농장에서만 얻게 되는 것은 아니고 석탄으로부터 화학 합성해 생산할 수도 있습니다.
+liquor	7e98f05e2815	가져옴	dc20166	증류주
+liquor_distillery	aa2102440cfc	가져옴	dc20166	증류소
+winery_desc	b3f59f88daa1	가져옴	dc20166	양조주은 부유층에 있어서 주된 지위의 상징중의 하나입니다. 양조소는 양조주을 제조하기 위해서 과일을 소비합니다.
+lumber_mill	e890e0b35859	가져옴	dc20166	제재소
+lumber_mill_desc	da1264e5caac	가져옴	dc20166	제재소에서는 재목이 목재로 가공됩니다.가공된 목재는 건물, 종이, 범선이나 가구등을 만들 때에 사용됩니다.
+fabric_factory	4f874755783d	가져옴	dc20166	직물공장
+fabric_factory_desc	cfd39f2a5248	가져옴	dc20166	무명은 이 공장에서 직물로 가공됩니다. 직물은 특히 범선의 돛이나 의류를 생산할 때에 사용되는 잘짜여진 천입니다.
+cement_factory_desc	f922c162fb1b	가져옴	dc20166	시멘트는 요새나 다리등의 견고한 건조물을 건설할 때에 사용되는 건축 자재입니다. 시멘트의 생산에는 석탄이 필요합니다.
+glass_factory_desc	f2542ebc67ab	가져옴	dc20166	이 공장은 유리를 제조하기 위해서 석탄이 필요합니다. 유리는 주로 거울이나 유리창의 용도로 사용됩니다.
+fertilizer_factory_desc	f737f4b8eecf	가져옴	dc20166	이 공장에서는 유황을 사용해 비료를 생산하고 있습니다. 비료는 농장의 생산성을 향상시키기 위해서 사용됩니다.
+MODIFIER_CB_GENERATION_SPEED_MODIFIER	5c89ff31442c	가져옴	dc20166	전쟁 정당화 속도
+MODIFIER_MOBILIZATION_IMPACT	6159d3307be1	가져옴	dc20166	동원 영향
+GREAT_WARS_ENABLED_DESC	5bd0394e3849	가져옴	dc20166	세계대전이 활성화됐습니다.
+GREAT_WARS_DISABLED_DESC	b718f4979abd	가져옴	dc20166	세계대전이 비활성화됐습니다.
+HAVE_NOT_A_PORT_IN	cfea5f60733c	가져옴	dc20166	다음 지역에 항구가 없습니다: 
+IN_SOCIAL_MOVEMENT	274b9c151d40	가져옴	dc20166	사회 운동
+NOT_IN_SOCIAL_MOVEMENT	1b2c50fc4e89	가져옴	dc20166	사회 운동 없음
+IN_POLITICAL_MOVEMENT	c00aa23d5c54	가져옴	dc20166	정치 운동
+NOT_IN_POLITICAL_MOVEMENT	401871b4b80a	가져옴	dc20166	정치 운동 없음
+NEUTRALITY_EFFECT	b205669219dd	가져옴	dc20166	중립국이 되며 모든 동맹을 파기하고 모든 위성국을 해방합니다.
+INFLUENCE_CHANGE	03b2f2a0f87f	가져옴	dc20166	 §Y$ACTIVE$§W이(가) §Y$PASSIVE$§W에게 영향력을 $MUCH$ 투사합니다.\n
+THE_CAPITAL_IS_NOT	abb513d33dc8	가져옴	dc20166	 수도 아님
+ENDGAME_DESC	24a6dfaeacd1	가져옴	dc20166	현대 세계에 들어온지 100년이라는 시간이 흘렀습니다. 세계는 가파르게 바뀌었습니다. 우리나라는 어땠나요?
+DIPLOMACY_FILTER_NORTH_AMERICA	247ce5d5d915	가져옴	dc20166	북아메리카
+DIPLOMACY_FILTER_OCEANIA	593a0434fda5	가져옴	dc20166	오세아니아
+DIPLOMACY_FILTER_OCEANIA_TOOLTIP	e568d967e686	가져옴	dc20166	§Y오세아니아§W의 국가들만 표시합니다.
+north_america	247ce5d5d915	가져옴	dc20166	북아메리카
+oceania	593a0434fda5	가져옴	dc20166	오세아니아
+siberian	dc01f2bf95e9	가져옴	dc20166	시베리아
+tanzimat_reforms_enacted	ac9a70b87357	가져옴	dc20166	탄지마트 개혁 제정
+indo_iranian	303785e4c78c	가져옴	dc20166	인도-이란
+yazidi	bc6fb584ca05	가져옴	dc20166	야지디
+yazidi_group	488c60efc708	가져옴	dc20166	야지디족
+islamic_law	b590d7f43e35	가져옴	dc20166	이슬람 율법
+EFFECT_CRISIS_INTEREST	3d0986941bc2	가져옴	dc20166	 §Y$COUNTRY$§W이(가) 분쟁에 관심을 표명합니다.
+NORMAL_WAR_NAME_FASCISM	e52ca2dfd4a5	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 검정셔츠 혁명
+AGRESSION_WAR_NAME_FASCISM	e52ca2dfd4a5	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 검정셔츠 혁명
+NORMAL_WAR_NAME_COMMUNISM	c4d46dc98470	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 혁명전쟁
+AGRESSION_WAR_NAME_COMMUNISM	c4d46dc98470	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECON_COUNTRY$ 혁명전쟁
+NORMAL_WAR_NAME_DEMOCRACY	fbc3ebc09a4b	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 혁명정권 타도전쟁
+AGRESSION_WAR_NAME_DEMOCRACY	fbc3ebc09a4b	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 혁명정권 타도전쟁
+aristocrats	4bd340de790d	가져옴	dc20166	귀족
+appointed_desc	df04e161b345	가져옴	dc20166	국가의 지도층에 의해서 귀족이나 자본가에 대한 상원의 의석이 배분됩니다.
+landed_voting_desc	451f321dc6e6	가져옴	dc20166	귀족과 자본가만이 투표할 수 있습니다.
+promote_aristocrats	2bb3ef83bcf5	가져옴	dc20166	귀족 육성 
+ELECTIONSTART_1	d7d1780569a5	가져옴	dc20166	$COUNTRY$의 선거가 시작
+sepoy_rebellion	2dae3ba910c2	가져옴	dc20166	세포이 항쟁
+IS_SUBSTATE_OF	18ea88242da4	가져옴	dc20166	 종주국: 
+IS_NOT_SUBSTATE_OF	a9f23c609b9b	가져옴	dc20166	 종주국 아님: 
+public_illumination	11c0fe5edfd7	가져옴	dc20166	공공 조명
+IS_NOT_IN_A_SPHERE	9d02db7df4f5	가져옴	dc20166	 영향권 밖
+NATIONALIZE_INDUSTRY_EFFECT	ddf394b158c9	가져옴	dc20166	 국유화를 수행합니다.
+2nd_caucasian_war	a3bd97155744	가져옴	dc20166	2차 카프카스 전쟁
+RELEASE	6688fa0e59fb	가져옴	dc20166	 §Y$WHO$§W(을)를 해방합니다.\n
+modern_central_bank_system_invented	be7f3448b4cc	가져옴	dc20166	현대 중앙 은행 체계가 발명되었습니다.
+administrative_efficiency_modifier	ad653327c7d6	가져옴	dc20166	행정 효율
+MODIFIER_ADMINISTRATIVE_EFFICIENCY	ad653327c7d6	가져옴	dc20166	행정 효율
+fascist_rebels_title	1ef7f382c002	가져옴	dc20166	파쇼 반군
+fascist_rebels_name	238e914ef163	가져옴	dc20166	$COUNTRY$ 의용군
+fascist_rebels_desc	906c8d2c1de6	가져옴	dc20166	의용군은 파쇼주의라는 급진적인 새로운 이념 아래 움직이는 혁명가들입니다. 폭력과 집단행동의 신조에 따라 노동하고 있는 이들은 늙은 군주제 국가들과 젊은 민주주의 국가들을 모두 파시즘 국가로 대체하려 합니다.
+fascist_rebels_army	408bc951c10a	가져옴	dc20166	$COUNTRY$ 의용군
+botanical_expedition_threatened	21e788293180	가져옴	dc20166	멸종위기식물 탐험
+participates_in_botanical_expedition	35f84c519f7c	가져옴	dc20166	식물 탐험 참여
+ANY_POP_IN_PROVINCE_STARTS	02ba066e17d4	가져옴	dc20166	 임의 주민
+IS_RELIGION	1539163d347a	가져옴	dc20166	국교도
+house_of_rashid_exiled	3407f99a82f2	가져옴	dc20166	라시드 가문 망명
+house_of_saud_returned	f944503822f0	가져옴	dc20166	사우드 가문 귀환
+house_of_saud_exiled	7418944de3d8	가져옴	dc20166	사우드 가문 망명
+early_electrical_telegraph	67a62fe5920b	가져옴	dc20166	조기 전기 통신
+early_electrical_telegraph_desc	1b79aa14fc5c	가져옴	dc20166	첫 번째 상업 전신은 윌리엄 포더길 쿡 경과 찰스 휘스톤이 공동 개발한 것입니다. 이것은 5개의 바늘과 6개의 철사로 이루어져 있었으며 케이블은 원래 강철 도관에 지하에 설치되었습니다. 그러나 절연의 악화로 인해 케이블은 곧 고장이 났고, 곧 기둥의 절연되지 않은 철사로 교체되었습니다. 임시 조치로, 주사 바늘을 두 개만 사용하고 함로를 더 많이 사용하는 나머지 세 개 지하선에는 2개 바늘 체계가 사용되었습니다.
+telegraph	baf062ab02ad	가져옴	dc20166	전신
+REMOVE_MONEY_EFFECT	05cd296969e9	가져옴	dc20166	 돈이 §R$VALUE$§W 감소합니다.\n
+MONEY_EFFECT	23c5f3cbdfbc	가져옴	dc20166	 돈이 §G$VALUE$§W 감소합니다.\n
+theocracy_ruler	6cf0a2c6ec9f	가져옴	dc20166	신관님
+proletarian_dictatorship_ruler	75367ef400b6	가져옴	dc20166	서기장 동지
+presidential_dictatorship_ruler	16d5aa6586a8	가져옴	dc20166	대통령 각하
+prov_gov_conservative_ruler	75367ef400b6	가져옴	dc20166	각하
+prov_gov_liberal_ruler	75367ef400b6	가져옴	dc20166	각하
+prov_gov_liberal_two_ruler	75367ef400b6	가져옴	dc20166	각하
+prov_gov_liberal_three_ruler	75367ef400b6	가져옴	dc20166	각하
+prov_gov_communist_ruler	df9ac602610c	가져옴	dc20166	동지
+fascist_dictatorship_ruler	745e9ef4562e	가져옴	dc20166	총통 각하
+democracy_ruler	16d5aa6586a8	가져옴	dc20166	대통령님
+islamic_fundamentalists_title	61373ed787c2	가져옴	dc20166	이슬람 근본주의자
+islamic_fundamentalists_name	61373ed787c2	가져옴	dc20166	이슬람 근본주의자
+islamic_fundamentalists_desc	4c2fc014c8dd	가져옴	dc20166	"이슬람 근본주의자들은 이슬람교가 쿠란, 하디스, 순나에 근거하고 있으며 ""전통, 논평, 인기 있는 종교 관습들, (종교, 성인의 숭배), 탈선, 미신을 비판한다""고 믿습니다. 그들은 초심으로 돌아가 외국의 퇴폐를 떨쳐버리고 정부를 전복해 근본주의 국가를 건설하는 것을 목표로 합니다."
+islamic_fundamentalists_army	61373ed787c2	가져옴	dc20166	이슬람 근본주의자
+theocracy	ab1a1f939bde	가져옴	dc20166	신정제
+artillery_production_desc	98732fe36b11	가져옴	dc20166	19세기의 산업 혁명은 사실상 인간의 모든 노력에 영향을 미쳤고, 중화기의 생산도 예외는 아니었습니다. 이전에 대포를 주조했던 긴 과정은 이제 없습니다.
+serfdom_not_abolished	41d3c7711f3a	가져옴	dc20166	농노제 합법
+communist_gov	f03783ad0cdb	가져옴	dc20166	프롤레타리아독재제
+absolute_monarchy_gov	522e02324885	가져옴	dc20166	전제군주제
+semi_constitutional_monarchy_gov	94eca108f1f9	가져옴	dc20166	준입헌군주제
+constitutional_monarchy_gov	019c968c9e27	가져옴	dc20166	입헌군주제
+democracy_gov	a83522c3e1f3	가져옴	dc20166	민주공화제
+presidential_dictatorship_gov	9e6a631b91d6	가져옴	dc20166	대통령독재제
+fascist_gov	2ffd8af5ba52	가져옴	dc20166	파쇼독재제
+radical_gov	9f03ec8f800b	가져옴	dc20166	급진 정권
+serfs	5678a6514ec7	가져옴	dc20166	농노
+TRIGGER_STATE	a72502067518	가져옴	dc20166	 주
+piston_steam_engine	7eb141c4c944	가져옴	dc20166	피스톤 증기기관
+high_pressure_steam_engine	da74e56bdf77	가져옴	dc20166	고압력 증기기관
+compound_steam_engines	70ced8f5b8ee	가져옴	dc20166	복합 증기기관
+nv_autocracy	86ca6a5320c6	가져옴	dc20166	전제정치
+nv_tradition	94cd71c046fa	가져옴	dc20166	전통
+nv_productivity	e140460ced64	가져옴	dc20166	생산성
+french_claimed_the_rhine	9e3887d28a2a	가져옴	dc20166	프랑스의 자연국경론
+CANAL_5	d4183ed8d14b	가져옴	dc20166	니카과라 운하
+CANAL_4	3fab5e90ed2b	가져옴	dc20166	보스포러스 해협
+MODIFIER_LAND_ATTACK	76e1b519a0d4	가져옴	dc20166	육군 부대 공격력
+MODIFIER_NAVAL_ATTACK	5a899b138963	가져옴	dc20166	해군 부대 공격력
+MODIFIER_LAND_DEFENSE	b06a5cb96450	가져옴	dc20166	육군 부대 방어력
+MODIFIER_NAVAL_DEFENSE	f085d9a7693d	가져옴	dc20166	해군 부대 방어력
+PV_CLERGY_LIT_PROVIDES	980e03923fef	가져옴	dc20166	지식인 소재지: $VAL$
+PV_CLERGY_LIT_NUM	84a9369266f6	가져옴	dc20166	국내에 $NUM$명의 지식인이 존재합니다($OPT$명이 최적임). 지식인 비율: $VAL$%
+PV_CLERGY_LIT_DESC1	852216c9cca6	가져옴	dc20166	$NUM$명의 $LOC$ 주민이 지식인입니다.
+POP_CON_CLERGY	afcc8a1e4811	가져옴	dc20166	지식인
+clergymen	afcc8a1e4811	가져옴	dc20166	지식인
+promote_clergymen	c586aa60240c	가져옴	dc20166	지식인 육성 
+land_attack_modifier	546e7658bea0	가져옴	dc20166	육군부대 공격력 변동사항
+BUDGET_TAX_RICH	53e0af46e0e7	가져옴	dc20166	세금(상류층)
+BUDGET_TAX_MIDDLE	f84efd630db9	가져옴	dc20166	세금(중류층)
+BUDGET_TAX_POOR	df91eecc0ec6	가져옴	dc20166	세금(하류층)
+NATIONAL_BANK	ed3af5768828	가져옴	dc20166	국립 은행
+immigration_focus_desc	96358e589f9a	가져옴	dc20166	이민자들이 이주를 선택할 가능성을 §Y$VAL$§W% 상승시킵니다.
+emigration_focus	8ff33604b1ba	가져옴	dc20166	출국이민 장려
+emigration_focus_desc	975c113d8d49	가져옴	dc20166	주민들이 해당 주를 떠날 확률이 §Y$VAL$§W% 증가합니다.
+not_AI	c7f6864726a8	가져옴	dc20166	인공지능 아님
+harassment_l	782c27419c60	가져옴	dc20166	지하운동만
+land_reform	1f438b50be56	가져옴	dc20166	토지개혁
+land_reform_l	1f438b50be56	가져옴	dc20166	토지개혁
+no_land_reform	9eb062786cb7	가져옴	dc20166	토지개혁 없음
+yes_land_reform	1f438b50be56	가져옴	dc20166	토지개혁
+no_land_reform_desc	934b3ca246ec	가져옴	dc20166	토지개혁을 실시하지 않았습니다.
+yes_land_reform_desc	b08a419c8fed	가져옴	dc20166	토지권의 재분배가 농사와 채굴의 효율을 높입니다.
+admin_reform	20c2d66d1441	가져옴	dc20166	행정개혁
+admin_reform_l	20c2d66d1441	가져옴	dc20166	행정개혁
+no_admin_reform	3e0648167d8e	가져옴	dc20166	행정개혁 없음
+yes_admin_reform	20c2d66d1441	가져옴	dc20166	행정개혁
+no_admin_reform_desc	2d506c49c028	가져옴	dc20166	행정개혁 없음
+yes_admin_reform_desc	7393fdf0ae0e	가져옴	dc20166	정부가 이제 현대적이고 효율적입니다.
+finance_reform	c1d7443c60e7	가져옴	dc20166	금융개혁
+finance_reform_l	c1d7443c60e7	가져옴	dc20166	금융개혁
+no_finance_reform	dd4be51bbcad	가져옴	dc20166	금융개혁 없음
+yes_finance_reform	7fd14fd392fa	가져옴	dc20166	금융개혁 시행
+finance_reform_two	f6f6b77e8119	가져옴	dc20166	국제차관
+no_finance_reform_desc	5320d8b02cf7	가져옴	dc20166	금융개혁 없음
+yes_finance_reform_desc	24bd591de2c8	가져옴	dc20166	금융개혁
+finance_reform_two_desc	ef523249bebc	가져옴	dc20166	다른 국가에게서 차관을 빌릴 수 있습니다.
+education_reform	8f30a2391659	가져옴	dc20166	교육개혁
+education_reform_l	8f30a2391659	가져옴	dc20166	교육개혁
+no_education_reform	1c12cd873591	가져옴	dc20166	교육개혁 없음
+yes_education_reform	e97bcd87a602	가져옴	dc20166	교육개혁 시행
+no_education_reform_desc	5f59b87c3d33	가져옴	dc20166	교육개혁 없음
+yes_education_reform_desc	8e98c20f3e25	가져옴	dc20166	기초적인 교육제도를 갖춥니다.
+transport_improv	88d730cd8acb	가져옴	dc20166	운송체계
+transport_improv_l	88d730cd8acb	가져옴	dc20166	운송체계
+no_transport_improv_desc	44d26f28df5c	가져옴	dc20166	교통체계가 원시적입니다.
+yes_transport_improv_desc	02bc95469e1b	가져옴	dc20166	현대식 운송체계를 적용합니다.
+pre_indust	b93ba26d5163	가져옴	dc20166	초기 산업화
+pre_indust_l	b93ba26d5163	가져옴	dc20166	초기 산업화
+no_pre_indust	2fa470ef62d4	가져옴	dc20166	옛방식 고수
+yes_pre_indust	c3cad5087cd7	가져옴	dc20166	산업적 진보
+no_pre_indust_desc	918c0714fb68	가져옴	dc20166	더이상의 산업은 필요없습니다.
+yes_pre_indust_desc	e35026979594	가져옴	dc20166	외국인 고문들의 도움을 받아 기본적인 공장을 일부 건설합니다. 이것이 산업혁명의 시작이 될 수 있을까요?
+industrial_construction	342a6338b1c5	가져옴	dc20166	건설공사
+industrial_construction_l	342a6338b1c5	가져옴	dc20166	건설공사Industrial Construction
+no_industrial_construction	7b350f5d592f	가져옴	dc20166	건설공사 없음
+yes_industrial_construction	342a6338b1c5	가져옴	dc20166	건설공사
+no_industrial_construction_desc	55d6a0335f6a	가져옴	dc20166	선진적 공장이 없습니다.
+yes_industrial_construction_desc	769a6d9e2930	가져옴	dc20166	외국 고문들이 선진 공장의 건설을 돕습니다.
+foreign_officers	732d015fc2da	가져옴	dc20166	장교 훈련
+foreign_officers_l	732d015fc2da	가져옴	dc20166	장교 훈련
+no_foreign_officers	3813107e9c01	가져옴	dc20166	토착민 장교 훈련
+yes_foreign_officers	13341552f1e7	가져옴	dc20166	외국인 장교 훈련
+no_foreign_officers_desc	925277b7ceb3	가져옴	dc20166	토착민 장교가 병력을 지휘합니다.
+yes_foreign_officers_desc	1e3f7e2ede47	가져옴	dc20166	아군은 이제 세계 최고입니다.
+army_schools	2e5fdcf79cce	가져옴	dc20166	육군 훈련
+army_schools_l	2e5fdcf79cce	가져옴	dc20166	육군 훈련
+no_army_schools	270ff968765e	가져옴	dc20166	실전
+yes_army_schools	802c1238e1fd	가져옴	dc20166	육군사관학교
+no_army_schools_desc	c66e8420ed88	가져옴	dc20166	실전이 곧 훈련입니다.
+yes_army_schools_desc	ccfaaf52cf87	가져옴	dc20166	장교들에게 실전 전에 훈련을 시킵니다.
+naval_schools	a026b0f7f25a	가져옴	dc20166	해군 훈련
+naval_schools_l	a026b0f7f25a	가져옴	dc20166	해군 훈련
+no_naval_schools	270ff968765e	가져옴	dc20166	실전
+yes_naval_schools	b1ee1e1d7b46	가져옴	dc20166	해군사관학교
+no_naval_schools_desc	5fd4b0d08d99	가져옴	dc20166	실전이 곧 훈련입니다.
+yes_naval_schools_desc	d0b6a0a1152b	가져옴	dc20166	이론을 먼저 가르칩니다.
+foreign_navies	4158d639302e	가져옴	dc20166	외국 함대
+foreign_navies_l	4158d639302e	가져옴	dc20166	외국 함대
+no_foreign_navies	fd1c3cef4a45	가져옴	dc20166	토착식 전함
+yes_foreign_navies	ed5ec321f5f9	가져옴	dc20166	수입 전함
+no_foreign_navies_desc	a3b64fc4a2d0	가져옴	dc20166	전함을 토착식으로 제작합니다.
+yes_foreign_navies_desc	80841c0b3cd3	가져옴	dc20166	서구에서 강한 전함을 수입합니다.
+foreign_training	12959b0e6096	가져옴	dc20166	훈련법
+foreign_training_l	12959b0e6096	가져옴	dc20166	훈련법
+no_foreign_training	22d78e0a8274	가져옴	dc20166	토착식 훈련
+yes_foreign_training	a2d79ddeb2af	가져옴	dc20166	외국식 훈련
+no_foreign_training_desc	4cef9cbf33b4	가져옴	dc20166	토착식 방법으로 병력을 훈련시킵니다.
+yes_foreign_training_desc	492bf5cf42b4	가져옴	dc20166	외국 군사 고문이 외국 기술로 병력을 훈련시킵니다.
+foreign_weapons	36bd8b6ef23e	가져옴	dc20166	외국제 무기
+foreign_weapons_l	36bd8b6ef23e	가져옴	dc20166	외국제 무기
+no_foreign_weapons	283f99bb08fe	가져옴	dc20166	토착식 무기
+yes_foreign_weapons	650ab0fd2029	가져옴	dc20166	수입 무기
+no_foreign_weapons_desc	a185dc101a17	가져옴	dc20166	토착식 무기를 이용합니다.
+yes_foreign_weapons_desc	a0714bf6b6ae	가져옴	dc20166	이것이 제 총입니다!
+military_constructions	7dab7d7d9bc5	가져옴	dc20166	군건설
+military_constructions_l	7dab7d7d9bc5	가져옴	dc20166	군건설
+no_military_constructions	3f545db047e8	가져옴	dc20166	간단한 구조물
+yes_military_constructions	83f6420a453b	가져옴	dc20166	복잡한 구조물
+no_military_constructions_desc	73ae38cfa73b	가져옴	dc20166	서구식 방어시설이 없습니다.
+yes_military_constructions_desc	7e45c69478ca	가져옴	dc20166	효율적인 방어시설을 건설합니다.
+firearms_production	4c42a465fd05	가져옴	dc20166	화기 생산
+firearms_production_l	4c42a465fd05	가져옴	dc20166	화기 생산
+no_firearms_production	b820c43ecd9e	가져옴	dc20166	화기 수입
+no_firearms_production_l	b820c43ecd9e	가져옴	dc20166	화기 수입
+no_firearms_production_desc	5fa29f80dbec	가져옴	dc20166	화기가 수입됩니다.
+yes_firearms_production	a26929043ac0	가져옴	dc20166	구형 화기 생산
+yes_firearms_production_l	a26929043ac0	가져옴	dc20166	구형 화기 생산
+yes_firearms_production_desc	21a074adf0c0	가져옴	dc20166	화기는 우리나라에서 생산됩니다.
+writing_system	10da3638ec6c	가져옴	dc20166	표준 표기법
+writing_system_l	10da3638ec6c	가져옴	dc20166	표준 표기법
+no_writing_language	ca8224ae3e15	가져옴	dc20166	표준 표기법 없음
+no_writing_language_desc	0e9e2b95e192	가져옴	dc20166	언어는 의사소통의 유일한 방법입니다. 그러나 우리나라엔 표준 표기법이 없습니다.
+writing_language	10da3638ec6c	가져옴	dc20166	표준 표기법
+writing_language_l	10da3638ec6c	가져옴	dc20166	표준 표기법
+writing_language_desc	60a6127e530a	가져옴	dc20166	우리는 정부 주도로 도처에서 사용되는 표준 표기법를 가지고 있습니다.
+monetary_reform	140c6757ffba	가져옴	dc20166	화폐개혁
+monetary_reform_l	140c6757ffba	가져옴	dc20166	화폐개혁
+no_monetary_reform	03da81fc65a1	가져옴	dc20166	화폐개혁 없음
+no_monetary_reform_l	03da81fc65a1	가져옴	dc20166	화폐개혁 없음
+no_monetary_reform_desc	5e64f96e0047	가져옴	dc20166	통화제도를 개혁하지 않았습니다.
+yes_monetary_reform	cddb9bff1719	가져옴	dc20166	표준통화 지정
+yes_monetary_reform_l	cddb9bff1719	가져옴	dc20166	표준통화 지정
+yes_monetary_reform_desc	8e57c2e086d4	가져옴	dc20166	일부 화폐를 공식 통화로 채택합니다. 그러나 이를 중앙은행이 직접 발행하지는 않습니다.
+monetary_reform_two	6e1ac340b33e	가져옴	dc20166	단일표준통화
+monetary_reform_two_l	6e1ac340b33e	가져옴	dc20166	단일표준통화
+monetary_reform_two_desc	d029dde8f032	가져옴	dc20166	몇몇 인가된 은행들이 발행하는 단일표준통화를 시행합니다. 이는 통화 표준화의 시작입니다.
+research_reform	aef5ca125ef8	가져옴	dc20166	대학개혁
+research_reform_l	aef5ca125ef8	가져옴	dc20166	대학개혁
+no_research_reform	5d225a74932c	가져옴	dc20166	대학 없음
+no_research_reform_l	5d225a74932c	가져옴	dc20166	대학 없음
+no_research_reform_desc	5a75ac5a2a96	가져옴	dc20166	서구식 대학이 없습니다.
+yes_research_reform	3525646f1867	가져옴	dc20166	서구식 대학
+yes_research_reform_l	3525646f1867	가져옴	dc20166	서구식 대학
+yes_research_reform_desc	863b813d08b1	가져옴	dc20166	대학들이 서구 기준에 맞춰 세워집니다. 교수들은 보통 서구 유학파이며 서양 철학과 과학을 가르칩니다.
+foreign_artillery	dcb350b4a21e	가져옴	dc20166	대포개혁
+foreign_artillery_l	dcb350b4a21e	가져옴	dc20166	대포개혁
+no_foreign_artillery	88fc6c651fdb	가져옴	dc20166	재래식 대포
+no_foreign_artillery_l	88fc6c651fdb	가져옴	dc20166	재래식 대포
+no_foreign_artillery_desc	cf21a8f421c0	가져옴	dc20166	대포는 비효율적으로 구성되어 있으며, 몇몇 부대에는 배치되지도 않습니다.
+yes_foreign_artillery	cf20df8e47d5	가져옴	dc20166	서구식 대포
+yes_foreign_artillery_l	cf20df8e47d5	가져옴	dc20166	서구식 대포
+yes_foreign_artillery_desc	5d20b6af3c68	가져옴	dc20166	대포는 서구에서 들여온 것입니다.
+public_meetings	84f5217bb561	가져옴	dc20166	공공 집회
+public_meetings_l	84f5217bb561	가져옴	dc20166	공공집회
+yes_meeting	eb659662380f	가져옴	dc20166	허용함
+yes_meeting_desc	8462447b9a29	가져옴	dc20166	집회나 결사의 자유가 보장되고 있습니다.
+restricted_meeting	165eae0dba8a	가져옴	dc20166	집회 제한
+restricted_meeting_desc	1713d3a367ad	가져옴	dc20166	공공 집회와 집단행동이 제한됩니다.
+no_meeting	92cfd6c2daae	가져옴	dc20166	금지함
+no_meeting_desc	9348891d6777	가져옴	dc20166	집회의 개최는 금지되고 있습니다.
+POLITICS_MATTERS_OF_STATE	8e8c70406aa3	가져옴	dc20166	국가적 문제
+matters_of_state	8e8c70406aa3	가져옴	dc20166	국가적 문제
+bureaucracy_ref	546576179a3f	가져옴	dc20166	관료제
+bureaucracy_ref_l	546576179a3f	가져옴	dc20166	관료제
+gentry	46c70c2943c0	가져옴	dc20166	신사
+gentry_l	46c70c2943c0	가져옴	dc20166	신사
+gentry_desc	63db28799d4d	가져옴	dc20166	신사들은 관료제 하에서 가장 많은 발언권을 가지고 있습니다. 관료제는 극도로 작거나 매우 제한적입니다.
+hereditary_bureaucracy	ac2159f1ee17	가져옴	dc20166	세습관료제
+hereditary_bureaucracy_l	ac2159f1ee17	가져옴	dc20166	세습관료제
+hereditary_bureaucracy_desc	7070a8ae83a2	가져옴	dc20166	정부의 관료직은 국가 내정에 대한 보편적인 접근을 심각하게 제한하는 세습적인 것입니다. 보통 사회의 상류층은 이런 자들이고 체제는 높은 수준의 부패에 고통받고 있습니다.
+professional_civil_servants	16a538f84706	가져옴	dc20166	전문 공무원
+professional_civil_servants_l	16a538f84706	가져옴	dc20166	전문 공무원
+professional_civil_servants_desc	c36b4a420d3f	가져옴	dc20166	관료제를 공공행정 교육을 받은 시민들이 운영합니다. 관료직은 세습되지 않으며, 관료들은 주로 실력주의 원칙에 따라 뽑힙니다.
+residency_desc	61006acecb33	가져옴	dc20166	핵심 문화에 속한 국민들에게만 투표를 허용합니다.
+limited_citizenship_desc	12ad7abd63b8	가져옴	dc20166	핵심/수용 문화에 속한 국민들에게만 투표를 허용합니다.
+full_citizenship_desc	55ccf905c163	가져옴	dc20166	모든 사람들의 한 표가 평등의 가치를 가지고 있습니다.
+movement_censored_press	1cbb6e75c73c	가져옴	dc20166	언론 자유화 운동
+revolution_n_counter_researched	f79796818754	가져옴	dc20166	혁명 및 반혁명 연구
+crisis_begin_researched	38ee1fcbce57	가져옴	dc20166	분쟁 사건 촉발
+medicine_invented	13c5fd046770	가져옴	dc20166	의학 연구
+biologism_invented	59516230986c	가져옴	dc20166	생물학 연구됨
+germs_invented	6d2c05dc4e3e	가져옴	dc20166	세균 이론 발명
+gaslights_invented	8457a486730a	가져옴	dc20166	가스등 발명
+electricity_invented	23a26e656c33	가져옴	dc20166	전기 연구
+germ_theory	8a1957a36fa2	가져옴	dc20166	세균이론과 실험병리학
+germ_theory_desc	3ce86250fa41	가져옴	dc20166	질병의 세균 이론은 몇몇 질병들이 세균에 의해 발생한다고 말합니다. 이 작은 유기체들은 너무 작아서 확대하지 않고서는 볼 수 없으며, 인간, 동물, 그리고 다른 살아있는 숙주를 공격합니다. 숙주 내에서 그들의 성장과 번식은 질병을 일으킬 수 있습니다. 이 세균 이론은 16세기 중반에 제안되었고 17세기에서 19세기 후반까지의 과학적 발견으로 입증되어 널리 신임을 얻었습니다. 그것은 갈렌의 마그마 이론 같은 종래의 질병에 대한 설명을 대체했습니다.
+absolute_monarchy	522e02324885	가져옴	dc20166	전제군주제
+prussian_constitutionalism	94eca108f1f9	가져옴	dc20166	프로이센식 입헌군주제
+hms_government	019c968c9e27	가져옴	dc20166	입헌군주제
+presidential_dictatorship	8de846359efc	가져옴	dc20166	대통령독재제
+fascist_dictatorship	fb82e39738b8	가져옴	dc20166	파쇼독재제
+market_structure	25311d9c17be	가져옴	dc20166	시장구조
+former_sphere_leader	b92151b5ba10	가져옴	dc20166	옛 맹주
+former_overlord	3f40a43c6553	가져옴	dc20166	옛 종주국
+cisplatina_is_ours	aa8a937b77a1	가져옴	dc20166	시스플라티나는 우리 땅
+pessimist	f1da6c71bcbe	가져옴	dc20166	비관론자
+MOR_1696	fab1a5239120	가져옴	dc20166	서모로코
+anti__rationalism	627e7bc3670e	가져옴	dc20166	비이성주의
+time_saving_measures	5c915cb3c077	가져옴	dc20166	시간 절약
+time_saving_measures_desc	5c915cb3c077	가져옴	dc20166	시간단축방법
+FOCUS_OWNED_BY	f8a50df31501	가져옴	dc20166	우리나라의 코어가 있는 잠재적 분쟁 지역이 아니므로 국가중점을 설정할 수 없습니다.
+secularized_desc	780769d7664e	가져옴	dc20166	종교는 국가와는 명확하기 분리되어 있습니다. 그러나 국가는 정톤적 종교의 가치관에 대해 경의를 가지고 있습니다.
+dismantle_declared	95a10ae1e5ef	가져옴	dc20166	해체 선언
+in_great_war	46405e058d5e	가져옴	dc20166	세계대전
+THE_CAPITAL_IS	222404e1b3e1	가져옴	dc20166	 수도
+post_colonial_country	206027c35f8e	가져옴	dc20166	식민지 후신국
+eugen_von_bohm_bawerk	52809653a482	가져옴	dc20166	오이겐 폰 뵘바베르크
+eugen_von_bohm_bawerk_desc	9d991bd61789	가져옴	dc20166	학자로서의 뵘바베르크의 최대 활동은 '자본과 이자'의 세 권 중 두 권을 처음으로 출판한 인스부르크 대학교(1881-1889)에서 활동할 때입니다. 그의 말년은 오스트리아 재무장관으로의 시간이 길었습니다. 1904년, 그는 다시 교직에 복귀했으며, 그가 있던 10년 동안 이 대학을 졸업한 학생 중에는 조셉 슐페터와 루드비히 폰 미제스도 있었습니다.
+leon_walras	9705ccf080d8	가져옴	dc20166	레옹 발라
+leon_walras_desc	673e8ff2b27f	가져옴	dc20166	"레옹 발라는 프랑스의 경제학자로 조지프 슘페터가 ""모든 경제학자 중에서 가장 위대하다""고 평가한 인물입니다. 발라의 위대한 논문 '순수 경제학 요청론'이 발표된 것은 1874년이며 '한계 혁명(한계 효용 이론을 기초로 한 경제학의 체계를 수립하는 고전파 경제학에 대해 근대 경제학을 창시한 경제학상의 일대 혁명)'을 이끈 다른 두 이론가 윌리엄 스탠리 제번스와 칼 멩거가 각각 논문을 발표한지 3년 후의 일이었습니다. 그러나 발라는 두 명과는 별도로 독자적 이론을 형성하고 일반균형이론을 창시한 점에서 한계혁명을 주도한 위대한 이론가 3명 중 한 사람으로서 꼽힙니다. 발라는 제번스가 가능한 피하던 많은 시장에 관련된 고려 사항과 멩거가 피했던 수학적 정확성을 부여하는데 성공했고, 세상은 그를 일반균형이론의 아버지라 부릅니다."
+jean_jaures	05cb870f3a3d	가져옴	dc20166	장 조레스
+jean_jaures_desc	a6b188e706b6	가져옴	dc20166	장 조레스는 1885년에 국회의원에 선출되었습니다. 1889년 선거에서 패배한 그는 툴루즈 대학에 돌아왔습니다. 그는 정치적 견해에서 점점 급진적이 되었고, 칼 마르크스의 저서를 읽고 나서 사회주의를 지지하기 시작했습니다. 그는 혁명가가 아니었고 독립 사회주의자들을 지지했습니다. 그는 국회를 떠나 프랑스 혁명의 거대한 사회주의 역사를 완성했습니다. 그는 또한 1904년에 아리스티드 브리아드와 르네 비비아니와 함께 좌파 신문인 루마닛을 설립했다. 1904년에 설립된 자우레의 새 사회당은 20세기 초에 급속히 성장했지만 독일 군국주의에 대한 대응으로 분열되었습니다. 조레스는 국제 중재를 지지한 반면 다른 사람들은 3국 협상을 지지했습니다.
+johann_heinrich_von_thunen	4afe8e30ad7a	가져옴	dc20166	요한 하인리히 폰 튀넨
+johann_heinrich_von_thunen_desc	9efcc3f69c5d	가져옴	dc20166	요한 하인리히 폰 튀넨은 메클렌부르크 지역의 지주였습니다. 그는 첫 번째 논문 '고립된 나라'(1826년)에서 임대 이론과 연계해 공간경제학의 진지한 치료법을 내놓았습니다. 그의 두 번째 논문(1850년)은 수학적으로 정확한 분포의 한계생산성 이론의 정수를 발전시켜 당대의 유명인 중 한 사람이 되었습니다. 그는 죽을 무렵 노동의 한계 산물 즉, 자연스러운 임금을 위한 자신의 유명한 공식을 자신의 묘비에 새길 것을 요청했습니다.
+colorado_rebels_title	6b9f4fb98104	가져옴	dc20166	콜로라도
+colorado_rebels_name	63e26b7d62a7	가져옴	dc20166	콜로라도 반군
+colorado_rebels_desc	7c832d84f034	가져옴	dc20166	콜로라도는 블랑코 정부를 전복하고 권력을 장악하려 합니다.
+colorado_rebels_army	63e26b7d62a7	가져옴	dc20166	콜로라도 반군
+blanco_rebels_title	a64726c102fd	가져옴	dc20166	블랑코
+blanco_rebels_name	a61d8ac99e90	가져옴	dc20166	블랑코 반군
+blanco_rebels_desc	6d6f24938f5f	가져옴	dc20166	블랑코는 콜로라도 정부를 전복하고 권력을 장악하려 합니다.
+blanco_rebels_army	a61d8ac99e90	가져옴	dc20166	블랑코 반군
+separatist_rebels_title	31deb0c1a310	가져옴	dc20166	분리주의 반군
+separatist_rebels_name	8f39995772a0	가져옴	dc20166	$CULTURE$ 분리주의 반군
+separatist_rebels_desc	63ad52daf313	가져옴	dc20166	분리주의 반군은 자유의 깃발 아래 동포와의 통일을 꿈꿉니다. 이들이 장악한 모든 지역은 결국 그들 동포들에게 귀속될 것입니다.
+separatist_rebels_army	8f39995772a0	가져옴	dc20166	$CULTURE$ 분리주의 반군
+afro_latino	fb7d67d2de36	가져옴	dc20166	아프리카계 라틴인
+NOT_STRONGER_ARMY_THAN	4626f07f7195	가져옴	dc20166	군사력 < 
+STRONGER_ARMY_THAN	e5bb7d43152e	가져옴	dc20166	군사력 > 
+beiyang_faction	df9c25847349	가져옴	dc20166	북양파
+kuomintang_faction	21ff6a02feb7	가져옴	dc20166	국민당파
+neutral_faction	49c75c18950f	가져옴	dc20166	중립
+communist_faction	ee775ac4e976	가져옴	dc20166	공산당 파벌
+mandatory_service	5bf15d145661	가져옴	dc20166	의무복무
+mandatory_service_l	5bf15d145661	가져옴	dc20166	의무복무
+mandatory_service_desc	03fd8fdcdae7	가져옴	dc20166	모든 성인 남성들을 군대에 복무시킵니다.
+movement_mandatory_service	5cbcc9535678	가져옴	dc20166	병역 연장운동.
+four_year_draft	0fded203a615	가져옴	dc20166	4년 복무
+four_year_draft_l	0fded203a615	가져옴	dc20166	4년 복무
+four_year_draft_desc	2574f6baac09	가져옴	dc20166	모든 성인 남성들을 4년간 복무시킵니다.
+movement_four_year_draft	21019312320a	가져옴	dc20166	병역 4년 시행운동
+two_year_draft	529c4ce38a6c	가져옴	dc20166	2년 복무
+two_year_draft_l	529c4ce38a6c	가져옴	dc20166	2년 복무
+two_year_draft_desc	a60ce690998d	가져옴	dc20166	모든 성인 남성들을 2년간 복무시킵니다.
+movement_two_year_draft	a28161e7a109	가져옴	dc20166	병역 단축운동
+one_year_draft	5b4408959725	가져옴	dc20166	1년 복무
+one_year_draft_l	5b4408959725	가져옴	dc20166	1년 복무
+one_year_draft_desc	6e7bd92854c7	가져옴	dc20166	모든 성인 남성들을 1년간 복무시킵니다.
+movement_one_year_draft	c70fd2abc289	가져옴	dc20166	병역 단축운동
+no_draft	d0b7b31f9a71	가져옴	dc20166	징병 없음
+no_draft_l	d0b7b31f9a71	가져옴	dc20166	징병 없음
+no_draft_desc	e04365b62923	가져옴	dc20166	징병제 대신 모병제를 실시합니다.
+conscription	ebd981e062dd	가져옴	dc20166	징병제
+movement_no_draft	19f5f7d91100	가져옴	dc20166	징병제 폐지운동
+citizens_rights	f820e40741e0	가져옴	dc20166	정치적 권리
+primary_culture_only	0b05f91d51d7	가져옴	dc20166	제한적 권리
+primary_culture_only_l	7507a08f28b9	가져옴	dc20166	핵심 문화 우선권
+primary_culture_only_desc	88de15f61de3	가져옴	dc20166	핵심 문화 주민들에게만 투표권을 부여하며 시민권 획득을 극도로 제한합니다.
+movement_primary_culture_only	9601d8ad1cb5	가져옴	dc20166	시민 운동
+culture_voting_only	46a6fbd01bc1	가져옴	dc20166	문화적 권리
+culture_voting_only_l	1f71415d27b1	가져옴	dc20166	수용 문화 차선권
+culture_voting_only_desc	2a2d414219b7	가져옴	dc20166	수용 문화 주민들에게도 투표권을 부여하며 시민권 획득을 용이하게 합니다.
+movement_culture_voting_only	d3511894c0a3	가져옴	dc20166	문화적 권리 쟁취운동
+all_voting_pops	1149f030fc3f	가져옴	dc20166	모든 권리
+all_voting_pops_l	1149f030fc3f	가져옴	dc20166	모든 권리
+all_voting_pops_desc	59e8e60ba5d9	가져옴	dc20166	문화에 관계없이 투표권을 부여합니다.
+movement_all_voting_pops	7cbfbc64fe2a	가져옴	dc20166	보편정치 권력연맹
+border_policy	5dfaac569b52	가져옴	dc20166	국경정책
+closed_borders	b7415d88e087	가져옴	dc20166	국경 폐쇄
+closed_borders_l	b7415d88e087	가져옴	dc20166	국경 폐쇄
+closed_borders_desc	d3fbb920c0ff	가져옴	dc20166	출입국을 금지합니다. 해당 정책의 효과는 행정 효율과 군비 지출에 기반을 둡니다. 일부가 몰래 이민을 떠날 수도 있으며, 이는 다른 나라들로 하여금 우리를 불신하게 만듭니다.
+movement_closed_borders	8b485f0b6ed1	가져옴	dc20166	국가 보호 운동
+quota_immigration	f1c1b8987f43	가져옴	dc20166	이민 할당
+quota_immigration_l	f1c1b8987f43	가져옴	dc20166	이민 할당
+quota_immigration_desc	2e3bc78776e7	가져옴	dc20166	교육받은 이민자만을 할당량만큼 받아들입니다.
+movement_quota_immigration	df7e58d8d5fd	가져옴	dc20166	이민 제한운동
+open_borders	4f66450da3c2	가져옴	dc20166	국경 개방
+open_borders_l	4f66450da3c2	가져옴	dc20166	국경 개방
+open_borders_desc	08574956eec3	가져옴	dc20166	국경을 완전히 개방합니다.
+movement_open_borders	e4f254197a93	가져옴	dc20166	국경 개방운동 
+unemployment_subsidies	0ae981803c85	가져옴	dc20166	실업 보조금
+safety_regulations	129fa210421a	가져옴	dc20166	안전규제
+child_labor_illegal	8d9f87ea1a0f	가져옴	dc20166	금지
+child_labor_illegal_l	8d9f87ea1a0f	가져옴	dc20166	아동노동 금지
+child_labor_illegal_desc	73a5a6e3aa5c	가져옴	dc20166	아동 노동을 금지합니다.
+movement_child_labor_child_labor_illegal	8e4cbaf1505f	가져옴	dc20166	아동노동 합법화운동
+child_labor_restricted	aac77690f18f	가져옴	dc20166	아동노동 제한
+child_labor_restricted_l	aac77690f18f	가져옴	dc20166	아동노동 제한
+child_labor_restricted_desc	35b847e79246	가져옴	dc20166	특정 분야에 한해 아동노동을 금지합니다.
+movement_child_labor_restricted	5a850b07df37	가져옴	dc20166	아동노동 제한운동
+child_labor_legal	89969a7c80a9	가져옴	dc20166	아동노동 허용
+child_labor_legal_l	89969a7c80a9	가져옴	dc20166	아동노동 허용
+child_labor_legal_desc	f81ceb801e77	가져옴	dc20166	아동노동을 허용합니다.
+child_labor	a19c10375afb	가져옴	dc20166	아동 노동
+movement_child_labor_illegal	241c58c7285d	가져옴	dc20166	아동노동 철폐연맹
+debt_law	f8eeb1a0bb93	가져옴	dc20166	부채법
+serfdom	00a62a05b6cc	가져옴	dc20166	농노제
+serfdom_l	00a62a05b6cc	가져옴	dc20166	농노제
+serfdom_desc	088f0db2fd84	가져옴	dc20166	농노들은 그 땅에 속해 있으며 지주 밑에서 일합니다.\n해당 개혁은 주민 승격을 늦추며, 농노로 강등된 주민들은 농노제를 폐지할 때까지 농노에서 벗어날 수 없습니다.
+movement_serfdom	037df4c65ce3	가져옴	dc20166	친농노연맹
+peonage	ffe745c4bc6b	가져옴	dc20166	부채노예
+peonage_l	ffe745c4bc6b	가져옴	dc20166	부채노예
+peonage_desc	d1b3b2743771	가져옴	dc20166	채무자를 노예로 삼아 빚을 갚을 수 밖에 없도록 만듭니다. 종종 비자발적인 노동의 영구적인 순환으로 이어집니다.
+movement_peonage	f0154c660fa7	가져옴	dc20166	농노 폐지운동
+debtors_prisons	1ff0943d84d2	가져옴	dc20166	채무자감옥
+debtors_prisons_l	1ff0943d84d2	가져옴	dc20166	채무자감옥
+debtors_prisons_desc	c5b7b1fbe052	가져옴	dc20166	채무를 해결할 때까지 채무자들을 감옥에 가둡니다.\n해당 개혁은 효과가 없습니다.
+movement_debtors_prisons	53d4ad4e59ec	가져옴	dc20166	부채노예 폐지운동
+bankruptcy	8373291fbacc	가져옴	dc20166	파산 선언
+bankruptcy_l	8373291fbacc	가져옴	dc20166	파산 선언
+bankruptcy_desc	5c5d1947878f	가져옴	dc20166	채무자들에게 파산을 선언해 이전의 부채를 무효화할 수 있게 허용합니다.
+movement_bankruptcy	64e8793876f6	가져옴	dc20166	채무자 감옥 폐지운동
+capital_punishment	3148c5cd3dd9	가져옴	dc20166	사형
+capital_punishment_l	3148c5cd3dd9	가져옴	dc20166	사형
+capital_punishment_desc	5ccbec24209c	가져옴	dc20166	죄에 따라 범법자에게 죽음으로 그 죄를 갚게 합니다.
+movement_capital_punishment	fe0ca94b261a	가져옴	dc20166	사형찬성연맹
+penal_system	e658e38653c0	가져옴	dc20166	형벌 식민지
+penal_system_l	e658e38653c0	가져옴	dc20166	형벌제도
+colonial_transportation	145a070a5177	가져옴	dc20166	식민지 유배
+colonial_transportation_l	145a070a5177	가져옴	dc20166	식민지 유배
+colonial_transportation_desc	71e2a940d8c6	가져옴	dc20166	죄수들을 모국 또는 식민지에서 멀고 살기 힘든 지역으로 보냅니다. \n§Y해당 개혁은 관료의 필요성을 증대시키며 식민지 이주를 늘립니다.§W
+movement_colonial_transportation	3d18296565b1	가져옴	dc20166	사형 폐지운동
+incarceration	02d09700f1cb	가져옴	dc20166	투옥
+incarceration_l	02d09700f1cb	가져옴	dc20166	투옥
+incarceration_desc	416a3a10b5b3	가져옴	dc20166	죄를 저지른 사람을 투옥합니다.
+movement_incarceration	0d5faadb9128	가져옴	dc20166	식민지 유배 폐지운동
+rehabilitation	e25d2d9a3843	가져옴	dc20166	재활훈련
+rehabilitation_l	e25d2d9a3843	가져옴	dc20166	재활훈련
+rehabilitation_desc	52e1d0fd1652	가져옴	dc20166	범법자들이 다시는 범죄를 저지르지 않도록 사회복귀에 대비한 훈련을 시킵니다.
+movement_rehabilitation	9509aa62e8d6	가져옴	dc20166	죄수 복권운동
+EVTNAME34608	d2dcd1d08356	가져옴	dc20166	아동 노동법 가결
+EVTDESC34608	984d136fc75c	가져옴	dc20166	종교계와 사회 단체의 움직임으로 영국에 이어 프로이센에서도 1839년에 아동 노동법이 제정되었습니다.  이 법으로 아동 노동자의 연간 노동 시간은 엄격히 제한되었습니다.
+EVTOPTA34608	ed3955b2cc79	가져옴	dc20166	불쌍한 아이들!
+EVTOPTB34608	1cf4f7c5edc0	가져옴	dc20166	정말로 필요없다. 법을 폐지해야 한다.
+EVTNAME3700	15d29cbb3d3c	가져옴	dc20166	굴뚝 청소부
+EVTDESC3700	37033c9fc658	가져옴	dc20166	'젊은 친구가 굴뚝을 가로질러 올라왔고 지붕에 앉았습니다. 그의 얼굴과 옷은 굴뚝의 검댕이로 까맣게 된 것을 볼 때, 오늘의 첫번째 작업이 아닌 모양입니다. 지친 그는 지붕에서 내려왔고 부인에게 작은 사례를 받은 후 종종걸음으로 사라졌습니다.'\n\n도시의 젊은 굴뚝 청소부들은 힘든 일로 노안이 되고 있습니다. 위원회는 힘든 작업 조건에 대해서 문제제기를 하고 있습니다.
+EVTOPTA3700	225ea0d96abe	가져옴	dc20166	그런 것을 그만두도록 규정을 바꿔라.
+EVTOPTB3700	beff61ad67ac	가져옴	dc20166	힘든 일을 해야 굳건한 정신이 생기지.
+EVTNAME370000002	47553e4e81da	가져옴	dc20166	긴 업무 시간
+EVTDESC370000002	a8f562807877	가져옴	dc20166	'공장들은 경제적이고 거대한 감옥처럼, 공장을 측면으로 확장시킵니다. 그리고 내부는 가스 때문에 불이 붙고, 자신의 노동의 소리에 귀가 먼 채, 수천 명의 노동자들이 느릿느릿 일하고, 펜으로 글을 쓰고, 대오를 맞춰 손은 활동적이지만 발은 움직이지 않은채 하루종일 기계적으로 기계를 작동시킵니다. 도시 노동자들의 힘든 일은 많은 사람들을 화나게 했고, 힘든 노동환경을 다루는 위원회를 결성하게 했습니다.
+EVTOPTA370000002	defefd4b12e4	가져옴	dc20166	이를 바꿀 법을 고려해야 한다..
+EVTOPTB370000002	beff61ad67ac	가져옴	dc20166	힘든 일은 훌륭한 도덕성의 근간이다.
+NORMAL_WAR_TAKE_NAME_RUS_CIR	b058c2120914	가져옴	dc20166	$ORDER$카프카스 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_RUS_CIR	b058c2120914	가져옴	dc20166	$ORDER$카프카스 전쟁
+NORMAL_WAR_TAKE_NAME_RUS_DAG	b058c2120914	가져옴	dc20166	$ORDER$카프카스 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_RUS_DAG	b058c2120914	가져옴	dc20166	$ORDER$카프카스 전쟁
+no_schools	e1c9b9edf23e	가져옴	dc20166	교육제도 없음
+low_schools	cee42be45703	가져옴	dc20166	기본적인 교육제도
+acceptable_schools	3b3d8a626119	가져옴	dc20166	적당한 교육제도
+good_schools	4a06df12b66c	가져옴	dc20166	좋은 교육제도
+no_schools_l	e1c9b9edf23e	가져옴	dc20166	교육제도 없음
+low_schools_l	cee42be45703	가져옴	dc20166	기본적인 교육제도
+acceptable_schools_l	3b3d8a626119	가져옴	dc20166	적당한 교육제도
+good_schools_l	4a06df12b66c	가져옴	dc20166	좋은 교육제도
+womens_suffrage_movement	4350a667229e	가져옴	dc20166	여성의 선거권 운동
+indian_nationalists_title	d01ff6dda746	가져옴	dc20166	범인도주의자
+indian_nationalists_name	0149981a4ad5	가져옴	dc20166	범인도주의자
+indian_nationalists_desc	ed5dcfa7b324	가져옴	dc20166	범인도주의자들은 어떤 방법으로든 인도를 자유롭고 독립적인 민족국가로 통합하려 합니다. 외세의 억압에서의 해방과 문화권의 친척들과의 통합 또한 포함합니다.
+indian_nationalists_army	0149981a4ad5	가져옴	dc20166	범인도주의자
+socialist_rebels_title	dabb4386080d	가져옴	dc20166	호전적 사회주의자
+socialist_rebels_name	5a8aece09052	가져옴	dc20166	호전적 사회주의자
+socialist_rebels_desc	c2d4ca24daa6	가져옴	dc20166	호전적 사회주의자들은 사회주의 정부를 강요할 것입니다. 이들은 국가를 막론하고 사회주의 정부를 세우기 위해 노력할 것입니다.
+socialist_rebels_army	142df722d53a	가져옴	dc20166	호전적 사회주의자
+christino_rebels_title	cb3c240c9bc2	가져옴	dc20166	크리스티노
+christino_rebels_name	d2bcda114da0	가져옴	dc20166	크리스티노
+christino_rebels_desc	a353177c6a08	가져옴	dc20166	크리스티노들은 페르난도 7세의 왕조를 지지하며 현 왕조를 찬탈자로 간주합니다. 그들은 페르난도 7세의 딸인 크리스티나를 복위시키려 하며, 현 왕실이 추진한 진보적 개혁도 폐지하려고 합니다.
+christino_rebels_army	d2bcda114da0	가져옴	dc20166	크리스티노
+slave_revolt_title	d27bb169db83	가져옴	dc20166	노예제
+slave_revolt_name	5358154e0184	가져옴	dc20166	노예 반군
+slave_revolt_desc	a11225eef7ae	가져옴	dc20166	이 노예들은 무장 봉기를 하고 있습니다. 이들은 국가가 노예제도를 금지할 때까지 가는 곳마다 피를 보고 노예를 해방할 것입니다.
+slave_revolt_army	9c7cd114f48b	가져옴	dc20166	탈출 노예
+independence_rebels_title	1db51a0f26de	가져옴	dc20166	독립군
+independence_rebels_desc	79c781a1c690	가져옴	dc20166	독립군들은 종속된 상태에 놓인 모국의 해방을 꿈꿉니다.
+turkish_nationalist_rebels_title	dddfed09a53c	가져옴	dc20166	터키 민족주의자
+turkish_nationalist_rebels_name	bd891018cbc6	가져옴	dc20166	터키 민족주의 반군
+turkish_nationalist_rebels_desc	172c723e43d2	가져옴	dc20166	터키 민족주의자들은 오스만 왕정을 무너뜨리고 자유주의적인 공화국으로 대체하려 합니다.
+turkish_nationalist_rebels_army	bd891018cbc6	가져옴	dc20166	터키 민족주의 반군
+native_rebels_title	67e2a5616e9c	가져옴	dc20166	반식민지
+native_rebels_name	a92de792107d	가져옴	dc20166	반식민지 반군
+native_rebels_desc	f5ef9ecacd1c	가져옴	dc20166	반식민지 반군들은 적법한 토착문화의 통치를 복원하려 합니다.
+native_rebels_army	a92de792107d	가져옴	dc20166	반식민지 반군
+liberal_rebels_desc	ce3a67f4dff5	가져옴	dc20166	자유주의자 모임인 자코뱅파 반군은 투표권 확대를 요구합니다. 전제군주제 하에서는 입헌군주제를 실현하려 하며, 이외의 통치체제에서는 민주주의를 실현하려 합니다.
+AGRESSION_WAR_CONQUEST_ANY_NAME	a4df1eaf23b5	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+RANK_INDUSTRY_D	d917d887828e	가져옴	dc20166	산업력은 우리나라의 산업화 정도를 가늠할 수 있는 척도입니다. 국내의 공장 수와 공산품 총생산량을 합산해 계산합니다.
+take_puppet	bbb7647c4a4c	가져옴	dc20166	속국 강탈
+take_puppet_desc	d858c63cae92	가져옴	dc20166	주권 국가로부터 특정 ?국가?를 뺏어옵니다.
+take_puppet_short	ef75ccc4ca4d	가져옴	dc20166	$THIRD$ 강탈
+take_puppet_setup	c6e35827dd4d	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$를 뺏어옴
+charcoal_factory	eddbe1cf6ec7	가져옴	dc20166	목탄 공장
+charcoal_factory_desc	f1f8ec17c89c	가져옴	dc20166	목탄은 연소를 방지하기 위해 산소를 차단한 상태에서 나무를 가열할 때 얻어지는 결과물입니다. 광업보다 경제적 효율성은 떨어지지만, 목탄 연소는 자체 광산이 부족한 국가에 대체 석탄 공급원을 제공합니다.
+charcoal_factory_i	eddbe1cf6ec7	가져옴	dc20166	목탄 공장
+charcoal_factory_i_desc	f1f8ec17c89c	가져옴	dc20166	목탄은 연소를 방지하기 위해 산소를 차단한 상태에서 나무를 가열할 때 얻어지는 결과물입니다. 광업보다 경제적 효율성은 떨어지지만, 목탄 연소는 자체 광산이 부족한 국가에 대체 석탄 공급원을 제공합니다.
+CHI_form_lan_title	49ec83d48243	가져옴	dc20166	중국 형성
+CHI_form_lan_desc	8bc40c8b84c3	가져옴	dc20166	?악명 10을 얻습니다? 수세기 동안 보르네오로 이주하며 고국을 떠나 있었으나, 이제 우리 조국에 다시 통일을 가져오기 위해 돌아왔습니다. 영광스러운 중국 국가를 부활시키고 수도를 본토로 다시 옮깁시다!
+lunda_expansion_aka_trolling_title	bba8a9297ee6	가져옴	dc20166	북부 정복
+lunda_expansion_aka_trolling_desc	c58de2b322c9	가져옴	dc20166	유럽 기술로 북부 왕국들을 굴복시킨 지금, 우리는 저항 없이 루바와 쿠바를 합병할 수 있으며 현지 부족들에게 오래전 잃어버렸던 은솅의 영토를 다시 되찾을 수 있습니다.
+herat_campaign_afg_title	821b3d47ebc6	가져옴	dc20166	$YEAR$년 헤라트 원정
+herat_campaign_afg_desc	fd0a263143b7	가져옴	dc20166	?악명 2를 얻습니다? 헤라트는 1818년 이래 독립 공국이었으며 한동안 바라크자이와 카자르 사이의 분쟁 거리였습니다. 이란은 수차례 점령을 시도했으나 소용이 없었습니다. 현재 헤라트의 술탄 아흐마드 칸은 우리 국경에서 동요를 일으키고 있으며 그의 군대는 우리 군대와 소규모 교전을 벌이고 있습니다. 이를 전쟁 명분 삼아 마침내 '코라산의 진주'를 되찾을 때가 왔습니다.

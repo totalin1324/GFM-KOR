@@ -1,0 +1,734 @@
+key	hash	status	source	ko
+benefactor_ai	bbe1c5f9c5d8	가져옴	dc20166	자애로운 통치자
+desc_benefactor_ai	f05f44fb8534	가져옴	dc20166	통치자가 자비로우며 비호전적입니다.
+malevolent_ai	f5c961635892	가져옴	dc20166	악의적인 통치자
+desc_malevolent_ai	b8aff380095c	가져옴	dc20166	통치자가 악의적이며 호전적입니다.
+picking_personality	74cdca86d9b2	가져옴	dc20166	지도자 성격
+desc_picking_personality	30119beb8462	가져옴	dc20166	통치자의 성격을 선택했습니다.
+government_busy_with_something	7b1c5ba68094	가져옴	dc20166	바쁜 정부
+evidence_of_massacre2	44b977042efe	가져옴	dc20166	학살 증거 유출
+evidence_of_massacre2_desc	a82514fc87cb	가져옴	dc20166	국내에서 대량학살이 일어났다는 사실을 증명하는 증거가 우리나라의 명성에 먹칠을 하고 있습니다.
+evidence_of_massacre	44b977042efe	가져옴	dc20166	대학살의 증거
+evidence_of_massacre_desc	a82514fc87cb	가져옴	dc20166	국내에서 대량학살이 일어났다는 사실을 증명하는 증거가 우리나라의 명성에 먹칠을 하고 있습니다.
+local_tractors	abb77fd7229b	가져옴	dc20166	트랙터
+desc_local_tractors	81b0e611a696	가져옴	dc20166	농사의 효율을 올리고 필요한 인력을 줄이기 위해 기계화 농업의 정수인 트랙터를 도입했습니다.
+interment_camps	bd74a6ee9238	가져옴	dc20166	지침 1호
+interment_camps_desc	650224bec415	가져옴	dc20166	지침 1호는 현재 국내의 반대를 잠재우기 위해 실시하고 있는 일련의 조치들에 부여한 명칭입니다.
+war_propaganda	f362c57f8a49	가져옴	dc20166	전쟁 선전
+war_propaganda_desc	2a8122d9198c	가져옴	dc20166	현 대외정책을 지지하도록 국민을 몰아붙이며 대대적인 선전활동을 벌이고 있습니다.
+government_propaganda	ebb63488ef09	가져옴	dc20166	정부 선전
+government_propaganda_desc	39307bdc9225	가져옴	dc20166	현 정부의 정책을 지지하도록 국민을 몰아붙이며 대대적인 선전활동을 벌이고 있습니다.
+war_focus	5f0baa7fb713	가져옴	dc20166	전쟁 중점
+war_focus_desc	c71788a5432e	가져옴	dc20166	해당 전쟁은 하나의 목표이자 하나의 목적 그 자체입니다.
+loyal_vassal	ef520066872d	가져옴	dc20166	충성스러운 봉신국
+loyal_vassal_desc	6339383a2aa0	가져옴	dc20166	보호자 곁을 지킬 것입니다.
+substate_nation_player	d6488f8c2d27	가져옴	dc20166	속국
+in_disrepair	238bc54043c7	가져옴	dc20166	황폐
+in_disrepair_desc	87bec8938175	가져옴	dc20166	건물들을 너무 오랫동안 방치하자 무너지기 시작했습니다.
+nationalization_in_progress	90365118fc62	가져옴	dc20166	국유화 진행 중
+nationalization_in_progress_desc	6bd20f6a41dd	가져옴	dc20166	정부가 국유화에 노력을 기울이고 있습니다. 더 이상 외국인들이 국내 산업에서 우위를 점하지 못할 것입니다.
+factories_nationalized	3c43f5e06bc3	가져옴	dc20166	공장 국유화
+factories_nationalized_desc	86d08fecebfa	가져옴	dc20166	우리가 타국에 건설한 공장들을 그들이 국유화했습니다. 우리나라의 위신도 타격을 입었습니다.
+santa_ana_rule	c68f4c754b43	가져옴	dc20166	안토니오 로페스 데 산타 안나
+santa_ana_rule_desc	7da7d9bdc0f0	가져옴	dc20166	안토니오 로페스 데 산타 안나는 현재 멕시코의 통치자입니다. 독립전쟁의 영웅인 그의 변화하는 정치적 견해와 행동은 그를 수수께끼의 인물로 만들었습니다.
+santa_ana_in_exile	363deadbfd94	가져옴	dc20166	산타 안나 망명!
+santa_ana_in_exile_desc	53f31f80744f	가져옴	dc20166	안토니오 로페스 데 산타 안나는 자신의 범죄와 실패에 대한 심판을 피하기 위해 나라를 떠났습니다. 명백한 이유로 현재 환영받지 못하지만, 그가 마지막으로 우리 곁을 떠난 것이라고 생각하는 것은 순진한 일입니다. 그는 쿠바 망명 생활 중에도 권력 복귀 방법을 고민하며 야망을 굽히지 않고 있습니다.
+zaibatsu_dominance	4b9825f628c4	가져옴	dc20166	재벌 지배
+zaibatsu_dominance_desc	fb156a031a1f	가져옴	dc20166	대형 은행이 지원하는 가족 소유 대기업들이 일본 최대의 기업이 되었습니다. 재벌이라 불리는 이 기업들은 일본과 세계 경제에서 외국 산업의 지배력에 도전하며 계속 성장하려 하고 있습니다.
+forceful_back_to_africa	9fc4833a47b8	가져옴	dc20166	아프리카 귀환법
+forceful_back_to_africa_desc	aed1c001fc61	가져옴	dc20166	국내의 모든 아프리카 디아스포라 문화의 강제 송환을 명령했습니다.
+ostflucht	93f76ce0acfe	가져옴	dc20166	동부이주
+ostflucht_desc	844cb893cf55	가져옴	dc20166	가난이 사람들을 서쪽으로 몰아넣습니다.
+capital_mobilisation	66970aff4ecb	가져옴	dc20166	동원 센터
+considering_colonial_offer	557fe6097801	가져옴	dc20166	식민지 제안 고려
+considering_colonial_offer_desc	4227118e46a3	가져옴	dc20166	최근 해체된 국가의 식민지 가능성을 논의하고 있습니다.
+dismantling_country	16c3693514ca	가져옴	dc20166	국가 해체
+dismantling_country_desc	cc77ea772ce3	가져옴	dc20166	외교적 노력을 다른 국가의 해체에 집중합니다.
+being_dismantled	266e72719db6	가져옴	dc20166	해체 상태
+being_dismantled_desc	8f09e0aceb45	가져옴	dc20166	우리나라는 패배했습니다. 식민제국은 승전국들에게 나뉘고 있습니다.
+claiming_neuchatel	97f45065daec	가져옴	dc20166	뇌샤텔 영유권
+the_long_war	9d13c737092b	가져옴	dc20166	장기전
+the_long_war_desc	bfdc09a0ff9e	가져옴	dc20166	전쟁이 너무 오래 지속되고 있습니다. 국제사회가 해당 전쟁을 적들을 몰살하려는 시도로 인식하기 시작했습니다.
+research_lagging_behind	6b73d5e88cbc	가져옴	dc20166	현대화 노력
+research_lagging_behind_desc	e327b5667a06	가져옴	dc20166	필요한 기술개혁을 실행하기 위해 모든 자원을 쏟아붓고 있습니다.
+high_inflation_1	0e5b15676855	가져옴	dc20166	고인플레이션
+high_inflation_1_desc	e0e127b27157	가져옴	dc20166	경제학에서 인플레이션은 일정 기간 동안 경제에서 상품과 서비스의 일반적인 가격 수준이 지속적으로 증가하는 현상입니다. 일반적인 가격 수준이 상승하면 각 통화 단위는 상품과 서비스를 더 적게 구매합니다. 결과적으로, 인플레이션은 화폐 단위당 구매력의 감소를 반영합니다. 즉 물건의 교환 및 경제 실질가치가 손실된다는 뜻입니다. 장기간의 인플레이션은 경제성장율보다 빠르게 성장하는 통화 공급량이 그 이유입니다. 인플레이션은 또한 화폐가치가 실제 보유액과 대조적으로 낮아져 보이지 않는 세금으로 이어질 수 있으며, 궁극적으로 개인들로 하여금 평가절하된 법정화폐를 보유하게 합니다.
+high_inflation_2	0e5b15676855	가져옴	dc20166	고인플레이션
+high_inflation_2_desc	e0e127b27157	가져옴	dc20166	경제학에서 인플레이션은 일정 기간 동안 경제에서 상품과 서비스의 일반적인 가격 수준이 지속적으로 증가하는 현상입니다. 일반적인 가격 수준이 상승하면 각 통화 단위는 상품과 서비스를 더 적게 구매합니다. 결과적으로, 인플레이션은 화폐 단위당 구매력의 감소를 반영합니다. 즉 물건의 교환 및 경제 실질가치가 손실된다는 뜻입니다. 장기간의 인플레이션은 경제성장율보다 빠르게 성장하는 통화 공급량이 그 이유입니다. 인플레이션은 또한 화폐가치가 실제 보유액과 대조적으로 낮아져 보이지 않는 세금으로 이어질 수 있으며, 궁극적으로 개인들로 하여금 평가절하된 법정화폐를 보유하게 합니다.
+high_inflation_3	2efbd0a1975d	가져옴	dc20166	초인플레이션
+high_inflation_3_desc	d3e581a14c16	가져옴	dc20166	초인플레이션은 매우 높고 전형적으로 인플레이션을 가속화합니다. 모든 상품의 가격이 상승하면서 통화의 실질가치를 빠르게 잠식합니다. 이후에는 사람들이 보통 더 안정적인 외국 통화로 전환하면서 국내 통화 보유량을 최소화합니다. 초인플레이션은 종종 전쟁이나 그 여파, 사회 정치 불안, 수출 가격 폭락, 또는 정부의 과세를 어렵게 만드는 여러 요인들과 관련이 있습니다.
+homeland_productive_year	e77f9f929cd3	가져옴	dc20166	풍년
+homeland_productive_year_desc	ef67a9d851ca	가져옴	dc20166	올해는 특히 우리나라에 좋은 해였습니다.
+severe_homeland_drought	8d1c2866e565	가져옴	dc20166	심한 가뭄
+severe_homeland_drought_desc	8df3f19d8064	가져옴	dc20166	심한 가뭄이 이 지역을 강타하고 있습니다.
+homeland_drought	225c88a863d0	가져옴	dc20166	가뭄
+homeland_drought_desc	e67ee7042421	가져옴	dc20166	가뭄을 겪고 있습니다.
+disable_conquest_cb	c700ef5bae46	가져옴	dc20166	정복 전쟁 명분 비활성화
+disable_conquest_cb_desc	dd9dbd4d5913	가져옴	dc20166	우리는 국가의 자유를 위해 싸우고 있기 때문에, 다른 국가의 주권을 뺏는다는건 있을 수 없는 일입니다.
+colony_to_state_conversion	73d03150716d	가져옴	dc20166	식민지를 국가로
+colony_to_state_conversion_desc	6d37426fd708	가져옴	dc20166	비문명 식민지를 국가로 변환하는 것의 필요성.
+colony_to_be_annexed	7343b2f353bf	가져옴	dc20166	식민지 협상
+colony_to_be_annexed_desc	bfa429a8d324	가져옴	dc20166	옛 지배자는 전쟁에서 패했고, 지금 우리는 옛 식민지로서 협상 테이블에 있습니다.
+permanent_occupation	5cfc07a7327e	가져옴	dc20166	패전국 점령
+permanent_occupation_desc	49ea7097e8fa	가져옴	dc20166	패전국에 대한 점령이 너무 길어져 국제적인 비난을 사고 있습니다.
+regency_government	3f8c3f587b7a	가져옴	dc20166	섭정
+regency_government_desc	81093dac3c17	가져옴	dc20166	질병, 해외여행 등 여러 가지 이유가 섭정를 유발할 수 있습니다. 우리나라는 혼란의 기로에 서 있습니다.
+reactionary_demands	b91028548d4f	가져옴	dc20166	반동주의자들이 반서방적 의제를 시행할 것을 강요하고 있습니다.
+integrating_colony	501c0b753791	가져옴	dc20166	식민지 통합
+integrating_colony_desc	b5b48da66013	가져옴	dc20166	우리 식민제국의 거대한 식민지들을 완전히 통합하기 위해 노력하고 있습니다. 이것은 식민지로 향할 수 있는 우리의 모든 노력을 필요로 할 것입니다.
+non_interventionism_trade_policy	1d260bf0c97f	가져옴	dc20166	경제 경제 불간섭주의
+non_interventionism_trade_policy_desc	3ebfd6ca1dee	가져옴	dc20166	경제적 불간섭주의의 지지자들은 관세가 국가 무역을 지나치게 축소시키거나 보호하는데 사용되어서는 안 된다고 믿고 있습니다.
+claimed_africa	eb76ae3db55e	가져옴	dc20166	식민지 영유권 주장
+claimed_africa_desc	65cd035faca4	가져옴	dc20166	우리는 식민지에 영유권을 주장했고, 규칙에 따라 새로운 식민지를 주장하기 전까지 기다려야 합니다.
+quality_coal	e1e69864c36d	가져옴	dc20166	고품질 석탄
+quality_coal_desc	6d4853c84940	가져옴	dc20166	이 지역의 석탄은 품질이 좋습아 더 오래 타고 더 많은 열을 생산합니다.
+smithian_school	1fd744bb1cbf	가져옴	dc20166	스미스주의
+smithian_school_desc	7901c8689301	가져옴	dc20166	"자유시장에서의 정부의 개입과 세금의 역할을 최소화시키는 것과 같은 자유방임주의 철학, 그리고 ""보이지 않는 손""이 수요와 공급을 안내한다는 생각은 아담 스미스의 글이 안내하는 주요 이론 중 하나입니다. 우리의 무역정책은 주로 이 사상에 영향을 받습니다."
+french_liberal_school	af0007fb016b	가져옴	dc20166	정통 자유주의 학파
+french_liberal_school_desc	0263ffee234d	가져옴	dc20166	프랑스 자유주의 학파 또는 낙관주의 학파라고도 알려진 이 학교는 자유무역과 자유방임주의적 자본주의를 신랄하게 옹호합니다. 그들은 집산주의, 개입주의, 보호주의 사상을 주로 반대합니다. 우리의 무역정책은 주로 이 학교에서 영향을 받았습니다.
+no_trade_policy_set	061c3fa3e849	가져옴	dc20166	무역정책 없음
+no_trade_policy_set_desc	c4f9b809cf88	가져옴	dc20166	우리 정부는 무역정책을 정하지 않았습니다. 정부는 관세에 대해 신속한 결정을 내리길 선호합니다.
+russian_protectionism	23f5618d3f63	가져옴	dc20166	고보호주의
+russian_protectionism_desc	8db0070b84bd	가져옴	dc20166	이 정책의 목표는 대부분의 비용을 충당하기 위해 높은 관세에 의존하면서 경제적으로 독립하는 것입니다.
+mercantilism	5b79b43e03d0	가져옴	dc20166	중상주의
+mercantilism_desc	d68f44fcec88	가져옴	dc20166	중상주의는 국가의 무역을 극대화하기 위해, 특히 금과 은의 축적을 극대화하기 위해 고안된 정책입니다. 이 정책은 국가 경제에 대한 정부 규제를 장려합니다.
+economic_nationalism	5f12a39ea7b4	가져옴	dc20166	경제 민족주의
+economic_nationalism_desc	6386bbbab6d9	가져옴	dc20166	이 정책의 목적은 경제적으로 독립적인 자급자족 국가를 만드는 것입니다. 이 정책은 노동, 재화, 자본의 이동에 대한 관세와 다른 제한을 많이 부과하는 등 국내 경제, 노동, 자본 형성에 대한 통제를 선호합니다.
+polish_uprising_mobilization	42323d84e844	가져옴	dc20166	폴란드인 봉기
+polish_uprising_mobilization_desc	d4faa23b7189	가져옴	dc20166	폴란드가 다시 자유를 되찾도록 우리 사회를 동원하고 있습니다.
+credit_risk	2f425a821b99	가져옴	dc20166	높은 신용 위험
+credit_risk_desc	b882c7822fad	가져옴	dc20166	반란, 전쟁, 또는 전반적인 불안정. 우리나라는 돈을 빌리기에 너무 많은 위험을 안고 있습니다.
+sound_dues	b4a8f916a170	가져옴	dc20166	외레순 통행료
+sound_dues_toll	b4a8f916a170	가져옴	dc20166	외레순 통행료
+bushiguntai_enacted	519a4c250b7e	가져옴	dc20166	부시군타이
+bushiguntai_entacted_desc	9e5c0616b599	가져옴	dc20166	우리 군대는 많은 수의 전 사무라이와 론인을 병력에 편입시켰습니다. 가장 중요한 것은, 이 전 사무라이들이 스스로 설정한 훈련 기준이 이제 일본 군대의 모든 병력에 적용된다는 점입니다.
+unrecognized_country	e8b22c13516b	가져옴	dc20166	미승인국
+unrecognized_country_desc	cfd58c3d2712	가져옴	dc20166	반란으로 세워진 국가라는 이유로 누구도 우리의 자결권을 인정하지 않습니다.
+monthly_payment_made	02f443e7f350	가져옴	dc20166	매월 상납금
+monthly_payment_made_desc	be8980edd458	가져옴	dc20166	우리는 이미 종주국에 이번달치 상납금을 바쳤습니다.
+using_foreign_ships	fedc94e2da1b	가져옴	dc20166	수입 선박 사용
+using_foreign_shipyards	1ef54f1961d8	가져옴	dc20166	서양 조선소 사용
+using_foreign_weapons	f9849bab1e11	가져옴	dc20166	외국 무기 사용
+using_foreign_artillery	e8daa42ce7e0	가져옴	dc20166	외국 대포 사용
+sicilian_mafia	07d50ef1b38e	가져옴	dc20166	시칠리아 마피아
+desc_sicilian_mafia	d0466a8e3bf9	가져옴	dc20166	마피아나 코사 노스트라로도 알려진 시칠리아 마피아는 시칠리아에서 탄생해 남부 이탈리아 지역에서 활동하는 범죄 조직입니다. 그들은 주로 폭력 행위를 통해 이익을 얻으며 생산자의 이익과 노동자 고용에 심각한 영향을 미칩니다.
+total_reform	b628946a95e0	가져옴	dc20166	포괄적인 기적
+total_reform_desc	327fdd5147ad	가져옴	dc20166	우리나라는 진정한 기적에 못지 않게 대대적인 개혁을 단행하고 있습니다
+slave_revolution	fa380ab458bc	가져옴	dc20166	노예 혁명
+relutanct_figher	3ed4bdebe948	가져옴	dc20166	마지못해 싸우는 자
+relutanct_figher_desc	1396c68866cb	가져옴	dc20166	이 나라는 야망이 없어 보이며 다른 나라를 위해 싸우는 것을 꺼립니다.
+krakow_is_austrian	1d3acecb72f1	가져옴	dc20166	오스트리아령 크라쿠프
+great_irish_famine	582fbebbf6ad	가져옴	dc20166	아일랜드 대기근
+preparations_to_kill	425dc1f5ddfc	가져옴	dc20166	강제 수용소
+sunni_country	4c73c4f43992	가져옴	dc20166	수니파 국가
+shiite_country	682064c658f0	가져옴	dc20166	시아파 국가
+ibadi_country	b1c3c25a05f1	가져옴	dc20166	이바티파 국가
+catholic_country	b9da7277e5dd	가져옴	dc20166	천주교 국가
+protestant_country	760269ac474b	가져옴	dc20166	개신교 국가
+mormon_country	b01e42af5925	가져옴	dc20166	모르몬교 국가
+orthodox_country	6aa4ccff9b63	가져옴	dc20166	정교회 국가
+miaphysite_country	75b15f420195	가져옴	dc20166	미아피사이트
+jewish_country	057b93688564	가져옴	dc20166	유대교 국가
+yazidi_country	38514a3615ff	가져옴	dc20166	야지디교 국가
+mahayana_country	9339d9b20b9d	가져옴	dc20166	대승불교 국가
+gelugpa_country	c3b755888ef4	가져옴	dc20166	티베트불교 국가
+theravada_country	142872573af1	가져옴	dc20166	소승불교 국가
+hindu_country	84eb3454cc0b	가져옴	dc20166	힌두교 국가
+shinto_country	cec939f563e3	가져옴	dc20166	신토 국가
+sikh_country	accc86f324ca	가져옴	dc20166	시크교 국가
+animist_country	01bde038900d	가져옴	dc20166	토속신앙 국가
+native_assimilation_act_policy	89153c601532	가져옴	dc20166	원주민 동화법
+native_assimilation_act_policy_desc	477b16e57de7	가져옴	dc20166	정부는 원주민의 동화를 위해 노력하고 있습니다.
+native_removal_act_policy	72c8000d28b2	가져옴	dc20166	원주민 제거법
+native_removal_act_policy_desc	9d769e418fce	가져옴	dc20166	차별 정책은 원주민을 제거하고 내쫓는 것을 목표로 합니다.
+african_integration_policy	1e9f34b77d83	가져옴	dc20166	아프리카인 통합 정책
+native_assimilation_enacted	4abb7ce1e892	가져옴	dc20166	원주민 통합 정책
+new_world_nation	e82b5a433803	가져옴	dc20166	신대륙 국가
+healthcare_poorly_funded_a	21683b6ee033	가져옴	dc20166	부실한 의료 자금
+desc_healthcare_poorly_funded_a	33e020c0f4d2	가져옴	dc20166	행정에 대한 정부 투자 부족으로 의료 자금이 부실하다.
+healthcare_poorly_funded_b	21683b6ee033	가져옴	dc20166	부실한 의료 자금
+desc_healthcare_poorly_funded_b	33e020c0f4d2	가져옴	dc20166	행정에 대한 정부 투자 부족으로 의료 자금이 부실하다.
+healthcare_poorly_funded_c	21683b6ee033	가져옴	dc20166	부실한 의료 자금
+desc_healthcare_poorly_funded_c	33e020c0f4d2	가져옴	dc20166	행정에 대한 정부 투자 부족으로 의료 자금이 부실하다.
+healthcare_poorly_funded_d	21683b6ee033	가져옴	dc20166	부실한 의료 자금
+desc_healthcare_poorly_funded_d	33e020c0f4d2	가져옴	dc20166	행정에 대한 정부 투자 부족으로 의료 자금이 부실하다.
+capital_health_care	f7272354e490	가져옴	dc20166	수도 보건복지
+local_trinket_health_care	ecafa9c1f85f	가져옴	dc20166	최소한의 보건복지
+local_low_health_care	14cd1aedd6e0	가져옴	dc20166	낮은 보건복지
+local_acceptable_health_care	188648bfd106	가져옴	dc20166	충분한 보건복지
+local_good_health_care	5406e0885638	가져옴	dc20166	좋은 보건복지
+pearl_season	d7fec55eb593	가져옴	dc20166	진주 사냥철
+pearl_season_desc	a69896bd58b5	가져옴	dc20166	이 지역 주민들은 수익성이 높은 진주 채취에 참여하고 있습니다.
+pearl_season_2	d7fec55eb593	가져옴	dc20166	진주 채취 시즌
+pearl_season_2_desc	a69896bd58b5	가져옴	dc20166	이 지방의 주민들이 매우 수익성 높은 진주 채취 활동에 종사하고 있습니다.
+off_season_pearls	8ec2640eb876	가져옴	dc20166	이라크이 아라비의 진주
+off_season_pearls_desc	a69896bd58b5	가져옴	dc20166	이 지방의 주민들이 매우 수익성 높은 진주 채취 활동에 종사하고 있습니다.
+religious_minority_oppression	bc0b2eaecdd0	가져옴	dc20166	소수종교 탄압
+religious_minority_oppression_desc	5210f41eb653	가져옴	dc20166	소수종교들은 탄압을 받고 있습니다. 이로 인해 이들 종교 신자들의 불만도와 의식도가 점점 더 높아집니다.
+armenian_diaspora	d579a8727d55	가져옴	dc20166	아르메니아 디아스포라
+armenian_diaspora_desc	84aafbe21605	가져옴	dc20166	이 지역에는 아르메니아 디아스포라를 통해 온 소수 문화가 존재합니다.
+earthquake_devastation	5ce42304659c	가져옴	dc20166	지진 재앙
+earthquake_devastation_desc	9a3f2880ab6f	가져옴	dc20166	최근 강력한 지진이 이 지역을 황폐화했습니다. 현재 수천 명의 이재민이 발생하고 수십 명의 삶이 사망했습니다.
+education_fully_funded	92d2ad56d531	가져옴	dc20166	훌륭한 교육 제도
+health_care_fully_funded	8adbd854c1fe	가져옴	dc20166	훌륭한 보건복지
+neglected_education	2cb30a7b61fc	가져옴	dc20166	교육 기금 도외시
+trinket_health_care_fully_funded	d8ae975f00b0	가져옴	dc20166	보건복지 전액 지원
+low_health_care_fully_funded	d8ae975f00b0	가져옴	dc20166	보건복지 전액 지원
+acceptable_health_care_fully_funded	d8ae975f00b0	가져옴	dc20166	보건복지 전액 지원
+good_health_care_fully_funded	d8ae975f00b0	가져옴	dc20166	보건복지 전액 지원
+low_schools_fully_funded	cffa926fd198	가져옴	dc20166	교육 전액 지원
+acceptable_schools_fully_funded	cffa926fd198	가져옴	dc20166	교육 전액 지원
+good_schools_fully_funded	cffa926fd198	가져옴	dc20166	교육 전액 지원
+tanzimat_land_reform	b69cf6c4477f	가져옴	dc20166	오스만 영토법
+tanzimat_land_reform_desc	55c2e3525b15	가져옴	dc20166	오스만 영토법은 오스만 제국의 탄자마트 기간 동안의 체계적인 토지개혁 계획의 시작이었습니다. 그 법률의 이면에 있는 이유는 두 가지였습니다. 1. 세수를 늘리고 2. 해당 지역에 대한 국가의 통제를 강화하기 위함.
+war_economy_ships	1ff98a277fa0	가져옴	dc20166	비상선 건축
+raging_russia	63819e7c5a74	가져옴	dc20166	러시아 민중 분노 고조
+raging_russia_desc	5fbd258e1fd9	가져옴	dc20166	러시아 평민들이 차르국에 점점 더 분노하고 있습니다. 조속히 해결하지 않으면 대규모 반란이 불가피합니다.
+paralyzed_tsardom	ca15e67aa79b	가져옴	dc20166	마비된 정부
+paralyzed_tsardom_desc	30852930d18b	가져옴	dc20166	정부는 국민이 원하는 개혁을 통과시키기를 꺼려하여 국가 불안에 대해 실질적인 조치를 취하지 않고 있습니다.
+missionary_activity	f295f8caf2f5	가져옴	dc20166	선교 활동
+missionary_activity_desc	24996e57685b	가져옴	dc20166	우리나라에서 해외 선교사들이 활동하고 있습니다.
+exploiting_the_land	0beb1f105952	가져옴	dc20166	탐험
+desc_exploiting_the_land	dd6093728dfa	가져옴	dc20166	왕자의 시대(Zemene Mesafint)는 힘들고 위험한 시대입니다. 그래서 모든 통치자들은 비용을 줄이고 가능한 한 주민들로부터 많은 돈을 가져가야 합니다.The time of the Zemene Mesafint is an arduous and perilous time, so all rulers are required to cut costs and take as much money from their population as they can.
+province_small_immigration_boom	68462d7ac808	가져옴	dc20166	지역 이민 붐
+desc_small_immigration_boom	38ef367bbcd0	가져옴	dc20166	이 지방은 사회,경제적 여건 때문에 이민 붐을 겪고 있습니다.
+disunited_country	85fe7a2bb1b9	가져옴	dc20166	분열된 국가
+disunited_country_desc	a282c4593981	가져옴	dc20166	군벌, 지역주의와 범법자들은 우리 나라를 분열시키려 위협합니다. 우리의 인력과 정부의 노력 중 상당 부분은 오로지 우리나라를 유지하기 위한 것입니다. 우리 지배자는 반항적인 군벌에 군사 작전을 자주 벌입니다.Warlords, regionalism and outlaws threaten to rip our country apart. A good part of our manpower and government efforts are directed exclusively to maintain our country together. Our ruler is frequently in campaign against rebellious warlords.
+tewodros_reforms	aa923b7e4c9b	가져옴	dc20166	카사 하일루
+tewodros_reforms_desc	4da859d3d6c0	가져옴	dc20166	우리의 현 지배자인 카사 하일루는 최근 가장 훌륭한 전략가입니다. 그러나 그는 또한 변덕스러운데다 범법자였고, 이는 다른 사람들의 눈에 우리나라를 낮추었습니다.
+colonial_museum_of_natural_history	7d0a5f4cc32e	가져옴	dc20166	자연사 박물관
+colonial_museum_of_natural_history_desc	9c4bd29df77d	가져옴	dc20166	이 지역에 자연사 박물관이 개관했습니다.
+plantation	b8bdd23318e5	가져옴	dc20166	집약 농업과 광산
+low_density_mine	d9ec88231091	가져옴	dc20166	저밀도 광산
+serial_killer	0c7a0fa14552	가져옴	dc20166	마음대로 돌아다니는 연쇄살인범
+silver_age	c93c43e1355d	가져옴	dc20166	백은시대
+silver_age_desc	b4e3234b6f6e	가져옴	dc20166	우리의 훌륭한 지도자는 우리를 더 나은 내일로 인도할 것입니다.
+pancasila	772799d7be39	가져옴	dc20166	판차실라
+bazaari_strike	c52fddbdfeba	가져옴	dc20166	이란인 상인 파업
+bazaari_strike_desc	3f4bf10e2766	가져옴	dc20166	우리 상인들은 모든 활동을 중단했습니다. 경제가 큰 타격을 받고 있습니다.
+exemplary_troops	77252907c974	가져옴	dc20166	모범군
+exemplary_troops_desc	b44b58a2c735	가져옴	dc20166	그들의 재능 혹은 단순한 존재로 인해, 우리의 엘리트 부대는 적에게 기관총을 장전하는 데 필요한 사기가 생겼음을 시사합니다.
+submarine_warfare	11a18655f212	가져옴	dc20166	잠수함 경쟁
+submarine_warfare_desc	1187f89bec20	가져옴	dc20166	우리는 해군의 기술 혁신을 이끌어 적의 심장부에 공포를 불어넣고 있습니다.
+rancho	77f43625f16f	가져옴	dc20166	캘리포니아 오두막집
+reading	cffa2af0a3a6	가져옴	dc20166	독서
+reading_desc	58659b8026f9	가져옴	dc20166	위대한 문학 작품들이 사람들에게 독서의 영감을 불어넣었습니다. 대중은 교육을 받을지도 모릅니다... 끔찍하군요!A great work of literature inspired the people to read. The masses may become educated... The horror!
+hague_convention	679547f2786c	가져옴	dc20166	만국평화회의 비준
+hague_convention_desc	42da265bd676	가져옴	dc20166	우리는 세계의 평화와 안정의 시대로 나아가기 위해 만국평화회의에 서명했습니다.
+camillo_cavour	10a518aa7c0c	가져옴	dc20166	카밀로 카보우르
+camillo_cavour_desc	0c0f10316c24	가져옴	dc20166	훌륭한 장관이 올바른 방법으로 우리나라를 이끌고 있습니다. 현대는 이제 우리 문턱까지 왔습니다. 만세!
+dust_bowl	fe1147caa209	가져옴	dc20166	건조 지대
+emigrant_aid_company	041eecc35a53	가져옴	dc20166	이민지원회사
+bleeding_state	0b8066897354	가져옴	dc20166	출혈 상태
+free_staters_national	75628414cbb5	가져옴	dc20166	자유 이주 금지
+free_staters_national_desc	7d1e3f77a946	가져옴	dc20166	몇몇 자유로운 성향의 정착민 몇 명이 다른 주로의 이주가 금지되여 대중의 소동을 일으켰습니다.
+copperhead_democrats_national	c1d2f5c76922	가져옴	dc20166	노예제 존치 토론
+copperhead_democrats_national_desc	ac1c8616cf0d	가져옴	dc20166	노예제 폐지론자들과 남부의 친노예제 단체들이 노예제의 미래에 대해 토론하고 있습니다.
+underground_railroad_shutdown	06919562579c	가져옴	dc20166	지하철도 폐쇄
+underground_railroad_shutdown_desc	408015c30f1e	가져옴	dc20166	우리나라의 몇몇 지하철도가 폐쇄되었습니다. 이 행위는 미국인들을 기억 속에 신선합니다.
+fugitive_slave	cd5924b73c30	가져옴	dc20166	도주 노예
+fugitive_slave_desc	255abe53f2f2	가져옴	dc20166	도주 노예에 관한 최근의 결정은 아직도 우리 국민들 뇌리에서 잊히지 않고 있습니다.
+abolitionist_pamphlets	bc0282008c8f	가져옴	dc20166	폐지론자의 소책자
+slave_market	c5ff95aa2f64	가져옴	dc20166	노예 시장
+drinking_gourd	f6b5b0d4d0fe	가져옴	dc20166	북두칠성
+fire_eaters	334558e89530	가져옴	dc20166	불을 먹는 자
+yankee_doodle	3b0a573dce63	가져옴	dc20166	양키 두들
+wish_I_was_dixie	dfc8bec1fc48	가져옴	dc20166	딕시의 정체성
+southern_manorialism	026bfec53dfb	가져옴	dc20166	남부의 장원제도
+southern_pride	046bc24af040	가져옴	dc20166	남부의 자존심
+desc_southern_pride	dff0b00f89ac	가져옴	dc20166	딕시들은 그들의 땅과 여성들의 아름다움을 자랑스러워하는 긍지 높은 사람들입니다.
+enclosures	7a308792271b	가져옴	dc20166	인클로저
+desc_enclosures	ad02496ac1ae	가져옴	dc20166	인클로저, 즉 울타리 두르기란 대농장을 만들기 위해 남의 소규모 토지들을 통합하는 법적 절차를 말합니다.
+desc_haussmanns_renovations	51b3b0d74c23	가져옴	dc20166	조르주외젠 오스만이 기획한 파리 개조에는 혼잡하고 건강에 해로운 중세풍 건물 철거, 도로 확장, 공원과 광장의 건설, 파리를 둘러싼 교외의 합병, 하수구 신설, 분수대와 수로의 건설이 포함되어 있었습니다.
+foreign_claims	65efa99c1e3c	가져옴	dc20166	다른 국가의 영유권 주장
+foreign_claims_desc	9bed6bbbc83d	가져옴	dc20166	다른 국가가 이 지역에 영유권을 주장하고 있습니다
+IS_IN_DEFAULT_TO	4ae4dbafe682	가져옴	dc20166	 채무불이행 상태
+IS_NOT_IN_DEFAULT_TO	f32cf13f16f9	가져옴	dc20166	 채무불이행 아님
+warship_commissioned	8af5a75dd2d1	가져옴	dc20166	전함 제공
+warship_commissioned_desc	7d0c1a8192d4	가져옴	dc20166	새로운 외국 전함의 건설, 인도 또는 수취는 복잡한 문제입니다. 선원들은 교육을 받아야 하고, 장교들은 교육을 받아야 하며, 관료적인 서류 작업이 이루어져야 합니다. 때문에 우리가 이 문제에 다시 참여하기 위해서는 시간이 필요합니다.
+sino_portuguese_treaty_of_peking_signataire	66b02ca3853c	가져옴	dc20166	베이징 조약 서명국
+local_distribution_channels_und_electricity	863b272194b7	가져옴	dc20166	소매상 및 전기 조명
+desc_local_distribution_channels_und_electricity	50e391b54b15	가져옴	dc20166	이 지역에서는 새롭고 효율적인 상품 판매 및 재판매를 위한 방식과 구조가 구현되었습니다. 농민들이 자신의 밭과 전등을 자유롭게 사용할 수 있게 되었고, 근로자들도 새롭고 밝은 환경에서 일하게 되어 모든 지역 생산의 효율성을 증대시켰습니다.
+freedom_of_religion	c8de3c963e39	가져옴	dc20166	종교의 자유
+freedom_of_religion_desc	a63d440b5a01	가져옴	dc20166	우리나라에서는 그 누구도 종교를 강요받지 않으며, 소수 종교는 보호를 받습니다.
+repatriation	bf1f48ec348c	가져옴	dc20166	송환
+desc_repatriation	f8f136c4e90a	가져옴	dc20166	난민 캠프, 인구 교환, 대량 추방. 이유가 어떻든 간에 우리는 본국으로 송환할 사람들이 많습니다. 때문에 그들을 위해 더 많은 공간을 확보하고 있습니다.Refugee Camps, population exchanges, mass expulsions. Whatever the reason, we have lots of people to repatriate and because of that we are making more space for them.
+gaslights	398e518118e8	가져옴	dc20166	가스등
+gaslights_desc	4ca3ef21fa82	가져옴	dc20166	가스등의 도입은 작은 방이나 큰 공장의 작업장과 같은 공간에 대한 선입견을 깨뜨렸다. 이는 사람들인 더이상 태양에 의존하지 않아도 된다는 것을 의미합니다
+local_nitroglycerin_and_machine_tools	0f6e929627a1	가져옴	dc20166	기계화된 채굴
+desc_local_nitroglycerin_and_machine_tools	8953d83e3a6b	가져옴	dc20166	이 지역의 채굴 과정은 새로운 폭발물과 함께 새롭고 기계화된 도구로 수행되어 광산의 효율성과 규모를 증가시킵니다.
+modern_sail_ships	7e07364257cb	가져옴	dc20166	현대 항해선
+modern_sail_ships_desc	ad7cb79901ac	가져옴	dc20166	항해선 건조, 장비 및 인원 배치에 현대 기술을 사용하면 더욱 효과적이고 강력한 선박이 가능합니다.
+population_exchange_with_turkey	e91b6dbdea70	가져옴	dc20166	터키 인구 교환
+albania_exchange	3e3851e4a127	가져옴	dc20166	알바니아 인구 교환
+bosnia_exchange	0ea25ac3f784	가져옴	dc20166	보스니아 인구 교환
+montenegro_exchange	f2372e0e8334	가져옴	dc20166	몬테네그로 인구 교환
+southern_serbia_exchange	5be81b22065c	가져옴	dc20166	남세르비아 인구 교환
+macedonia_exchange	44cefd5baf26	가져옴	dc20166	도브루자 인구 교환
+dobrudja_exchange	3e3851e4a127	가져옴	dc20166	알바니아 인구 교환
+bulgaria_exchange	b27028753275	가져옴	dc20166	불가리아 인구 교환
+eastern_rumelia_exchange	3e3851e4a127	가져옴	dc20166	알바니아 인구 교환
+thessalia_exchange	8efe90af3a64	가져옴	dc20166	테살리아 인구 교환
+southern_macedonia_exchange	74ab2b7ea9c1	가져옴	dc20166	남마케도니아 인구 교환
+eastern_macedonia_exchange	7bf28b90e10b	가져옴	dc20166	동마케도니아 인구 교환
+machine_politics	ae4c498bf711	가져옴	dc20166	정치기계
+desc_machine_politics	53933d40cfd7	가져옴	dc20166	정치기계는 본질적으로 정치에서 자신이 영향력을 행사해 소수의 편의를 도모하는 것입니다. 정치기계는 일반적으로 공직을 뇌물로 사용합니다.
+spoil_system	2871d0a0b26e	가져옴	dc20166	엽관제
+desc_spoil_system	8033aaf116b9	가져옴	dc20166	감시기관을 충분히 정비하지 않으면 개인의 재산과 영예를 위해 스스로 권력과 영향력을 행사하게 되고, 궁극적으로는 지역 주민들의 불만도가 상승합니다.
+instigators	65181d198b90	가져옴	dc20166	정치 선동가
+desc_instigators	bd94b0c9239e	가져옴	dc20166	한 지역의 범죄단체들이 과도하게 확장된다면 선동자들은 미쳐날뛸 것입니다. 종국엔 확립된 질서에 악영향을 줄 정도로 많은 관심과 지원을 받을 것입니다.
+kleptocrats	fcf4801a524c	가져옴	dc20166	도둑 정치
+desc_kleptocrats	2d82f1f53379	가져옴	dc20166	도둑 정치는 공직자나 지배계급이 특히 심각하고 체계적인 문제를 안고 있는 정부에 적용되는 용어입니다. 외부 감시가 불가능하거나 존재하지 않는 나라에 제대로 된 통제 기관이 없는 것은 관료들이 도둑 정치인이 될 수 있음을 의미합니다.
+international_zone_modifier	8c45a1ace8be	가져옴	dc20166	국제지구
+international_zone_modifier_desc	769dfe9681aa	가져옴	dc20166	우리나라는 국제 지구로, 무역과 상업의 중심지, 그리고 외국인들이 만날 수 있는 중립지역으로 선포되었습니다.
+international_zone	8c45a1ace8be	가져옴	dc20166	국제지구
+isolationist_foreign_training	2b45e717f5ca	가져옴	dc20166	비효율적인 외국식 훈련
+isolationist_foreign_training_desc	38e7a60fc99c	가져옴	dc20166	이 군사개혁이 효과를 거둘 수도 있지만, 서양 기술에 대한 우리의 경멸이 서양 기술의 완전한 활용을 가로막고 있습니다.
+isolationist_foreign_naval_schools	33fc3153771e	가져옴	dc20166	비효율적인 해군사관학교
+isolationist_foreign_naval_schools_desc	38e7a60fc99c	가져옴	dc20166	이 군사개혁이 효과를 거둘 수도 있지만, 서양 기술에 대한 우리의 경멸이 서양 기술의 완전한 활용을 가로막고 있습니다.
+isolationist_foreign_officers	15e9a869f20d	가져옴	dc20166	비효율적인 외국 장교
+isolationist_foreign_officers_desc	38e7a60fc99c	가져옴	dc20166	이 군사개혁이 효과를 거둘 수도 있지만, 서양 기술에 대한 우리의 경멸이 서양 기술의 완전한 활용을 가로막고 있습니다.
+isolationist_foreign_naval_officers	84c3c262ae6b	가져옴	dc20166	비효율적인 제독
+isolationist_foreign_naval_officers_desc	38e7a60fc99c	가져옴	dc20166	이 군사개혁이 효과를 거둘 수도 있지만, 서양 기술에 대한 우리의 경멸이 서양 기술의 완전한 활용을 가로막고 있습니다.
+naval_school	95264bc305ed	가져옴	dc20166	해군 학교
+desc_naval_school	e9def467d1cf	가져옴	dc20166	상선 회사가 지휘력과 최신 해군기술을 교육하는 해군사관학교를 운영하고 있습니다.
+historical_congo	c78dae2a9964	가져옴	dc20166	역사적 콩고
+neuchatel_crisis_escalated	0f0b6b93623f	가져옴	dc20166	뇌샤텔 위기
+preparations_for_war	ea355950f03d	가져옴	dc20166	전쟁 준비
+preparations_for_war_desc	2097624ff48d	가져옴	dc20166	전쟁이 하루하루 가까워지고 있습니다.
+congo_company	e54dfb2e873f	가져옴	dc20166	콩고 회사
+congo_company_desc	adf58427f685	가져옴	dc20166	콩고 회사는 콩고의 천연자원을 탐구하고 원주민을 부리기 위해 세워졌습니다.
+congo_exploitation	9bf3603797e6	가져옴	dc20166	콩고인 착취
+congo_exploitation_desc	e08848411314	가져옴	dc20166	모든 흑인은 이 남자를 적도의 흑인으로 간주했습니다...
+philantropic_work	d17b7cca3691	가져옴	dc20166	박애 사업
+philantropic_work_desc	c79799b2f103	가져옴	dc20166	우리는 이 나라를 문명화하고 토착민들을 돕고 있습니다.We are guiding this nation in the principles of civilizing and helping the natives.
+refused_gp_deliberation	6b32156153ba	가져옴	dc20166	강대국에 반항
+refused_gp_deliberation_desc	651bc87bcbd0	가져옴	dc20166	우리는 강대국들의 심의에 반대했습니다. 회의에서 내린 결정을 집행하려는 전쟁의 위협이 다가오고 있지만, 만약 우리가 충분한 시간을 버틸 수 있다면, 그들은 우리가 옳다는 것을 인정할지도 모릅니다.
+the_congo_reform_association	14904a33ab92	가져옴	dc20166	콩고개혁협회
+the_congo_reform_association_desc	0582daddfb69	가져옴	dc20166	한 국제 인도주의 단체는 콩고에서의 우리의 식민 정책에 대해 별로 호의적이지 않은 입장을 보이고 있습니다.
+indian_territory	ddb8bc026a4c	가져옴	dc20166	원주민 구역
+indian_territory_desc	3f7580ff6588	가져옴	dc20166	원주민 구역은 미국 정부가 원주민의들을 이주시키기 위해 남겨둔 땅입니다.
+reconstruction	dacb4c2076e0	가져옴	dc20166	복원 정책
+reconstruction_desc	259e8f8851fa	가져옴	dc20166	남북전쟁이 끝난 후, 분열된 우리나라는 재건되어야 합니다.
+cultural_resurgence	1cf1758ee12d	가져옴	dc20166	문화적 재기
+cultural_resurgence_desc	7e5a7596c44e	가져옴	dc20166	이 지역은 옛 문화의 완전한 부활을 경험하고 있습니다
+chinese_treaty_port	24d2ed92ef37	가져옴	dc20166	중국 조약항
+chinese_treaty_port_desc	a6b84e47aa18	가져옴	dc20166	우리는 중국과 조약을 맺고 중국의 항구와 도시에 대한 권리를 획득했습니다.
+negotiating_unequal_treaty	49b341e75cb0	가져옴	dc20166	불평등 조약
+negotiating_unequal_treaty_desc	6f3491b5e305	가져옴	dc20166	우리는 전쟁에서 패했고 서양인들은 문호 개방, 금전적 보상 그리고 심지어 영토의 할양을 요구하며 독수리처럼 밀려왔습니다.
+negotiating_treaty	d89664f7a8f9	가져옴	dc20166	협상 조약
+negotiating_treaty_desc	3f069c15dc67	가져옴	dc20166	우리 외교관들은 패전국과 조약을 협상하고 있습니다.
+negotiating_treaty_two	d89664f7a8f9	가져옴	dc20166	조약 협상 중
+negotiating_treaty_two_desc	3f069c15dc67	가져옴	dc20166	우리 외교관들이 패전국과 조약을 협상하고 있습니다.
+lacks_writing_system	390082b6de66	가져옴	dc20166	표준어 체계 없음
+lacks_writing_system_desc	2eed04c334b9	가져옴	dc20166	우리 사회에는 표준어 체계가 없습니다. 표준어가 없다면, 정부의 조직 구조는 항상 단순할 것입니다.
+penal_colony	0d5dc3fb5426	가져옴	dc20166	형벌 식민지
+penal_colony_desc	7932e292280d	가져옴	dc20166	이 지역에는 형벌 식민지가 있습니다. 하류층 대부분은 죄수이거나 죄수였던 자들이며, 이것은 빈곤의 확산으로 이어집니다.
+divided_society	615f5f4a3b13	가져옴	dc20166	분열된 사회
+divided_society_desc	214929861ce6	가져옴	dc20166	우리 사회는 인종 문제로 깊게 분열되어 있습니다. 도처에 불신과 원한이 깔려 있어 통합에 심각한 지장을 주고 있습니다.
+caudillo_leaders	bedfa5160eb5	가져옴	dc20166	코딜로
+caudillo_leaders_desc	ae92077d5ceb	가져옴	dc20166	코딜로는 남아메리카의 군사 독재자를 뜻하는 단어입니다.
+corrupt_army	70cf55f764c2	가져옴	dc20166	부패한 장교
+corrupt_army_desc	04f9916e6f25	가져옴	dc20166	장교 중 한 명이 패배의 원인을 적의 마법 탓으로 돌렸고, 그것은 원수의 성난 반응을 불러일으켰습니다. 우리 군대의 조직과 보급이 불충분하고, 장교 훈련도 부족하며, 부패가 만연하다는 것은 명백합니다.
+fanatic_army	8518478cfed9	가져옴	dc20166	높은 충성심
+fanatic_army_desc	27846bc5b825	가져옴	dc20166	높은 수준의 기강과 높은 충성심으로 특징지어진 우리 군대는 대의를 위해 싸우기 위해 전국에서 사람들을 모집하고 있습니다. 이 병사들은 우리의 임무를 확고히 믿고 영원한 충성심을 가지고 있습니다.
+irish_poverty	3bf0f77a7135	가져옴	dc20166	아일랜드 빈곤
+animists_run	58308895dcc0	가져옴	dc20166	토속신앙 신도 이주
+hormuz_strait	de8987c3daf3	가져옴	dc20166	호르무즈 해협
+the_french_foreign_legion	bcf6f60405e6	가져옴	dc20166	레지옹 에뜨랑제
+emigration_boom	6069cb102d74	가져옴	dc20166	이민 붐
+emigration_boom_desc	4fd97acb1b72	가져옴	dc20166	우리나라의 생활여건 변화는 국민의 이주를 자극하고 있습니다.
+gold_rush_country	9a0b8f00e52a	가져옴	dc20166	콜드 러시
+gold_rush_country_desc	fb3d21382ea4	가져옴	dc20166	우리나라는 구대륙의 사람들이 우리나라로 몰려오도록 하는 골드 러시를 겪고 있습니다.
+global_baby_boom	838e0d69962f	가져옴	dc20166	베이비 붐
+global_baby_boom_desc	7cd6af04f5da	가져옴	dc20166	우리나라의 생활환경 개선은 전국적으로 베이비붐을 일으키고 있습니다.
+chinese_foreign_training	31fd4fdc5168	가져옴	dc20166	중국의 외국식 훈련
+chinese_foreign_weapons	43085703284e	가져옴	dc20166	중국의 서구식 무기
+chinese_foreign_officers	a1035f758ef9	가져옴	dc20166	중국의 외국 장교
+chinese_foreign_artillery	00070b15e80b	가져옴	dc20166	중국의 서구식 대포
+population_resettlement	2adad99406d8	가져옴	dc20166	주민 재식민
+population_resettlement_desc	506ad478ae84	가져옴	dc20166	우리나라는 시민들을 재식민함으로써 이 지역을 국가에 통합하기 위해 노력하고 있습니다.
+trade_city	aca2fa16c5f4	가져옴	dc20166	무역 도시
+trade_city_desc	ff9d1b8d42b0	가져옴	dc20166	이 지역에 중요한 무역 도시가 위치해있어 많은 경제적 번영을 누리고 있습니다.
+tribute_received	e910b1a4ab9f	가져옴	dc20166	공물 수령
+tribute_received_desc	e75f20f07543	가져옴	dc20166	우리의 속국 중 하나가 우리에게 경의를 표했습니다.
+tribute_paid	b12078a43605	가져옴	dc20166	공물 지불
+tribute_paid_desc	a59b9f04edd2	가져옴	dc20166	우리는 수입의 일부를 종주국에 바쳐야 합니다.
+islamic_law_triggered	b590d7f43e35	가져옴	dc20166	이슬람 율법
+islamic_law_triggered_desc	bfdf1c2e86f6	가져옴	dc20166	이슬람 율법은 이제 우리 사회의 기본법규가 되었습니다. 그것은 범죄, 정치, 경제뿐만 아니라 성관계, 위생, 식이요법, 기도, 일상 에티켓과 금식 같은 개인적인 문제들을 다룹니다.
+deportation_underway	e044f5af5302	가져옴	dc20166	국외 추방
+deportation_underway_desc	c5c08e1a1af1	가져옴	dc20166	"다른 문화에 속한 사람들이 이 나라를 떠나도록 ""장려하고"" 있습니다."
+treaty_port	d510fdbd8cee	가져옴	dc20166	조약항
+treaty_port_desc	fa842cc25b4c	가져옴	dc20166	외국 정부에 양도돼 중국과 다른 나라를 잇는 무역의 중심입니다.
+drained_marsh	2d8082626b44	가져옴	dc20166	배수된 습지
+drained_marsh_desc	8b404c234240	가져옴	dc20166	이 습지대는 배수되어 결과적으로 더 살기 편합니다.
+backed_down_on_promise	3c49474fe529	가져옴	dc20166	약속 취소
+backed_down_on_promise_desc	70c4f37c51ef	가져옴	dc20166	우리 정부는 우리 주민에 대한 하나 이상의 중요한 약속을 어겼습니다.
+highlander_raids	fa6a2ab1d0aa	가져옴	dc20166	산악지역인 급습
+highlander_raids_desc	34916191c5d8	가져옴	dc20166	산악지역인들이 우리 지역을 약탈하고 있습니다.
+jewish_farms	f99a3c5f3e7d	가져옴	dc20166	유대인 농장
+jewish_farms_desc	5180e85966d3	가져옴	dc20166	이스라엘로 이주한 유대인들은 삼림파괴, 토양침식, 방치에 의해 많은 것들이 대부분이 반건조인 땅을 구입했습니다. 그들은 바위 밭을 개간하고, 테라스를 건설하고, 목초지를 배수하고, 숲을 다시 가꾸고, 토양 침식을 막고, 염분을 빨아들이기 시작했습니다. 독립 이후, 경작 중인 총 면적은 408,000 에이커(1,650 km2)에서 1,07,000 에이커(4,300 km2)로 증가했고, 농업 공동체의 수는 400에서 725 에이커로 증가했다. 농업생산은 인구증가율보다 3배나 많은 16배 성장했습니다.
+monument_under_construction	ff586e3fdeb9	가져옴	dc20166	공사 중
+monument_under_construction_desc	58bdd9bdbac4	가져옴	dc20166	우리는 국가의 위대함을 축하하기 위한 위대한 계획을 실행하고 있습니다.
+law_changed_by_force	56895ca7e2ca	가져옴	dc20166	법 개정
+law_changed_by_force_desc	e5376075c8b1	가져옴	dc20166	우리는 상원을 압박하여 시급한 개혁을 통과시켰습니다.
+ils_ne_passeront_pas	677c99d986cb	가져옴	dc20166	그들은 통과하지 못하리라!
+ils_ne_passeront_pas_desc	677c99d986cb	가져옴	dc20166	그들은 통과하지 못하리라!
+democratic_nation	1a3bb9170475	가져옴	dc20166	완전한 민주주의 국가
+democratic_nation_desc	0fad551bc265	가져옴	dc20166	우리는 국가를 완전히 민주적인 수준까지 개혁했습니다.
+wahhabism_in_nejd	11a20729a69a	가져옴	dc20166	와하브파
+wahhabism_in_nejd_desc	007801420bcb	가져옴	dc20166	"와하브파 교리의 ""중심 사상""은 무슬림을 자칭하지만 무시받는 ""이슬람의 바깥""을 인정하는 것이었습니다. 여기에는 문맹, 베두인 뿐만 아니라 시아파, 수피파, 오스만 제국도 포함했습니다."
+russian_army	fe2b9a70f1b6	가져옴	dc20166	러시아 육군
+russian_army_desc	b19a6899c078	가져옴	dc20166	러시아 육군은 유럽에서 가장 큰 육군이 될 수도 있지만, 보급과 조직력이 부족합니다.
+landlocked_nation	3c7f98eff339	가져옴	dc20166	내륙 국가
+landlocked_nation_desc	58f046d49676	가져옴	dc20166	우리 나라는 바다에 접근할 수 없어서 수입 비용이 크게 증가합니다.
+fundamentalist_sympathies	61373ed787c2	가져옴	dc20166	이슬람 근본주의자
+fundamentalist_sympathies_desc	1318e4314505	가져옴	dc20166	이슬람 근본주의자들이 지역민들을 선동하고 있습니다.
+new_constitution	e14225a8bc23	가져옴	dc20166	새 헌법
+new_constitution_desc	d2200e2a8575	가져옴	dc20166	우리나라는 새로운 헌법을 발표하여 투표권과 시민권을 보장해 혁명의 불길을 진압했습니다.
+rise_of_a_nation	4aee3b77ee03	가져옴	dc20166	국가의 부상
+rise_of_a_nation_desc	4b856c0601b0	가져옴	dc20166	우리의 자랑스러운 나라는 자유로우며 우리의 문화는 다시 꽃을 피웁니다.
+sounds_dues_toll	43f28eb7c89b	가져옴	dc20166	외레순 통행료
+sounds_dues_toll_desc	656f180261e8	가져옴	dc20166	외레순 통행료는 16세기와 17세기 덴마크의 국가 수입의 3분의 2에 해당하는 통행료입니다.
+hunger_riots	4a698323a0e6	가져옴	dc20166	굶주린 자들의 폭동
+desc_hunger_riots	a4b2d9e09587	가져옴	dc20166	빈민들이 심각한 어려움을 겪으며 경찰력이 없고 범죄와의 전쟁에 쓸 예산이 적은 지역은 시위가 걷잡을 수 없게 되어 노골적인 폭동에 휩쓸리게 됩니다.
+preparations_to_kill_desc	d63de99b1038	가져옴	dc20166	우리는 우리나라의 소수 문화 문제를 해결하고 있습니다. 소수 문화에 속한 이들은 집단수용소에 배치되어 자신들의 운명을 기다리고 있습니다.
+small_but_efficient	8c80ac4c065f	가져옴	dc20166	강소국
+small_but_efficient_desc	dd4572e5601d	가져옴	dc20166	우리나라는 작습니다. 그러나 이는 운영하기 쉬움을 의미합니다.
+mass_graves	3dd22da793fa	가져옴	dc20166	집단 사망
+mass_graves_desc	ca4285164266	가져옴	dc20166	이 주는 많은 사망자를 낸 폭력 사태가 발생했습니다.
+own_kiel_canal	425fd72fdc3d	가져옴	dc20166	킬 운하
+own_kiel_canal_desc	8d4ac87566ff	가져옴	dc20166	덴마크 주변을 항해할 필요 없이 발트해과 북해를 연결하는 킬 운하를 소유하고 있으며, 통행료를 받습니다.
+own_suez_canal	5604c96ac77e	가져옴	dc20166	수에즈 운하
+own_suez_canal_desc	a2fd94681eb3	가져옴	dc20166	아프리카를 돌 필요 없이 지중해와 홍해를 연결하는 수에즈 운하를 소유하고 있으며, 통행료를 받습니다.
+own_panama_canal	fe151e567068	가져옴	dc20166	파나마 운하
+own_panama_canal_desc	41b3c1c56e89	가져옴	dc20166	남아메리카를 돌 필요 없이 태평양과 대서양을 연결하는 파나마 운하를 소유하고 있으며, 통행료를 받습니다.
+assegai	b9f582fb87ef	가져옴	dc20166	대부대
+assegai_desc	9ed9961c950c	가져옴	dc20166	투창, 연령 계급 연대 체계, 포위 전술과 같은 군사 혁신은 줄루를 남아프리카와 동남아프리카에서 가장 강력한 국가로 만드는 데 도움을 주었습니다.
+will_influence_elections	9f9b5e0600a6	가져옴	dc20166	다음 선거
+will_influence_elections_desc	fd2fc5555756	가져옴	dc20166	우리는 올해 선거를 따르고 있습니다.
+let_the_chips_fall	ab8c83766b9d	가져옴	dc20166	선거 무관심
+let_the_chips_fall_desc	5ad455fb887f	가져옴	dc20166	우리는 올해 선거에 참여하지 않습니다.
+the_big_army	2e92ff67a051	가져옴	dc20166	대군
+the_big_army_desc	06c5e66e7257	가져옴	dc20166	우르키사 장군은 로사스를 물리치기 위해 우루과이와 전국 각지의 자원 봉사자들과 타협해 대군를 모으고 있습니다.
+the_big_ben	e1c03084c64d	가져옴	dc20166	빅벤
+the_big_ben_desc	2d059613f744	가져옴	dc20166	빅벤은 런던에서 항상 제 시간에 종을 울립니다.
+bigben_construction	954fd1ee588a	가져옴	dc20166	웨스트민스터 궁전 재건
+bigben_construction_desc	4474e8444b28	가져옴	dc20166	웨스트민스터 궁전은 거대한 시계탑과 함께 재건되고 있습니다.
+eiffel_tower_construction	0bb85b5981ae	가져옴	dc20166	에펠탑 공사 중
+eiffel_tower_construction_desc	f2e6b88adc7b	가져옴	dc20166	위대한 우리나라는 웅장한 탑을 건설하기 위해 자원과 노동자들을 쏟아붓고 있습니다.
+eiffel_torre_construction	bb961b43e525	가져옴	dc20166	에펠탑 건설 중
+eiffel_torre_construction_desc	f2e6b88adc7b	가져옴	dc20166	우리의 위대한 국가는 웅장한 탑을 건설하기 위해 자원과 노동력을 투입하고 있습니다.
+suez_canal_construction	e90e39459229	가져옴	dc20166	수에즈 운하 건설 중
+kra_canal_construction	113b068821a6	가져옴	dc20166	크라 운하 건설 중
+suez_canal_construction_desc	eb3e84b7d851	가져옴	dc20166	위대한 우리나라는 웅장한 탑을 건설하기 위해 자원과 노동자들을 쏟아붓고 있습니다.
+kiel_canal_construction	a6a1db2d10fe	가져옴	dc20166	킬 운하 건설 중
+kiel_canal_construction_desc	eb3e84b7d851	가져옴	dc20166	위대한 우리나라는 웅장한 탑을 건설하기 위해 자원과 노동자들을 쏟아붓고 있습니다.
+panama_canal_construction	b3534c411d69	가져옴	dc20166	파나마 운하 건설 중
+panama_canal_construction_desc	eb3e84b7d851	가져옴	dc20166	위대한 우리나라는 웅장한 탑을 건설하기 위해 자원과 노동자들을 쏟아붓고 있습니다.
+kinda_bad_badboy	b7236c715f91	가져옴	dc20166	국제 제재
+kinda_bad_badboy_desc	870b232a154f	가져옴	dc20166	우리는 세계의 안전과 힘의 균형에 위협이 된다고 여겨져 국제 제재를 받고 있습니다.
+solano_lopez_industrialization	2e0eaaa57422	가져옴	dc20166	솔라노 로페스 공업화
+solano_lopez_industrialization_desc	dd851f1ffa4e	가져옴	dc20166	카를로스 솔라노 로페스는 권좌에 오른 후 산업화 및 군국화라는 공격적인 계획을 실행했는데, 여기에는 부실 산업 퇴출, 군비 지출 최소화, 생산성에 대한 강한 집중 등이 포함되었습니다.
+bad_badboy	6c8b07443283	가져옴	dc20166	국제적 고립
+bad_badboy_desc	707e55886fd0	가져옴	dc20166	많은 나라를 적으로 돌렸고, 이제 세계 대부분의 나라들은 우리를 국제적인 위협으로 간주합니다. 그들은 우리나라를 고립시키려 합니다.
+north_coalition	933333e55a3b	가져옴	dc20166	대군
+north_coalition_desc	af1004b1c0cf	가져옴	dc20166	엔트레리오스의 우르키사 장군이 로사스에 대항하여 대규모 병력을 모으고 있으며 몇몇 지역에서는 그를 지원하겠다고 약속했습니다.
+organic_statute	266d2289248a	가져옴	dc20166	폴란드 왕국 조직법
+organic_statute_desc	505e7d2919d4	가져옴	dc20166	폴란드 왕국 조직법은 1830년의 폴란드 봉기 후 1815년의 헌법을 대체하기 위해 1832년 니콜라이 1세가 상트페테르부르크에서 발표한 법입니다. 비록 폴란드의 국회와 군대는 폐지되었지만, 지방 의회는 존속할 수 있었습니다.
+francia_utopia	15adc941e700	가져옴	dc20166	프란시아의 유토피아
+francia_utopia_desc	7fc48430a9e6	가져옴	dc20166	파라과이의 독재자 프란시아는 프랑스 혁명적 이상으로부터 영감을 받아 사회 계약론에 기초한 유토피아 국가를 만드려 했습니다. 그는 국민들의 평등을 위해 노력했지만, 무자비하게 반대파를 탄압하거나 투옥했으며 경찰을 큰폭으로 늘리기도 했습니다. 고립주의자인 그는 외부 세력의 영향 없이 나라를 통치했습니다.
+colorado_sympathies	75a2c0ba3e6e	가져옴	dc20166	콜로라도당 소요
+colorado_sympathies_desc	9a45107b59cb	가져옴	dc20166	이 지역은 콜로라도당의 영향권에 있어 곧 문제를 일으킬 것 같습니다.
+blanco_sympathies	a41b8e72e624	가져옴	dc20166	블랑코당 소요
+blanco_sympathies_desc	ba46bc51eb7a	가져옴	dc20166	이 지역은 블랑코당의 영향권에 있어 곧 문제를 일으킬 것 같습니다.
+rivera_reforms	aa91884bbd45	가져옴	dc20166	리베라의 개입
+rivera_reforms_desc	3a497b07c026	가져옴	dc20166	프룩투오소 리베라는 승리 후 몬테비데오에 입성하여 권력을 장악했습니다. 그는 이 권력을 잘 이용하려 합니다.
+prussia_disagrees	c611a168c7b7	가져옴	dc20166	프로이센이 빈 조약에 서명합니다
+russia_disagrees	43fba0ae3197	가져옴	dc20166	러시아가 빈 조약에 서명합니다
+krakow_uprising	33714b5b911b	가져옴	dc20166	윙드 후사르가 곧 일어설 것입니다.
+polish_spirit	8e42b4863122	가져옴	dc20166	폴란드인 정서
+polish_spirit_desc	b9fde766e89e	가져옴	dc20166	크라쿠프의 혁명이 성공하자 도처의 폴란드인들은 다시 한번 통일된 독립 폴란드를 요구하고 있습니다.
+official_nationality	b7efa757fc9d	가져옴	dc20166	공식 민족 선전
+official_nationality_desc	c3abc2f2d550	가져옴	dc20166	정교회, 전제 정치, 민족은 러시아의 차르 니콜라이 1세의 정책 기조입니다.
+orthodoxy_autocracy_nationality	e08485f77165	가져옴	dc20166	정교회, 전제 정치, 민족!
+orthodoxy_autocracy_nationality_desc	b16e95163cdb	가져옴	dc20166	공식적인 민족 정책은 효력을 발휘해 동화를 가속화하고 있습니다.
+communists_ruling	22b9e1d4bab9	가져옴	dc20166	자본가의 몰락!
+communists_ruling_desc	f20f8a6c308d	가져옴	dc20166	우리나라는 무산계급의 통치 하에 있습니다. 이제 자본자의 자리는 없습니다!
+soviet_agitation	c779dbfdd9c0	가져옴	dc20166	차르 전제 정치
+soviet_agitation_desc	fd7cc54201a3	가져옴	dc20166	전쟁의 고난, 러시아의 기술적 후진성, 그리고 차르 전제 정치의 억압은 우리의 국민과 자원을 고갈시키고 있습니다. 우리는 차르 전제 정치의 종말을 볼 수 있을까요?
+white_desorganisation	2a91a388f784	가져옴	dc20166	지도력 부재
+white_desorganisation_desc	e24bf1bae340	가져옴	dc20166	러시아 내전에서 백군은 적군에 대항했습니다. 하지만 그들의 분열과 불화는 그들의 노력을 물거품으로 만들었습니다!
+install_communist_gov_sov	75f08d1a8bdf	가져옴	dc20166	공산주의 정부 수립
+install_communist_gov_sov_desc	c682e2d3d5ac	가져옴	dc20166	공산주의 정부를 수립합니다.
+install_communist_gov_sov_setup	b8e3be949e62	가져옴	dc20166	공산주의 정부를 수립합니다. 이 목표를 달성하면 목표 국가는 자동적으로 우리 영향권에 추가되며 동시에 위성국이 됩니다.
+install_communist_gov_sov_short	75f08d1a8bdf	가져옴	dc20166	공산주의 정부 수립
+human_research_modifier	64dade2ffc2a	가져옴	dc20166	연구 가속
+SOV_communists	36bec0d01c79	가져옴	dc20166	볼셰비키
+SOV_communists_2	8bfa9851a413	가져옴	dc20166	트로츠키파
+kobu_gattai_desc	9239a15a3199	가져옴	dc20166	고부가타이, 우리말로 공무합체란 막부와 황실 간의 정치적 협력을 증대해 막부 내부의 반대파들을 달래려 한 에도 막부의 정책입니다.
+sakoku	a9da898e528c	가져옴	dc20166	쇄국
+sakoku_desc	53fcfe226d67	가져옴	dc20166	'나라를 걸어잠긂'를 의미하는 쇄국은 외국인이 일본에 입국할 수 없게 하는 정책입니다. 일본은 에도 막부의 치세인 17세기부터 국가를 고립된 상태로 유지했습니다.
+tozama_daimyo	1660decb3467	가져옴	dc20166	도자마 다이묘
+fudai_daimyo	fd27a5039e90	가져옴	dc20166	후다이 다이묘
+tenpo_famine	ab5c9732e54f	가져옴	dc20166	텐포 대기근
+tenpo_famine_desc	b3a210a45886	가져옴	dc20166	추운 날씨와 홍수로 인한 기근이 일본을 황폐화시키고 있습니다.
+shinsengumi_policing	58467e87855b	가져옴	dc20166	신선조 치안 유지
+shinsengumi_policing_desc	b298eaf88c3e	가져옴	dc20166	쇼군의 명령에 따라 낭인들로 구성된 군경 조직이 거리를 순찰합니다. 그들은 쇼군의 정당성에 반하는 어떠한 선동적 활동도 단속하려 합니다.
+shinsengumi_revolt	023fef25b18a	가져옴	dc20166	신선조 반란
+shinsengumi_revolt_desc	31384da868f9	가져옴	dc20166	반동 사상의 온상이었던 신선조가 쇼군에게 반기를 들었습니다. 그들은 우리나라가 점차 자유주의와 일반적인 정치적 좌파로 기우는 것에 분개하고 있습니다.
+ikedaya_aftermath	306de22244f3	가져옴	dc20166	이케다야 사건의 여파
+ikedaya_aftermath_desc	b93b3deacae5	가져옴	dc20166	이케다야 사건은 교토의 민심을 동요시켰고 다른 공개적인 불안의 징후들로 이어졌습니다.
+pressuring_japan	66a4b06b196c	가져옴	dc20166	일본에 외교적 압력 행사
+pressuring_japan_desc	579ae654aaff	가져옴	dc20166	일본은 현재 우리의 통제 하에 있으며, 우리의 함포 외교의 충격에서 휘청거리고 있습니다.
+sending_embassy	1a33e5d4d3dd	가져옴	dc20166	사절단 파견 중
+sending_embassy_desc	bf1d2bbbf61f	가져옴	dc20166	서구로 향하는 사절단이 가고 있습니다. 우리는 그들로부터 최선의 결과가 있기를 바랍니다.
+port_opening_delayed	03bc1a6624de	가져옴	dc20166	개항 지연
+port_opening_delayed_desc	b43eea41023e	가져옴	dc20166	유럽과의 성공적인 외교 덕분에 이 항구의 외국 무역 개항이 연기될 것입니다. 이제 시간을 벌 수 있습니다.
+opened_port	7e5fa39e677d	가져옴	dc20166	개항된 항구
+opened_port_desc	9a3b970210f4	가져옴	dc20166	우리 도시의 항구가 대외 무역을 위해 개방되었습니다. 이는 상업 이익 증가라는 장점이 있지만, 외국인을 경계하는 현지인들의 불안이라는 단점도 수반합니다.
+protest_dances	b1e185df8f86	가져옴	dc20166	에에자나이카 춤
+protest_dances_desc	e567dc0161c8	가져옴	dc20166	혼란스러운 항의의 춤이 우리 도시를 소란스럽게 만들고 있습니다.
+dentoudou	645316cc3277	가져옴	dc20166	전통도
+dentoudou_desc	cdafa93962d8	가져옴	dc20166	"""전통의 길""이라는 뜻의 전통도는 일본 사회와 문화의 전통적인 측면을 서구의 영향으로부터 보호하기 위해 정부가 승인한 정책입니다. 그 집행은 막연하게 정의되어 있지만, 그 결과 일본은 문화적으로 거의 시간이 멈춘 상태입니다. 현지인들은 기모노를 입고, 사무라이의 촌마게 스타일로 머리를 꾸미며, 변함없이 한일 양식의 건축물에서 거주하고, 일본 전통 매체를 소비합니다. 반면 일본의 정부와 군사 구조는 서구화되었으며, 기술과 산업은 빠르게 발전하고 있습니다."
+emperor_meiji	ba984e9f5a19	가져옴	dc20166	메이지 천황
+japonisme	a49aab2ea5e4	가져옴	dc20166	자포니즘
+japonisme_desc	8717325a368d	가져옴	dc20166	서구는 우리 문화와 사회에 대한 호기심과 감사를 표하며, 그들의 예술 작품에서 자주 영감을 얻고 있습니다. 이로 인해 일본은 전 세계 동양 국가 중 전례 없는 수준의 위상에 도달할 수 있었으며, 우리가 서구인이 아니라는 이유로 가졌던 일부 부정적인 인상을 불식시켰습니다. 일본 문화는 전 세계를 휩쓸 잠재력을 가지고 있습니다.
+seifukuron	fff72a53566d	가져옴	dc20166	정국론
+seifukuron_desc	a7d26f520c74	가져옴	dc20166	사무라이들을 달래기 위해 우리 정부는 이제 침략 전쟁에 더 개방적입니다. 우리는 사무라이들에게 싸울 적을 제공함으로써 그들이 불안정한 시기에도 국가에 충성할 수 있기를 바라며, 더 빠르게 전쟁 명분을 만들어낼 것입니다.
+supports_imperial_edict	f78f3532fc33	가져옴	dc20166	외국인 추방령 지원
+angered_by_bakufu	0e8da50e4c73	가져옴	dc20166	막부의 분노
+rangaku	e2c617d5ecc0	가져옴	dc20166	난학
+rangaku_desc	3d2bce15f82e	가져옴	dc20166	'화란(네덜란드)의 학문'을 의미하는 난학은 일본이 데지마라는 인공섬에서 네덜란드와 접촉해 개발한 서양의 지식들을 말합니다. 일본은 쇄국 정책을 유지하면서도 네덜란드와는 교역을 유지해 서양의 기술과 의학을 계속 접할 수 있었습니다.
+ansei_purge	a267b017559c	가져옴	dc20166	안세이 대옥
+meddled_in_foreign_affairs	2c2bc9d96f8f	가져옴	dc20166	외무 간섭
+no_freedom	37262efa8b6a	가져옴	dc20166	자유 시도
+no_freedom_desc	fda59eb16dbd	가져옴	dc20166	외국의 지배에서 벗어나려고 노력했으나 실패하고 말았습니다. 다른 기회가 올 때까지 기다려야 합니다. 지금으로서는 그들이 우리를 유심히 지켜보고 있기 때문입니다.
+rich_needs_1	a8d9adfcdcd0	가져옴	dc20166	열악한 생활 여건 - 상류층 II
+rich_needs_2	eac43a2e1f9a	가져옴	dc20166	열악한 생활 여건 - 상류층 I
+rich_needs_3	1ab3ceb1b7ba	가져옴	dc20166	좋은 생활 여건 - 상류층 I
+rich_needs_4	b13f9ebd6134	가져옴	dc20166	좋은 생활 여건 - 상류층 II
+rich_needs_5	37301ec17a76	가져옴	dc20166	좋은 생활 여건 - 상류층 III
+rich_needs_6	d9808661ea6f	가져옴	dc20166	좋은 생활 여건 - 상류층 IV
+rich_needs_7	4a7b17e67af2	가져옴	dc20166	좋은 생활 여건 - 상류층 V
+rich_needs_8	63ba59039bcf	가져옴	dc20166	좋은 생활 여건 - 상류층 VI
+rich_needs_9	9d796d708306	가져옴	dc20166	좋은 생활 여건 - 상류층 VII
+rich_needs_10	92e89ccc7f7d	가져옴	dc20166	좋은 생활 여건 - 상류층 VIII
+middle_needs_1	6e54d7e6955a	가져옴	dc20166	열악한 생활 여건 - 중산층 II
+middle_needs_2	fb69bc564e01	가져옴	dc20166	열악한 생활 여건 - 중산층 I
+middle_needs_3	b8fd98f0346d	가져옴	dc20166	좋은 생활 여건 - 중산층 I
+middle_needs_4	785c822b59d9	가져옴	dc20166	좋은 생활 여건 - 중산층 II
+middle_needs_5	4b65a19e8566	가져옴	dc20166	좋은 생활 여건 - 중산층 III
+middle_needs_6	cc82c35f2498	가져옴	dc20166	좋은 생활 여건 - 중산층 IV
+middle_needs_7	3bc062e7ae50	가져옴	dc20166	좋은 생활 여건 - 중산층 V
+middle_needs_8	b03b69796147	가져옴	dc20166	좋은 생활 여건 - 중산층 VI
+middle_needs_9	aeb496241b19	가져옴	dc20166	좋은 생활 여건 - 중산층 VII
+middle_needs_10	9abc2d3abbd1	가져옴	dc20166	좋은 생활 여건 - 중산층 VIII
+poor_needs_1	11eb834e8172	가져옴	dc20166	열악한 생활 여건 - 하류층 I
+poor_needs_2	171abe4d19bd	가져옴	dc20166	열악한 생활 여건 - 하류층 II
+poor_needs_3	188c91db42c3	가져옴	dc20166	좋은 생활 여건 - 하류층 I
+poor_needs_4	d17029270fff	가져옴	dc20166	좋은 생활 여건 - 하류층 II
+poor_needs_5	5d039169f46d	가져옴	dc20166	좋은 생활 여건 - 하류층 III
+poor_needs_6	55af426031b4	가져옴	dc20166	좋은 생활 여건 - 하류층 IV
+poor_needs_7	405c70b161ce	가져옴	dc20166	좋은 생활 여건 - 하류층 V
+poor_needs_8	b02078f009d8	가져옴	dc20166	좋은 생활 여건 - 하류층 VI
+poor_needs_9	1002b4f9e209	가져옴	dc20166	좋은 생활 여건 - 하류층 VII
+poor_needs_10	a43d306cf18c	가져옴	dc20166	좋은 생활 여건 - 하류층 VIII
+whaling_centre	6e095b00befa	가져옴	dc20166	중요한 고래잡이 중심지
+whaling_centre_desc	0a8b8fd1b794	가져옴	dc20166	이 주는 고래잡이 산업에 매우 중요합니다.
+gauchos_and_sheep	6044598ba1c5	가져옴	dc20166	가우초와 양치기
+patagonia_wool_boom	2142b9567011	가져옴	dc20166	파타고니아 양모 붐
+french_blockade	cdc6494852f5	가져옴	dc20166	프랑스의 봉쇄
+french_blockade_desc	82395f57052c	가져옴	dc20166	프랑스군이 우리 항구를 봉쇄하고 PBC와의 전쟁에서 항복할 것을 요구하고 있습니다.
+embalse	70ddc4014ab9	가져옴	dc20166	저수지
+embalse_desc	08cedc689156	가져옴	dc20166	일자리와 에너지를 제공하고 홍수를 막아주는 댐은 진정 우리 땅의 축복입니다.
+aviation_school	4b3a3eb85314	가져옴	dc20166	군사 비행 학교
+aviation_school_desc	ba6abb466746	가져옴	dc20166	우리 주 중 한 곳에 군사 비행 학교가 설립되어 국가의 군사 발전에 큰 도움을 주고 있습니다.
+caja_conversion	f5a4340c14ef	가져옴	dc20166	통화국
+caja_conversion_desc	66846baefc1b	가져옴	dc20166	"국가적 발행 문제를 정리하고 ""Caja de Conversion""이라 불리는 법정 통화의 유통과 점진적인 상환을 담당하기 위해 설립된 금융 기관이 세워졌습니다."
+radio_argentina	d971a0e80d33	가져옴	dc20166	라디오 아르헨티나
+radio_argentina_desc	a2b869694198	가져옴	dc20166	우리나라는 세계 최초의 정규 라디오 방송 프로그램을 시작하여 오락뿐만 아니라 정보와 뉴스의 흐름을 크게 개선했습니다.
+opera_house	8e8c61c30482	가져옴	dc20166	명망 있는 오페라 하우스
+opera_house_desc	ff584a59cd71	가져옴	dc20166	세계 최고의 오페라 하우스 중 하나가 이 주에 있습니다.
+magellan_strait	564ddc760999	가져옴	dc20166	마젤란 해협
+magellan_strait_desc	11e6c5b61bcd	가져옴	dc20166	이 주는 마젤란 해협의 해안에 위치해 있어 대서양과 태평양을 횡단하는 모든 선박에 중요한 무역 허브입니다.
+magellan_strait_owner	feb731221488	가져옴	dc20166	마젤란 해협
+magellan_strait_owner_desc	781f71d97f78	가져옴	dc20166	우리는 태평양과 대서양을 잇는 유일한 통로인 마젤란 해협을 장악하고 있으며, 그 통행료의 배당금과 소유에 따른 영광을 누립니다.
+rhode_island_voting	f8623a2e18aa	가져옴	dc20166	식민지 헌법
+rhode_island_voting_desc	8980ba3754fa	가져옴	dc20166	로드아일랜드의 헌법은 1663년에 작성되었으며, 최소 134달러 가치의 토지를 소유한 남성에게만 투표를 허용합니다.
+godeken_colonies	8cfd13a97eb1	가져옴	dc20166	요한 괴켄의 식민지
+godeken_colonies_desc	f7b7c1523158	가져옴	dc20166	"요한 ""후안"" 괴켄으로 알려진 독일인 이민자에 의해 여러 식민지가 세워졌으며, 이는 지역의 삶의 질과 인구를 크게 증가시켰습니다."
+mazorca	bd9f5c380548	가져옴	dc20166	마소르카
+mazorca_desc	5b068d2614ee	가져옴	dc20166	마소르카는 후안 마누엘 드 로사스를 위해 봉사했던 경찰 조직이었습니다. 로사스의 반대 세력에 대한 협박, 억압, 폭력 행위가 특징이었습니다.
+argie_college	a0f8871fd5a0	가져옴	dc20166	아르헨티나 대학 개혁
+argie_college_desc	ecd1cdd48562	가져옴	dc20166	아르헨티나 대학 개혁은 이폴리토 이리고옌 대통령 재임 기간 동안 학생 운동에 의해 초래된 대학의 전반적인 현대화, 특히 민주화 경향이었습니다. 이 사건은 코르도바에서 시작되어 아르헨티나 전역으로 퍼졌고, 이후 라틴 아메리카 대부분으로 확산되었습니다.
+parana_development	9f9912cf3aa9	가져옴	dc20166	파라나 강 개발
+parana_development_forever	9f9912cf3aa9	가져옴	dc20166	파라나 강 개발
+parana_development_forever_desc	8e642671ee81	가져옴	dc20166	우리는 메소포타미아 지역을 중심으로 국가 발전에 집중적으로 투자하여 현지의 삶의 질을 크게 개선했습니다.
+japanese_dual_monarchy	3593ee3ed763	가져옴	dc20166	일본 이중 군주제
+japanese_dual_monarchy_desc	cabdf3fceb63	가져옴	dc20166	쇼군과 천황이 동등하게 강력한 통치자로서 일본을 다스리며, 누가 일본의 유일한 지도자가 될 자격이 있는지에 대한 추가적인 갈등을 방지합니다. 이는 쇼군이 천황의 군대 수장이었고 천황이 내무를 담당했던 옛 시절의 세력 균형 상태로 되돌아가는 것입니다.
+ceremonial_emperor	c353ce2d0336	가져옴	dc20166	의전적 천황
+ceremonial_emperor_desc	3e3dbee7137a	가져옴	dc20166	일본 천황은 공식적으로 어떠한 실권도 없는 의전적 지위로 격하되었습니다. 이는 천황이 정부를 장악하기 위해 배후에서 연합을 결성하는 것을 방지하기 위한 마지막 수단으로 취해졌습니다.
+horse_railway	611f7a66bca2	가져옴	dc20166	마사 철도
+removed_pm_cd	0becf0444c73	가져옴	dc20166	총리 재임 대기시간
+removed_pm_cd_desc	8e29a9eec855	가져옴	dc20166	총리를 너무 자주 바꿀 수 없습니다. 정부가 취약해지기 때문입니다.
+querimonia	8f9febe4ed9e	가져옴	dc20166	케리모니아
+foreign_imperial_examination	76e8384749c4	가져옴	dc20166	외국식 과거 제도
+foreign_imperial_examination_desc	d36173f8865f	가져옴	dc20166	우리는 과거 제도를 폐지했으며, 이제 우리의 시험은 외국인 장교들에 의해 수행됩니다.
+reforming_to_dnb	f18eee92410f	가져옴	dc20166	다뉴브 연맹으로의 개혁
+reforming_to_dnb_desc	1f91736f9e7f	가져옴	dc20166	우리는 다뉴브 연맹이 되기 위해 제도를 개혁하고 있습니다.
+hebrew_revival	3426e93fd371	가져옴	dc20166	히브리어 부활
+hebrew_revival_desc	6ea9d88151ab	가져옴	dc20166	현대적으로 부활한 형태의 히브리어를 공식 언어 및 일상 언어로 사용함으로써, 우리는 모든 문화적, 언어적 배경을 가진 유대인들을 새로운 이스라엘 사회로 통합하고 있습니다.
+standing_army_bach	cacdb596ac4f	가져옴	dc20166	상비군 군인
+standing_army_bach_desc	d3ad7a429f4f	가져옴	dc20166	바흐의 오스트리아군 개혁은 상비군에 대한 집중도와 준비된 병영 개발을 크게 증가시켰지만, 예비 장비 비축과 산업에는 눈에 띄는 손실을 가져왔습니다.
+fawning_army_bach	ccb659b21abe	가져옴	dc20166	아첨하는 밀고자 군대
+fawning_army_bach_desc	10ffe3fd49c0	가져옴	dc20166	바흐의 경찰 개혁은 인기는 매우 없지만 원치 않는 담론을 억제할 수 있는 성공적인 비밀경찰 부대를 탄생시켰습니다.
+france_land_crisis	2f35b49aab41	가져옴	dc20166	프랑스 토지 위기
+france_land_crisis_desc	79d705e67d0f	가져옴	dc20166	프랑스 귀족들이 프랑스 국가 전역에서 스스로를 재건하려 시도하기 시작했으며, 혁명이 시작되기 전의 봉건제 시대로 돌아가려 하고 있습니다. 그들은 매우 전통주의적인 법원 시스템의 지지를 받고 있지만, 그들의 노력은 인기가 없을 뿐만 아니라 우리 행정에 큰 혼란을 야기하고 있습니다. 이 문제를 최종적으로 해결하기 위해서는 전력, 기계화, 광업 분야의 발전이 필요할 것입니다.
+french_military_reform	a74e2aa92376	가져옴	dc20166	프랑스 군부 숙청
+french_military_reform_desc	656f99e97b2f	가져옴	dc20166	프랑스 왕정은 군대 내의 왕당파적 충성을 회복하기 위해 군대 내의 자유주의 동조자들과 보나파르트주의자들을 숙청하기 시작했습니다.
+french_legion_royale	1c907cc4c6f2	가져옴	dc20166	왕립 군단
+french_legion_royale_desc	91f58ba0d9ee	가져옴	dc20166	왕립 군단은 프랑스군의 새로운 본체로, 규모는 크게 줄었으나 이제 프러시아식 규율 모델로 개혁되었습니다. 이 군대는 대중의 지지를 동원할 수는 없겠지만, 통치 중인 왕정에 대한 군부의 지지는 우리 생애 동안 결코 의심받지 않을 것입니다.
+spanish_kings	8d56f4e158a4	가져옴	dc20166	스페인 왕들
+spanish_kings_desc	0e0051a61808	가져옴	dc20166	프랑스 인민들이 스페인어를 못 한다는 게 무슨 소리야? 통역사가 필요하다는 건 또 무슨 소리고? 내가 프랑스인이 아니라서 나를 싫어한다고? 쇠스랑을 들고 오고 있다는 건 대체 무슨 소리야-
+bourbon_terror	3db788003d6e	가져옴	dc20166	부르봉 공포 정치
+bourbon_terror_desc	41eb4f907a3f	가져옴	dc20166	부르봉 왕정은 뚜렷하게 총체적인 세력으로 공고히 자리 잡았으며, 혁명 이전 시절에도 본 적 없는 진정한 절대주의 형태로 프랑스를 통치하고 있습니다. 군주에 반대하는 자는 누구든 신속하게 침묵당하며, 극우 왕당파가 프랑스의 집권 세력입니다.
+bourbon_threat	6039f7c2a84a	가져옴	dc20166	부르봉의 위협
+bourbon_threat_desc	224209e4415b	가져옴	dc20166	부르봉 제국의 형성은 유럽의 세력 균형을 파괴하여 다른 열강들의 분노를 사고 있습니다.
+bourbon_moderation	f6bfb7e010ec	가져옴	dc20166	온건 왕정
+bourbon_moderation_desc	a5a15c077404	가져옴	dc20166	프랑스 왕정은 스스로를 뚜렷하게... 온건한 것으로 규정했습니다. 왕정은 권력을 유지하면서도 절대주의적 접근 방식과 자유주의적 접근 방식 사이에서 선택을 단호하게 피했습니다. 아무도 이것에 만족하지 않습니다.
+bourbon_reformism	78d35903bee5	가져옴	dc20166	개혁주의 부르봉
+bourbon_reformism_desc	d5caf51ce867	가져옴	dc20166	'이길 수 없다면 합류하라'는 게 무슨 뜻입니까? 주군, 지금 무엇을 하고 계신 겁니까?
+bourbon_agrarianism	5896e250c9b6	가져옴	dc20166	부르봉 농본주의
+bourbon_agrarianism_desc	3a5602bf5d33	가져옴	dc20166	부르봉 왕정은 토지에 대한 귀족의 권리를 확인하는 동시에, 현상 유지가 더 이상 뒤집히는 것을 방지하기 위해 낡고 복잡한 법적 구조를 현대화함으로써 프랑스의 토지 위기를 해결했습니다.
+distributism	17bd110afa7b	가져옴	dc20166	분배주의
+distributism_desc	d04732ed543c	가져옴	dc20166	분배주의는 토지의 사적 소유를 자연권으로 간주하는 경제 이데올로기로, 따라서 경제에서 정부의 역할은 오직 소기업을 장려하고 반독점 조치를 취하는 것이라고 주장합니다. 이처럼 이는 고도로 농본주의적인 이데올로기입니다.
+marotist_reforms	9430193aec77	가져옴	dc20166	마로파 개혁
+marotist_reforms_desc	8cfec3f74b94	가져옴	dc20166	정부의 마로파 파벌은 성공적인 군대 및 장교단 개혁을 통해 자신들을 알렸으며, 한동안 군대를 현대화의 최전선으로 끌어올렸고 부수적인 효과로 교육 시스템을 개선했습니다.
+fueros_autonomy	90683e8ea699	가져옴	dc20166	푸에로스 자치권
+fueros_autonomy_desc	cb55ccee5e6e	가져옴	dc20166	푸에로스는 카스티야와 아라곤이 이 영역들을 상속받은 이후 유지되어 온 일련의 지역 보호 정책, 통치 기구 및 법률이었습니다. 카를리스타가 권력을 잡고 있는 한, 이러한 법적 개혁은 어떻게든 유지될 것입니다.
+fueros_autonomy_2	90683e8ea699	가져옴	dc20166	푸에로스 자치권
+fueros_autonomy_2_desc	cb55ccee5e6e	가져옴	dc20166	푸에로스는 카스티야와 아라곤이 이 영역들을 상속받은 이후 유지되어 온 일련의 지역 보호 정책, 통치 기구 및 법률이었습니다. 카를리스타가 권력을 잡고 있는 한, 이러한 법적 개혁은 어떻게든 유지될 것입니다.
+fueros_autonomy_3	90683e8ea699	가져옴	dc20166	푸에로스 자치권
+fueros_autonomy_3_desc	cb55ccee5e6e	가져옴	dc20166	푸에로스는 카스티야와 아라곤이 이 영역들을 상속받은 이후 유지되어 온 일련의 지역 보호 정책, 통치 기구 및 법률이었습니다. 카를리스타가 권력을 잡고 있는 한, 이러한 법적 개혁은 어떻게든 유지될 것입니다.
+fueros_autonomy_4	90683e8ea699	가져옴	dc20166	푸에로스 자치권
+fueros_autonomy_4_desc	cb55ccee5e6e	가져옴	dc20166	푸에로스는 카스티야와 아라곤이 이 영역들을 상속받은 이후 유지되어 온 일련의 지역 보호 정책, 통치 기구 및 법률이었습니다. 카를리스타가 권력을 잡고 있는 한, 이러한 법적 개혁은 어떻게든 유지될 것입니다.
+post_raid_boom	640e147c044f	가져옴	dc20166	습격 이후의 호황
+post_raid_boom_desc	1dc20fc27c93	가져옴	dc20166	우리 인민[참조: 귀족]은 최근의 습격으로부터 큰 이득을 얻었습니다.
+kush_excavation	c92475dba8b0	가져옴	dc20166	쿠시 발굴
+kush_excavation_desc	8bdebb714aab	가져옴	dc20166	우리는 고대 쿠시의 유적을 발굴하고 있습니다... 어쩌면 우리 조상들의 유적일까요?
+hieroglyph_education	8fa72e6bdb6a	가져옴	dc20166	상형 문자 교육
+ancient_napata	5873650dca64	가져옴	dc20166	고대 나파타
+ancient_napata_desc	a6357f699462	가져옴	dc20166	국가 건설보다는 기원전 1000년경 고대 이적 놀이가 낫지
+fueros_unresolved_1	33169f705f96	가져옴	dc20166	해결되지 않은 푸에로스
+fueros_unresolved_1_desc	607dfbdacde7	가져옴	dc20166	푸에로스 문제가 해결되지 않은 채 남아 있어, 우리나라가 저개발된 낙후지라는 인식이 더욱 널리 퍼짐에 따라 국가의 국제적 위상과 일반 대중에게 점차 더 큰 수치가 되고 있습니다.
+fueros_unresolved_2	33169f705f96	가져옴	dc20166	해결되지 않은 푸에로스
+fueros_unresolved_2_desc	607dfbdacde7	가져옴	dc20166	푸에로스 문제가 해결되지 않은 채 남아 있어, 우리나라가 저개발된 낙후지라는 인식이 더욱 널리 퍼짐에 따라 국가의 국제적 위상과 일반 대중에게 점차 더 큰 수치가 되고 있습니다.
+fueros_unresolved_3	33169f705f96	가져옴	dc20166	해결되지 않은 푸에로스
+fueros_unresolved_3_desc	607dfbdacde7	가져옴	dc20166	푸에로스 문제가 해결되지 않은 채 남아 있어, 우리나라가 저개발된 낙후지라는 인식이 더욱 널리 퍼짐에 따라 국가의 국제적 위상과 일반 대중에게 점차 더 큰 수치가 되고 있습니다.
+fueros_unresolved_4	33169f705f96	가져옴	dc20166	해결되지 않은 푸에로스
+fueros_unresolved_4_desc	607dfbdacde7	가져옴	dc20166	푸에로스 문제가 해결되지 않은 채 남아 있어, 우리나라가 저개발된 낙후지라는 인식이 더욱 널리 퍼짐에 따라 국가의 국제적 위상과 일반 대중에게 점차 더 큰 수치가 되고 있습니다.
+fueros_unresolved_5	33169f705f96	가져옴	dc20166	해결되지 않은 푸에로스
+fueros_unresolved_5_desc	607dfbdacde7	가져옴	dc20166	푸에로스 문제가 해결되지 않은 채 남아 있어, 우리나라가 저개발된 낙후지라는 인식이 더욱 널리 퍼짐에 따라 국가의 국제적 위상과 일반 대중에게 점차 더 큰 수치가 되고 있습니다.
+fueros_unresolved_6	33169f705f96	가져옴	dc20166	해결되지 않은 푸에로스
+fueros_unresolved_6_desc	607dfbdacde7	가져옴	dc20166	푸에로스 문제가 해결되지 않은 채 남아 있어, 우리나라가 저개발된 낙후지라는 인식이 더욱 널리 퍼짐에 따라 국가의 국제적 위상과 일반 대중에게 점차 더 큰 수치가 되고 있습니다.
+fueros_unresolved_7	33169f705f96	가져옴	dc20166	해결되지 않은 푸에로스
+fueros_unresolved_7_desc	607dfbdacde7	가져옴	dc20166	푸에로스 문제가 해결되지 않은 채 남아 있어, 우리나라가 저개발된 낙후지라는 인식이 더욱 널리 퍼짐에 따라 국가의 국제적 위상과 일반 대중에게 점차 더 큰 수치가 되고 있습니다.
+carlist_distributism	c22d2ee8f321	가져옴	dc20166	카를리스타 분배주의
+carlist_distributism_desc	d04732ed543c	가져옴	dc20166	분배주의는 토지의 사적 소유를 자연권으로 간주하는 경제 이데올로기로, 따라서 경제에서 정부의 역할은 오직 소기업을 장려하고 반독점 조치를 취하는 것이라고 주장합니다. 이처럼 이는 고도로 농본주의적인 이데올로기입니다.
+versailles_reconstruction	1a2a076b9e32	가져옴	dc20166	베르사유 재건축
+versailles_reconstruction_desc	bfff413453e9	가져옴	dc20166	"예산을 너무 많이 낭비한다는 ""경제학자""들과 ""굶주린 농민""들의 거센 항의에도 불구하고 베르사유 궁전이 재건축되고 있습니다."
+versailles_court_culture	8a92c579790d	가져옴	dc20166	베르사유 궁정 문화
+versailles_court_culture_desc	5b4e6787a694	가져옴	dc20166	궁전의 재건축과 함께 궁정 문화가 회복되어 프랑스 부유함의 계략과 외교적 무게가 유럽 정치와 외교의 전면으로 복귀하고 있습니다. 농민들이요? 오, 걱정 마세요, 그들에게도 케이크가 있으니까요.
+puppet_adamawa	7ced6dc09091	가져옴	dc20166	폼비나의 라미도들
+puppet_adamawa_desc	bc6d74b021f7	가져옴	dc20166	남쪽을 뜻하는 폼비나 지역은 소코토 깃발을 이끌고 아다마와 평원에서 그들을 중앙 집권화한 라미도인 아다마 아래의 여러 라미도들에 의해 통치되었습니다. 우리 국가는 소코토 칼리프국에 의존하고 있지만, 토착 인구를 개종시키기 위해 독자적인 지하드를 선포할 수 있는 등 점차 자치권을 누리고 있습니다. 하지만 우리는 그들에게 조공을 바쳐야 하며, 우리보다 강한 열강에 자유롭게 전쟁을 선포할 수 없습니다. 홀로 남겨질 수 있기 때문입니다.
+puppet_gwandu	75558041f82d	가져옴	dc20166	관두 에미레이트
+puppet_gwandu_desc	7535e7b5a260	가져옴	dc20166	케비와 관두 시를 중심으로 한 관두 지역은 우스만 단 포디오 형제의 가족에 의해 통치되었습니다. 그들은 소코토 칼리프국에 충성하면서도 별도의 에미레이트로 효과적으로 통치하기 위해 이 에미레이트를 양도받았습니다. 우리 국가는 소코토 칼리프국에 의존하고 있지만, 토착 인구를 개종시키기 위해 독자적인 지하드를 선포할 수 있는 등 점차 자치권을 누리고 있습니다. 하지만 우리는 그들에게 조공을 바쳐야 하며, 우리보다 강한 열강에 자유롭게 전쟁을 선포할 수 없습니다. 홀로 남겨질 수 있기 때문입니다.
+puppet_ilorin	d46713ee281e	가져옴	dc20166	일로린 에미레이트
+puppet_ilorin_desc	9d8c1d0a713d	가져옴	dc20166	일로린은 요루바랜드 북부를 통치하며, 소코토 지하드가 오요 제국에서 영감을 얻어 북부 통제권을 붕괴시킨 이후로 무슬림 국가가 되었습니다. 우리 국가는 소코토 칼리프국에 의존하고 있지만, 토착 인구를 개종시키기 위해 독자적인 지하드를 선포할 수 있는 등 점차 자치권을 누리고 있습니다. 하지만 우리는 그들에게 조공을 바쳐야 하며, 우리보다 강한 열강에 자유롭게 전쟁을 선포할 수 없습니다. 홀로 남겨질 수 있기 때문입니다.
+puppet_mandara	d6a7cc271caf	가져옴	dc20166	만다라 왕국
+puppet_mandara_desc	c37c5c41f556	가져옴	dc20166	만다라 지역에는 수많은 비무슬림 조공국들이 있었으며 폼비나와의 접경지 일부였습니다. 폼비나와는 수많은 전투를 치렀으며, 만다라 산맥의 요새들이 그들의 공격과 차드 호로의 진격을 막아냈습니다. 우리는 보르누의 지원과 비무슬림 조공국 보존에 빚을 지고 있으므로 보르누에 의존하고 있지만, 독자적인 전쟁을 선포할 수 있는 등 점차 자치권을 누리고 있습니다. 하지만 우리는 그들에게 조공을 바쳐야 하며, 우리보다 강한 열강에 자유롭게 전쟁을 선포할 수 없습니다. 홀로 남겨질 수 있기 때문입니다.
+undi_kingdom	0c5029a714f5	가져옴	dc20166	운디 왕국
+undi_kingdom_desc	2f9f54868f62	가져옴	dc20166	현재 마라비 연맹은 3개의 주요 국가로 구성되어 있으며, 그 중 하나는 마아노를 중심으로 한 운디입니다. 그들은 1810년대까지 지배적인 국가였으며 연맹 내부의 원래 세력 균형을 깨뜨린 장본인들입니다.
+kanyenda_kingdom	438f7e9c40ac	가져옴	dc20166	칸옌다 왕국
+kanyenda_kingdom_desc	d22d60030ac4	가져옴	dc20166	현재 마라비 연맹은 3개의 주요 국가로 구성되어 있으며, 그 중 하나는 은코타코타를 중심으로 한 칸옌다입니다. 그들은 18세기에 북부 영토의 통치자였으나, 그 이후로 우리는 그들의 서부 영토를 빼앗았습니다.
+yao_raids	98ed8a71ca47	가져옴	dc20166	야오족의 습격
+yao_raids_desc	42fd45141528	가져옴	dc20166	우리나라 동쪽이 북동쪽과 동쪽에 사는 야오족의 습격을 받고 있으며, 이로 인해 지역 경제가 붕괴되고 있습니다.
+stop_asking_rgo	39c0441a330b	가져옴	dc20166	탐사 실패
+bureaucratic_inefficiency	86c037c784a0	가져옴	dc20166	관료적 비효율성
+bureaucratic_inefficiency_desc	6beca24edfd1	가져옴	dc20166	현재 정부의 개혁으로 인해 국가의 관료 체계가 회복 불가능할 정도로 손상된 것으로 보이며, 비효율과 부패로 고통받고 있습니다.
+only_one_island	5f0ec732efec	가져옴	dc20166	오직 하나의 섬
+only_one_island_desc	5a0e40de4c91	가져옴	dc20166	이 수정치는 섬 전쟁 목표 이벤트로 부정행위를 하는 것을 방지합니다.
+papal_supremacy_affirmed	60b96cab171a	가져옴	dc20166	교황권 지상주의 확인
+papal_supremacy_affirmed_desc	d3e5470a5320	가져옴	dc20166	교황청은 공의회를 소집하여 가톨릭 교회 내 교황권 지상주의 교리를 재확인하고 강화했습니다. 이미 가톨릭 세계와 그 너머의 주교들이 그리스도의 대리자의 권세를 전파하기 위해 일하고 있습니다.
+catholic_schooling	f75c7fe4df25	가져옴	dc20166	가톨릭 교육
+catholic_schooling_desc	52fc526fcaa9	가져옴	dc20166	화려하지는 않지만 어쩌면 다른 어떤 것보다 중요한 교황 칙령입니다. 교황청의 성직자단이 확충되었으며, 교회의 지휘 아래 있는 다양한 수도회에 더 많은 자금이 투입되어 전 세계에 문해력과 신앙을 전파하는 사명에 헌신하고 있습니다.
+papal_infallibility	8347a7777723	가져옴	dc20166	교황 무오설
+papal_infallibility_desc	4d312d77b86b	가져옴	dc20166	교황청은 공의회를 소집하여 교황 무오설 교리를 재확인하고 강화했습니다. 이미 교회 내의 많은 성직자들이 교황 정부의 손에 무기화되어, 밤낮으로 그리스도 대리자의 신성한 권리와 권능의 메시지를 전파하는 데 쓰이고 있습니다.
+crusade	b1ac76177939	가져옴	dc20166	십자군...?
+crusade_desc	68f5933b96c0	가져옴	dc20166	목표가 불분명할 수도 있지만... 십자군이 선포되었으며, 국가는 이를 먼 해안의 이교도들뿐만 아니라 대륙의 이교도들에 대한 전쟁을 정당화하는 예외적인 근거로 삼았습니다.
+slave_trade_decadence_1	64587db9682b	가져옴	dc20166	노예 무역의 타락
+slave_trade_decadence_2	64587db9682b	가져옴	dc20166	노예 무역의 타락
+slave_trade_decadence_3	64587db9682b	가져옴	dc20166	노예 무역의 타락
+slave_trade_decadence_4	64587db9682b	가져옴	dc20166	노예 무역의 타락
+movenowplease11	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease11s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease11ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease11sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease11ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease10	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease10s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease10ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease10sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease10ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease9	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease9s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease9ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease9sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease9ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease8	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease8s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease8ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease8sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease8ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease7	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease7s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease7ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease7sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease7ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease6	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease6s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease6ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease6sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease6ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease5	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease5s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease5ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease5sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease5ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease4	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease4s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease4ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease4sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease4ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease3	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease3s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease3ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease3sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease3ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease2	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease2s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease2ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease2sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease2ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease1	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease1s	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease1ss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease1sss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease1ssss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowplease	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowpleases	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowpleasess	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowpleasesss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+movenowpleasessss	0cd435acde9c	가져옴	dc20166	AI 부대 이동 수정치
+unemployment_joever	8349ae99ed7d	가져옴	dc20166	실업 급증 수정 수정치

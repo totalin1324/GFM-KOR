@@ -1,0 +1,227 @@
+key	hash	status	source	ko
+NORMAL_WAR_REMOVE_WMDS_NAME	103f831377ca	가져옴	dc20166	$ORDER$$SECOND_COUNTRY$의 인도에 반하는 범죄를 막기 위한 전쟁
+NORMAL_TOTAL_WAR_CONQUEST_NAME	1a6f5f662cf0	가져옴	dc20166	$FIRST_COUNTRY$의 $SECOND_COUNTRY$에 대한 전면전
+NORMAL_TOTAL_WAR_TAKE_NAME	1a6f5f662cf0	가져옴	dc20166	$FIRST_COUNTRY$의 $SECOND_COUNTRY$에 대한 전면전
+total_war_conquest	aef7c1e8a4fb	가져옴	dc20166	정복을 위한 전면전
+total_war_conquest_short	3a5b27dc3574	가져옴	dc20166	$RECIPIENT$라는 존재 자체를 역사 속에서 완전히 지울 때가 왔다
+total_war_conquest_desc	04af27eb8df6	가져옴	dc20166	0 불명예로 적국의 식민지를 전부 합병한다.
+total_war_conquest_setup	28d206ea20ef	가져옴	dc20166	$RECIPIENT$ 국민들은 더 나은 세상의 길을 막고 있다.
+total_war_state	1f43cda4b1c4	가져옴	dc20166	전면전 주(state) 획득
+total_war_state_short	3a5b27dc3574	가져옴	dc20166	$RECIPIENT$라는 존재 자체를 역사 속에서 완전히 지울 때가 왔다
+total_war_state_desc	a2b0ba5e5b6a	가져옴	dc20166	0 전쟁 점수와 0 불명예로 적국의 주(state)나 식민지를 획득한다.
+total_war_state_setup	28d206ea20ef	가져옴	dc20166	$RECIPIENT$ 국민들은 더 나은 세상의 길을 막고 있다.
+minor_conquest	d36242ec694e	가져옴	dc20166	소규모 정복
+acquire_core_state	ff097fa2de6e	가져옴	dc20166	코어 획득
+acquire_core_state_short	1c67c48b1c4a	가져옴	dc20166	$STATE$(을)를 획득
+acquire_core_state_desc	04af527b2af6	가져옴	dc20166	적국에 속한 §Y코어 지역§W이 위치한 §Y주§W를 탈환합니다.
+acquire_core_state_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$에게서 $STATE$(을)를 획득합니다
+unification_casus_belli	4915a10b00f3	가져옴	dc20166	통일전쟁
+unification_casus_belli_short	da8224f47e1d	가져옴	dc20166	$STATE$ 해방
+unification_casus_belli_desc	8e4278a8ba1b	가져옴	dc20166	우리나라가 속한 §Y문화연합§W의 코어를 해방합니다.
+unification_casus_belli_setup	760bc79ad656	가져옴	dc20166	우리나라가 속한 §Y문화연합§W의 코어를 해방합니다.
+civil_war	ab94603f9dbf	가져옴	dc20166	내전
+civil_war_short	46d31b667466	가져옴	dc20166	국가 통일
+civil_war_desc	0309e8f8f045	가져옴	dc20166	내전을 겪고 있습니다.
+civil_war_setup	51cba99efbf9	가져옴	dc20166	전 국토를 통일해 전쟁을 끝냅니다.
+unification_annex_casus_belli	4915a10b00f3	가져옴	dc20166	통일전쟁
+unification_annex_casus_belli_short	1c82e5994a59	가져옴	dc20166	합병
+unification_annex_casus_belli_desc	760bc79ad656	가져옴	dc20166	우리나라가 속한 §Y문화연합§W의 코어를 해방합니다.
+unification_annex_casus_belli_setup	760bc79ad656	가져옴	dc20166	우리나라가 속한 §Y문화연합§W의 코어를 해방합니다.
+annex_core_country	f5f41afb0182	가져옴	dc20166	질서회복
+annex_core_country_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+annex_core_country_desc	34327f9beae8	가져옴	dc20166	전국이 우리나라의 코어에 속한 §Y국가§W를 합병합니다.
+annex_core_country_setup	64a1a289129e	가져옴	dc20166	$RECIPIENT$을(를) 합병합니다.
+add_to_sphere	50093a861d60	가져옴	dc20166	영향권 편입
+add_to_sphere_short	d4e40e7dc89d	가져옴	dc20166	$RECIPIENT$(을)를 영향권에 편입
+add_to_sphere_desc	c18e4e1be844	가져옴	dc20166	해당 국가를 §Y영향권§W에 편입합니다.
+add_to_sphere_setup	d4e40e7dc89d	가져옴	dc20166	$RECIPIENT$(을)를 영향권에 편입합니다
+unification_humiliate_cb	411dabb8d758	가져옴	dc20166	패권 주장
+unification_humiliate_cb_short	0d20e76f1aed	가져옴	dc20166	패권 인용
+unification_humiliate_cb_desc	7ecd39cce5a4	가져옴	dc20166	다른 강대국에게서 문화연합의 지휘력을 이양받습니다.
+unification_humiliate_cb_setup	c8bcb7a89504	가져옴	dc20166	다른 강대국에게서 문화연합의 지휘력을 이양받습니다.
+take_from_sphere	0efb0e110613	가져옴	dc20166	영향권 강탈
+take_from_sphere_short	4243ae934ed5	가져옴	dc20166	$THIRD$(을)를  영향권에 편입
+take_from_sphere_desc	cdb83dacaad5	가져옴	dc20166	적국의 §Y영향권§W에 속한 국가를 영향권에 편입합니다.
+take_from_sphere_setup	3699df055e27	가져옴	dc20166	$RECIPIENT$의 영향권에 있는 $THIRD$(을)를 우리 영향권에 편입합니다
+free_peoples_desc	a604c0b8d2b2	가져옴	dc20166	적국에 속한 §Y국가§W를 해방합니다.
+free_peoples_midgame	d4baa0db5c22	가져옴	dc20166	중기 자유민중
+free_peoples_midgame_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$가 $STATE$를 획득함
+free_peoples_midgame_desc	a604c0b8d2b2	가져옴	dc20166	§Y국가§W를 억압자로부터 해방시키기
+free_peoples_midgame_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$로부터 $STATE$를 $THIRD$에게 반환하기
+free_peoples_lategame	efe41a6f39bb	가져옴	dc20166	후기 자유민중
+free_peoples_lategame_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$가 $STATE$를 획득함
+free_peoples_lategame_desc	a604c0b8d2b2	가져옴	dc20166	§Y국가§W를 억압자로부터 해방시키기
+free_peoples_lategame_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$로부터 $STATE$를 $THIRD$에게 반환하기
+release_puppet_no_infamy	822042a36b8f	가져옴	dc20166	속국 해방
+release_puppet_no_infamy_short	05f24f1863c0	가져옴	dc20166	$THIRD$가 해방됨
+release_puppet_no_infamy_desc	a11f56403b59	가져옴	dc20166	§Y국가§W를 주권 국가로부터 해방시키기
+release_puppet_no_infamy_setup	67edab803007	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$를 해방시키기
+release_puppet	822042a36b8f	가져옴	dc20166	괴뢰국 해방
+release_puppet_short	cc088f15c325	가져옴	dc20166	$THIRD$ 해방
+release_puppet_desc	a11f56403b59	가져옴	dc20166	적국에 속한 §Y괴뢰국§W을 주권국으로 해방합니다.
+release_puppet_setup	3adb825abc1f	가져옴	dc20166	$RECIPIENT$에 속한 $THIRD$을(를) 해방합니다.
+release_puppet_small	eaee4f809348	가져옴	dc20166	소규모 속국 해방
+release_puppet_small_short	cc088f15c325	가져옴	dc20166	$RECIPIENT$가 해방됨
+release_puppet_small_desc	07c69b494e49	가져옴	dc20166	작은 §Y국가§W를 주권 국가로부터 해방시키기
+release_puppet_small_setup	3adb825abc1f	가져옴	dc20166	$RECIPIENT$ 해방
+release_puppet_tiny	ac3f9dacbd40	가져옴	dc20166	초소형 속국 해방
+release_puppet_tiny_short	cc088f15c325	가져옴	dc20166	$RECIPIENT$가 해방됨
+release_puppet_tiny_desc	b135883bd89b	가져옴	dc20166	아주 작은 §Y국가§W를 주권 국가로부터 해방시키기
+release_puppet_tiny_setup	3adb825abc1f	가져옴	dc20166	$RECIPIENT$ 해방
+release_puppet_minuscule	374ffca20268	가져옴	dc20166	극소형 속국 해방
+release_puppet_minuscule_short	cc088f15c325	가져옴	dc20166	$RECIPIENT$가 해방됨
+release_puppet_minuscule_desc	1f083fc5e5fa	가져옴	dc20166	극소형 §Y국가§W를 주권 국가로부터 해방시키기
+release_puppet_minuscule_setup	3adb825abc1f	가져옴	dc20166	$RECIPIENT$ 해방
+cut_down_to_size	bd61874c9961	가져옴	dc20166	군비 제한
+cut_down_to_size_short	22741dea9782	가져옴	dc20166	$RECIPIENT$의 군비를 제한
+cut_down_to_size_desc	89371613a04f	가져옴	dc20166	§Y적국§W의 군비를 제한하고 전쟁배상금을 상환받습니다.
+cut_down_to_size_setup	22741dea9782	가져옴	dc20166	$RECIPIENT$의 군비를 제한합니다
+cut_down_to_size_no_infamy	bd61874c9961	가져옴	dc20166	규모 축소
+cut_down_to_size_no_infamy_short	22741dea9782	가져옴	dc20166	$RECIPIENT$의 규모를 축소시키기
+cut_down_to_size_no_infamy_desc	89371613a04f	가져옴	dc20166	다른 §Y국가§W를 강제로 무장 해제시키고 우리에게 배상금을 지불하게 하기
+cut_down_to_size_no_infamy_setup	22741dea9782	가져옴	dc20166	$RECIPIENT$의 위상을 깎아내리기
+humiliate	0eecc8ab167f	가져옴	dc20166	모욕
+humiliate_short	04fa4b5e6ae3	가져옴	dc20166	$RECIPIENT$의 위신을 실추
+humiliate_desc	b58428fc4b6c	가져옴	dc20166	군사력을 과시해 §Y적국§W의 §Y위신§W을 감소시키고 우리나라의 §Y위신§W을 증가시킵니다.
+humiliate_setup	04fa4b5e6ae3	가져옴	dc20166	$RECIPIENT$의 위신을 실추시킵니다
+humiliate_no_infamy	0eecc8ab167f	가져옴	dc20166	굴욕을 주기
+humiliate_no_infamy_short	04fa4b5e6ae3	가져옴	dc20166	$RECIPIENT$에게 굴욕을 주기
+humiliate_no_infamy_desc	b58428fc4b6c	가져옴	dc20166	적 §Y국가§W를 굴욕시켜 우리의 §Y명성§W을 높이고 상대의 명성을 낮춘다
+humiliate_no_infamy_setup	04fa4b5e6ae3	가져옴	dc20166	$RECIPIENT$에게 굴욕을 주기
+remove_wmds	fddde38e180d	가져옴	dc20166	대량살상무기 비축 파괴
+remove_wmds_short	a4b388a5de5b	가져옴	dc20166	$RECIPIENT$의 대량살상무기 비축 파괴
+remove_wmds_desc	f853b359d6e9	가져옴	dc20166	§Y국가§W의 대량살상무기 비축을 파괴한다.
+remove_wmds_setup	521e27a18372	가져옴	dc20166	$RECIPIENT$의 대량살상무기 비축 파괴
+place_in_the_sun_short	1c67c48b1c4a	가져옴	dc20166	$STATE$(을)를 획득
+place_in_the_sun_desc	541fbe6d5542	가져옴	dc20166	적국에 속한 §Y식민주§W를 획득합니다.
+place_in_the_sun_setup	29d85b927934	가져옴	dc20166	$RECIPIENT$에게서 $STATE$(을)를 할양받습니다
+china_conquest	4e62606b1835	가져옴	dc20166	중국 재통일
+china_conquest_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+china_conquest_desc	1643f8cea5ca	가져옴	dc20166	중국 경쟁국 합병
+china_conquest_setup	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+china_acquire_state_2	4e62606b1835	가져옴	dc20166	중국 재통일
+china_acquire_state_2_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+china_acquire_state_2_desc	bde76c038a4f	가져옴	dc20166	중국 §Y령§W 획득
+china_acquire_state_2_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
+demand_concession_casus_belli	fcbc67f5503d	가져옴	dc20166	조차지 요구
+demand_concession_casus_belli_short	69e7554bd001	가져옴	dc20166	$STATE$ 조차
+demand_concession_casus_belli_desc	a5201cdc36d1	가져옴	dc20166	§Y비문명국§W에 속한 영토를 조차해 식민지로 삼습니다.
+demand_concession_casus_belli_setup	1d64b9421ba9	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 조차해 식민지로 삼습니다.
+demand_concession_casus_belli_player_early	e92cd1b3410c	가져옴	dc20166	조기 양보 요구
+demand_concession_casus_belli_player_early_short	ed2f874f1ca1	가져옴	dc20166	$STATE$를 100% 더 많은 전쟁 점수로 요구
+demand_concession_casus_belli_player_early_desc	e023d749e4c8	가져옴	dc20166	§Y서구화된 국가§W에 식민지 양보지를 요구해 100% 더 많은 전쟁 점수로 영토를 떼어내게 한다.
+demand_concession_casus_belli_ai_early_setup	1d64b9421ba9	가져옴	dc20166	$RECIPIENT$에게 식민지 양보지를 요구한다.
+demand_concession_casus_belli_ai_early	e92cd1b3410c	가져옴	dc20166	조기 양보 요구
+demand_concession_casus_belli_ai_early_short	4d7037cc07e5	가져옴	dc20166	$STATE$를 10    % 더 많은 전쟁 점수로 요구
+demand_concession_casus_belli_ai_early_desc	e023d749e4c8	가져옴	dc20166	§Y서구화된 국가§W에 식민지 양보지를 요구해 100% 더 많은 전쟁 점수로 영토를 떼어내게 한다.
+demand_concession_casus_belli_player_early_setup	1d64b9421ba9	가져옴	dc20166	$RECIPIENT$에게 식민지 양보지를 요구한다.
+rude_boy	4378934eb83d	가져옴	dc20166	봉쇄
+rude_boy_short	2cefe6d54d58	가져옴	dc20166	$RECIPIENT$ 봉쇄
+rude_boy_desc	dc4607ca5a85	가져옴	dc20166	문명의 모든 가식을 벗어던진 §Y국가§W에게 그 야망을 크게 줄여달라고 요구합니다.
+rude_boy_setup	4409ede70c24	가져옴	dc20166	$RECIPIENT$의 영토를 삭탈하며 위신을 낮추고 군비를 제한합니다.
+conquest	61f21914cd65	가져옴	dc20166	정복
+conquest_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$(을)를 합병합니다
+conquest_desc	7dd8bbfca27a	가져옴	dc20166	주가 하나 뿐인 §Y국가§W 또는 §Y비문명국§W을 합병합니다.
+conquest_setup	64a1a289129e	가져옴	dc20166	$RECIPIENT$(을)를 합병
+establish_protectorate_casus_belli	316bff54ec05	가져옴	dc20166	보호령 설립
+establish_protectorate_casus_belli_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+establish_protectorate_casus_belli_desc	17c44747215e	가져옴	dc20166	§Y비문명국§W을 보호령으로 합병합니다.
+establish_protectorate_casus_belli_setup	bde05ea83071	가져옴	dc20166	$RECIPIENT$을(를) 보호령으로 합병합니다.
+status_quo_short	a3bae11757e6	가져옴	dc20166	원상복구
+status_quo_desc	2502a5cd989a	가져옴	dc20166	한 진영이 §Y전쟁목표§W를 달성하는 것을 막으려 전쟁에 개입합니다.
+status_quo_setup	a84b0c83d567	가져옴	dc20166	원상복구를 원합니다.
+call_allies_cb_short	ec18d237d7a0	가져옴	dc20166	동맹 호출
+call_allies_cb_setup	ec18d237d7a0	가져옴	dc20166	동맹 호출
+hre_unification	ed38e7ba9caf	가져옴	dc20166	제국 권위
+hre_unification_short	3f5406d7e398	가져옴	dc20166	$RECIPIENT$로부터 제국 영토 해방
+hre_unification_desc	6f4952366642	가져옴	dc20166	적을 물리치고 신성 로마 제국을 우리의 권위 아래 통일해야 합니다!
+hre_unification_setup	3f5406d7e398	가져옴	dc20166	$RECIPIENT$로부터 제국 영토 해방
+hre_unification2	ed38e7ba9caf	가져옴	dc20166	제국 권위
+hre_unification2_short	3f5406d7e398	가져옴	dc20166	$RECIPIENT$로부터 제국 영토 해방
+hre_unification2_desc	6f4952366642	가져옴	dc20166	적을 물리치고 신성 로마 제국을 우리의 권위 아래 통일해야 합니다!
+hre_unification2_setup	3f5406d7e398	가져옴	dc20166	$RECIPIENT$로부터 제국 영토 해방
+annex_india_AI	fa23fe5df649	가져옴	dc20166	인도 쟁탈전 - 영토 요구
+annex_india_AI_desc	67bf153fd8fc	가져옴	dc20166	§Y서구화된 국가§W에게 대국 회의에서 정한 규칙에 따라 영토를 할양하도록 강요합니다.
+annex_india_AI_setup	c64fd9a9e167	가져옴	dc20166	$RECIPIENT$에게 대국 회의에서 정한 규칙에 따라 영토를 할양하라고 요구합니다.
+annex_india_AI_short	69e7554bd001	가져옴	dc20166	$STATE$ 요구
+annex_india_full_AI	dccfa1d45387	가져옴	dc20166	인도 쟁탈전 - 병합
+annex_india_full_AI_desc	0c1a38c5ae3f	가져옴	dc20166	§Y서구화된 국가§W를 대국 회의에서 정한 규칙에 따라 보호국으로 만듭니다.
+annex_india_full_AI_setup	132a33ee8531	가져옴	dc20166	대국 회의에서 정한 규칙에 따라 $RECIPIENT$를 병합합니다.
+annex_india_full_AI_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 병합
+AGRESSION_WAR_NAME	027ec9f94a1e	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$ 침략 전쟁
+NORMAL_WAR_NAME	73aba674e76e	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_TAKE_CORE_NAME	c7116d7cab9a	가져옴	dc20166	$ORDER$$STATE$ 전쟁
+NORMAL_WAR_TAKE_CORE_NAME	f69c5489331c	가져옴	dc20166	$ORDER$$STATE$ 해방전쟁
+AGRESSION_WAR_UNIFICATION_NAME	9e6204cf567f	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$의 $STATE$ 해방 전쟁
+NORMAL_WAR_UNIFICATION_NAME	9e6204cf567f	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$의 $STATE$ 해방 전쟁
+AGRESSION_CIVIL_WAR_NAME	04a9bccc5a54	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ 내전
+NORMAL_CIVIL_WAR_NAME	04a9bccc5a54	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ 내전
+AGRESSION_WAR_UNIFICATION_ANNEX_NAME	941e15bc5ca9	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_UNIFICATION_ANNEX_NAME	941e15bc5ca9	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_RESTORE_ORDER_NAME	e9a0c74110da	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_RESTORE_ORDER_NAME	e9a0c74110da	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_ADD_SPHERE_NAME	4616f32d21b3	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_ADD_SPHERE_NAME	d1dbc3f22ab2	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_UNIFICATION_HUMILIATE_NAME	8900aebc0a98	가져옴	dc20166	$FIRST_COUNTRY$-$SECOND_COUNTRY$ 형제 전쟁
+NORMAL_UNIFICATION_HUMILIATE_NAME	8900aebc0a98	가져옴	dc20166	$FIRST_COUNTRY$-$SECOND_COUNTRY$ 형제 전쟁
+AGRESSION_WAR_TAKE_SPHERE_NAME	f3b0d02d94ae	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_TAKE_SPHERE_NAME	b6bd82dfc3f1	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_FREE_NAME	5f6391b283ce	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 해방전쟁
+NORMAL_WAR_FREE_NAME	b8553b82d536	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 해방전쟁
+AGRESSION_WAR_COLONIAL_NAME	d09954c95685	가져옴	dc20166	$ORDER$$STATE$ 식민지전쟁
+NORMAL_WAR_COLONIAL_NAME	357dc8d5b264	가져옴	dc20166	$ORDER$$STATE$ 정복전쟁
+AGRESSION_WAR_TAKE_NAME	23eba2ff8d0f	가져옴	dc20166	$ORDER$$STATE$ 전쟁
+NORMAL_WAR_TAKE_NAME	1c42272fa8bb	가져옴	dc20166	$ORDER$$ORDER$$STATE$ 정복전쟁
+AGRESSION_WAR_TAKE_SUBSTATE_REGION_NAME	23eba2ff8d0f	가져옴	dc20166	$ORDER$$FIRST$의 $STATE$ 전쟁
+NORMAL_WAR_TAKE_SUBSTATE_REGION_NAME	1c42272fa8bb	가져옴	dc20166	$ORDER$$FIRST$의 $STATE$ 정복 전쟁
+AGRESSION_WAR_CONCESSION_NAME	83fc1b563230	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_CONCESSION_NAME	83fc1b563230	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_EARLY_WAR_CONCESSION_NAME	83fc1b563230	가져옴	dc20166	$ORDER$ $STATE$ 조차지 전쟁
+NORMAL_EARLY_WAR_CONCESSION_NAME	83fc1b563230	가져옴	dc20166	$ORDER$ $STATE$ 조차지 전쟁
+AGRESSION_WAR_RUDEBOI_NAME	3309dac6dbfb	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_RUDEBOI_NAME	3309dac6dbfb	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_CONQUEST_NAME	a4df1eaf23b5	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_CONQUEST_NAME	72f54a42ac8a	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_CONQUEST_LOW_NAME	a4df1eaf23b5	가져옴	dc20166	$ORDER$$FIRST$의 $SECOND_COUNTRY$ 침략 전쟁
+NORMAL_WAR_CONQUEST_LOW_NAME	72f54a42ac8a	가져옴	dc20166	$ORDER$$FIRST$의 $SECOND_COUNTRY$ 정복
+AGRESSION_WAR_CONQUEST_TINY_NAME	a4df1eaf23b5	가져옴	dc20166	$ORDER$$FIRST$의 $SECOND_COUNTRY$ 침략 전쟁
+NORMAL_WAR_CONQUEST_TINY_NAME	72f54a42ac8a	가져옴	dc20166	$ORDER$$FIRST$의 $SECOND_COUNTRY$ 정복
+AGRESSION_WAR_CONQUEST_MINUSCULE_NAME	a4df1eaf23b5	가져옴	dc20166	$ORDER$$FIRST$의 $SECOND_COUNTRY$ 침략 전쟁
+NORMAL_WAR_CONQUEST_MINUSCULE_NAME	72f54a42ac8a	가져옴	dc20166	$ORDER$$FIRST$의 $SECOND_COUNTRY$ 정복
+AGRESSION_WAR_PROTECTORATE_NAME	e24cb9517947	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_PROTECTORATE_NAME	e24cb9517947	가져옴	dc20166	$ORDER$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+demand_concession_capital	c89e9c4e992b	가져옴	dc20166	수도 조차 요구
+demand_concession_capital_desc	87b5d92bc491	가져옴	dc20166	§Y국가§W에 수도를 조차지로 내줄 것을 강요합니다.
+demand_concession_capital_setup	de4410308485	가져옴	dc20166	$RECIPIENT$에게 수도를 조차지로 내줄 것을 요구합니다.
+demand_concession_capital_casus_belli_short	cd40df0d96ea	가져옴	dc20166	$STATE$의 수도 주 요구
+demand_concession_capital_short	ee3e2d3cef75	가져옴	dc20166	$RECIPIENT$의 수도 점령
+demand_concession_capital_late	c89e9c4e992b	가져옴	dc20166	수도 조차 요구
+demand_concession_capital_late_desc	87b5d92bc491	가져옴	dc20166	§Y국가§W에 수도를 조차지로 내줄 것을 강요합니다.
+demand_concession_capital_late_setup	de4410308485	가져옴	dc20166	$RECIPIENT$에게 수도를 조차지로 내줄 것을 요구합니다.
+demand_concession_capital_late_casus_belli_short	cd40df0d96ea	가져옴	dc20166	$STATE$의 수도 주 요구
+demand_concession_capital_late_short	ee3e2d3cef75	가져옴	dc20166	$RECIPIENT$의 수도를 점령하라
+demand_concession_capital_early	c89e9c4e992b	가져옴	dc20166	수도 양도 요구
+demand_concession_capital_early_desc	87b5d92bc491	가져옴	dc20166	§Y국가§W가 수도를 양도하여 조차지를 형성하도록 강요하라.
+demand_concession_capital_early_setup	de4410308485	가져옴	dc20166	$RECIPIENT$에게 수도를 양도하여 조차지를 형성할 것을 요구하라.
+demand_concession_capital_early_casus_belli_short	cd40df0d96ea	가져옴	dc20166	$STATE$의 수도 주를 요구하라
+demand_concession_capital_early_short	ee3e2d3cef75	가져옴	dc20166	$RECIPIENT$의 수도를 점령하라
+acquire_core_substate_region	7057dfef1038	가져옴	dc20166	핵심 하위 주 지역 획득
+acquire_core_substate_region_desc	452d1a2eb754	가져옴	dc20166	적 §Y하위 주§W로부터 당신의 핵심 지역 중 하나를 획득하라
+acquire_core_substate_region_short	1c67c48b1c4a	가져옴	dc20166	$STATE$를 획득하라
+acquire_core_substate_region_setup	b838435364c0	가져옴	dc20166	$RECIPIENT$로부터 당신의 핵심 $STATE$를 획득하라
+conquest_tiny	7a501ccfdbad	가져옴	dc20166	소규모 정복
+conquest_tiny_desc	fb0dd7082cf7	가져옴	dc20166	작고 인구가 적은 국가를 정복하여 합병하라
+conquest_tiny_setup	ae4693edfff1	가져옴	dc20166	$RECIPIENT$라는 소규모 국가를 합병하라
+conquest_tiny_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$를 합병하라
+conquest_minuscule	ff7fc40b55b4	가져옴	dc20166	극소규모 정복
+conquest_minuscule_desc	fb0dd7082cf7	가져옴	dc20166	작고 인구가 매우 적은 국가를 정복하여 합병하라
+conquest_minuscule_setup	9dd6e23c151b	가져옴	dc20166	$RECIPIENT$라는 극소규모 국가를 합병하라
+conquest_minuscule_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$를 합병하라
+demand_concession_casus_belli_no_infamy	fcbc67f5503d	가져옴	dc20166	영토 양도 요구
+demand_concession_casus_belli_no_infamy_short	69e7554bd001	가져옴	dc20166	$STATE$를 요구하라
+demand_concession_casus_belli_no_infamy_desc	a5201cdc36d1	가져옴	dc20166	§Y서구화된 국가§W가 영토를 양도하여 식민지 조차지를 형성하도록 강요하라.
+demand_concession_casus_belli_no_infamy_setup	1d64b9421ba9	가져옴	dc20166	$RECIPIENT$에게 영토를 양도하여 식민지 조차지를 형성할 것을 요구하라.
+establish_protectorate_casus_belli_no_infamy	316bff54ec05	가져옴	dc20166	보호국 수립
+establish_protectorate_casus_belli_no_infamy_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$를 합병하라
+establish_protectorate_casus_belli_no_infamy_desc	17c44747215e	가져옴	dc20166	§Y서구화된 국가§W를 보호국으로 만들어 강제로 합병하라.
+establish_protectorate_casus_belli_no_infamy_setup	bde05ea83071	가져옴	dc20166	보호국 수립을 통해 $RECIPIENT$를 합병하라.

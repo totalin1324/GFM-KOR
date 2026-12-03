@@ -1,0 +1,59 @@
+key	hash	status	source	ko
+core_loango_title	8d8afd2da04c	가져옴	dc20166	로앙고 영유권 주장
+core_loango_desc	a1ae2a95172e	가져옴	dc20166	§R악명 3 획득§! 로앙고는 우리 존재 내내 골칫거리였으며, 항상 북부의 반란을 돕고 더 북쪽에 있는 우리 형제들과의 무역을 방해해 왔습니다. 그들은 스스로 국가를 가질 자격이 없으며, 이 지역과 세계에 계속해서 해를 끼치지 않도록 우리의 통제하에 두어야 합니다. 이제 그들의 이전 영토가 우리의 것이 되었으니, 공식적으로 그들을 우리의 주로 선포할 때입니다.
+core_north_title	62531373103f	가져옴	dc20166	북부 정복
+core_north_desc	b8cc90211e94	가져옴	dc20166	§R악명 5 획득§! 이제 로앙고가 우리 제국 아래 확고히 자리 잡았고 필요한 유럽 기술도 갖추었으니, 북부를 통치할 때입니다. 우리 형제자매들은 오랫동안 조직되지 못한 상태였으며, 아마도 우리의 통치를 받는 것을 기뻐할 것입니다. 북쪽으로!
+kongowar_portugal_title	3c3ee2dc74c0	가져옴	dc20166	앙골라의 반투족 해방
+kongowar_portugal_desc	0696055ef18b	가져옴	dc20166	§R악명 5 획득§! 이제 우리가 이웃 포르투갈을 기술적, 군사적으로 따라잡고 있으니, 그들의 영향력에서 벗어나 수 세기 동안 그들을 억압해 온 식민주의자들로부터 남쪽의 사촌들을 해방할 때입니다. 위대한 우리 제국에 신의 축복을! 콩고에 신의 축복을! 무기를 들어라! §R포르투갈과 전쟁 시작§W
+kongowar_won_title	b236a3b8c0fb	가져옴	dc20166	앙골라에서의 승리!
+kongowar_won_desc	8c519cd7a4e7	가져옴	dc20166	§R악명 5 획득§! 피비린내 나는 전쟁 끝에 우리는 사촌들을 해방하고 이 지역에 대한 우리의 통치를 확립했습니다. 우리는 이제 아프리카에서 가장 위대한 왕국입니다. 더 위대한 우리 왕국에 신의 축복을! 콩고에 신의 축복을!
+OYO_absolute_empire	52a9970b551e	가져옴	dc20166	이세인
+OYO_absolute_empire_ADJ	cff2360edc6f	가져옴	dc20166	요루바령
+OYO_semi_constitutional_empire	52a9970b551e	가져옴	dc20166	이세인
+OYO_semi_constitutional_empire_ADJ	cff2360edc6f	가져옴	dc20166	요루바령
+OYO_constitutional_empire	52a9970b551e	가져옴	dc20166	이세인
+OYO_constitutional_empire_ADJ	cff2360edc6f	가져옴	dc20166	요루바령
+OYO_proletarian_dictatorship	0e9e8ad651c9	가져옴	dc20166	요루바 인민 공화국
+OYO_presidential_dictatorship	95725424150a	가져옴	dc20166	요루바 공화국
+OYO_colonial_company	db04ef2a4708	가져옴	dc20166	요루바랜드
+OYO_fascist_dictatorship	a3c079b20c0d	가져옴	dc20166	요루바 본토
+OYOCAPITAL	d40fdff54960	가져옴	dc20166	오요는 고대부터 우리 왕국의 수도였으나, 풀라니족에게 점령당하며 상황이 바뀌었습니다. 오요 일레가 다시 우리 국가의 일부가 된 지금, 수도를 그곳으로 다시 옮기는 것은 합리적인 문제입니다.
+claim_north_oyo_title	a78cf31d6602	가져옴	dc20166	북부 영토에 대한 권리 주장
+claim_north_oyo_desc	f91dbf3d57d9	가져옴	dc20166	§R악명 3 획득§! 풀라니족이 일로린의 반역자를 지원하는 상황에서, 다시는 이런 일이 일어나지 않도록 북부 국경을 보호하는 것이 우리의 사명입니다.
+reclaim_dahomey_title	9e8d309a770f	가져옴	dc20166	다호메이 수복
+reclaim_dahomey_desc	c2b6d082b7f2	가져옴	dc20166	§R악명 3 획득§! 다호메이는 수십 년 전 오요 제국의 일부였습니다. 다른 영토들을 다시 통제하게 된 지금, 우리가 요루바의 수호자로서 다호메이를 제자리에 돌려놓는 것은 우리의 의무입니다.
+declare_empire_title	5a3f8c9b61da	가져옴	dc20166	제국 재선포
+declare_empire_desc	05151287fe75	가져옴	dc20166	§R악명 7 획득§! 과거의 모든 영토를 통제하게 된 지금, 우리는 과거의 제국을 우리의 통치 아래 다시 세울 것입니다.
+claim_greater_oyo_title	d618061e1457	가져옴	dc20166	대오요에 대한 권리 주장
+claim_greater_oyo_desc	93e36517d6e9	가져옴	dc20166	§R악명 7 획득§! 모든 영토를 우리의 지배하에 둔 지금, 우리는 요루바의 영광을 위해 국경 지대에 대한 권리를 주장할 것입니다!
+arabic_writing_system_title	253a0721a39f	가져옴	dc20166	아랍 문자 체계 도입
+arabic_writing_system_desc	eb53a33331d4	가져옴	dc20166	아랍 문자 체계가 전국적으로 사용되어 왔으며, 이를 공식적으로 사용하는 것을 고려하는 것은 결코 무모한 생각이 아닙니다.
+accept_volta_niger_title	d151f02c6377	가져옴	dc20166	볼타 니제르 패권국
+accept_volta_niger_desc	347ac4ce548d	가져옴	dc20166	§R악명 15 획득§! 우리는 우리 지역의 모든 영토를 성공적으로 주장했습니다. 이웃 문화권이 우리와 합류하여 제국을 더욱 위대하게 만들 수 있을 것입니다!
+OYO	93315f2bb11e	가져옴	dc20166	오요
+OYO_ADJ	b161241f260f	가져옴	dc20166	요루바령
+OYO_conservative	51508aca187b	가져옴	dc20166	알라핀의 에그베
+OYO_liberal	ba66cd9b1e9d	가져옴	dc20166	오요 마우시 에그베
+OYO_reactionary	49d9112b6da1	가져옴	dc20166	이빌레 에그베
+OYO_radical	a09335f1b5f9	가져옴	dc20166	이야토 에그베
+EGBA_conservative	067e94bade8d	가져옴	dc20166	알라케의 에그베
+EGBA_liberal	eee19fafb240	가져옴	dc20166	에그바도 파벌
+EGBA_reactionary	9d784e3c93c7	가져옴	dc20166	오우 파벌
+EGBA_radical	a09335f1b5f9	가져옴	dc20166	이야토 에그베
+IJB_conservative	2809646a833c	가져옴	dc20166	아우잘레의 에그베
+IJB_liberal	7b9a42f654d3	가져옴	dc20166	오수그보 파벌
+IJB_reactionary	a6f9c1c98d89	가져옴	dc20166	오반타 파벌
+IJB_radical	a09335f1b5f9	가져옴	dc20166	이야토 에그베
+EFO_conservative	d141be5c7ef1	가져옴	dc20166	알라예의 에그베
+EFO_liberal	34db4eab1d87	가져옴	dc20166	오그보니 파벌
+EFO_reactionary	a0e40f846ae8	가져옴	dc20166	바소룬 파벌
+EFO_radical	a09335f1b5f9	가져옴	dc20166	이야토 에그베
+OYO_socialist	3bd68a533aa0	가져옴	dc20166	오요 사회주의자
+OYO_communist	ed35bdb6072c	가져옴	dc20166	오요 공산주의자
+OYO_fascist	46615cf0d7bd	가져옴	dc20166	오요 파시스트
+SAA_colonial_company	a96364000d40	가져옴	dc20166	자르
+SAA_absolute_monarchy	3e49ca06b837	가져옴	dc20166	자를란트 공국
+SAA_prussian_constitutionalism	3e49ca06b837	가져옴	dc20166	자를란트 공국
+SAA_hms_government	3e49ca06b837	가져옴	dc20166	자를란트
+claim_oyo_real_title	70cabda0b897	가져옴	dc20166	오요 영유권 주장
+claim_oyo_real_desc	7e3627386989	가져옴	dc20166	오요 지하드를 이겨낸 우리는 이제 남쪽에 있던 우리의 옛 영토에 대한 영유권을 주장할 수 있게 되었습니다! 수십 년간 이어진 내전으로 에그바와 이제부 부족이 우리에게서 떨어져 나갔지만, 이제 전쟁이 끝났으니 다시 돌아갈 때입니다.

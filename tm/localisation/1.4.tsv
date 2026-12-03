@@ -1,0 +1,10 @@
+key	hash	status	source	ko
+EVTNAME31102	1fd911225ace	가져옴	dc20166	콘스탄티니예에서의 천도
+EVTDESC31102	50f13f3316eb	가져옴	dc20166	콘스탄티니예에서 우리 입지는 더 이상 안전하지 않습니다. 수도를 안전한 도시로 옮겨야 합니다.
+EVTOPTA31102	541d8e641cbe	가져옴	dc20166	결국 유럽에서 밀려나고 있군...
+OL_REBEL_OCCUPATIONS	bb1119d4c1d0	가져옴	dc20166	반군 점령
+OL_REBEL_OCCUPATIONS_TOOLTIP	1f01c1201442	가져옴	dc20166	§Y$PROVINCE$§W을(를) 반군에게 점령당했습니다!
+OL_VIEW_REBEL_OCCUPATIONS	2e231bc40eaf	가져옴	dc20166	§Y반군 점령§W의 표시를 전환합니다.
+POP_MIL_CHANGE_REBEL	10d7b6210936	가져옴	dc20166	§Y$PROV$§W의 주민들은 §R반군§W의 통치를 받고 있습니다.\n불만도의 변화를 예측할 수 없습니다.
+POP_CON_CHANGE_REBEL	bf151ae0b52a	가져옴	dc20166	§Y$PROV$§W의 주민들은 §R반군§W의 통치를 받고 있습니다.\n의식도의 변화를 예측할 수 없습니다.
+PROJECT_STATE_NAME_DESC	d7169439c8af	가져옴	dc20166	§Y$PROV$§W에 건물을 건설하는 계획입니다.

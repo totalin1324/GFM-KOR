@@ -1,0 +1,682 @@
+key	hash	status	source	ko
+labourers_gold	382cd7d7d35f	가져옴	dc20166	금 광부
+commerce_raider	900e9d896091	가져옴	dc20166	통상파괴함
+commerce_raider_short	320144db7b4b	가져옴	dc20166	통상파괴함
+commerce_raiders	900e9d896091	가져옴	dc20166	통상파괴함
+commerce_raiders_desc	aa499c7fbb5a	가져옴	dc20166	통상파괴함은 주로 민간선박에 화포를 장착하는 형태로 제작되어 적국의 해상교역로를 방해하는 임무를 맡았습니다. 이들은 군함들을 상대할 수 있도록 하기 위해 때때로 어뢰를 장착하기도 하였습니다.
+GC2_NAME	795c27d5cd3c	가져옴	dc20166	대캠페인 추가 국가
+large_promotion_focus	d954540d6861	가져옴	dc20166	대규모 국가 장려
+insane_promotion_focus	41b01738cf16	가져옴	dc20166	초대규모 국가 장려
+TRADE_INDUSTRIAL_AND_CONSUMER_GOODS	c8b29289d3bd	가져옴	dc20166	산업 및 소비재
+industrial_and_consumer_goods	c8b29289d3bd	가져옴	dc20166	산업 및 소비재
+pharmaceuticals	d1d6bbb361ce	가져옴	dc20166	제약회사
+pharmaceuticals_desc	4340e3e36c51	가져옴	dc20166	의학의 발전은 전통적인 치료법을 대체하고 적절한 의약품, 특히 아편을 사용하는 의약품의 개발을 이끌었습니다.
+pharmaceutical_plant	36efb676ef37	가져옴	dc20166	제약 공장
+pharmaceutical_plant_desc	7144dbe004bc	가져옴	dc20166	현대 의약품이 생산하려면 반드시 동방의 아편을 사용해야 합니다.
+wool_fabric_factory	53431cd44cfc	가져옴	dc20166	모직 방직소
+cotton_fabric_factory	8a8b16a31f62	가져옴	dc20166	면직물 공장
+cotton_fabric_factory_desc	5669df5d19f4	가져옴	dc20166	이곳에서 면을 가공하여 직물을 만듭니다.
+cigarettes	edca08eba2de	가져옴	dc20166	종이담배
+cigarette_factory	ad470b0e31ed	가져옴	dc20166	담배 공장
+cigarette_factory_desc	e513d305522e	가져옴	dc20166	이 공장은 담배 잎을 종이에 말아 담배를 만듭니다.
+tea_leaves	79d3ebf679fb	가져옴	dc20166	찻잎
+tea_packaging_factory	2a6ded1f7cb1	가져옴	dc20166	차 포장 공장
+tea_packaging_factory_desc	1a2771f31491	가져옴	dc20166	이 공장은 찻잎을 건조하여 봉지에 포장합니다.
+coffee_beans	5ca20461c927	가져옴	dc20166	커피 원두
+coffee_packaging_factory	6aec03186797	가져옴	dc20166	커피 포장 공장
+coffee_packaging_factory_desc	67f8f0145ecc	가져옴	dc20166	이 공장은 커피 원두를 분쇄하여 캔에 포장합니다.
+synthetic_rubber_factory	208faf51577e	가져옴	dc20166	합성고무 공장
+synthetic_rubber_factory_desc	3d34e2bb2ca9	가져옴	dc20166	합성고무를 생산해 천연자원에 대한 의존도를 줄입니다.
+synthetic_nitrate_factory	47d6e8a8bc51	가져옴	dc20166	합성 질산염 공장
+synthetic_nitrate_factory_desc	e8f286c619d0	가져옴	dc20166	하버-보슈법은 인공적인 질소 고정 공정으로, 오늘날 암모니아를 생산하는 주요 산업 공정입니다. 이 공정은 고온 고압 하에서 금속 촉매를 사용하여 대기 중의 질소(N2)를 수소(H2)와 반응시켜 암모니아(NH3)로 전환합니다.
+haber_bosch_process	4d4a8f2d26fe	가져옴	dc20166	하버-보슈법
+haber_bosch_process_desc	e8f286c619d0	가져옴	dc20166	하버-보슈법은 인공 질소 고정 공정으로, 오늘날 암모니아를 생산하는 주요 산업 공정입니다. 이 공정은 고온 고압 하에서 금속 촉매를 사용하여 대기 중의 질소(N2)를 수소(H2)와 반응시켜 암모니아(NH3)로 전환합니다.
+PNJ	f54fc7f1a09c	가져옴	dc20166	펀자브
+PNJ_ADJ	feaafc60ba98	가져옴	dc20166	펀자브의
+PRU_370	27105cc81614	가져옴	dc20166	슐레스비히
+PRU_546	165a35262cee	가져옴	dc20166	포메른
+MEC_544	8cd12526f5ac	가져옴	dc20166	홀슈타인
+HAN_538	1835f9345c4d	가져옴	dc20166	베스트하노버
+FRA_415	09189e3b6740	가져옴	dc20166	아미앵
+FRA_473	b498bf6cbd42	가져옴	dc20166	코르시카
+JAN_3246	b6b237de15c9	가져옴	dc20166	얀마옌
+PER_1142	bd1ebd4f6aa0	가져옴	dc20166	라레스탄
+PER_1144	4c96a13c989f	가져옴	dc20166	시스탄
+JAP_1638	b81f44564b44	가져옴	dc20166	주고쿠
+JAP_1659	c06f6a7b3576	가져옴	dc20166	교토
+JAP_1959	bd88cc6c2baf	가져옴	dc20166	오사카
+JAP_1677	6c4d38197145	가져옴	dc20166	시즈오카
+CHI_1472	a20c2566b698	가져옴	dc20166	북안휘
+CHI_1473	bdf00c2e56df	가져옴	dc20166	남안휘
+CHI_1487	dd37071bede7	가져옴	dc20166	복건
+CHI_1513	df0e17ae0ab5	가져옴	dc20166	하남
+CHI_1527	683ef7470589	가져옴	dc20166	남호남
+CHI_1529	49aaf3315a35	가져옴	dc20166	호남
+CHI_1538	6438aadc67ef	가져옴	dc20166	절강
+CHI_1542	6452e81974e2	가져옴	dc20166	북강소
+CHI_1550	037c0fc9ebe8	가져옴	dc20166	강서
+CHI_1565	c668f8c85e0e	가져옴	dc20166	동산동
+CHI_1607	a43683ea0201	가져옴	dc20166	푸젠
+CHI_1613	7458f3d73ca5	가져옴	dc20166	북직례
+CHI_1614	f464c45beda4	가져옴	dc20166	남직예
+CHI_1618	7141d151711e	가져옴	dc20166	북직예
+CHI_1603	4d0fc3aa9331	가져옴	dc20166	구이저우
+AUS_782	94e23346a170	가져옴	dc20166	남달마티아
+BEL_388	2784e378f255	가져옴	dc20166	브뤼셀
+TUR_821	41349e9557e5	가져옴	dc20166	마케도니아
+ARA_1157	1022c2c27f18	가져옴	dc20166	아라비아
+ARA_1173	8ea8c473796f	가져옴	dc20166	아라비아 해안
+TUR_879	59953e6144af	가져옴	dc20166	시바스
+ARG_2392	7fd99fb8e3f2	가져옴	dc20166	파타고니아
+UBP_349	85bf6e648f83	가져옴	dc20166	발트 국가
+RUS_962	4602dca38222	가져옴	dc20166	폴타바
+JAV_1413	68368189e571	가져옴	dc20166	서자바
+JAV_1418	a2eb79bbbd33	가져옴	dc20166	동자바
+FRA_1097	b9967e88983d	가져옴	dc20166	누벨칼레도니
+SIC_754	5fe88c06d90f	가져옴	dc20166	캄파니아
+SIC_756	5acc6a21e45c	가져옴	dc20166	캄파니아
+ENG_1236	cc675d4d1af0	가져옴	dc20166	연합주
+ENG_1243	8a09474b564b	가져옴	dc20166	분델칸드
+movement_universal_health_care	abef5683d57a	가져옴	dc20166	보편적 의료 보장 운동
+acquire_all_cores	456409ea7641	가져옴	dc20166	모든 코어 탈환
+acquire_all_cores_desc	1701831746ee	가져옴	dc20166	다른 국가에 속한 §Y코어 지역§W이 위치한 모든 §Y주§W를 획득합니다.
+acquire_all_cores_setup	deb5542f95a5	가져옴	dc20166	$RECIPIENT$에 속한 모든 코어를 탈환합니다.
+acquire_all_cores_short	deb5542f95a5	가져옴	dc20166	$RECIPIENT$에 속한 모든 코어 탈환
+acquire_small_state	9af871bc7df7	가져옴	dc20166	소규모 주 획득
+acquire_small_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+acquire_small_state_short	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
+acquire_small_state_desc	466e036762b5	가져옴	dc20166	인구 15만 명 미만의 주를 획득합니다
+acquire_massive_state	0c36434ac063	가져옴	dc20166	대규모 주 획득
+acquire_massive_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+acquire_massive_state_short	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
+acquire_massive_state_desc	dea85156d637	가져옴	dc20166	인구 400만 명이 넘는 주를 획득합니다.
+chinese_civil_war	f5f41afb0182	가져옴	dc20166	질서 회복
+chinese_civil_war_setup	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+chinese_civil_war_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+chinese_civil_war_desc	34327f9beae8	가져옴	dc20166	모든 주가 우리의 핵심 주인 외국을 합병합니다.
+chinese_civil_war_acquire_state	ff097fa2de6e	가져옴	dc20166	핵심 주 획득
+chinese_civil_war_acquire_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+chinese_civil_war_acquire_state_short	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 주 $STATE$ 획득
+chinese_civil_war_acquire_state_desc	04af527b2af6	가져옴	dc20166	우리가 §Y핵심 주§W를 보유한 적의 §Y주§W를 획득합니다.
+african_acquire_african_state	221c9f6dad9e	가져옴	dc20166	사하라 이남 주 획득
+african_acquire_african_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+african_acquire_african_state_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+african_acquire_african_state_desc	9e4187312238	가져옴	dc20166	사하라 이남 국가만 다른 사하라 이남 국가를 상대로 영토를 획득하기 위해 이 명분을 사용할 수 있습니다.
+european_acquire_african_state	63095d69ab8e	가져옴	dc20166	아프리카 분할
+european_acquire_african_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+european_acquire_african_state_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+european_acquire_african_state_desc	4e0fcfcaacb4	가져옴	dc20166	비서구권 사하라 이남 아프리카 주를 대폭 감소된 악명 비용으로 획득합니다.
+NORMAL_WAR_FORALLIES_NAME	ea1c59dfe25f	가져옴	dc20166	$COUNTRY$를 위한 $ORDER$$FIRST$의 $STATE$ 정복
+AGRESSION_WAR_FORALLIES_NAME	ea1c59dfe25f	가져옴	dc20166	$COUNTRY$를 위한 $ORDER$$FIRST$의 $STATE$ 정복
+demand_for_ally	995c83a5f159	가져옴	dc20166	동맹을 위한 요구
+demand_for_ally_setup	95c8ca0f7e01	가져옴	dc20166	$STATE$ 양도
+demand_for_ally_short	95c8ca0f7e01	가져옴	dc20166	$STATE$ 양도
+demand_for_ally_desc	acf850db5c5d	가져옴	dc20166	다른 국가를 위해 주를 요구합니다.
+take_capital	7e9af359712c	가져옴	dc20166	수도 점령
+take_capital_setup	7a430d42c814	가져옴	dc20166	수도 점령
+take_capital_short	9957a7d4f5f8	가져옴	dc20166	$RECIPIENT$의 수도 점령
+take_capital_desc	c2f742ef77da	가져옴	dc20166	국가의 수도 주를 점령합니다.
+conquest_small	d36242ec694e	가져옴	dc20166	소규모 정복
+conquest_small_setup	d36242ec694e	가져옴	dc20166	소규모 정복
+conquest_small_short	d36242ec694e	가져옴	dc20166	소규모 정복
+conquest_small_desc	696e2b7e1e5d	가져옴	dc20166	인구 40만 명 미만의 국가를 합병합니다.
+african_conquest	493549062f7f	가져옴	dc20166	사하라 이남 정복
+african_conquest_short	493549062f7f	가져옴	dc20166	사하라 이남 정복
+african_conquest_desc	538a7ecdc5eb	가져옴	dc20166	사하라 이남 국가만 이 명분으로 다른 사하라 이남 국가를 합병할 수 있습니다.
+european_african_conquest	3351885cdc8e	가져옴	dc20166	아프리카 분할 정복
+european_african_conquest_setup	3351885cdc8e	가져옴	dc20166	아프리카 분할 정복
+european_african_conquest_short	3351885cdc8e	가져옴	dc20166	아프리카 분할 정복
+european_african_conquest_desc	f4d00a15b448	가져옴	dc20166	비서구권 사하라 이남 아프리카 국가를 대폭 감소된 악명 비용으로 합병합니다.
+demand_chinese_concession_casus_belli	5229f4014728	가져옴	dc20166	중국 조차 요구
+demand_chinese_concession_casus_belli_setup	5229f4014728	가져옴	dc20166	중국 조차 요구
+demand_chinese_concession_casus_belli_short	5229f4014728	가져옴	dc20166	중국 조계 요구
+demand_chinese_concession_casus_belli_description	ba64f69772f7	가져옴	dc20166	대만, 홍콩, 만주, 티베트 또는 신장 지역의 식민지 주를 획득합니다.
+opium_war	840e147053f5	가져옴	dc20166	아편 전쟁
+opium_war_setup	0b06fbda57c5	가져옴	dc20166	불평등 조약 강요.
+opium_war_short	0b06fbda57c5	가져옴	dc20166	불평등 조약 강요.
+opium_war_desc	63e228d38c23	가져옴	dc20166	"이 명분은 우리에게 세금 효율 +10%를 부여하는 ""중국 불평등 조약"" 수정치를 제공하며, 중국에게는 ""아편 중독"" 수정치를 부여합니다. 중국이 홍콩을 소유하고 있다면 해당 주를 우리에게 할양하도록 강제합니다."
+NORMAL_OPIUM_WAR_NAME	f5f33cd93e7a	가져옴	dc20166	$ORDER$$FIRST$-$SECOND$ 아편 전쟁
+AGRESSION_OPIUM_WAR_NAME	f5f33cd93e7a	가져옴	dc20166	$ORDER$$FIRST$-$SECOND$ 아편 전쟁
+demand_reparations_desc	34e9dd41e240	가져옴	dc20166	다른 §Y국가§W가 우리에게 배상금을 지불하도록 강요합니다.
+demand_reparations	ee968fd258a4	가져옴	dc20166	배상금 요구
+demand_reparations_short	051337f844ca	가져옴	dc20166	$RECIPIENT$에게 배상금 지불 강요
+demand_reparations_setup	051337f844ca	가져옴	dc20166	$RECIPIENT$에게 배상금 지불 강요
+tiny_nation	80cfc8a472ce	가져옴	dc20166	초소형 국가
+small_nation	34ea3e037dcb	가져옴	dc20166	소형 국가
+medium_nation	a8a62793417b	가져옴	dc20166	중형 국가
+average_nation_tariffs	030094152434	가져옴	dc20166	중형 국가 관세 상한
+large_nation	9cc4c8f2fa03	가져옴	dc20166	대국
+large_nation_tariffs	3cfe6d1fb127	가져옴	dc20166	대형 국가 관세 상한
+empire	1f87c3714e90	가져옴	dc20166	제국
+empire_tariffs	71aad207d7ce	가져옴	dc20166	제국 관세 상한
+superpower	6a76dfb8b24e	가져옴	dc20166	초강대국
+superpower_tariffs	074b80001126	가져옴	dc20166	초강대국 관세 상한
+hegemon	e009e0b00b62	가져옴	dc20166	패권국
+hegemon_tariffs	776c2e544644	가져옴	dc20166	패권국 관세 상한
+sphereling_tax_bonus	007afcefab63	가져옴	dc20166	세력권 내 국가 세금 보너스
+great_power_immigration	881f2fe5c212	가져옴	dc20166	열강 이주 유입 보너스
+increase_supply_consumption1	7f3b2bc1abc1	가져옴	dc20166	후반부 보급품 소비 증가
+increase_supply_consumption2	7f3b2bc1abc1	가져옴	dc20166	후반부 보급품 소비 증가
+increase_supply_consumption3	7f3b2bc1abc1	가져옴	dc20166	후반부 보급품 소비 증가
+increase_supply_consumption4	7f3b2bc1abc1	가져옴	dc20166	후반부 보급품 소비 증가
+save_the_nation0.5	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation1	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation1.5	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation2	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation2.5	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation3	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation3.5	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation4	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation4.5	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation5	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation0.5_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation1_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation1.5_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation2_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation2.5_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation3_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation3.5_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation4_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation4.5_china	3111b68b0fef	가져옴	dc20166	복수주의
+save_the_nation5_china	3111b68b0fef	가져옴	dc20166	복수주의
+regionalism	329cb42f26df	가져옴	dc20166	지역주의
+totalitarianism	99e1aace62cf	가져옴	dc20166	전체주의
+confederalism	2af6d077fae3	가져옴	dc20166	연합주의
+one_year_draft_china	5b4408959725	가져옴	dc20166	1년 징병제
+two_year_draft_china	529c4ce38a6c	가져옴	dc20166	2년 징병제
+four_year_draft_china	0fded203a615	가져옴	dc20166	4년 징병제
+mandatory_service_china	92577c0c9a97	가져옴	dc20166	의무 복무제
+regionalism_china	329cb42f26df	가져옴	dc20166	지역주의
+totalitarianism_china	99e1aace62cf	가져옴	dc20166	전체주의
+confederalism_china	2af6d077fae3	가져옴	dc20166	연합주의
+mob1	3bb198289502	가져옴	dc20166	국민 총동원령 §G+2 동원 규모
+mob2	c3f3866f96b7	가져옴	dc20166	동원 시간표 §G+1 동원 규모
+mob2_desc	0db08aa9205c	가져옴	dc20166	동원을 사전에 계획함으로써 모든 예비군 부대는 장비 수령, 열차 탑승, 전방 행군 경로에 대한 동원 구역과 시간표를 갖추게 되었습니다. 이는 동원 속도를 크게 향상시켰습니다.
+mob3	444512cdc6e3	가져옴	dc20166	인력 분류표 §G+1 동원 규모
+mob3_desc	5182ed5f2e77	가져옴	dc20166	이 표들은 평시에 임무와 직책 등을 분류하여 인력을 전투 부대에 쉽게 배치할 수 있도록 했습니다. 동원령이 내려지면 어떤 병사가 어느 중대로 가야 할지 쉽게 파악할 수 있어 절차가 빨라졌습니다.
+mob4	5b5b881b869c	가져옴	dc20166	참모 지휘 지원 §G+1 동원 규모
+mob4_desc	6551ebc41d95	가져옴	dc20166	하급 부대에 실무 참모를 도입한 것은 효율적이고 기능적인 참모본부를 운영한 결과였습니다. 곧 모든 부대는 지휘관을 보좌하는 참모진을 갖추게 되었습니다.
+mob5	051b5a5915db	가져옴	dc20166	철도 수송단 §G+1 동원 규모
+mob5_desc	a0ec84072560	가져옴	dc20166	이 시점에 전문가들은 전문 철도 부대를 지원하는 특정 그룹을 형성했습니다. 이들은 신속하게 열차를 상하차하고 육군 부대의 전체적인 이동을 지원할 수 있었습니다.
+mob1_trigger	05ccebd531c9	가져옴	dc20166	국민 총동원령
+mob2_trigger	e73f96f14c9b	가져옴	dc20166	동원 시간표
+mob3_trigger	273129767d5c	가져옴	dc20166	인력 분류표
+mob4_trigger	3e954c540641	가져옴	dc20166	참모 지휘 지원
+mob5_trigger	0c8b5d8f146a	가져옴	dc20166	철도 수송단
+mob1_china_trigger	05ccebd531c9	가져옴	dc20166	국민 총동원령
+mob2_china_trigger	e73f96f14c9b	가져옴	dc20166	동원 시간표
+mob3_china_trigger	273129767d5c	가져옴	dc20166	인력 분류표
+mob4_china_trigger	3e954c540641	가져옴	dc20166	참모 지휘 지원
+mob5_china_trigger	0c8b5d8f146a	가져옴	dc20166	철도 수송단
+taxation_1890	5b3479cb1073	가져옴	dc20166	중반기 조세 상한
+non_free_trade_tariffs_1890	27cc0ff510ca	가져옴	dc20166	보호무역 중반 관세 상한
+free_trade_tariffs_1890	da95b5d7bcdb	가져옴	dc20166	자유무역 중반 관세 상한
+taxation_1910	403120c46cae	가져옴	dc20166	후반 조세 상한
+non_free_trade_tariffs_1910	8853f86fbb83	가져옴	dc20166	보호무역 후반 관세 상한
+free_trade_tariffs_1910	aef7017e9202	가져옴	dc20166	자유무역 후반 관세 상한
+administrative_points	f009553d0acc	가져옴	dc20166	행정력
+province_selector	2a18f84313bf	가져옴	dc20166	주 선택기
+PS_unlocked	5ff43f9754b9	가져옴	dc20166	주 선택기 건물 잠금 해제
+PS_unlocked_desc	33eace693f10	가져옴	dc20166	이제 주 선택기 건물을 건설할 수 있습니다.
+economic_thought_and_critique	b8be3d126431	가져옴	dc20166	경제사상
+economic_thought_and_critique_desc	b8be3d126431	가져옴	dc20166	경제학의 과학적 발전은 마이크로, 매크로 양쪽 차원에서 세계 경제의 기능에 큰 영향을 주었습니다.  새로운 사상이나 지식은 업무의 효율화를 추진하기 위해 경제계와 국가에서 적극적으로 받아들여졌습니다.
+early_classical_theory_and_critique	2831192fd7b2	가져옴	dc20166	초기 고전물리학 이론과 분석
+early_classical_theory_and_critique_desc	2831192fd7b2	가져옴	dc20166	초기 고전물리학 이론과 분석
+late_classical_theory	233cbb305c5e	가져옴	dc20166	후기 고전물리학 이론
+late_classical_theory_desc	233cbb305c5e	가져옴	dc20166	후기 고전물리학 이론
+collectivist_theory	7285003cdb00	가져옴	dc20166	집산주의 이론
+collectivist_theory_desc	7285003cdb00	가져옴	dc20166	집산주의론
+the_historical_theory	bb1130656545	가져옴	dc20166	역사적 이론
+the_historical_theory_desc	bb1130656545	가져옴	dc20166	역사 학파 이론
+neoclassical_theory	852ae4782d91	가져옴	dc20166	신고전주의 이론
+neoclassical_theory_desc	852ae4782d91	가져옴	dc20166	신고전주의 이론
+keynesian_economics	24a195be4196	가져옴	dc20166	케인즈 경제학
+keynesian_economics_desc	24a195be4196	가져옴	dc20166	케인즈 경제학
+AP1	da245be395dc	가져옴	dc20166	+100 행정 포인트
+AP1_desc	da245be395dc	가져옴	dc20166	+100 행정 포인트
+AP2	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP2_desc	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP3	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP3_desc	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP4	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP4_desc	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP5	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP5_desc	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP6	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+AP6_desc	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
+request_grant_title	79e9b19d3241	가져옴	dc20166	보조금 요청
+request_grant_desc	8c375823bf1f	가져옴	dc20166	다른 인간 플레이어에게 보조금을 요청할 수 있는 이벤트를 발생시킵니다.
+give_grant_title	2be5385dfa2c	가져옴	dc20166	보조금 지급 활성화
+give_grant_desc	ea86dae99696	가져옴	dc20166	다른 국가가 보조금을 요청할 때 보조금 요청 이벤트를 받을 수 있도록 설정합니다.
+deny_grant_title	85f91d45abe4	가져옴	dc20166	보조금 지급 비활성화
+deny_grant_desc	007e174796b2	가져옴	dc20166	다른 국가가 보조금을 요청할 때 발생하는 보조금 요청 이벤트를 비활성화합니다.
+EVTNAMErequestgrant	79e9b19d3241	가져옴	dc20166	보조금 요청
+EVTDESCrequestgrant	ba8a2d43cbed	가져옴	dc20166	신청할 금액을 선택하십시오
+Ask_0.5M_Grant	2d1130f10990	가져옴	dc20166	500,000 요청
+Ask_1M_Grant	16388a9a5464	가져옴	dc20166	1,000,000 요청
+Ask_2M_Grant	a919608b942b	가져옴	dc20166	2,000,000 요청
+Ask_4M_Grant	c132d24d14eb	가져옴	dc20166	4,000,000 요청
+Ask_8M_Grant	b17c171af380	가져옴	dc20166	8,000,000 요청
+EVTNAMEgivegrant	ed88d5098110	가져옴	dc20166	보조금 요청됨
+EVTDESCgivegrant	d45c9b38b09a	가져옴	dc20166	다른 국가에서 보조금을 요청해 왔습니다. 지급하시겠습니까?
+Give_0.5M_Grant	bc557b264446	가져옴	dc20166	500,000을 지급합니다.
+Give_1M_Grant	eb2c651097f9	가져옴	dc20166	1,000,000을 지급합니다.
+Give_2M_Grant	7dede683659d	가져옴	dc20166	2,000,000을 지급합니다.
+Give_4M_Grant	bc9c2acd8585	가져옴	dc20166	4,000,000을 지급합니다.
+Give_8M_Grant	4440a90b110e	가져옴	dc20166	8,000,000을 지급합니다.
+Give_No_Grant	b8b9f1367ad6	가져옴	dc20166	아니요.
+geneva_convention	560be19ed104	가져옴	dc20166	제네바 협약 서명
+geneva_convention_desc	f009d8576fd0	가져옴	dc20166	제네바 협약으로 인해 부상자가 사망자로 이어지는 비율이 감소합니다.
+turn_off_ps_title	afae9b8a7071	가져옴	dc20166	주 선택 결정 비활성화
+turn_off_ps_desc	c906aa75624c	가져옴	dc20166	이 결정을 시행하면 모든 플레이어의 주 선택 결정이 영구적으로 비활성화됩니다. 이 결정은 게임 첫 달에만 사용할 수 있습니다.
+turn_off_ps_eng_title	afae9b8a7071	가져옴	dc20166	주 선택기 결정 비활성화
+turn_off_ps_eng_desc	c906aa75624c	가져옴	dc20166	이 결정을 시행하면 모든 플레이어에 대해 주 선택기 결정이 영구적으로 비활성화됩니다. 이 결정은 게임 첫 달에만 사용할 수 있습니다.
+signing_the_geneva_convention_title	04626fd87b34	가져옴	dc20166	제네바 협약 서명
+signing_the_geneva_convention_desc	e8cc9307a7af	가져옴	dc20166	제네바 협약에 서명하면 군 병원 수정치 +10%를 부여하는 발명품이 발생합니다.
+country_attract_immigrants_title	f4972b56d811	가져옴	dc20166	국가 범위: 이민자 유치
+country_attract_immigrants_desc	7e7b639ad34d	가져옴	dc20166	5년 동안 국가에 추가 이민자 유치 수정치를 부여합니다. 이 수정치는 신대륙이 아닌 국가가 받는 이민 페널티를 극복하기에는 충분하지 않습니다.
+country_restrict_emigration_title	1de1d228abe0	가져옴	dc20166	국가 범위: 이민 제한
+country_restrict_emigration_desc	84f3ae8eeec7	가져옴	dc20166	2년 동안 국가 전체에 이민 -0.3 수정치를 부여합니다. 참고로, 불만도가 5이면 이민에 +0.2 수정치를, 불만도가 10이면 1.0 수정치를 부여합니다.
+country_increase_healthcare_title	361bd8d7c3da	가져옴	dc20166	국가 범위: 의료 개혁 시행
+country_increase_healthcare_desc	be9a2d068e13	가져옴	dc20166	의료 개혁 단계를 한 단계 올립니다.
+country_increase_healthcare_ps_disabled_title	8be82d222b92	가져옴	dc20166	의료 개혁 시행
+country_increase_healthcare_ps_disabled_desc	be9a2d068e13	가져옴	dc20166	의료 개혁 단계를 한 단계 올립니다.
+country_increase_conscription_title	17ee624fe8af	가져옴	dc20166	국가 범위: 징병법 강화
+country_increase_conscription_desc	a94a0c12ca68	가져옴	dc20166	징병법 단계를 한 단계 올립니다. 정부 형태가 파시스트 또는 공산주의 독재 정권이거나 현재 대전쟁에 참여 중인 경우, 징병법은 즉시 요구에 의한 복무로 건너뜁니다.
+country_increase_conscription_ps_disabled_title	bc1785a8661d	가져옴	dc20166	징병법 강화
+country_increase_conscription_ps_disabled_desc	b38a68570bec	가져옴	dc20166	징병법 단계를 한 단계 올립니다. 파시스트 정부이거나 현재 대전쟁에 참여 중인 경우, 징병법은 즉시 요구에 의한 복무로 건너뜁니다.
+country_suppression_title	29f28bff6fa3	가져옴	dc20166	국가 범위: 탄압
+country_suppression_desc	390547935532	가져옴	dc20166	10년 동안 국가에 MIL 및 CON -0.05 수정치를 부여합니다.
+country_recruit_general_title	76324a0174e9	가져옴	dc20166	국가 범위: 장군 모집
+country_recruit_general_desc	d1e8b1878906	가져옴	dc20166	4/3, 3/4, 4/4 또는 5/5 능력치의 장군을 생성하고 10년의 재사용 대기시간을 설정합니다.
+country_reduce_infamy_title	97da58ddd49c	가져옴	dc20166	국가 범위: 악명 감소
+country_reduce_infamy_desc	618819f453a7	가져옴	dc20166	악명을 3 감소시키고 5년의 재사용 대기시간을 설정합니다.
+country_early_change_ideology_title	985245762444	가져옴	dc20166	국가 범위: 이념 변경
+country_early_change_ideology_desc	2e8d5562e644	가져옴	dc20166	선택한 이념에 대해 국가 전체 POP 이념을 +25% 변경합니다.
+country_mid_change_ideology_title	985245762444	가져옴	dc20166	국가 범위: 이념 변경
+country_mid_change_ideology_desc	2e8d5562e644	가져옴	dc20166	선택한 이념에 대해 국가 전체 POP 이념을 +25% 변경합니다.
+country_late_change_ideology_title	985245762444	가져옴	dc20166	국가 범위: 이념 변경
+country_late_change_ideology_desc	2e8d5562e644	가져옴	dc20166	선택한 이념에 대해 국가 전체 POP 이념을 +25% 변경합니다.
+country_endgame_change_ideology_title	985245762444	가져옴	dc20166	국가 범위: 이념 변경
+country_endgame_change_ideology_desc	2e8d5562e644	가져옴	dc20166	선택한 이념에 대해 국가 전체 POP 이념을 +25% 변경합니다.
+country_early_change_ideology_ps_disabled_title	29122d83e819	가져옴	dc20166	이념 변경
+country_early_change_ideology_ps_disabled_desc	2e8d5562e644	가져옴	dc20166	선택한 이념에 대해 국가 전체 POP 이념을 +25% 변경합니다.
+country_mid_change_ideology_ps_disabled_title	29122d83e819	가져옴	dc20166	이념 변경
+country_mid_change_ideology_ps_disabled_desc	2e8d5562e644	가져옴	dc20166	선택한 이념에 대해 국가 전체 POP 이념을 +25% 변경합니다.
+country_late_change_ideology_ps_disabled_title	29122d83e819	가져옴	dc20166	이념 변경
+country_late_change_ideology_ps_disabled_desc	2e8d5562e644	가져옴	dc20166	선택한 이념에 대해 국가 전체 POP 이념을 +25% 변경합니다.
+country_endgame_change_ideology_ps_disabled_title	985245762444	가져옴	dc20166	국가 범위: 이념 변경
+country_endgame_change_ideology_ps_disabled_desc	2e8d5562e644	가져옴	dc20166	선택한 이념에 대해 국가 전체 POP 이념을 +25% 변경합니다.
+country_recruitment_drive_title	45fc4dfbc3c3	가져옴	dc20166	국가 범위: 군인 승진 증가
+country_recruitment_drive_desc	5ffb5535aaf3	가져옴	dc20166	POP이 군인으로 승진할 확률을 증가시킵니다. 이는 주별 최대 군인 한도를 높이지 않습니다. 복수주의만이 비식민지 주에서 최대 군인 한도를 5% 이상으로 높일 수 있습니다.
+state_core_integration_title	32db6d36e7df	가져옴	dc20166	주 범위: 핵심 주 통합
+state_core_integration_desc	db85c3b2c668	가져옴	dc20166	선택한 주에 핵심 주 지위를 부여합니다. POP은 핵심 주가 아닌 지역에 거주할 경우 동화되지 않습니다.
+state_literacy_campaign_title	a636d61dd01e	가져옴	dc20166	주 범위: 문해력 향상
+state_literacy_campaign_desc	5d152b5f45bb	가져옴	dc20166	선택한 주의 문해력을 15% 증가시킵니다. 인구 규모가 35만 미만, 35만~100만, 100만 이상인 주에 대해 각각 250, 375, 500 행정력을 환급합니다. 동일한 주에는 15년에 한 번만 사용할 수 있습니다.
+state_assimilation_title	b7edee0a944c	가져옴	dc20166	주 범위: 동화
+state_assimilation_desc	a42483d48d0d	가져옴	dc20166	10년 동안 해당 주에 300%의 동화 속도 보너스를 추가합니다. 식민지 주에는 사용할 수 없습니다. 동화 속도와 동화 확률은 서로 다른 변수이며, POP의 동화 확률이 0이면 동화되지 않습니다. 인구 탭에서 POP의 국적 위에 마우스를 올리면 개별 동화 확률을 확인할 수 있습니다.
+state_suppression_title	6a0e0658a4b6	가져옴	dc20166	주 범위: 탄압
+state_suppression_desc	3582f7c456ee	가져옴	dc20166	10년 동안 선택한 주에 -0.15의 불만도(MIL) 및 의식(CON) 수정치를 부여합니다.
+province_migration_title	e55de0318148	가져옴	dc20166	지역 범위: 내부 이주 장려
+province_migration_desc	5bce2cd07a51	가져옴	dc20166	대상 지역에 내부 이주에 대한 큰 보너스를 부여하고, 수용 문화 POP의 내부 이주 유인에 작은 수정치를 부여합니다. 다른 국가로부터 이민자를 받을 확률을 높이지 않으며 식민지 주에는 작동하지 않습니다.
+state_rgo_expansion_title	46e4d5d918f4	가져옴	dc20166	주 범위: RGO 확장
+state_rgo_expansion_desc	bda4ae448436	가져옴	dc20166	선택한 주의 모든 지역에 농장 및 광산 규모에 대한 영구적인 보너스를 부여합니다.
+province_blood_and_iron_title	fea051a70c53	가져옴	dc20166	지역 범위: 철혈 RGO
+province_blood_and_iron_desc	eeb7fe533471	가져옴	dc20166	선택한 지역에 영구적인 RGO 효율 보너스와 +0.02의 불만도 수정치를 부여합니다. 금광에는 사용할 수 없습니다.
+province_rgo_change_mining_title	ca6ed8cdcfe1	가져옴	dc20166	지역 범위: 광업 RGO 변경
+province_rgo_change_mining_desc	b96d734be548	가져옴	dc20166	단일 지역의 RGO를 다음 유형으로 변경할 수 있습니다: 석탄, 철, 유황은 서로 교체할 수 있으나 목재와는 교체할 수 없습니다. 목재는 모든 농업 타일에서 교체할 수 있으며 숲, 삼림 또는 정글 지역이어야 합니다. 12.5년 동안 50%의 생산량 페널티를 부여합니다. 인구 3만 5천 미만, 10만 미만, 30만 미만, 30만 이상인 지역에 대해 각각 750, 500, 250, 0 행정력을 환급받습니다.
+province_rgo_change_agriculture_title	c0011cab5e16	가져옴	dc20166	지역 범위: 농업 RGO 변경
+province_rgo_change_agriculture_desc	c3945723c98f	가져옴	dc20166	단일 지역의 RGO를 다음 유형으로 변경할 수 있습니다: 곡물, 과일, 생선, 가축, 양모, 면화, 아편, 염료, 비단, 담배. 생선은 해안 지역이어야 합니다. 12.5년 동안 50%의 생산량 페널티를 부여합니다. 인구 3만 5천 미만, 10만 미만, 30만 미만, 30만 이상인 지역에 대해 각각 750, 500, 250, 0 행정력을 환급받습니다.
+reset_province_selector_title	79b477e0ea41	가져옴	dc20166	지역 선택기 초기화
+reset_province_selector_desc	c2f9609a07e3	가져옴	dc20166	지역 선택기 하나를 파괴하고 1000 행정력을 환급합니다.
+EVTNAME91736	747ce8d64045	가져옴	dc20166	광업 RGO 변경
+EVTDESC91736	587dec9bdaa2	가져옴	dc20166	해당 프로빈스의 RGO 유형을 다음 중 하나로 변경하십시오. 석탄, 철, 유황은 서로 간에만 교체할 수 있으며 목재에서 변경할 수는 없습니다. 목재는 모든 농업 타일에서 변경할 수 있으며 숲, 삼림 또는 정글 프로빈스여야 합니다.
+EVT91736OPTA	ae4a0d2321e9	가져옴	dc20166	프로빈스에서 석탄을 생산하도록 변경합니다.
+EVT91736OPTB	9cd03fb26639	가져옴	dc20166	프로빈스에서 철을 생산하도록 변경합니다.
+EVT91736OPTC	59842016f84b	가져옴	dc20166	프로빈스에서 유황을 생산하도록 변경합니다.
+EVT91736OPTD	6415df564558	가져옴	dc20166	아무것도 변경하지 않겠습니다.
+EVTNAME91737	ad91634a0ed7	가져옴	dc20166	농업 RGO 변경
+EVTDESC91737	8b3820aad072	가져옴	dc20166	해당 프로빈스의 RGO 유형을 다음 중 하나로 변경하십시오. 생선은 해안 프로빈스에서만 가능합니다.
+EVT91737OPTA	8eb728c9539a	가져옴	dc20166	프로빈스에서 양모를 생산하도록 변경합니다.
+EVT91737OPTB	d78d979690d5	가져옴	dc20166	프로빈스에서 목재를 생산하도록 변경합니다.
+EVT91737OPTC	a54716994bfd	가져옴	dc20166	프로빈스에서 면화를 생산하도록 변경합니다.
+EVT91737OPTD	b4b006e378c2	가져옴	dc20166	프로빈스에서 가축을 생산하도록 변경합니다.
+EVT91737OPTE	66af83229246	가져옴	dc20166	프로빈스에서 생선을 생산하도록 변경합니다.
+EVT91737OPTF	82277810a56c	가져옴	dc20166	프로빈스에서 찻잎을 생산하도록 변경합니다.
+EVT91737OPTG	674a5cd22122	가져옴	dc20166	프로빈스에서 커피 원두를 생산하도록 변경합니다.
+EVT91737OPTH	c2cd80c1afdf	가져옴	dc20166	프로빈스에서 아편을 생산하도록 변경합니다.
+EVT91737OPTI	3fbaea5d1c29	가져옴	dc20166	프로빈스에서 염료를 생산하도록 변경합니다.
+EVT91737OPTJ	4b4b93fb3393	가져옴	dc20166	프로빈스에서 비단을 생산하도록 변경합니다.
+EVT91737OPTK	8ac7ac0d0d55	가져옴	dc20166	프로빈스에서 담배를 생산하도록 변경합니다.
+EVT91737OPTL	6415df564558	가져옴	dc20166	아무것도 변경하지 않겠습니다.
+EVTNAME1142	a02adcb2d833	가져옴	dc20166	$PROVINCENAME$의 커피 재배
+EVTDESC1142	03242d6e57ae	가져옴	dc20166	$PROVINCENAME$의 들판이 커피 원두 재배에 적합한 것으로 밝혀졌습니다. 세계적으로 커피 수요가 증가함에 따라, 현지 농부들은 새로운 환금 작물로 생산을 전환하는 것이 현명하다고 판단했습니다.
+EVTOPTA1142	928b51db4fa5	가져옴	dc20166	유용하게 쓰이겠군
+EVTNAME91600	f009553d0acc	가져옴	dc20166	행정 포인트
+EVTDESC91600	04fd15eb44ef	가져옴	dc20166	연간 행정 포인트 예산
+EVTOPTA91600	ed4881117192	가져옴	dc20166	현명하게 사용하겠다
+EVTNAME91601	83adb89c7dcf	가져옴	dc20166	행정 기술 연구 완료
+EVTDESC91601	a2d4d67ec10c	가져옴	dc20166	연간 행정 포인트 예산이 증가했습니다.
+EVTOPTA91601	91bb266617e2	가져옴	dc20166	훌륭해!
+EVTNAME91700	a7ea4d9b101a	가져옴	dc20166	운명을 선택하라
+EVTDESC91700	3b240e2ca990	가져옴	dc20166	국가가 나아갈 정치적 경로를 선택하십시오.
+EVTOPTA91700	1d5e4a61c31e	가져옴	dc20166	반동주의
+EVTOPTB91700	4d8c9c62195b	가져옴	dc20166	보수주의
+EVTOPTC91700	98d0d25ba9d1	가져옴	dc20166	자유주의
+EVTOPTD91700	24b430164e5a	가져옴	dc20166	사회주의
+EVTOPTE91700	c7c41d41700a	가져옴	dc20166	공산주의
+EVTOPTF91700	1ef7f382c002	가져옴	dc20166	파시즘
+EVTOPTZ91700	f5ca28dc07b1	가져옴	dc20166	아무것도 선택하고 싶지 않다
+EVTNAME91708	96769c871f0d	가져옴	dc20166	모병 캠페인 종료
+EVTDESC91708	243eb4adb5cf	가져옴	dc20166	모병 캠페인의 효과가 사라지고 사람들이 민간인 생활로 돌아가고 있습니다.
+EVTOPTA91708	503d43ecd4d0	가져옴	dc20166	안타깝군요.
+EVTNAME91709	56ebe0520b09	가져옴	dc20166	강제 이주 종료
+EVTDESC91709	10d4d6299197	가져옴	dc20166	더 이상 특정 주를 대상으로 한 내부 이주를 장려하지 않습니다.
+EVTOPTA91709	e3f88602d26b	가져옴	dc20166	알겠습니다.
+EVTNAME91001	2701a94c0eb5	가져옴	dc20166	튜토리얼
+EVTDESC91001	37378d3c63dd	가져옴	dc20166	Victoria Universalis 튜토리얼에 오신 것을 환영합니다. 이 모드의 목표는 내실을 다지는 플레이를 위한 더 많은 기능을 도입하고, 플레이어에게 더 많은 통제권을 부여하며, 멀티플레이어 균형을 유지하면서도 도전적인 싱글플레이 경험을 제공하고, 게임 속도가 저하되지 않도록 최대한 가볍게 유지하는 것입니다. 이를 위해 균형과 의미 있는 게임플레이 추가가 무엇보다 우선시됩니다. 명확한 발동 조건이 명시된 결정들이 대부분의 무작위 이벤트를 대체했습니다. 다른 모드에서 가져온 몇 가지 주요 요소들이 포함되어 있는데, HPM의 개혁, PUIR의 국가 규모 수정치 및 RGO 변경 결정, 그리고 PDM의 일부 아트 에셋이 그것입니다. 튜토리얼을 끝내려면 첫 번째 선택지를, 더 알고 싶다면 두 번째 선택지를 고르십시오.
+EVTOPTA91001	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91001	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91002	05a6d81217e3	가져옴	dc20166	튜토리얼: 주 선택기
+EVTDESC91002	f4bd25934fcf	가져옴	dc20166	"새로운 결정을 사용하려면 먼저 주 선택기(PS) 건물을 건설해야 합니다. 국가 범위 결정은 PS가 어디에 건설되었는지 상관하지 않지만, 주 범위 결정은 PS가 있는 무작위 주의 모든 프로빈스를 대상으로 하며, 프로빈스 범위 결정은 PS가 포함된 무작위 프로빈스에 영향을 미칩니다. 각 결정을 실행한 후, 결정에 사용된 PS는 파괴됩니다. PS를 건설하려면 행정 포인트(AP)가 필요합니다. 매년 50 AP의 기본 수당을 받으며, 경제 사상 기술 라인을 연구하여 이 양을 늘릴 수 있습니다. AP는 다른 방법으로는 생산할 수 없으며 무역 창의 책 아이콘으로 표시됩니다. 이 기능을 사용하고 싶지 않다면 ""주 선택기 비활성화"" 결정을 실행하여 비활성화할 수 있습니다. 이 결정은 게임 첫 달에만 사용할 수 있습니다."
+EVTOPTA91002	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91002	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91003	2481ae9387a4	가져옴	dc20166	튜토리얼: 동화
+EVTDESC91003	6330773ddb8a	가져옴	dc20166	기본 게임의 모든 동화 요소를 폐기하고 처음부터 다시 만들었습니다. 이제 POP은 생활 필수품, 문해력, 호전성에 영향을 받는 동일한 낮은 동화 확률을 가집니다. 이 확률은 해당 문화의 핵심 지역이 아닌 프로빈스에 위치한 POP의 경우 4배가 되며, 신대륙 국가 프로빈스에서는 다시 4배가 되어, 신대륙에 위치한 POP은 구대륙에 사는 POP보다 잠재적으로 16배 높은 동화 확률을 가질 수 있습니다. 집권당의 시민권 정책 또한 동화율에 큰 영향을 미칩니다.
+EVTOPTA91003	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91003	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91004	6ab69bf13d87	가져옴	dc20166	튜토리얼: 복수주의
+EVTDESC91004	4cf399d22d5d	가져옴	dc20166	새로운 복수주의 복귀 메커니즘이 도입되었습니다. 이제 복수주의 5포인트마다 핵심 주 내의 동원 풀과 최대 병력 한도가 각각 0.5%씩 증가하며, 최대 5%까지 제한됩니다. 국가는 핵심 영토를 잃음으로써 복수주의를 얻으며, 이는 인구 손실이 아닌 잃어버린 프로빈스 수에 따라 계산됩니다. 현재 복수주의는 정부 유형 옆의 정치 탭에서 확인할 수 있습니다.
+EVTOPTA91004	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91004	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91005	e9cc3fcef67d	가져옴	dc20166	튜토리얼: POP 승급
+EVTDESC91005	d08342c612ff	가져옴	dc20166	POP 승급 요인과 국가 중점 보너스가 3단계로 나뉘었습니다. 인구 200만에서 400만 사이의 대규모 주(State)는 일반 주보다 승급률이 약 2/3 수준이며, 인구 400만이 넘는 거대 주는 일반 주보다 승급률이 약 1/3 수준입니다. 중국과 인도를 제외하면 1900년 이전에 인구 200만에 도달하는 주는 거의 없으므로, 이 메커니즘은 주로 중국의 밸런스를 유지하기 위한 것입니다. 바닐라 및 다른 모드에서 중국은 문명화되기 전까지는 극도로 약하지만, 일단 문명화되면 인간 플레이어가 조종할 경우 막을 수 없는 존재가 됩니다. 이러한 주 규모 단계의 목적은 서구화된 중국이 다른 열강들과 동등한 위치를 유지하게 하여 지나치게 강력해지지 않도록 하는 것입니다.
+EVTOPTA91005	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91005	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91006	d0d986cca982	가져옴	dc20166	튜토리얼: 경제
+EVTDESC91006	da2ba95b0c7e	가져옴	dc20166	게임 내 경제의 균형을 맞추고 경제 붕괴 빈도를 줄이기 위해 여러 가지 작은 변화가 이루어졌습니다. 새로운 공장 상품이 도입되었고, 평소 쓸모없던 상품들의 중요성을 높이기 위해 POP 수요가 재조정되었습니다. 정부는 POP 증가를 얻기 위해 사회 지출을 통해 POP에게 돈을 지불해야 합니다. 이는 국고에서 돈을 인출하여 세계 시장으로 다시 유입시키는 효과를 줍니다.
+EVTOPTA91006	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91006	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91007	97cc76f85d48	가져옴	dc20166	튜토리얼: 전투
+EVTDESC91007	5cda3c03bb4d	가져옴	dc20166	육상 전투는 밸런스가 조정되어, 바닐라의 4대 1 비율과 달리 게임 후반부 포병의 방어력이 공격력의 약 2배 수준이 되었습니다. 근위대와 전차는 모든 면에서 보병보다 뛰어나도록 상향되었지만, 이를 보상하기 위해 비용이 상당히 증가했습니다. 모든 함선의 능력치는 균형 잡힌 전투 시스템을 만들기 위해 변경되었습니다. 바닐라에서는 모든 순양함 함대가 매우 효율적인 해군 보급 비용, 회피, 어뢰 공격력 덕분에 대형 함선을 파괴하곤 했습니다. 순양함의 어뢰 공격력은 제거되었고, 전함과 드레드노트의 능력치는 상향되었습니다. 통상 파괴함은 게임 후반부 발명을 통해 많은 어뢰 공격 보너스를 얻지만 일반 공격력은 거의 없습니다. 어뢰는 대형 함선에만 영향을 주고 소형 함선에는 피해를 주지 않는 특수 공격 유형이므로, 게임 후반부 해전의 균형은 대형 함선 > 순양함 > 통상 파괴함 > 대형 함선 순입니다.
+EVTOPTA91007	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91007	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91008	38dfc2334784	가져옴	dc20166	튜토리얼: 의료
+EVTDESC91008	a34c3762bb60	가져옴	dc20166	의료 개혁은 인구를 늘리고 게임 내 경제를 안정시키는 주요 방법입니다. 개혁은 시간 제한이 있고 특정 기술을 요구하며, 사회 지출 슬라이더를 통해 자금을 지원해야 합니다. 개혁을 통과시키는 것만으로는 POP 증가 혜택을 얻을 수 없으며, 개혁의 혜택을 받으려면 사회 지출 슬라이더를 개혁에 명시된 최소 금액으로 설정해야 합니다. 의료에 지출된 돈은 직접 POP의 주머니로 들어갑니다.
+EVTOPTA91008	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91008	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91009	b18756c48ce7	가져옴	dc20166	튜토리얼: 팁
+EVTDESC91009	1cfaa3970233	가져옴	dc20166	가장 먼저 해야 할 일은 수용 문화 POP이 가장 많은 주에서 관료를 승급시켜 국가 행정 효율을 최대화하는 것입니다. 관세 효율, 건설 비용, POP 승급은 모두 국가 행정 효율을 기반으로 합니다. 행정 효율이 100% 미만일 때는 비용이 증가하므로, 행정 효율이 100%가 될 때까지는 주 선택기(Province Selectors)를 건설하지 않는 것이 좋습니다. 국가 행정 효율은 관료가 어디에 있는지 상관하지 않으므로, 최대 국가 행정 효율을 더 빨리 얻으려면 수용 문화 POP이 있는 가장 큰 주에서 관료 비율을 1% 이상으로 높이는 것이 좋습니다. 주 행정 효율은 POP 승급률, 관세, 세금에 아무런 영향을 미치지 않습니다. 게임 내 주 행정 효율 툴팁은 잘못된 것이며, 식민지를 주로 전환하려는 경우가 아니라면 국가 행정 효율만이 중요합니다.
+EVTOPTA91009	fa97725633bd	가져옴	dc20166	알겠습니다.
+EVTOPTB91009	ec4120ca6b37	가져옴	dc20166	더 알고 싶습니다.
+EVTNAME91302	d0a4e72ba9a8	가져옴	dc20166	식민지 생활 수준 정상화
+EVTDESC91302	b07a99730be7	가져옴	dc20166	우리는 이 척박한 황무지에 새로운 농업 기술과 현대 의학을 도입하고 있습니다. 현지 인구 증가율은 서구화된 수준까지 상승할 것으로 예상됩니다.
+EVTOPTA91302	91bb266617e2	가져옴	dc20166	훌륭하군!
+EVTNAME91308	560be19ed104	가져옴	dc20166	제네바 협약 서명
+EVTDESC91308	9282f618c467	가져옴	dc20166	이제 제네바 협약 군 병원 및 악명 수정치가 귀하의 국가에 추가됩니다.
+EVTOPTA91308	0729c635ba0a	가져옴	dc20166	알겠다.
+EVTNAME31509	0fafbd51dd82	가져옴	dc20166	$YEAR$의 헝가리 혁명
+EVTDESC31509	60cc91ebcae5	가져옴	dc20166	최근 몇 년간 헝가리 의회는 오스트리아의 지배로부터 점점 더 독립적인 모습을 보이고 있습니다. 프란츠 필립 폰 람베르크 백작 원수가 군대를 직접 통제하기 위해 헝가리로 파견되었으나, 도착하자마자 공격을 받았습니다. 이에 대응하여 오스트리아 정부는 헝가리 의회 해산을 명령하고 람베르크 대신 크로아티아의 반(Ban)을 임명했습니다. 헝가리인들은 이에 복종하기를 거부했고, 제국의 통합을 유지하기 위한 내전에 직면하게 되었습니다.
+EVTOPTA31509	ac7bd1f8809a	가져옴	dc20166	질서를 회복할 것이다!
+EVTOPTA32512	94af8e6f5c3f	가져옴	dc20166	즉시 진압하라.
+proclaim_second_empire_title	8b44b6bd07a7	가져옴	dc20166	제2제정 선포
+proclaim_second_empire_desc	c7e6645713fb	가져옴	dc20166	루이 나폴레옹이 독재 권력을 장악하고 가혹한 헌법을 도입함에 따라, 그는 다음 단계로 제정 복고를 위한 국민투표를 실시했습니다. 거의 800만 명에 달하는 프랑스인이 찬성표를 던졌고, 그는 나폴레옹 3세라는 이름으로 프랑스 황제가 되었습니다.
+EVTNAME90810	e87c74fbf594	가져옴	dc20166	군벌 시대
+EVTDESC90810	dc0a0292b415	가져옴	dc20166	$CAPITAL$ 정부에 대한 저항이 권위의 붕괴로 이어졌습니다. 외곽 군벌들이 독립을 선언하며 시작된 사태는 결국 북양군 내 가장 강력한 장군들이 통제권을 두고 다투는 상황으로 치달았습니다. 중국의 미래를 누가 결정할 것인가에 대한 경쟁이 시작되었으며, 머지않아 전국이 전쟁의 소용돌이에 휘말릴 것이라는 점은 자명합니다.
+EVTOPTA90810	e67aeeecef9e	가져옴	dc20166	북양 정부로 플레이
+EVTOPTB90810	e07646e50441	가져옴	dc20166	광둥 군벌로 플레이
+EVTOPTC90810	d5249559a3ae	가져옴	dc20166	광시 군벌로 플레이
+EVTOPTD90810	2c9dc597c022	가져옴	dc20166	윈난 군벌로 플레이
+EVTOPTE90810	b02b4331dbdc	가져옴	dc20166	후난 군벌로 플레이
+EVTOPTF90810	ea17bd69066f	가져옴	dc20166	안후이 군벌로 플레이
+EVTOPTG90810	e75ae590be0d	가져옴	dc20166	사천 군벌로 플레이
+EVTOPTH90810	f32688509120	가져옴	dc20166	마가 군벌로 플레이
+EVTOPTI90810	8d397afd5a34	가져옴	dc20166	산서 군벌로 플레이
+EVTNAME90811	49f91fe4223b	가져옴	dc20166	중화민국
+EVTDESC90811	41323b952907	가져옴	dc20166	이제 난징을 장악했으니, 우리가 진정한 중화민국 정권임을 선포하고 그들의 모든 영유권을 계승할 수 있다.
+EVTOPTA90811	e999ee0afb38	가져옴	dc20166	중국은 우리의 것이다!
+EVTNAME90812	1cb81069a12a	가져옴	dc20166	북양 중국
+EVTDESC90812	035c7c394001	가져옴	dc20166	이제 베이징을 장악했으니, 우리가 진정한 중국 정권임을 선포하고 그들의 모든 영유권을 계승할 수 있다.
+EVTOPTA90812	23628f60a608	가져옴	dc20166	중국은 우리의 것이 될 것이다!
+EVTNAME90813	5a4bacc6d9ba	가져옴	dc20166	수도를 난징으로 이전
+EVTDESC90813	b0466db1fbc6	가져옴	dc20166	수도와 새로운 중앙 정부를 난징으로 옮기는 것이 우리에게 가장 적합할 것이다.
+EVTOPTA90813	e68747ac820a	가져옴	dc20166	난징은 훌륭한 권력의 거점이 될 것이다.
+EVTNAME90814	0e78c75a95de	가져옴	dc20166	중국 통일
+EVTDESC90814	1aa55a5bd1f2	가져옴	dc20166	중국 대부분을 장악했으니, 다른 군벌들은 우리의 힘을 인정하고 권위에 복종할 수밖에 없을 것이다.
+EVTOPTA90814	e999ee0afb38	가져옴	dc20166	중국은 우리의 것이다!
+EVTNAME90815	0e78c75a95de	가져옴	dc20166	중국 통일
+EVTDESC90815	481a4a7767a5	가져옴	dc20166	중국 대부분이 한 군벌의 통제하에 들어왔고, 우리는 새로운 중앙 정부에 합류할 것을 고려해 달라는 요청을 받았다.
+EVTOPTA90815	5e73ceb5b392	가져옴	dc20166	항복한다.
+EVTOPTB90815	9afab48dc7a2	가져옴	dc20166	우리는 찬탈자를 인정하지 않는다!
+EVTNAME91501	2b5fae7ae98a	가져옴	dc20166	식민지 정책 결정
+EVTDESC91501	5695f6dffe52	가져옴	dc20166	$COUNTRY$이(가) 식민 제국이 된 지금, $COUNTRY_ADJ$ 식민지 영토를 어떻게 관리할지 정책을 결정할 때입니다.
+EVT91501OPTA	be9970ac13ab	가져옴	dc20166	우리 국민에게는 정착할 더 많은 땅이 필요하다!
+EVT91501OPTB	7e823fb50dd0	가져옴	dc20166	현지 통치자를 통해 식민지를 다스릴 것이다.
+EVT91501OPTC	886f983ab776	가져옴	dc20166	이 땅에 문명을 가져오는 것은 우리의 의무이다.
+EVTNAME91502	ce1df0e1daa0	가져옴	dc20166	비식민 국가
+EVTDESC91502	5fcd4c547bcf	가져옴	dc20166	$COUNTRY$이(가) 더 이상 식민 제국이 아니게 된 지금, $COUNTRY_ADJ$ 본국을 중심으로 관료제를 개혁할 때입니다.
+EVT91502OPTA	a438001c9f8b	가져옴	dc20166	어차피 태양 아래의 땅이 무슨 소용인가?
+serbian_balkan_liberation_war_title	830cb39af14e	가져옴	dc20166	대세르비아 해방
+serbian_balkan_liberation_war_desc	77622839a5f3	가져옴	dc20166	우리 민족은 너무나 오랫동안 오스만 제국의 압제에 시달려 왔습니다. 세르비아 혁명에서 시작했던 일을 끝내고, 우리 땅에서 터키인을 완전히 몰아냅시다.
+EVTNAME31201	25296a531b53	가져옴	dc20166	승리!
+EVTDESC31201	81b41eee2d5a	가져옴	dc20166	우리는 사악한 오스만 오랑캐를 물리치고 조상의 땅을 되찾았습니다. 세르비아는 다시 위대해질 것입니다!
+EVTOPTA31201	f5048363b5b5	가져옴	dc20166	세르비아는 강하다!
+greek_balkan_liberation_war_title	72d679f54752	가져옴	dc20166	그리스 해방
+greek_balkan_liberation_war_desc	cef81e3a6650	가져옴	dc20166	우리 민족은 너무나 오랫동안 오스만 제국의 압제에 시달려 왔습니다. 그리스 혁명에서 시작했던 일을 끝내고, 우리 땅에서 터키인을 완전히 몰아냅시다.
+EVTNAME31202	25296a531b53	가져옴	dc20166	승리!
+EVTDESC31202	d5b7b5968b86	가져옴	dc20166	우리는 사악한 오스만 오랑캐를 물리치고 조상의 땅을 되찾았습니다. 그리스는 다시 위대해질 것입니다!
+EVTOPTA31202	7c27ce0562a4	가져옴	dc20166	콘스탄티노플을 향해!
+EVTNAME31203	fa8195926a04	가져옴	dc20166	그리스의 부흥
+EVTDESC31203	fa714d7f2b84	가져옴	dc20166	그리스 디아스포라가 우리 땅으로 대거 돌아오고 있으며, 터키인들은 자발적으로 혹은 강제로 떠나고 있습니다.
+EVTOPTA31203	7c27ce0562a4	가져옴	dc20166	콘스탄티노플을 향해!
+romanian_balkan_liberation_war_title	d16355367467	가져옴	dc20166	루마니아 형성
+romanian_balkan_liberation_war_desc	5ddab65615d8	가져옴	dc20166	우리 민족은 너무나 오랫동안 분열된 채 외세의 지배를 받아왔습니다. 이제 우리가 단결된 루마니아 왕국을 선포할 때입니다!
+german	da91388c72d3	가져옴	dc20166	독일
+polish_lithuanian	d5e4b6c5ff1d	가져옴	dc20166	폴란드-리투아니아
+scandi	ef3767363e81	가져옴	dc20166	스칸디나비아
+wallachian	d3e5908fc271	가져옴	dc20166	왈라키아
+moldavian	981fb1a731db	가져옴	dc20166	몰다비아
+czechoslovakian	b82e1d4e383a	가져옴	dc20166	체코슬로바키아
+yugoslavian	7ad4763c070c	가져옴	dc20166	유고슬라비아
+admin_counter	7eafae63647a	가져옴	dc20166	행정력 카운터
+admin_counter_desc	e91e20b0fde2	가져옴	dc20166	이 카운터가 종료되면 연간 행정력을 할당받게 됩니다.
+political_propaganda	f54e71f5cd37	가져옴	dc20166	선전 유포
+political_propaganda_desc	d6930d99c35d	가져옴	dc20166	국민들이 현재 사상 교육을 받고 있습니다. 새로운 선전 캠페인을 시작하려면 잠시 기다려야 합니다.
+bad_boy	edfebd2475a5	가져옴	dc20166	악명 감소
+bad_boy_desc	851fdbe2ae70	가져옴	dc20166	우리는 국제 법정에 우리의 침략 행위를 정당화하고 있습니다.
+immunity_from_influenza	d3d68997ec93	가져옴	dc20166	인플루엔자 면역
+immunity_from_influenza_desc	d7dd98bb050b	가져옴	dc20166	수정치가 활성화되어 있는 동안 국가 내에서 범유행성 인플루엔자가 재발하는 것을 방지합니다.
+recruitment_drive	b80306fd8f14	가져옴	dc20166	전국적 모집운동
+recruitment_drive_desc	5aceeb55a590	가져옴	dc20166	군대의 신병 수준을 높이려는 전국적인 모집운동이 진행되고 있습니다.
+recruited_leader	4c74900ebe30	가져옴	dc20166	지도자 모집됨
+recruited_leader_desc	a1a3b77e193d	가져옴	dc20166	우리는 이미 전쟁 사관학교가 배출한 최고의 인재를 영입했습니다. 다음 지휘관을 영입하려면 다음 졸업생들이 훈련을 마칠 때까지 기다려야 합니다.
+suppression	c3b592c0810a	가져옴	dc20166	진압
+suppression_desc	d15266e4ad87	가져옴	dc20166	이 주는 현재 계엄령 상태입니다.
+country_suppression	c3b592c0810a	가져옴	dc20166	진압
+attract_immigrants	eea0e4622750	가져옴	dc20166	기회의 땅
+attract_immigrants_desc	f5bfdec8d46f	가져옴	dc20166	무상 토지와 일자리를 약속하며 잠재적 이민자들을 유치하고 있습니다.
+draft_law_changed	86f604092860	가져옴	dc20166	징병법 변경
+draft_law_changed_desc	0a1ec73ba26f	가져옴	dc20166	징병법의 자격 요건을 확대했습니다.
+assimilation	274d98ee8284	가져옴	dc20166	강제 동화
+literacy_campaign	89db6201951c	가져옴	dc20166	문맹 퇴치 운동
+small_baby_boom	7ed8635d19cf	가져옴	dc20166	높은 출생률
+rgo_expansion	4efce1a7b488	가져옴	dc20166	RGO 확장
+switched_production	6d9a67ccf26d	가져옴	dc20166	생산품 변경
+province_attract_immigrants	9b9c922d73f5	가져옴	dc20166	이민 집중
+unemployment_fix	cc4bf4067fbc	가져옴	dc20166	실업 문제 해결
+colonial_railroad_nerf1	f707ff4a4cbd	가져옴	dc20166	식민지 철도 하향
+colonial_railroad_nerf2	f707ff4a4cbd	가져옴	dc20166	식민지 철도 하향
+colonial_railroad_nerf3	f707ff4a4cbd	가져옴	dc20166	식민지 철도 하향
+colonial_railroad_nerf4	f707ff4a4cbd	가져옴	dc20166	식민지 철도 하향
+colonial_railroad_nerf5	f707ff4a4cbd	가져옴	dc20166	식민지 철도 하향
+colonial_railroad_nerf6	f707ff4a4cbd	가져옴	dc20166	식민지 철도 너프
+global_population_nerf_1900	fd58784c8891	가져옴	dc20166	세계 인구 정상화
+global_population_nerf_1910	fd58784c8891	가져옴	dc20166	세계 인구 정상화
+global_population_nerf_1920	fd58784c8891	가져옴	dc20166	세계 인구 정상화
+global_population_nerf_1930	fd58784c8891	가져옴	dc20166	세계 인구 정상화
+balkan_liberation_war	df1c7e4d7153	가져옴	dc20166	민족주의적 열기
+balkan_liberation_war_desc	97b239279f43	가져옴	dc20166	국가의 모든 자원이 전쟁에 집중되고 있습니다. 국민들은 군대를 먹여 살리기 위해 부족한 식량으로 근근이 버티고 있습니다.
+embrace_sudanese_minority_title	eaba7d88f821	가져옴	dc20166	수단 소수 민족 포용
+embrace_sudanese_minority_desc	529906324959	가져옴	dc20166	이제 수단인들에게 평등한 권리를 부여할 때입니다.
+embrace_bedouin_minority_title	4a121fa59cdc	가져옴	dc20166	베두인 소수 민족 포용
+embrace_bedouin_minority_desc	0bd5f4664060	가져옴	dc20166	이제 베두인들에게 평등한 권리를 부여할 때입니다.
+embrace_mashriqi_minority_title	4e510f859926	가져옴	dc20166	마슈리크 소수 민족 포용
+embrace_mashriqi_minority_desc	7c587572ea40	가져옴	dc20166	이제 마슈리크인들에게 평등한 권리를 부여할 때입니다.
+embrace_misri_minority_title	b01975c69438	가져옴	dc20166	미스르 소수 민족 포용
+embrace_misri_minority_desc	6110e31abbca	가져옴	dc20166	이제 미스르인들에게 평등한 권리를 부여할 때입니다.
+embrace_kurdish_minority_title	07c14234802e	가져옴	dc20166	쿠르드 소수 민족 포용
+embrace_kurdish_minority_desc	ea4aa7335e26	가져옴	dc20166	이제 쿠르드인들에게 평등한 권리를 부여할 때입니다.
+embrace_armenian_minority_title	ec79e1879696	가져옴	dc20166	아르메니아 소수 민족 포용
+embrace_armenian_minority_desc	0e10c17e37d9	가져옴	dc20166	이제 아르메니아인들에게 평등한 권리를 부여할 때입니다.
+embrace_albanian_minority_title	f242250e3c44	가져옴	dc20166	알바니아 소수 민족 포용
+embrace_albanian_minority_desc	b6c1fa47aa6a	가져옴	dc20166	알바니아인들에게 평등한 권리를 부여할 때가 되었습니다
+embrace_bosniak_minority_title	74f2c77a9932	가져옴	dc20166	보스니아인 소수민족 포용
+embrace_bosniak_minority_desc	38c80598525f	가져옴	dc20166	보스니아인들에게 평등한 권리를 부여할 때가 되었습니다
+embrace_polish_minority_title	be32c6804dbf	가져옴	dc20166	폴란드 수용
+embrace_polish_minority_desc	177c011b016e	가져옴	dc20166	폴란드 시민들을 수용함과 동시에 그들에게도 헝가리인들끼리 공유하는 지위를 주어야 합니다.
+common_army_0	209cb0357e67	가져옴	dc20166	공동군
+common_army_0_desc	c0edbe1e5024	가져옴	dc20166	공동군은 오스트리아 제국의 비독일계 군사 조직을 일컫는 명칭이었습니다. 더 많은 문화가 수용될수록, 각 민족의 독립적인 군대 창설을 나타내기 위해 공동군의 규모는 축소됩니다.
+common_army_1	209cb0357e67	가져옴	dc20166	공동군
+common_army_1_desc	c0edbe1e5024	가져옴	dc20166	공동군은 오스트리아 제국의 비독일계 군사 조직을 일컫는 명칭이었습니다. 더 많은 문화가 수용될수록, 각 민족의 독립적인 군대 창설을 나타내기 위해 공동군의 규모는 축소됩니다.
+common_army_2	209cb0357e67	가져옴	dc20166	공동군
+common_army_2_desc	c0edbe1e5024	가져옴	dc20166	공동군은 오스트리아 제국의 비독일계 군사 조직을 일컫는 명칭이었습니다. 더 많은 문화가 수용될수록, 각 민족의 독립적인 군대 창설을 나타내기 위해 공동군의 규모는 축소됩니다.
+common_army_3	209cb0357e67	가져옴	dc20166	공동군
+common_army_3_desc	2a3cbeb11bb2	가져옴	dc20166	공동군은 오스트리아 제국의 비독일계 군사 조직을 일컫는 명칭이었습니다. 제국 내에서 더 많은 문화가 평등한 지위를 얻을수록, 각 민족의 독립적인 군대 창설을 나타내기 위해 공동군의 규모는 축소됩니다.
+balkan_size_modifier	c38d076577bc	가져옴	dc20166	발칸 RGO 수정치
+strategic_rgo	4023e031c7ea	가져옴	dc20166	전략적 RGO 수정치
+christian_subjugation	a126333e0ffd	가져옴	dc20166	기독교도 예속
+christian_subjugation_desc	ea8c8cd6c622	가져옴	dc20166	기독교도들은 지즈야 세금을 납부해야 하며 오스만 군대에 징집될 대상이 됩니다.
+end_christian_subjugation_title	f44f2ac8f25b	가져옴	dc20166	기독교도 박해 종식
+end_christian_subjugation_desc	56b8cf86eb7d	가져옴	dc20166	1826년 상서로운 사건 당시 예니체리가 해체되었음에도 불구하고, 기독교도에 대한 박해와 노예화는 계속되고 있습니다. 통합된 오스만 국가를 건설하기 위해서는 이러한 차별을 근절해야 합니다.
+annex_egypt_title	c752ff61f960	가져옴	dc20166	이집트 합병
+oriental_crisis_title	ec7fa3e74b77	가져옴	dc20166	동방 문제
+oriental_crisis_desc	531c8460d44a	가져옴	dc20166	이집트에 속한 §Y오스만의 국토§W를 해방합니다.
+embrace_ottomanism_title	a580b11f03b6	가져옴	dc20166	오스만주의 수용
+embrace_ottomanism_desc	89484c72e6ea	가져옴	dc20166	오스만 제국 자유주의 개혁 운동의 초기 목표 중 하나는 모든 문화와 종교가 공감할 수 있는 새로운 범오스만 정체성을 창조하는 것이었습니다. 역사적으로 이 아이디어는 일련의 재앙적인 전쟁, 쿠데타, 봉기로 제국이 불안정해지면서 실현되지 못했지만, 당신에게는 이 모든 것을 바꿀 기회가 있습니다.
+form_north_italy_title	bc15d6db9870	가져옴	dc20166	이탈리아여 전진하라!
+form_north_italy_desc	4b318536deb4	가져옴	dc20166	이탈리아 반도에서 지배적인 위치를 확립함으로써, 우리는 스스로를 통일 이탈리아 국가의 원동력으로 선포하여 우리 민족을 위한 국가적 본거지를 확보할 수 있습니다.
+form_south_italy_title	bc15d6db9870	가져옴	dc20166	이탈리아여 전진하라!
+form_south_italy_desc	4b318536deb4	가져옴	dc20166	이탈리아 반도에서 지배적인 위치를 확립함으로써, 우리는 스스로를 통일 이탈리아 국가의 원동력으로 선포하여 우리 민족을 위한 국가적 본거지를 확보할 수 있습니다.
+unite_northern_italy_title	a9ca68a9e930	가져옴	dc20166	북부 이탈리아 통합
+unite_northern_italy_desc	df0dd0f52f0e	가져옴	dc20166	우리는 롬바르디아에서 오스트리아군을 몰아냈으며 이제 북부 이탈리아에서 가장 우월한 세력이 되었습니다. 나머지 북부 이탈리아 왕국들은 우리의 지도하에 통합하기로 합의했습니다.
+unite_iberia_title	2cb10787ee19	가져옴	dc20166	이베리아 통합
+unite_iberia_desc	6543a94557e9	가져옴	dc20166	이베리아의 왕국들이 우리의 통치 아래 통합하기로 합의했습니다.
+abandon_iberian_union_title	10733130ccd2	가져옴	dc20166	이베리아 연합 포기
+abandon_iberian_union_desc	d6fdcb89aaf9	가져옴	dc20166	이 결정을 시행하면 이베리아 통합 결정이 비활성화되고 필리핀 소수민족 포용 결정이 활성화됩니다.
+embrace_filipino_minority_title	a2f44a75e7c9	가져옴	dc20166	필리핀 소수민족 포용
+embrace_filipino_minority_desc	832dca626796	가져옴	dc20166	이제 필리핀인들에게 평등한 권리를 부여할 때입니다.
+EVTNAMEcommonarmy	ff1add8ce6f4	가져옴	dc20166	분열된 공동군
+EVTDESCcommonarmy	0d17b8e1dafe	가져옴	dc20166	우리 소수민족 중 하나에게 부여된 새로운 평등한 지위는 그들이 공동군과는 독립된 그들만의 국가 군대를 창설할 수 있게 합니다.
+EVTOPTAcommonarmy	91fd71e3dca1	가져옴	dc20166	감수할 만한 작은 대가입니다.
+EVTNAME31514	8e9acabc4f67	가져옴	dc20166	독일인을 위한 독일
+EVTDESC31514	093b4e7e254f	가져옴	dc20166	새로 결성된 독일 연방의 주요 원칙 중 하나는 민족 독일인에게 특권적 지위를 부여하는 것입니다. 우리는 독일 형제들을 달래기 위해 다뉴브 연방을 창설하려던 희망을 포기해야 할 것입니다.
+EVTNAMEsetgovernment	32fd0164b298	가져옴	dc20166	정부 설정
+EVTDESCsetgovernment	eecb237dc367	가져옴	dc20166	관련 정부 플래그가 설정되었습니다.
+EVTOPTAsetgovernment	9ce3bd4224c8	가져옴	dc20166	확인
+EVTNAMEmedicine	d7878090ffb5	가져옴	dc20166	의학 기술 플래그
+EVTDESCmedicine	c1929b428dd9	가져옴	dc20166	이 기술을 통해 기초적인 의료 제도를 시행할 수 있습니다.
+EVTNAMEinorganicchemistry	bd87147eae61	가져옴	dc20166	무기화학 기술 플래그
+EVTDESCinorganicchemistry	2746d6ea8969	가져옴	dc20166	이 기술을 통해 낮은 수준의 의료 제도를 시행할 수 있습니다.
+EVTNAMEorganicchemistry	05a2a2a89f77	가져옴	dc20166	유기화학 기술 플래그
+EVTDESCorganicchemistry	d2d8de0d73a3	가져옴	dc20166	이 기술을 통해 적절한 수준의 의료 제도를 시행할 수 있습니다.
+EVTNAMEelectricity	e2f2d65dcdc2	가져옴	dc20166	전기 기술 플래그
+EVTDESCelectricity	19b59b101bfc	가져옴	dc20166	이 기술을 통해 우수한 수준의 의료 제도를 시행할 수 있습니다.
+EVTNAMEnavallogistics	9db509e07d54	가져옴	dc20166	해군 군수 기술 플래그
+EVTDESCnavallogistics	a27eeab13f9f	가져옴	dc20166	이 기술은 식민지 군인 한도를 3%까지 높입니다.
+EVTNAMErevolutionncounterrevolution	9a4f4b02634c	가져옴	dc20166	혁명과 반혁명 기술 플래그
+EVTDESCrevolutionncounterrevolution	6c1e8c9a3cd2	가져옴	dc20166	이 기술을 통해 단일 국가 또는 전체주의 형태의 중앙집권제로 전환할 수 있습니다.
+EVTNAMEcolonialnegotiations	37c4f114f035	가져옴	dc20166	식민지 협상 기술 플래그
+EVTDESCcolonialnegotiations	1417b08f01e9	가져옴	dc20166	이 발명품을 통해 식민지화가 가능해지며 사하라 이남 아프리카 국가 획득 명분을 사용할 수 있습니다.
+EVTNAMEmob1	12356c22bf6a	가져옴	dc20166	국민 총동원령 기술 플래그
+EVTDESCmob1	d9f82770f084	가져옴	dc20166	이 발명은 동원 규모를 2% 증가시킵니다.
+EVTNAMEmob2	80d45693faae	가져옴	dc20166	동원 시간표 기술 플래그
+EVTDESCmob2	703e96928e63	가져옴	dc20166	이 발명은 동원 규모를 1% 증가시킵니다.
+EVTNAMEmob3	b05298ea82f0	가져옴	dc20166	인력 분류표 기술 플래그
+EVTDESCmob3	703e96928e63	가져옴	dc20166	이 발명은 동원 규모를 1% 증가시킵니다.
+EVTNAMEmob4	3973939ce391	가져옴	dc20166	참모부 지원 기술 플래그
+EVTDESCmob4	703e96928e63	가져옴	dc20166	이 발명은 동원 규모를 1% 증가시킵니다.
+EVTNAMEmob5	fca4ca73db38	가져옴	dc20166	철도 수송단 기술 플래그
+EVTDESCmob5	703e96928e63	가져옴	dc20166	이 발명은 동원 규모를 1% 증가시킵니다.
+EVTNAMEsyntheticpolymers	b6f7bb3b9f84	가져옴	dc20166	합성 고분자 기술 플래그
+EVTDESCsyntheticpolymers	0493aef2048d	가져옴	dc20166	이 기술을 통해 보편적 의료 제도를 시행할 수 있습니다.
+EVTOPTAtechnologyflag	9ce3bd4224c8	가져옴	dc20166	확인
+argentianian_constitution_title	2972c2d72b9d	가져옴	dc20166	1853년 헌법 제정
+argentianian_constitution_desc	11edc8335a73	가져옴	dc20166	현재의 아르헨티나 헌법은 1853년에 초안이 작성되었으며, 부에노스아이레스의 단기적인 반란에도 불구하고 모든 주 정부의 승인을 받았습니다. 이 헌법은 미국 연방 헌법의 법적 및 정치적 교리에서 큰 영감을 받았으며, 예를 들어 공화제 권력 분립, 주 정부의 높은 수준의 독립성, 그리고 강력한 행정부의 통제를 받으면서도 양원제 의회에 의해 제한되는 연방 권력을 확립했습니다.
+a_house_divided_title	125b1073a274	가져옴	dc20166	미국 남북 전쟁 시작
+a_house_divided_desc	c29c3425dfd1	가져옴	dc20166	스스로 분열된 집은 설 수 없습니다. 전쟁을 치르는 한이 있더라도 노예제 문제를 해결할 것입니다.
+sepoy_rebellion_title	430e03d07ab9	가져옴	dc20166	영국령 인도 제국 수립
+sepoy_rebellion_desc	d873c765dc23	가져옴	dc20166	이 결정을 내리면 세포이 항쟁 이벤트가 발생하며, 기존의 모든 인도 괴뢰국과 영국 사이에 독립 전쟁이 일어납니다.
+the_golden_law_title	97b0ff14881c	가져옴	dc20166	황금법 시행
+the_golden_law_desc	c983a762613d	가져옴	dc20166	황금법은 브라질의 브라질에서 노예제도를 폐지한 법입니다. 조항은 두개 뿐입니다. 1)노예제도를 폐지한다. 2)첫 조항과 모순되는 이전의 판결을 무효로 한다.
+EVTNAME90820	b128a729f408	가져옴	dc20166	아편 유행
+EVTDESC90820	b0ff2d27153e	가져옴	dc20166	아편 사용이 전국으로 퍼졌습니다. 농부와 노동자들이 일터에 나타나지 않고, 들판은 방치되고 있습니다. 사람들은 점점 더 깊은 의존의 늪으로 빠져들고 있습니다.
+EVTOPTA90820	6261bfd30b10	가져옴	dc20166	단호히 거절하십시오.
+EVTNAME90821	8e58d8c8f629	가져옴	dc20166	아편 금지
+EVTDESC90821	6aa490a95646	가져옴	dc20166	아편 소비가 금지되었습니다. 이 금지령이 성공할지는 시간이 말해줄 것입니다.
+EVTOPTA90821	6261bfd30b10	가져옴	dc20166	단호히 거절하십시오.
+EVTNAME90822	8cf87132c01b	가져옴	dc20166	불평등한 중국 조약
+EVTDESC90822	e322b787d961	가져옴	dc20166	이제 우리가 전 세계 아편 공급량의 대부분을 통제하게 되었으니, 중국 내 마약 거래를 독점할 수 있습니다.
+EVTOPTA90822	ea5472b1c1eb	가져옴	dc20166	무엇이 자신들에게 이로운지 안다면 불평하지 않을 것이다.
+EVTNAME90823	cc8c9e175520	가져옴	dc20166	아편 독점 종료
+EVTDESC90823	c1285373af4a	가져옴	dc20166	중국과의 아편 무역은 더 이상 유지할 수 없게 되었고, 우리 상인들은 이미 중국 시장에서 철수하기 시작했습니다.
+EVTOPTA90823	2ecf6569a424	가져옴	dc20166	실망스럽군.
+EVTNAME90824	4bd308e34574	가져옴	dc20166	중국의 아편 금지
+EVTDESC90824	a68e686ea4b4	가져옴	dc20166	중국 정부가 최근 우리가 보낸 아편 선적분을 불태우고 상인들을 추방했습니다. 이 금지령이 유지된다면 우리 경제에 심각한 타격이 될 것입니다. 어떻게 해야 할까요?
+EVTOPTA90824	dc6ca65ad145	가져옴	dc20166	금지령을 철회하도록 강요하고 파괴된 선적분에 대한 배상을 받아내라.
+EVTOPTB90824	743806f5873f	가져옴	dc20166	그들의 주권을 존중하라.
+chinese_confusion	bf18a926824e	가져옴	dc20166	무질서한 군대
+chinese_confusion_desc	ec7e67e10778	가져옴	dc20166	우리 군대는 혼란에 빠져 효과적으로 싸울 수 없습니다.
+mandate_of_heaven	ee2920bf7ad2	가져옴	dc20166	천명
+mandate_of_heaven_desc	513f13099e97	가져옴	dc20166	신의 권한으로, 황제는 만민의 통치자입니다.
+opium_addiction	cd33463521e8	가져옴	dc20166	아편 중독
+opium_addiction_desc	6d28b0ee3e62	가져옴	dc20166	"우리 국민들은 ""검은 향료""에 절망적으로 중독되었습니다. 이는 그들의 정신을 둔하게 만들고, 생산성을 파괴했으며, 그들을 빈곤의 나락으로 떨어뜨렸습니다."
+opium_war_lost	349c7c56d85f	가져옴	dc20166	아편 전쟁 패배
+opium_war_lost_desc	d2a543570df6	가져옴	dc20166	우리는 굴욕을 당했고 서구로부터 아편이 무제한으로 유입되는 것을 허용하는 불평등 조약에 서명할 수밖에 없었습니다. 서구 열강에 다시 도전할 힘을 기르기까지는 시간이 좀 걸릴 것입니다.
+unequal_china_treaty	8cf87132c01b	가져옴	dc20166	중국 불평등 조약
+unequal_china_treaty_desc	fe8b1b82c33a	가져옴	dc20166	중국과의 아편 무역 독점은 우리 경제에 큰 이득을 가져다주었습니다.
+chinese_army_nerf	94ae1f11357c	가져옴	dc20166	중국군 약화
+chinese_army_nerf_desc	720ea3aed5a6	가져옴	dc20166	우리 군대는 대부분 징집된 농민들로 구성되어 있으며, 그 결과 전투 능력이 저하되었습니다.
+outlaw_opium_title	6c2f34c16b0a	가져옴	dc20166	아편 금지
+outlaw_opium_desc	f621e40c7b27	가져옴	dc20166	이제 이 독극물의 사용을 금지하고 우리에게 이 마약을 강요한 외국 야만인들을 몰아낼 때가 되었습니다. 이 결정을 내리면 다른 국가들이 우리에게 아편 전쟁 명분을 제공하게 된다는 점을 명심하십시오.
+taiping_rebellion_title	0f72cf2cdbb1	가져옴	dc20166	태평천국 운동 시작
+taiping_rebellion_desc	f53a2f549485	가져옴	dc20166	이 결정은 태평천국 운동 이벤트를 발생시키고 중국의 고립주의 수정치를 제거합니다. 태평천국 반군이 동원될 시간을 벌기 위해 모든 군대의 조직력이 45일 동안 0으로 감소합니다. 이 결정을 그전에 시행하지 않으면 1860년에 태평천국 운동이 발생합니다.
+china_democracy_title	3584ae318504	가져옴	dc20166	중화민국 수립
+china_democracy_desc	1382dd0b7570	가져옴	dc20166	이 결정은 국가를 민주주의 체제로 전환하고 한족, 객가인, 민남인을 수용 문화로 추가합니다. 문명화 이후 호전성이 4를 초과하거나 복수주의가 1%를 초과하는 상태에서 이 결정을 통과시키지 않으면 국가가 여러 군벌로 분열되는 군벌 시대 이벤트가 발생합니다.
+EVTNAME31103	c1f3ec562193	가져옴	dc20166	레반트에서의 승리
+EVTDESC31103	68d14ff87853	가져옴	dc20166	우리는 이집트군을 레반트에서 몰아냈고 그들은 평화 협상을 원하고 있습니다. 레반트의 영토를 차지한 것에 만족할 것인가, 아니면 계속 진격하여 이집트 전역을 점령할 것인가?
+EVTOPTA31103	c571a8f3a626	가져옴	dc20166	시리아와 팔레스타인을 대가로 그들의 독립을 인정하겠다.
+EVTOPTB31103	df1ce26293b1	가져옴	dc20166	이집트 전체를 차지하겠다!
+EVTNAME31104	17c746f33315	가져옴	dc20166	레반트에서의 패배
+EVTDESC31104	6b8db79bc33d	가져옴	dc20166	우리는 레반트에서 밀려났고 오스만 제국은 우리가 시리아와 팔레스타인에 대한 영유권 주장을 포기한다면 평화를 제안하겠다고 합니다. 받아들일 것인가, 아니면 계속 싸울 것인가?
+EVTOPTA31104	01742779963a	가져옴	dc20166	평화를 제안하겠다.
+EVTOPTB31104	1d91e0d817bf	가져옴	dc20166	절대 항복하지 않겠다!
+EVTNAME31105	d07e097405e1	가져옴	dc20166	이집트의 항복
+EVTDESC31105	08dc0fef43e4	가져옴	dc20166	이집트가 독립을 대가로 시리아와 팔레스타인에 대한 영유권을 포기하기로 합의했다.
+EVTOPTA31105	0a7e4d1489fc	가져옴	dc20166	훌륭하다.
+EVTNAME31106	0c4e08b9eceb	가져옴	dc20166	이집트의 거부
+EVTDESC31106	68b55c6a120f	가져옴	dc20166	이집트가 시리아와 팔레스타인에 대한 영유권 포기를 거부했다.
+EVTOPTA31106	e12bb02ff9b2	가져옴	dc20166	이제 이집트에 대한 영유권까지 포기하게 만들어 주겠다!
+oriental_truce	2e1dfeef2e69	가져옴	dc20166	이집트와의 휴전
+oriental_truce_desc	1caba3fb7e4d	가져옴	dc20166	이집트와 다시 전쟁을 명분화하려면 휴전이 끝날 때까지 기다려야 한다.
+conquest_of_libyan_desert_title	d00ac2a938be	가져옴	dc20166	리비아 사막 정복
+conquest_of_libyan_desert_desc	248a4ef080a1	가져옴	dc20166	이제 리비아 사막을 차지할 시간이다.
+conquest_of_darfur_title	4b89548612e3	가져옴	dc20166	다르푸르 정복
+conquest_of_darfur_desc	8ed6fb59dbfb	가져옴	dc20166	이제 다르푸르를 통제할 시간이다.
+conquest_of_equatoria_title	a1131e9e27b6	가져옴	dc20166	에콰토리아 정복
+conquest_of_equatoria_desc	c639e1c6aa21	가져옴	dc20166	이제 에콰토리아를 통제할 시간이다.
+conquest_of_southern_ethiopia_title	5a3aeb9405e6	가져옴	dc20166	남부 에티오피아 정복
+conquest_of_southern_ethiopia_desc	05ad39bb4b55	가져옴	dc20166	이제 남부 에티오피아를 차지할 시간이다.
+conquest_of_inner_libera_title	04cc0d86ecbe	가져옴	dc20166	내륙 라이베리아 정복
+conquest_of_inner_libera_desc	8d07bd67b461	가져옴	dc20166	이제 내륙 라이베리아를 통제할 시간이다.
+european_military_advisors	eea6e62494a4	가져옴	dc20166	유럽식 군사 고문
+european_military_advisors_desc	5f77c7d8dd5a	가져옴	dc20166	우리 군대는 현재 현대 유럽 표준에 맞춰 재편성되고 있습니다.
+invite_european_military_advisors_title	7c64a3ef2b6b	가져옴	dc20166	유럽식 군사 고문 초빙
+invite_european_military_advisors_desc	8186bcc89bbf	가져옴	dc20166	유럽식 군사 고문을 고용하는 것은 우리 군대를 현대화하는 가장 빠른 방법입니다. 하지만 그 비용은 결코 저렴하지 않을 것이며, 대중의 지지를 얻기도 어려울 것입니다.
+budapest_united_title	cff2b24fe5c0	가져옴	dc20166	부다-페슈트 통합
+budapest_united_desc	20574555106f	가져옴	dc20166	18세기와 19세기를 거치며 페슈트가 헝가리의 상업, 교통, 산업 및 문화 중심지로 자리매김한데 반해, 부다와 그 근교 지방은 여전히 낙후된 상태였습니다. 얼마 전, 페슈트 지역과 오스트리아를 연결하기 위한 목적으로 도나우 강을 가로질러 부다와 페슈트를 잇는 다리가 개통되었습니다. 하지만 페슈트에 현대 대도시를 건설하려면, 무한정 늘어나는 인구를 수용할만큼의 규모를 가져야 합니다. 따라서 부다, 부다의 근교 지방과 페슈트를 통합해 부다페스트를 세우고 이 곳을 헝가리의 수도로 두는 것이 바람직합니다.
+irish_potato_blight	a445a67a97a7	가져옴	dc20166	감자 병충해
+irish_potato_blight_desc	1cef25f2a4a0	가져옴	dc20166	밭에서 작물이 병에 걸려 죽고 썩어갈수록 기근도 퍼져갑니다.
+corn_laws	c4f80a0fbc4d	가져옴	dc20166	곡물법
+corn_laws_desc	29cd82268eeb	가져옴	dc20166	곡물법은 영국에서 시행된 수입 식품 및 곡물(
+haussmanns_renovations	bad5dd37eab0	가져옴	dc20166	조르주외젠 오스만의 혁신
+die_wacht_am_rhein	aeab3cb8cd78	가져옴	dc20166	라인강의 파수꾼

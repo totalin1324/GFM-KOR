@@ -1,0 +1,659 @@
+key	hash	status	source	ko
+MIL_FROM_TROOPS	c7482c60c8fa	가져옴	dc20166	병사와 군대
+MIL_FROM_CAP_SHIPS	dbcf8fe4f67b	가져옴	dc20166	주력함
+MIL_FROM_LEADERS	027de9d1ce67	가져옴	dc20166	지휘관
+OCCUPATION_SCORE	572749075b0a	가져옴	dc20166	점령: 
+BLOCKADE_SCORE	9ea560f247e8	가져옴	dc20166	봉쇄: Blockade: 
+OUTLINER_TOOLTIP_EMPLOYED	d4b08b903b2a	가져옴	dc20166	노동자: §Y$COUNT$§W(전체의 §Y$PERC$§W%)
+TRADE_SUPPLY_NEED_A	9af3880c43fc	가져옴	dc20166	일일 육군 보급량: $VAL$.\n
+TRADE_SUPPLY_NEED_N	98d286769a79	가져옴	dc20166	일일 해군 보급량: $VAL$.\n
+DIPLOMACY_CANNOT_SET_PRIO_WAR	52aec486b682	가져옴	dc20166	해당 국가와 교전 중이므로 영향력을 투사할 수 없습니다.
+DIPLOMACY_INFLUENCE_NOT_WORTH	5aad6ee91111	가져옴	dc20166	해당 국가에 대한 영향력은 이미 최대치이며, 영향력을 투사하는 국가도 우리나라 뿐입니다. 영향력 우선도를 낮춰야 합니다.
+COLONY_ABORT_HEADER	684ee2e48e97	가져옴	dc20166	식민부 보고서
+COLONY_ABORT_1	fa1c1cfe39dc	가져옴	dc20166	식민화 중단!
+COLONY_ABORT_2	29a56f301ae2	가져옴	dc20166	$MONARCHTITLE$, §Y$TARGET$§b의
+COLONY_ABORT_3	2376e5a038a4	가져옴	dc20166	우리 식민지가
+COLONY_ABORT_4	d014132b2db6	가져옴	dc20166	중단됐습니다!
+COLONY_ABORT_5	62ea81340c46	가져옴	dc20166	더이상 이 지역을 식민화할 수 없습니다.
+COLONY_ABORT_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+COLONY_ABORT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+COLONY_ABORT_BTN3	8a68d90802fa	가져옴	dc20166	참조
+COLONY_ABORT_MAP	627f1f6ada85	가져옴	dc20166	식민화 중단!
+COLONY_ABORT_SETUP	41d99fc0102f	가져옴	dc20166	식민화가 중단됐을 때
+COLONY_ABORT_LOG	43e15cb70d2c	가져옴	dc20166	$TARGET$의 식민화가 중단됐습니다.
+DIPRELCH_VALID_CB	447a654d0fc3	가져옴	dc20166	유효한 전쟁명분
+CONFIRM_CREATE_STATE_DESC2	4e0605f62982	가져옴	dc20166	(모든 지역 효과가 사라집니다)
+UNIT_ENABLE_REBEL_HUNT	2f55a9f6d742	가져옴	dc20166	반군 소탕
+UNIT_DISABLE_REBEL_HUNT	ac51de7fb76c	가져옴	dc20166	(반군 소탕 중)
+UNIT_REBEL_HUNT_WILL_HUNT	b18664d3e353	가져옴	dc20166	§R반군 소탕을 준비하고 있습니다.§W
+UNIT_REBEL_HUNT_IS_BUSY	33d38b8c668f	가져옴	dc20166	§R너무 바빠 반군을 소탕할 수 없습니다.§W
+UNIT_REBEL_HUNT_LOW_MORALE	2d4a505d4b21	가져옴	dc20166	§R사기가 너무 낮아 반군을 소탕할 수 없습니다.§W
+UNIT_REBEL_HUNT_NO_VALID	fd79e4af5c1d	가져옴	dc20166	§R반군의 위치는 알아냈으나, 군세가 강한데다 공격 경로를 찾지 못해 공격할 수 없습니다.§W
+NOT_RELEASE_AT_WAR	1ad1ca1c4333	가져옴	dc20166	§R(전시에는 국가를 해방할 수 없습니다.)§W
+COUNTRY_PUPPETS_LIST	5eebfe60f450	가져옴	dc20166	괴뢰국: 
+POLL_ESTIMATED_ELECTION	a51292d4a48d	가져옴	dc20166	선거 결과 예측입니다.
+MODIFIER_MOVEMENT_COST	8755ece66ce2	가져옴	dc20166	병력 이동비
+SPEED_IMPACT_ON_CB	96510dd4f9f3	가져옴	dc20166	전쟁 정당화 속도가 §Y$VAL$§W 변합니다.
+TERR_COMB_WIDTH_DEC	562d30082b54	가져옴	dc20166	전장 너비가 §Y$VAL$§W% 감소합니다.
+MODIFIER_BOOST_STRONGEST_PARTY	dd2231e1db51	가져옴	dc20166	당력
+PEACEDEMANDDESC	79d14f77dcea	가져옴	dc20166	$COUNTRY$이(가) 평화를 요구하고 있습니다. 조건:
+CB_JUSTIFY_NO_LONGER_VALID_SETUP	4f10db2874ae	가져옴	dc20166	전쟁명분이 더이상 유효하지 않을 때
+CB_JUSTIFY_NO_LONGER_VALID_1	891d767b76a8	가져옴	dc20166	전쟁 정당화
+CB_JUSTIFY_NO_LONGER_VALID_2	c10282dcb830	가져옴	dc20166	§Y$CASUS$§W을 명분 삼아
+CB_JUSTIFY_NO_LONGER_VALID_3	80350baa34f1	가져옴	dc20166	$TARGET$을(를) 공격하려던
+CB_JUSTIFY_NO_LONGER_VALID_4	b51c31d9cefe	가져옴	dc20166	전쟁 정당화
+CB_JUSTIFY_NO_LONGER_VALID_5	4632b793e678	가져옴	dc20166	노력이
+CB_JUSTIFY_NO_LONGER_VALID_6	235c9f1dfe0d	가져옴	dc20166	물거품이 됐습니다!
+CB_JUSTIFY_NO_LONGER_VALID_LOG	c6dc80d0e171	가져옴	dc20166	$TARGET$에 대한 전쟁명분이 더이상 유효하지 않습니다.
+CB_JUSTIFY_NO_LONGER_VALID_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+CB_JUSTIFY_NO_LONGER_VALID_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CB_JUSTIFY_NO_LONGER_VALID_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+NO_ALLOWED_COUNTRIES	cecd2ed1241e	가져옴	dc20166	(적용할 국가가 없습니다)
+HAS_LESS_STATE_THAN	1f23226e4880	가져옴	dc20166	 주 개수 < 
+HAS_STATES_GREATER_EQ	589c2d793f80	가져옴	dc20166	 주 개수 ≥ 
+HAVE_MORE_SUBSTATES_THEN	38fca08f8719	가져옴	dc20166	 속국 수 > 
+HAVE_LESS_SUBSTATES_THEN	bb12a86194f6	가져옴	dc20166	 속국 수 < 
+HAVE_MORE_VASSALS_THAN	00d508faa9b4	가져옴	dc20166	 괴뢰국 수 > 
+HAS_UNION_TAG	dcd964e7f030	가져옴	dc20166	 문화연합 있음
+HAS_CULTURE_UNION	4162e1b75d2c	가져옴	dc20166	 문화연합 있음
+HAS_NOT_CULTURE_UNION	c4b8cb869232	가져옴	dc20166	 문화연합 없음
+IS_STATE_CAPITAL	bd4b1a89ba55	가져옴	dc20166	 주도
+IS_NOT_STATE_CAPITAL	7780f6e1972a	가져옴	dc20166	 비주도
+SUBSIDIZE_ALL_TOOLTIP	685767d1aabe	가져옴	dc20166	모든 공장에 보조금을 지급합니다.
+UNSUBSIDIZE_ALL_TOOLTIP	7db2d7858a23	가져옴	dc20166	모든 공장에 보조금을 취소합니다.
+OPEN_ALL_TOOLTIP	6d735ef57077	가져옴	dc20166	모든 공장을 가동합니다.
+CLOSE_ALL_TOOLTIP	0a3b9468ed36	가져옴	dc20166	모든 공장을 폐쇄합니다.
+ON_ENACT_UNCIV_REFORM	a0e15fcb4fd5	가져옴	dc20166	시행했을 때:
+TRIGGER_BUILD_IN_CAPITAL_DESC	defd56ce715f	가져옴	dc20166	 §R건설할 수 없습니다.§W
+DIPLOMACY_CB_INFO	891d767b76a8	가져옴	dc20166	전쟁 정당화
+COLONIZE_MAX_SLOTS	811a4c9e5c61	가져옴	dc20166	§Y$NUM$§W개 국가만이 식민화 경쟁이 가능합니다.
+RIGHT_CLICK_TO_REMOVE_NF	8e2b1df5dc45	가져옴	dc20166	§Y마우스 우클릭§W으로 설정한 국가중점을 해제합니다.
+CONFIRM_REMOVE_COLONY_NF_TITLE	04509e6d9023	가져옴	dc20166	식민화 국가중점 해제
+CONFIRM_REMOVE_COLONY_NF_DESC	25f2f1837aec	가져옴	dc20166	국가중점을 해제하면 지금까지의 식민화 진행도를 잃습니다.
+CB_ALLOWED_INSTALL_COMMUNIST_GOV_TYPE	330a1fc6d25c	가져옴	dc20166	공산화
+po_install_communist_gov_type	330a1fc6d25c	가져옴	dc20166	공산화
+install_communist_gov_cb	75f08d1a8bdf	가져옴	dc20166	공산화
+install_communist_gov_cb_desc	fdac1dcf9e45	가져옴	dc20166	공산주의 정부를 수립합니다.
+install_communist_gov_cb_setup	a9e3304e935c	가져옴	dc20166	공산주의 정부를 수립하고 영향권에 편입합니다.
+install_communist_gov_cb_short	75f08d1a8bdf	가져옴	dc20166	공산화
+CB_ALLOWED_UNINSTALL_COMMUNIST_GOV_TYPE	687f00a0b007	가져옴	dc20166	공산정부 축출
+po_uninstall_communist_gov_type	687f00a0b007	가져옴	dc20166	탈공산화
+uninstall_communist_gov_cb	20a3bb3bd925	가져옴	dc20166	탈공산화
+uninstall_communist_gov_cb_desc	f5af5c082e91	가져옴	dc20166	공산주의자 정부를 축출합니다.
+uninstall_communist_gov_cb_setup	f5af5c082e91	가져옴	dc20166	공산주의자 정부를 축출합니다.
+uninstall_communist_gov_cb_short	aba93a1fcc3b	가져옴	dc20166	탈공산화
+NF_OVERWRITE_HEADER	ac9da34e896f	가져옴	dc20166	국가중점(§Y$NF$§W)을 설정하려면 다른 주의 국가중점을 해제해야 합니다.
+PRESTIGE_MORALE_BONUS	441b8abdc28a	가져옴	dc20166	추가 사기: §Y$VAL$§W
+PRESTIGE_MAX_ORG_BONUS	4814b9ff1517	가져옴	dc20166	추가 조직력: §Y$VAL$§W
+PRESTIGE_PENALTY_ON_LEADER_TRANSFER_TITLE	9cc851734143	가져옴	dc20166	위신 불이익
+PRESTIGE_PENALTY_ON_LEADER_TRANSFER_DESC	1e7786114eab	가져옴	dc20166	전시에 지휘관(§Y$NAME$§W)을 교체하면 위신이 §R$VAL$§W 감소합니다.\n그렇게 하겠습니까?
+REORG_PANEL_BALANCE_UNITS	90eef613042c	가져옴	dc20166	균등 분할
+INVEST_PROJECT_NOT_ENOUGH_MONEY	dd2df4b96628	가져옴	dc20166	§R자금이 부족합니다.§W
+INVEST_PROJECT_SHORTCUT_MAX	8d86136701bc	가져옴	dc20166	§R컨트롤 + 마우스 좌클릭§W으로 해당 건설계획에 최대금액(§Y$AMOUNT$§W)을 투자합니다.
+INVEST_PROJECT_SHORTCUT_MAX_ALL	5da3e891f4ae	가져옴	dc20166	§R쉬프트 + 마우스 좌클릭§W으로 모든 건설계획에 최대금액(§Y$AMOUNT$§W)을 투자합니다.§RShift + Left mouse click§W to invest max amount in all projects. (§Y$AMOUNT$§W§W
+INVEST_PROJECT_CONFIRM	6183529e266c	가져옴	dc20166	투자
+INVEST_PROJECT_MAX	a95e85aed563	가져옴	dc20166	최대금액
+INVEST_PROJECT_TITLE	55c3c7bc1b49	가져옴	dc20166	"§Y$LOC$§W의 ""§Y$PROJ$§W"" 계획 투자"
+INVEST_PROJECT_TOOLTIP_YOUR_BUDGET	b558fdacb3ee	가져옴	dc20166	현재 예산
+INVEST_PROJECT_TOOLTIP_PROJECT_BUDGET	6fd483de2543	가져옴	dc20166	건설계획 예산은 필요한 §Y$TOT$§W 중에서 §Y$BUD$§W입니다.\n§Y$INV$§W 투자합니다.
+INVEST_PROJECT_TOOLTIP_APPLY	40d946fe34ce	가져옴	dc20166	투자를 적용합니다.
+MIL_MULTI_CONSTRUCTION_TOOLTIP	5506196d469d	가져옴	dc20166	§Y마우스 좌클릭 + 쉬프트§W로 모두 편제합니다.
+MIL_CONSTRUCTION_CANCEL_ALL_SHORT	239d36d24a58	가져옴	dc20166	모두 취소
+MIL_CONSTRUCTION_CANCEL_ALL	7b1df3fede19	가져옴	dc20166	모든 편제 취소
+MIL_CONSTRUCTION_CANCEL_ALL_WARNING_TITLE	266467c16b41	가져옴	dc20166	모든 편제 취소
+MIL_CONSTRUCTION_CANCEL_ALL_WARNING_DESC	368dbd6fa172	가져옴	dc20166	모든 편제를 취소합니다.
+SORT_BY_PRESTIGE	8ec665bb9f97	가져옴	dc20166	위신 순서대로 정렬합니다.
+SORT_BY_NAME	d3b65f5cc3ce	가져옴	dc20166	이름 순서대로 정렬합니다.
+SORT_BY_SELECTED	9981c3f15d85	가져옴	dc20166	선택한 순서대로 정렬합니다.
+ATTACKUSREBEL_SETUP	f3e0c7a1cd42	가져옴	dc20166	우리 육군이 반군의 공격을 받았을 때
+ATTACKUSREBEL_HEADER	529ad7d8e892	가져옴	dc20166	참모총장 보고서
+ATTACKUSREBEL_1	a92c634e68f8	가져옴	dc20166	적군의 공격!
+ATTACKUSREBEL_2	937bb4644e02	가져옴	dc20166	$MONARCHTITLE$ 폐하, 우리가 다음 지역에서 공격받았습니다:
+ATTACKUSREBEL_3	e4c6bdbc1364	가져옴	dc20166	에 주둔한 아군 부대가
+ATTACKUSREBEL_4	f980535df5a9	가져옴	dc20166	$ATTACKER$의 공격군과 교전을 벌였습니다.
+ATTACKUSREBEL_LOG	879a03f7d9e5	가져옴	dc20166	$PROV$의 우리 육군이 공격받았습니다.
+ATTACKUSREBEL_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+ATTACKUSREBEL_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+ATTACKUSREBEL_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+ATTACKUSREBEL_MAP	d5543ca7268f	가져옴	dc20166	공격 받음!
+ATTACKTHEMREBEL_SETUP	36dceb8d8796	가져옴	dc20166	우리 육군이 우리 영토를 공격하는 반군을 공격했을 때
+ATTACKTHEMREBEL_HEADER	529ad7d8e892	가져옴	dc20166	참모총장 보고서
+ATTACKTHEMREBEL_1	445b3f94e9d3	가져옴	dc20166	교전 발생!
+ATTACKTHEMREBEL_2	88a2a093f998	가져옴	dc20166	$MONARCHTITLE$ 폐하, 다음 지역에서 전투가 시작되었다는 보고입니다:
+ATTACKTHEMREBEL_3	e4c6bdbc1364	가져옴	dc20166	에서 교전이 벌어졌습니다.
+ATTACKTHEMREBEL_4	6c9787fa1f9e	가져옴	dc20166	아군은 $DEFENDER$의 방어군을 공격하고 있습니다.
+ATTACKTHEMREBEL_LOG	2acb8181b110	가져옴	dc20166	우리 육군이 $PROV$의 적군을 공격했습니다.
+ATTACKTHEMREBEL_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+ATTACKTHEMREBEL_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+ATTACKTHEMREBEL_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+ATTACKTHEMREBEL_MAP	ed854cea4102	가져옴	dc20166	공격 개시
+SIEGEUSREBEL_SETUP	413bec32dfbc	가져옴	dc20166	반군이 우리 지역에서 점령전을 시작했을 때
+SIEGEUSREBEL_1	936217564432	가져옴	dc20166	점령전 개시
+SIEGEUSREBEL_2	effecbf0fba0	가져옴	dc20166	$MONARCHTITLE$ 폐하,
+SIEGEUSREBEL_3	bfed8214ba3d	가져옴	dc20166	적군이 $PROV$에서
+SIEGEUSREBEL_4	8203137ca948	가져옴	dc20166	점령전을 개시했습니다. 하지만 두려워 마십시오!
+SIEGEUSREBEL_5	3dc559e545b0	가져옴	dc20166	$ATTACKER$은(는) 필시
+SIEGEUSREBEL_6	ee3c8637e3d4	가져옴	dc20166	우리 군대에게 패퇴당할 겁니다.
+SIEGEUSREBEL_LOG	8cab4ff28bd1	가져옴	dc20166	$PROV$에서 점령전이 시작됐습니다.
+SIEGEUSREBEL_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+SIEGEUSREBEL_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+SIEGEUSREBEL_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+SIEGETHEMREBEL_SETUP	91a6b122b08c	가져옴	dc20166	우리나라가 반군의 점령지에서 점령전을 시작했을 때
+SIEGETHEMREBEL_1	5aca52bc6eb8	가져옴	dc20166	점령전 개시
+SIEGETHEMREBEL_2	70e3dcee5f29	가져옴	dc20166	$MONARCHTITLE$, 우리 군대가
+SIEGETHEMREBEL_3	e4c6bdbc1364	가져옴	dc20166	$PROV$에서 점령전을 시작했습니다.
+SIEGETHEMREBEL_4	b90d80ae9361	가져옴	dc20166	$DEFENDER$의 손아귀에서 그곳을
+SIEGETHEMREBEL_5	ce182a3e8fb9	가져옴	dc20166	비틀어 떼어내는데는 오랜 시간이 걸리지 않을 것으로 보입니다.
+SIEGETHEMREBEL_6	265f7824c66b	가져옴	dc20166	그곳 주민들도 우리 정부의 통치를 분명 고대하고 있을 겁니다.
+SIEGETHEMREBEL_LOG	33eb9a3323eb	가져옴	dc20166	우리나라가 $PROV$에서 점령전을 시작했습니다.
+SIEGETHEMREBEL_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+SIEGETHEMREBEL_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+SIEGETHEMREBEL_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+REMOVE_RANDOM_ECO_REFORMS_EFFECT	52f37517e523	가져옴	dc20166	 §R$VAL$?(을)를 철회합니다.\n
+REMOVE_RANDOM_MIL_REFORMS_EFFECT	14d000de4897	가져옴	dc20166	 §R$VAL$?(을)를 철회합니다.\n
+PRODUCTION_FACTORY_PURE_INCOME	92a7c9b6dbe6	가져옴	dc20166	어제의 순수입: $VALUE$
+PRODUCTION_FACTORY_MARKET_SPENDINGS	15beb8016e1d	가져옴	dc20166	시장 지출: $VALUE$
+PRODUCTION_FACTORY_POP_PAYCHECKS	8aef4053fd44	가져옴	dc20166	노동자/자본가 봉급: $VALUE$\n
+PRODUCTION_FACTORY_TOTAL_BALANCE	d5bcefdc7c3e	가져옴	dc20166	어제의 잔고: $VALUE$
+PRODUCTION_FACTORY_TODAY_PROFIT	b94c7fa0c8ec	가져옴	dc20166	어제의 수익: $VALUE$
+PRODUCTION_FACTORY_PROFITABILITY	89d6f85372ef	가져옴	dc20166	최근 $DAYS$일 동안의 평균 수익: $VALUE$
+PRODUCTION_FACTORY_CURRENT_BUDGET	7ddadac158d8	가져옴	dc20166	현재 공장 예산: $VALUE$
+PRODUCTION_FACTORY_INVESTMENT	cee45200aa19	가져옴	dc20166	투자: $VALUE$
+PRODUCTION_FACTORY_SUBSIDIES	cee45200aa19	가져옴	dc20166	보조금: $VALUE$
+INFLUENCE_OVERFLOW_TOOLTIP	e828b37e4d36	가져옴	dc20166	다른 국가들의 영향력을 감소시키는데 영향력을 매일마다 §Y$VALUE$§W 쓰고 있습니다.
+TRADE_FLOW_PRODUCED	e7d1da7673ba	가져옴	dc20166	§Y생산자:§W
+TRADE_FLOW_USED	18afde2afc43	가져옴	dc20166	§Y소비자:§W
+TRADE_FLOW_MAY_BE_USED	be74bdd4de19	가져옴	dc20166	§Y잠재적 소비자:§W
+TRADE_FLOW_TOTAL_PRODUCED	93d611072ddb	가져옴	dc20166	§Y총생산량:§W
+TRADE_FLOW_TOTAL_USED	765c03fff355	가져옴	dc20166	§Y총소비량:§W
+TRADE_FLOW_RGO_NAME	f61a3c1aa927	가져옴	dc20166	채집장
+TRADE_FLOW_DESC_RGO	bb34f2b064d0	가져옴	dc20166	$POP$들은 $RESOURCE$을(를) $AMOUNT$ $ACTION$합니다.
+TRADE_FLOW_DESC_RGO_ACTION_MINING	c6a32efeef87	가져옴	dc20166	채광
+TRADE_FLOW_DESC_RGO_ACTION_FARMING	c96529e4cb5d	가져옴	dc20166	농사
+TRADE_FLOW_DESC_ARTISAN	9abc8d8a1344	가져옴	dc20166	장인들은 매일마다 $RESOURCE$을(를) $AMOUNT$ 생산합니다.
+TRADE_FLOW_DESC_FACTORY	ca48ce603232	가져옴	dc20166	$STATE$의 $FACTORY$은(는) 매일마다 $RESOURCE$을(를) $AMOUNT$ 생산합니다.
+TRADE_FLOW_CONSUME_DESC_ARTISAN	0c44074db6e6	가져옴	dc20166	장인들은 $RESOURCE$을(를) $AMOUNT$ 소비해 $OUTPUT$을(를) 생산합니다.
+TRADE_FLOW_CONSUME_DESC_RGO	5b9db4adecf7	가져옴	dc20166	$POP$들은 $RESOURCE$을(를) $AMOUNT$ 구매해 $OUTPUT$을(를) 생산합니다.
+TRADE_FLOW_CONSUME_DESC_FACTORY	9d292918bd2f	가져옴	dc20166	$STATE$의 $FACTORY$은(는) $RESOURCE$을(를) $AMOUNT$ 소비해 공산품을 생산하고 공장을 보수/유지합니다.
+TRADE_FLOW_CONSUME_DESC_POPS	5ec09b5b99bf	가져옴	dc20166	$POP$들은 $RESOURCE$을(를) $AMOUNT$ 구매해 수요를 충족합니다.
+TRADE_FLOW_CONSUME_DESC_MILITARY	f6d0a3fe495c	가져옴	dc20166	군대는 보급품으로서 매일마다 $RESOURCE$을(를) $AMOUNT$ 소비합니다.
+TRADE_FLOW_MAY_USE_MILITARY_DESC	fd0e28143b0d	가져옴	dc20166	$INPUT$은(는) 군대의 일일보급품으로 쓰입니다.
+TRADE_FLOW_MAY_USE_DESC	63d11f5e5e41	가져옴	dc20166	$INPUT$은(는) $PRODUCER$이(가) $OUTPUT$을(를) 생산하는데 쓰입니다.
+TRADE_FLOW_MILITARY_SUPPLY	7d2c23b99bac	가져옴	dc20166	군대 소비
+TRADE_FLOW_CURRENT_PRICE	2b6621cd98fa	가져옴	dc20166	현재 가격:
+TRADE_FLOW_DETAILS	dc3decbb9384	가져옴	dc20166	세부사항
+TRADE_FLOW_PART_OF_WORLD_PROD	e1050022f1f0	가져옴	dc20166	세계 생산량의 §Y$PERC$%§W를 차지합니다.
+EMIGRATION_AT_PROVINCE_TOOLTIP	a8dc7e372feb	가져옴	dc20166	(§R$TOTALEMI$§W) §Y출국이민자:§W\n$EMILIST$\n(§G$TOTALIMM$§W) §Y입국이민자:§W\n$IMMLIST$
+NO_MIGRATIONS_FOUND1_TOOLTIP	8cffb149deed	가져옴	dc20166	소속: §Y$COUNTRY$§W
+NO_MIGRATIONS_FOUND2_TOOLTIP	41443a58e361	가져옴	dc20166	양국간에 이민이 없습니다.
+NO_MIGRATIONS_FOUND3_TOOLTIP	c9cd42467642	가져옴	dc20166	(자세히 보려면 지역을 선택하세요)
+PROVINCE_VIEW_BUILD_ALL_TOOLTIP	7ed63860708a	가져옴	dc20166	(클릭 + 컨트롤로 해당 주에 속한 모든 지역에 건설합니다.
+EMIGRATION_ENTRY_TOOLTIP	4f25853eb762	가져옴	dc20166	§R$NUM$§W명이 §Y$PROV$§W(으)로 이민갑니다.
+IMMIGRATION_ENTRY_TOOLTIP	d38ea6950359	가져옴	dc20166	§G$NUM$§W명이 §Y$PROV$§W(으)로 이민옵니다.
+CB_GENERATION_SPEED_BONUS_ON_COLONY_COMPETITION	d99b0ea73901	가져옴	dc20166	§Y$COUNTRY$§W과(와) §Y$REGION$§W 지방을 두고 식민지 경쟁을 펼치고 있어 전쟁 정당화 속도가 §Y$BONUS$ 증가합니다.
+CB_GENERATION_BONUS_TOOLTIP	13b9f4501d5c	가져옴	dc20166	§Y$COUNTRIES$§W에 대한 전쟁 정당화 속도가 §Y$BONUS$§W 증가합니다.
+CB_GENERATION_BONUS_TROOPS_PRESENCE_TOOLTIP	cb529d19f00d	가져옴	dc20166	(적국 군대의 존재로 인해 §Y$BONUS$§W 증가)
+CB_GENERATION_BONUS_OPPONENT_TROOPS_PRESENCE	a4995985bc34	가져옴	dc20166	(§Y$AGAINST$§W 군대의 존재로 인해 §Y$FOR$§W이(가) §Y$BONUS$§W 증가)
+NOT_CONSTRUCTING_CASUS_BELLI_AGAINST	aa7787d32787	가져옴	dc20166	전쟁을 정당화하지 않았습니다: 
+MOBILIZATION_IMPACT_LIMIT_DESC	b7773152cfd8	가져옴	dc20166	§Y$POLICY$§W적인 대외정책으로 인한 동원령의 영향은 §Y$IMPACT$§W이며, 그 규모는 §Y$UNITS$§W(으)로 제한됩니다.
+MOBILIZATION_IMPACT_LIMIT_DESC2	989afa8ec63c	가져옴	dc20166	(현재 여단 증가량: §Y$CURR$§W개 여단, 기존보다 §Y$IMPACT$§W배 증가함)
+CONSTRUCTING_CASUS_BELLI_AGAINST	a6409420fb52	가져옴	dc20166	전쟁 정당화 목표국: 
+TRIGGER_CB_CREATION_NOT_DISCOVERED	f02a0d9b072b	가져옴	dc20166	 전쟁 정당화 발각되지 않음
+TRIGGER_CB_CREATION_DISCOVERED	799517dcee2a	가져옴	dc20166	 전쟁 정당화 발각됨
+TRIGGER_CB_PROGRESS_LESS	b0b6f9fa3c14	가져옴	dc20166	 전쟁 정당화 진행도: §Y$PERCENTAGE$§W%
+TRIGGER_CB_PROGRESS_ATLEAST	86c578e415b7	가져옴	dc20166	 전쟁 정당화 진행도: §Y$PERCENTAGE$§W%
+TRIGGER_IS_CONSTRUCTING_CB	364c9f64716c	가져옴	dc20166	전쟁 정당화 중: §Y$TYPE$§W
+TRIGGER_IS_NOT_CONSTRUCTING_CB	155084cc651d	가져옴	dc20166	 전쟁 정당화 중 아님: §Y$TYPE$§W
+NEED_RELATION_LESS	12c19701c055	가져옴	dc20166	양국의 관계가 너무 좋습니다(§Y$VAL$§W). §Y$LIMIT$§W까지 악화해야 합니다.
+ALREADY_MAKING_CB	c0394feba7b0	가져옴	dc20166	이미 §Y$TARGET$§W에 대해 전쟁을 정당화하고 있습니다.
+MAKE_CB_BUTTON	8d7a8b7abd46	가져옴	dc20166	전쟁 정당화
+MAKE_CB_DESC	3601a0f5e5de	가져옴	dc20166	전쟁을 선포할 명분을 정당화합니다.
+MAKE_CBTITLE	047e5eb27dde	가져옴	dc20166	전쟁 정당화
+WORLD_RANKING	248384cfdff0	가져옴	dc20166	세계 순위
+WORLD_RANKING_SECONDARY_POWER	621ac1711553	가져옴	dc20166	§Y$COUNTRY$§W은(는) 지역강국입니다.
+POPULATION_DENSITY_AT_PROVINCE	7d76d19e3c8e	가져옴	dc20166	§Y$PROV$§W 총인구:
+NATIONALITY_MAJORITY_AT_PROVINCE	75721e084ffc	가져옴	dc20166	§Y$PROV$§W의 주요 문화:
+SPHERE_OF_INFL_GREAT_POWER	f51917e24213	가져옴	dc20166	§Y$COUNTRY$§W은(는) 강대국입니다.
+SPHERE_OF_INFL_IS_IN_SPHERE	92e0bd9dea72	가져옴	dc20166	§Y$COUNTRY1$§W은(는) §Y$COUNTRY2$§W의 영향권에 속합니다.
+SPHERE_OF_INFL_IS_INFL_BY	dbcf2da8d3e8	가져옴	dc20166	§Y$COUNTRY$§W에 영향력을 투사하는 국가들:
+PARTY_LOYALTY_EFFECT_OPERATOR_MUL	896fbac4c4bd	가져옴	dc20166	배 증가
+PARTY_LOYALTY_DESC_HEADER	9c48744ac5c2	가져옴	dc20166	§Y$PROV$§W의 정당 지지도:
+PARTY_LOYALTY_DESC_NEUTRAL	4bd291394543	가져옴	dc20166	중립
+PARTY_POPULARITY	34bf9e7ec7b5	가져옴	dc20166	정당 대중성
+PRICE_HISTORY_TIME_RANGE	bef274561bb3	가져옴	dc20166	$MONTHS$개월 지속중
+party_loyalty_focus	532711f5186d	가져옴	dc20166	정당 지지도
+fascist_focus	bef1b5fd9b33	가져옴	dc20166	§Y파쇼주의§W 정당 지지도 
+reactionary_focus	90f7b38743f6	가져옴	dc20166	§Y반동주의§W 정당 지지도 
+conservative_focus	17c08e0513e0	가져옴	dc20166	§Y보수주의§W 정당 지지도 
+socialist_focus	7e13a8b9ad41	가져옴	dc20166	§Y사회주의§W 정당 지지도 
+communist_focus	78cc56447887	가져옴	dc20166	§Y공산주의§W 정당 지지도 
+liberal_focus	c949295ea07c	가져옴	dc20166	§Y자유주의§W 정당 지지도 
+radical_focus	0413a3831273	가져옴	dc20166	?급진주의? 정당에 대한 충성도
+NATIONAL_FOCUS_PARTY_LOYALTY_DESC	ed3ba4c9d441	가져옴	dc20166	일일 지지도 변동: §Y$VAL$§W
+PARTY_WITH_IDEOLOGY_NOT_EXIST	92469635bf74	가져옴	dc20166	§Y$IDEOLOGY$§W 정당이 없습니다.
+NATIONAL_FOCUS_PARTY_LOYALTY_EFFECT	4a42b14e72a0	가져옴	dc20166	 $PARTY$ 지지도를 $VAL$ 변경합니다.
+SUBSTATE	d6488f8c2d27	가져옴	dc20166	속국
+SUBSTATE_JOIN_WAR_DESC	c969378309cd	가져옴	dc20166	§Y$COUNTRY$§W의 속국이므로 자동으로 그들의 전쟁에 참전합니다.
+IS_NOT_SUBSTATE	a9f23c609b9b	가져옴	dc20166	 비속국
+IS_SUBSTATE	18ea88242da4	가져옴	dc20166	 속국
+ANY_SUBSTATE	668f281d2b5c	가져옴	dc20166	 임의 속국
+acquire_substate_region	40731af801ad	가져옴	dc20166	속국 주 획득
+acquire_substate_region_desc	1fadefadf66d	가져옴	dc20166	적국의 속국에 속한 §Y주§W를 획득합니다.
+acquire_substate_region_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+acquire_substate_region_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
+become_independent	4500e6057fd7	가져옴	dc20166	독립
+become_independent_short	6a0e004fde14	가져옴	dc20166	$RECIPIENT$에게서 독립
+become_independent_setup	7884250d5a7d	가져옴	dc20166	$RECIPIENT$에게서 독립합니다.
+make_puppet	3c967ff711de	가져옴	dc20166	괴뢰국 설립
+make_puppet_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$ 괴뢰화
+make_puppet_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$을(를) 괴뢰화합니다.
+make_puppet_desc	b7dac7863cbe	가져옴	dc20166	적국의 수도에 괴뢰국을 설립합니다.
+make_puppet_no_infamy	3c967ff711de	가져옴	dc20166	괴뢰국으로 만듦
+make_puppet_no_infamy_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_no_infamy_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_no_infamy_desc	b7dac7863cbe	가져옴	dc20166	괴뢰국이 됨
+make_puppet_no_add_wargoal	3c967ff711de	가져옴	dc20166	괴뢰국으로 만듦
+make_puppet_no_add_wargoal_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_no_add_wargoal_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_no_add_wargoal_desc	b7dac7863cbe	가져옴	dc20166	괴뢰국이 됨
+make_puppet_no_add_wargoal_2	3c967ff711de	가져옴	dc20166	괴뢰국으로 만듦
+make_puppet_no_add_wargoal_2_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_no_add_wargoal_2_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_no_add_wargoal_2_desc	b7dac7863cbe	가져옴	dc20166	괴뢰국이 됨
+make_puppet_tiny	0e2ee62406c8	가져옴	dc20166	미소 괴뢰국으로 만듦
+make_puppet_tiny_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_tiny_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_tiny_desc	b7dac7863cbe	가져옴	dc20166	괴뢰국이 됨
+make_puppet_minuscule	56a4d45c9ffe	가져옴	dc20166	극소 괴뢰국으로 만듦
+make_puppet_minuscule_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_minuscule_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
+make_puppet_minuscule_desc	b7dac7863cbe	가져옴	dc20166	괴뢰국이 됨
+RALLY_POINT_INFO	f04455b01a97	가져옴	dc20166	이 지역을 합류지점으로 설정하면 편제가 완료된 주변 지역 부대들이 이 지역으로 향합니다.\n(자세한 내용은 모집 지도 참조)
+RALLY_POINT_ENABLE_INFO	3e193c74cf78	가져옴	dc20166	해당 지역을 합류지점으로 설정/해제합니다.
+RALLY_POINT_MERGE_INFO	7ff8b97a6a19	가져옴	dc20166	목적지에서의 병합 여부를 설정/해제합니다.\n(여단들이 가장 큰 함대에 병합됩니다.)
+RALLY_POINT_PROVINCE_INFO	488c44305747	가져옴	dc20166	$PROV$은(는) §Y합류지점§W입니다.
+RALLY_POINT_PROVINCE_MERGE_INFO	a16118e57048	가져옴	dc20166	모든 여단이 해당 항구에 정박한 가장 큰 여단에 보급한계(§Y$LIMIT$§W)에 다다를 때까지 병합됩니다.
+CB_ALLOWED_MAKE_PUPPET	e5ec81bf4ad6	가져옴	dc20166	괴뢰국 설립
+DIPLOMACY_NEGOTIATE_SUBSTATE	1de43e0bb060	가져옴	dc20166	§Y속국§W과는 협상할 수 없습니다.
+DIPLOMACY_NEGOTIATE_WE_SUBSTATE	ce09f757b979	가져옴	dc20166	§Y속국§W은 단독으로 협상할 수 없습니다.
+DECL_WAR_NO_SUBSTATE	44db9be1bb3b	가져옴	dc20166	§Y속국§W에게는 전쟁을 선포할 수 없습니다.
+DIPLO_WE_SUBSTATE	e165e309351a	가져옴	dc20166	해당 국가의 속국입니다.
+DIPLO_THEY_SUBSTATE	e095d7683c30	가져옴	dc20166	우리나라의 속국입니다.
+SELECT_CB_CREATION_TYPE	e4d64eb86746	가져옴	dc20166	원하는 전쟁명분을 선택합니다.
+CB_CREATION_DETAIL	f182ddd77c32	가져옴	dc20166	§Y$TYPE$§W을(를) 명분 삼아 전쟁을 정당화합니다. 해당 작업에는 대략 §Y$DAYS$§W일이 소요됩니다.\n도중에 이 일이 발각된다면 악명을 0에서 최대 §R$BADBOY$§W까지 얻습니다.
+CB_MANUFACTURE_TECH	1ee91e57ead7	가져옴	dc20166	전쟁 정당화 효율
+CB_CREATE_TECH	dd6cc5f86478	가져옴	dc20166	전쟁 정당화 진행도: $VAL$
+SUPPRESSION_TECH_DESC	8e93a2d4339c	가져옴	dc20166	억제 효율: $VAL$
+CB_CREATION_TIME_DAYS	7e0c05922c76	가져옴	dc20166	전쟁을 정당화하는데는 대략 §Y$DAYS$§W일이 소요됩니다.
+CB_NOT_ON_PUPPETS	023ed2b10cb9	가져옴	dc20166	§Y괴뢰국§W과 §Y속국§W에는 전쟁을 정당화할 수 없습니다.
+CB_NOT_ON_SPHERES	2eda1a7875bb	가져옴	dc20166	우리나라의 영향권에 속한 국가에는 전쟁을 정당화할 수 없습니다.
+NO_WAR_JUSTIFICATION	445b59798e29	가져옴	dc20166	전쟁명분이 더이상 유효하지 않습니다.
+NOT_HOSTILE_BUILD	14236326f693	가져옴	dc20166	비적대적
+ACW_NAME	2ebb5e711a3a	가져옴	dc20166	분열된 집안
+ACW_DESC	53c4b37cd456	가져옴	dc20166	북아메리카에서는 남부 주들이 합중국에서 탈퇴하려 하면서 내전이 격렬해지고 있습니다. 결과는 불확실하지만, 양측 모두 철도와 전보, 그리고 반복적으로 새 종류의 소총을 사용할 수 있기 때문에 새로운 형태의 전쟁이 될 것을 약속합니다. 한편, 유럽에서는 영국이 최초의 철제 증기선 전함을 시험하고 있는데, 이 전함은 해상전에서의 혁명을 약속합니다. 점점 더 많은 국가들이 산업화를 시작함에 따라 세계 곳곳에서 산업혁명이 가속화되고 있습니다. 변화무쌍한 시대가 도래했습니다.
+EVTNAME90000	1f1661c2a697	가져옴	dc20166	$CB_TARGET_NAME$의 위협
+EVTDESC90000	aa7e3229ff64	가져옴	dc20166	모두가 알다시피, $CB_TARGET_NAME$은(는) 우리에게 무언가를 얻어내려 하며, 도발적인 공격 개시 또한 시간 문제입니다. 따라서 선수를 쳐서 자위권을 행사하는 것이 매우 당연한 순리입니다. 다행히도 그 더러운 계획에 대한 자세한 보고서가 최근 언론에 노출돼 대중들이 우리의 계획에 힘을 실어주고 있습니다.
+EVTOPTA90000	8d920cd7fa30	가져옴	dc20166	그들이 우리를 향해 달려오고 있다!
+EVTNAME90001	737c15076d23	가져옴	dc20166	$CB_TARGET_NAME$에 대한 임무
+EVTDESC90001	884aff04a209	가져옴	dc20166	$CB_TARGET_NAME$ 군복을 입고 국경을 넘으려던 우리 병사들이 꽤 당황스런 실수로 인해 $CB_TARGET_NAME$ 당국에 체포됐습니다. 침략을 정당화하기 위해 국경침범 사건을 벌였다는 소문은 전혀 근거가 없지만, 당장은 이 뜨거운 화재에 기름을 끼얹지 않는 것이 현명할 것입니다.
+EVTOPTA90001	fb4e691221b9	가져옴	dc20166	무슨 말을 하는 거야?
+EVTNAME90002	6ba39683713a	가져옴	dc20166	$CB_TARGET_NAME$의 폭군
+EVTDESC90002	0e9a021c1c7c	가져옴	dc20166	정말 오랫동안 수많은 이들이 $CB_TARGET_NAME$의 해로운 영향권 하에서 신음하고 있습니다. 세계공동체를 위해 $CB_TARGET_NAME$이(가) 저지른 악행의 증거를 만국에 밝히고, $CB_TARGET_NAME$의 영향권에 속하는 국가들의 행복을 위해 그들을 품 안에 품어야 합니다.
+EVTOPTA90002	d100eb1d74d1	가져옴	dc20166	그들을 구원하겠다!
+EVTNAME90003	6ba39683713a	가져옴	dc20166	$CB_TARGET_NAME$의 폭군
+EVTDESC90003	f88add2a5f53	가져옴	dc20166	$CB_TARGET_NAME$의 악행에 관한 진실된 사실을 밝혔음에도, $CB_TARGET_NAME$은(는) 자국의 영향권에 속한 빈국들을 도울 계획이 없어보입니다.
+EVTOPTA90003	1e2e0c8532e1	가져옴	dc20166	어리석군!
+EVTNAME90004	a9374687c5a3	가져옴	dc20166	$CB_TARGET_NAME$의 보호
+EVTDESC90004	8884c4975c05	가져옴	dc20166	우리와 같은 강대국의 보호가 없다면 $CB_TARGET_NAME$에 아무일도 벌어지지 않을 것입니다. 단기간 동안 그들이 반감을 가질 수도 있겠지만, 그럼에도 그들을 보호하려면 영향권에 편입해야만 합니다. After all, if they any sense they would be Great powers too.
+EVTOPTA90004	a8751654fc03	가져옴	dc20166	우리가 여기서 당신들을 돕겠소.
+EVTNAME90005	eade084bb59d	가져옴	dc20166	$CB_TARGET_NAME$에서의 낭패
+EVTOPTA90005	b71f0d40afb3	가져옴	dc20166	옳은 결정이다.
+EVTNAME90006	f467353bc66a	가져옴	dc20166	$CB_TARGET_NAME$ 제국주의의 종말
+EVTDESC90006	c7157574f35f	가져옴	dc20166	왜 $CB_TARGET_NAME$만이 1등급 식민지를 독차지해야 합니까? 이는 완벽히 불공평한 처사입다. 그것이 전부입니다! 그들은 아마도 식민지를 제대로 개발하지도, 원주민들을 교육시키지도 못할겁니다! 무언가 해야 합니다. 우리에게도 식민지를 개발할만한 자격이 충분하다는 사실을 보여줘야 합니다!
+EVTOPTA90006	b71f0d40afb3	가져옴	dc20166	좋은 결정이다.
+EVTNAME90007	057b58c9df1a	가져옴	dc20166	식민지에서의 차질
+EVTDESC90007	00ddc532966a	가져옴	dc20166	온화하고 공정한 요구를 제안했음에도 $CB_TARGET_NAME$와(과)의 식민지 균형 재조정으로의 국제적인 지원은 없는 것 같습니다. 이 차질이 빚어지는 동안에도, 우리는 언젠가 해가 지지 않는 제국을 이룩하리라는 사실을 믿어 의심치 않습니다.
+EVTOPTA90007	b71f0d40afb3	가져옴	dc20166	알았다.
+EVTNAME90008	27155d0ab17a	가져옴	dc20166	천의 도래!
+EVTDESC90008	a74297dc045b	가져옴	dc20166	모두가 동의할만큼이나 $CB_TARGET_NAME$은(는) 분수를 모릅니다. 너무 오랫동안 세계무대에서 거드름을 부려왔습니다. 고맙게도 드디어 만국의 동의와 국민들이 우리를 확고하게 지지합니다. $CB_TARGET_NAME$의 코를 반드시 납작하게 만들어야 합니다.
+EVTOPTA90008	b71f0d40afb3	가져옴	dc20166	좋은 소식이군.
+EVTNAME90009	336165b6c46b	가져옴	dc20166	머저리들!
+EVTDESC90009	6a048ab3a7ca	가져옴	dc20166	$CB_TARGET_NAME$의 자만심이 명백히 드러났지만, 다른 국가들을 그 사실을 모르는듯 합니다. 그들이 말하는 자주권은 자기들 마음대로 군대를 갖고 자결권을 허락하는, 우리에게는 오만하게 보이는 것입니다!
+EVTOPTA90009	b71f0d40afb3	가져옴	dc20166	잘한 결정이다.
+VOTER_ISSUES	e3f542d97ec6	가져옴	dc20166	유권자 쟁점
+OL_VIEW_NATFOCUS	0900548be1fb	가져옴	dc20166	§Y국가중점§W의 표시를 전환합니다.
+OL_VIEW_NATFOCUS_HEADER	c00338df7e20	가져옴	dc20166	국가중점
+OL_VIEW_NATFOCUS_TOOLTIP	ca0403348edf	가져옴	dc20166	§Y$STATE$§W의 국가중점: §Y$FOCUS$§W - 
+OL_VIEW_RALLYPOINTS	03f8e53de495	가져옴	dc20166	§Y합류지점§W의 표시를 전환합니다.
+OL_VIEW_RALLYPOINTS_HEADER	cf297c1fa982	가져옴	dc20166	합류지점
+OL_VIEW_RALLYPOINTS_TOOLTIP	70288dd278a0	가져옴	dc20166	근처에서 편제한 모든 여단이 §Y$PROV$§W(으)로 향합니다.
+OL_VIEW_RALLYPOINTS_MERGE_TOOLTIP	2e7cf5ab1a77	가져옴	dc20166	 그리고 이곳에 도착하면 보급 한계(§Y$LIMIT$§W)까지 병합합니다.
+OL_VIEW_MERGE_ON	5b0ceca2e969	가져옴	dc20166	§Y(병합 켜짐)§W
+OL_VIEW_MERGE_OFF	6dde2464578e	가져옴	dc20166	§Y(병합 꺼짐)§W
+OUR_CB_DETECTED_SETUP	b05395405e9c	가져옴	dc20166	우리나라의 전쟁 정당화가 발각됐을 때
+OUR_CB_DETECTED_1	891d767b76a8	가져옴	dc20166	전쟁 정당화
+OUR_CB_DETECTED_2	c10282dcb830	가져옴	dc20166	$TARGET$을(를)
+OUR_CB_DETECTED_3	80350baa34f1	가져옴	dc20166	목표로 한
+OUR_CB_DETECTED_4	b51c31d9cefe	가져옴	dc20166	전쟁 정당화
+OUR_CB_DETECTED_5	4632b793e678	가져옴	dc20166	노력(§Y$CASUS$§W)이
+OUR_CB_DETECTED_6	73b1d8c3c47f	가져옴	dc20166	발각됐습니다! 악명 또한 §R$BADBOY$§W 증가했습니다.
+OUR_CB_DETECTED_LOG	d7c1ce3c107a	가져옴	dc20166	$TARGET$을(를) 목표로 한 전쟁 정당화가 발각됐습니다.
+OUR_CB_DETECTED_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+OUR_CB_DETECTED_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+OUR_CB_DETECTED_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+CB_TOWARDS_US_DETECTED_SETUP	f58f9f0ecb92	가져옴	dc20166	우리나라에 대한 전쟁 정당화가 발각됐을 때
+CB_TOWARDS_US_DETECTED_1	891d767b76a8	가져옴	dc20166	전쟁 정당화
+CB_TOWARDS_US_DETECTED_2	8a0232226a73	가져옴	dc20166	$COUNTRY$의 우리나라를
+CB_TOWARDS_US_DETECTED_4	7083edb5a98e	가져옴	dc20166	목표로 삼았던
+CB_TOWARDS_US_DETECTED_5	7ac8e0daa41e	가져옴	dc20166	전쟁 정당화(§Y$CASUS$§W) 노력이
+CB_TOWARDS_US_DETECTED_6	dfcc388522c4	가져옴	dc20166	발각됐습니다!
+CB_TOWARDS_US_DETECTED_LOG	a940c2f4eff0	가져옴	dc20166	우리나라를 목표로 한 $COUNTRY$의 전쟁 정당화가 발각됐습니다.
+CB_TOWARDS_US_DETECTED_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+CB_TOWARDS_US_DETECTED_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+CB_TOWARDS_US_DETECTED_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+OTHERS_CB_DETECTED_SETUP	ef63917f639e	가져옴	dc20166	한 국가를 목표로 한 다른 국가의 전쟁 정당화를 발각했을 때
+OTHERS_CB_DETECTED_1	891d767b76a8	가져옴	dc20166	전쟁 정당화
+OTHERS_CB_DETECTED_2	8a0232226a73	가져옴	dc20166	$COUNTRY$의
+OTHERS_CB_DETECTED_4	d3cb1109562c	가져옴	dc20166	$TARGET$을(를) 목표로 한
+OTHERS_CB_DETECTED_5	7ac8e0daa41e	가져옴	dc20166	전쟁 정당화(§Y$CASUS$§W)를
+OTHERS_CB_DETECTED_6	dfcc388522c4	가져옴	dc20166	발각했습니다!
+OTHERS_CB_DETECTED_LOG	0de3fe4a5b55	가져옴	dc20166	$TARGET$을(를) 목표로 한 $COUNTRY$의 전쟁 정당화를 발각했습니다.
+OTHERS_CB_DETECTED_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+OTHERS_CB_DETECTED_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+OTHERS_CB_DETECTED_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+CB_gen_plus	f2ee37d97a72	가져옴	dc20166	전쟁 정당화 속도 증가
+CB_gen_minus	84948bb94c2c	가져옴	dc20166	전쟁 정당화 속도 감소
+CB_gen_plus_desc	a6582765e545	가져옴	dc20166	전쟁 정당화에 더 짧은 시간이 소요됩니다.
+CB_gen_minus_desc	f0134854f40a	가져옴	dc20166	전쟁 정당화에 더 많은 시간이 소요됩니다.
+BUILDING_AT_MAX_TERRAIN	a8b611dbab53	가져옴	dc20166	$CURR$/$MAX$단계(§R$TERRAINMOD$§W, $TERRAIN$)
+PRODUCTION_INVEST	6228d6dcd65e	가져옴	dc20166	해외 투자
+PRODUCTION_TAB_INVEST	f4c52a7c2eca	가져옴	dc20166	외국 투자의 개요를 열람합니다.
+FLAG_SUBMENU_INTERESTING	7bff6f7dd1ab	가져옴	dc20166	흥미있는 국가를 설정합니다.
+FLAG_SUBMENU_NOTINTERESTING	c1fb6e517777	가져옴	dc20166	§Y흥미없는§W 국가로 설정합니다.
+MESSAGE_TYPE_INTERESTING	a6e749d7b011	가져옴	dc20166	관심있음
+MESSAGE_TYPE_NOT_INTERESTING	6e6a6f2086bb	가져옴	dc20166	기타
+MESSAGE_SEARCH	6b7e645ef363	가져옴	dc20166	검색
+MESSAGE_BUTTON_SEARCH	bce06414177f	가져옴	dc20166	검색
+MESSAGE_BUTTON_CLEAR	719ea396ad92	가져옴	dc20166	초기화
+MESSAGE_SEARCH_TOOLTIP	c32643c6facd	가져옴	dc20166	§Y스페이스§W로 목록을 분류합니다.
+SIDEMENU_menubar_msg_settings	d74488d16888	가져옴	dc20166	클릭해 메시지 필터 설정을 엽니다.
+RULE_BUILD_FACTORY_INVEST	b3958ac0f8ed	가져옴	dc20166	해외 공장 건설
+RULE_EXPAND_FACTORY_INVEST	d02647ef8dd1	가져옴	dc20166	해외 공장 확장
+RULE_OPEN_FACTORY_INVEST	344b88960256	가져옴	dc20166	해외 공장 가동
+RULE_BUILD_RAILWAY_INVEST	0731eed6bd94	가져옴	dc20166	투자자 해외 철도 건설 가능
+RULE_CAN_INVEST_IN_POP_PROJECTS	73decf88f3b4	가져옴	dc20166	주민의 건설계획 투자
+RULE_POP_BUILD_FACTORY_INVEST	c2e3b49be4f3	가져옴	dc20166	투자자 해외 공장 건설 가능
+RULE_POP_EXPAND_FACTORY_INVEST	4bd02d443159	가져옴	dc20166	투자자 해외 공장 확장 가능
+RULE_POP_OPEN_FACTORY_INVEST	93cd4b600b9a	가져옴	dc20166	투자자 해외 공장 가동 가능
+PRODUCTION_OUR_INVEST	90585d1748a0	가져옴	dc20166	우리나라의 투자량: $AMOUNT$§W($PERCENTAGE$%)
+MSG_FILTER_HEADER	810eee8457d0	가져옴	dc20166	메시지 필터 설정
+MSG_FILTER_TITLE	459c0dcf573f	가져옴	dc20166	관심있는 국가:
+MSG_FILTER_DESELECT	bc0394933790	가져옴	dc20166	전체 해제
+MSG_FILTER_BEST_GUESS	fad2877d6bd6	가져옴	dc20166	최고의 추측
+MSG_FILTER_ENEMIES	dfb05cedef91	가져옴	dc20166	적국
+MSG_FILTER_ALLIES	871c96a5e2ff	가져옴	dc20166	동맹국
+MSG_FILTER_NEIGHBOURS	e36fb4b8c34c	가져옴	dc20166	인접국
+MSG_FILTER_SPHERE	0446c388357c	가져옴	dc20166	영향권
+PRODUCTION_BROWSE_INVEST	6e6a6f2086bb	가져옴	dc20166	기타
+DIPLOMACY_OPINION_INVESTMENT	8df289f880af	가져옴	dc20166	해당 강대국의 투자: §Y$VALUE$§W
+MSG_FILTER_TOOLTIP_HEADER	866219f4421c	가져옴	dc20166	메시지 필터 설정창에서 관심있는 국가를 선택합니다. 모든 메시지와 알림은 해당 중요 국가에만 표시됩니다.
+MSG_FILTER_TOOLTIP_DELAYED	4ca2839b2569	가져옴	dc20166	§Y마우스 좌클릭§W으로 선택한 국가를 교체합니다.\n§Y마우스 우클릭§W으로 다른 국가를 추가합니다.\n§Y마우스 좌클릭 + 쉬프트§W로 필터의 꺼짐/켜짐을 전환합니다.
+MSG_FILTER_TOOLTIP_DESELECT	300d7a7bff86	가져옴	dc20166	모든 국가를 해제합니다.
+MSG_FILTER_TOOLTIP_BESTGUESS	c80196a18566	가져옴	dc20166	최고의 추측 방법을 사용해 국가를 선택합니다.
+MSG_FILTER_TOOLTIP_ENEMIES	6ddff539adee	가져옴	dc20166	적국을 선택합니다.
+MSG_FILTER_TOOLTIP_ALLIES	c35d85ac315f	가져옴	dc20166	동맹국을 선택합니다.
+MSG_FILTER_TOOLTIP_NEIGHBOURS	0ac4e16dd79b	가져옴	dc20166	인접국을 선택합니다.
+MSG_FILTER_TOOLTIP_SPHERE	4b6f0ced54d0	가져옴	dc20166	영향권에 속한 국가를 선택합니다.
+MSG_FILTER_TOOLTIP_CONTINENT	2615fdc3fc0c	가져옴	dc20166	같은 대륙에 위치한 국가를 선택합니다.
+PRODUCTION_NOT_DESTROY_FACTORY_BECAUSE_FOREIGN_TOOLTIP	65784f661623	가져옴	dc20166	외국에 소재한 공장은 철거할 수 없습니다.
+INVESTMENT_PENALTY_FACTOR	726759e4658a	가져옴	dc20166	타국 투자자
+SPHERE_SHARE_NOT_IN_SPHERE	599d43805876	가져옴	dc20166	누구의 영향권에도 속하지 않았으므로 자원을 세계시장에 자유롭게 내다팝니다.
+SPHERE_SHARE_UNCIV	25696d4e2039	가져옴	dc20166	비문명국은 자원의 §Y$PERCENTAGE$%§W를 맹주의 시장에 우선적으로 제공합니다.(기본값: §Y$BASE_PERCENTAGE$%§W)
+SPHERE_SHARE_2NDRANK	4729268969ab	가져옴	dc20166	지역강국은 자원의 §Y$PERCENTAGE$%§W를 맹주의 시장에 우선적으로 제공합니다.(기본값: §Y$BASE_PERCENTAGE$%§W)
+SPHERE_SHARE_CIV	d13a8ca63253	가져옴	dc20166	문명국은 자원의 §Y$PERCENTAGE$%§W를 맹주의 시장에 우선적으로 제공합니다.(기본값: §Y$BASE_PERCENTAGE$%§W)
+RULE_ALLOW_FOREIGN_INVESTMENT	b7ea0f2f11a7	가져옴	dc20166	해외 투자 허용
+POLITICS_DECISIONS_TAB	af2f32cc9200	가져옴	dc20166	결정
+POLITICS_MOVEMENTS_TAB	e4a34550b482	가져옴	dc20166	운동
+EVTNAME90100	19f46508f0db	가져옴	dc20166	자유언론에 대한 갈망
+EVTNAME90102	720cff9385bc	가져옴	dc20166	공공집회에 대한 갈망
+EVTNAME90104	f77ee08ba52c	가져옴	dc20166	노동조합에 대한 갈망
+EVTDESC90100	fd5e04c52907	가져옴	dc20166	시민들이 자유언론을 갈망하고 있습니다. 게다가 인접국에서 해당 개혁을 실시한 뒤로는 요구가 더욱 강해졌습니다.
+EVTOPTA90100	d76250b48ac6	가져옴	dc20166	아마도 잘 해결해낼 것이다.
+EVTOPTB90100	82d4cfedb929	가져옴	dc20166	절대 안 돼!
+EVTDESC90102	dbdc7f6aae17	가져옴	dc20166	시민들이 집회권을 갈망하고 있습니다. 게다가 인접국에서 해당 개혁을 실시한 뒤로는 요구가 더욱 강해졌습니다.
+EVTDESC90104	d02f98d42489	가져옴	dc20166	시민들이 노동조합을 갈망하고 있습니다. 게다가 인접국에서 해당 개혁을 실시한 뒤로는 요구가 더욱 강해졌습니다.
+EVTDESC90101	788c48d070e3	가져옴	dc20166	언론 자유화 약속에도 불구하고 상황은 조금도 변하지 않았으며 시민들은 더 분노했습니다.
+EVTOPTA90101	f776f7652239	가져옴	dc20166	우울한 소식이군
+EVTDESC90103	ed6acec14560	가져옴	dc20166	공공집회 허가 약속에도 불구하고 상황은 조금도 변하지 않았으며 시민들은 더 분노했습니다.
+EVTOPTA90103	b12da13431f5	가져옴	dc20166	군중들이 정말 싫다
+EVTDESC90105	6e3e2b40d49b	가져옴	dc20166	노동조합 허가 약속도 불구하고 상황은 조금도 변하지 않았으며 시민들은 더 분노했습니다.
+EVTOPTA90105	3a940c1ada27	가져옴	dc20166	좋은 빨갱이는 죽은 빨갱이 뿐이다!
+MOVEMENT_RADICALISM_BASE	2eaa2f27202c	가져옴	dc20166	기본값: §R$VAL$§W
+MOVEMENT_RADICALISM_ACCUMULATED	9ba6cb5966ad	가져옴	dc20166	억제점: §R$VAL$§W
+MOVEMENT_RADICALISM_GRANTED_REFORMS	fc66fca601d4	가져옴	dc20166	개혁 요구: §R$VAL$§W
+ALREADY_SUPPRESSED	e9dbeaa15f1c	가져옴	dc20166	운동이 급진적이지 않아 억제할 수 없습니다.
+EVTNAME90900	404aa95c4c93	가져옴	dc20166	중화제국
+EVTDESC90900	8d75527d9de5	가져옴	dc20166	"현재 중국은 양이들이 ""문명화""됐다고 이를만큼 충분히 발전했습니다. 따라서 양이들도 중국의 속국 합병과 이권 침탈 거부를 존중해야 할 것입니다."
+EVTOPTA90900	bd734ba296c5	가져옴	dc20166	다시 하나가 돼야 한다.
+EVTDESC90901	29bf7a4f35e5	가져옴	dc20166	대청국의 새로운 상태(문명화)는 속국들을 다시 자신들의 휘하에 다시 놓으려 합니다. 이를 받아들임은 곧 우리의 독립이 끝남을 의미합니다.
+EVTOPTA90901	bd734ba296c5	가져옴	dc20166	다시 하나가 돼야 한다
+EVTOPTA90910	16c35c17f7c1	가져옴	dc20166	서양의 마차!
+SUPPRESSION_POINTS	c9e6488c2d17	가져옴	dc20166	억제점
+NATIONALIST_UNION_MOVEMENT	ae49a30c0e92	가져옴	dc20166	$COUNTRY$ 통합운동
+NATIONALIST_LIBERATION_MOVEMENT	c399519e7e3f	가져옴	dc20166	$COUNTRY$ 해방운동
+SUPRESSION_MONTHLY_GAIN	1e820857793b	가져옴	dc20166	월간 증가량: $VAL$
+MODIFIER_EDUCATION_EFFICIENCY	394bf617e587	가져옴	dc20166	교육 효율
+MODIFIER_SUPPRESSION_POINT_GAIN	dc086116070e	가져옴	dc20166	억제점 획득
+NOT_SOCIAL_MOVEMENT_STRENGTH_TR	782b7d09f2a3	가져옴	dc20166	 사회 운동 강도 < §Y$VAL$§W입니다.\n
+SOCIAL_MOVEMENT_STRENGTH_TR	cf4ea0785965	가져옴	dc20166	 사회 운동 강도 > §Y$VAL$§W입니다.\n
+NOT_POLITICAL_MOVEMENT_STRENGTH_TR	caf526491bc8	가져옴	dc20166	 정치 운동 강도 < §Y$VAL$§W입니다.\n
+POLITICAL_MOVEMENT_STRENGTH_TR	cf11909797a1	가져옴	dc20166	 정치 운동 강도 > §Y$VAL$§W입니다.\n
+SUPPRESS	d81855372fef	가져옴	dc20166	억제
+SUPPRESSION_DESC	9f1941cf6776	가져옴	dc20166	해당 운동을 억제합니다. 억제점을 $VAL$ 소모하며 해당 운동은 미래에 급진화할 가능성이 §R+$HIT$§W 높아집니다.
+CANT_SUPPRESS_DESC	c80429410e1d	가져옴	dc20166	해당 운동을 억제하려면 더 많은 억제점이 필요합니다. 현재 억제점은 §R$VAL$§W이며 필요한 억제점은 §Y$NEED$§W입니다.
+REFORM_MOVEMENT_DESC	e3d7331a7498	가져옴	dc20166	§Y$REFORM$§W의 시행를 요구하는 운동입니다.
+NATIONALIST_UNION_MOVEMENT_DESC	31095136462b	가져옴	dc20166	§Y$COUNTRY$§W의 결성을 요구하는 운동입니다.
+NATIONALIST_LIBERATION_MOVEMENT_DESC	1a8805e0a0d3	가져옴	dc20166	§Y$COUNTRY$§W의 해방을 요구하는 운동입니다.
+SUPPRESSION_LABEL_DESC	57c41b400274	가져옴	dc20166	억제점은 정부가 대중운동을 얼마나 억제할 수 있는지를 가늠할 수 있는 척도입니다.
+MOVEMENT_REFORM_SUPPORT	39810c883135	가져옴	dc20166	해당 개혁의 제정을 요구하는 대중의 규모는 $VAL$입니다.
+movement_no_slavery	eefad710302d	가져옴	dc20166	노예제 폐지 운동
+movement_yes_slavery	602258a3a4d8	가져옴	dc20166	노예제 찬성 집회
+movement_landed_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 운동
+movement_wealth_weighted_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 운동
+movement_wealth_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 운동
+movement_universal_weighted_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 운동
+movement_universal_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 운동
+movement_party_appointed	6f128dcee31d	가져옴	dc20166	참정권 확대 운동
+movement_appointed	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
+movement_state_equal_weight	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
+movement_population_equal_weight	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
+movement_first_past_the_post	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
+movement_jefferson_method	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
+movement_proportional_representation	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
+movement_no_meeting	97274b9c85b9	가져옴	dc20166	공공집회 금지 운동
+movement_yes_meeting	9395b83887ab	가져옴	dc20166	공공집회 허용 운동
+movement_free_press	f6debe793255	가져옴	dc20166	언론 자유화 운동
+movement_state_controlled	f78c47a95f8c	가져옴	dc20166	노동조합 통제 운동
+movement_non_socialist	72ab5ab45065	가져옴	dc20166	사회주의적 노동조합 배격 운동
+movement_all_trade_unions	4a38e187860e	가져옴	dc20166	노동조합 자유화 운동
+movement_harassment	791e4bb2dda1	가져옴	dc20166	투표권 확대 운동
+movement_gerrymandering	791e4bb2dda1	가져옴	dc20166	투표권 확대 운동
+movement_non_secret_ballots	791e4bb2dda1	가져옴	dc20166	투표권 확대 운동
+movement_secret_ballots	791e4bb2dda1	가져옴	dc20166	투표권 확대 운동
+movement_trinket_wage	ebb9149feb75	가져옴	dc20166	최저임금 인상 운동
+movement_low_minimum_wage	ebb9149feb75	가져옴	dc20166	최저임금 인상 운동
+movement_acceptable_minimum_wage	ebb9149feb75	가져옴	dc20166	최저임금 인상 운동
+movement_good_minimum_wage	ebb9149feb75	가져옴	dc20166	최저임금 인상 운동
+movement_trinket_safety	57f09fcddfd7	가져옴	dc20166	노동환경 개선 운동
+movement_low_safety	57f09fcddfd7	가져옴	dc20166	노동환경 개선 운동
+movement_acceptable_safety	57f09fcddfd7	가져옴	dc20166	노동환경 개선 운동
+movement_good_safety	57f09fcddfd7	가져옴	dc20166	노동환경 개선 운동
+movement_trinket_subsidies	e240cdf8185d	가져옴	dc20166	실업보조금 인상 운동
+movement_low_subsidies	e240cdf8185d	가져옴	dc20166	실업보조금 인상 운동
+movement_acceptable_subsidies	e240cdf8185d	가져옴	dc20166	실업보조금 인상 운동
+movement_good_subsidies	e240cdf8185d	가져옴	dc20166	실업보조금 인상 운동
+movement_trinket_pensions	ca1bd22ccbcb	가져옴	dc20166	노령연금 인상 운동
+movement_low_pensions	ca1bd22ccbcb	가져옴	dc20166	노령연금 인상 운동
+movement_acceptable_pensions	ca1bd22ccbcb	가져옴	dc20166	노령연금 인상 운동
+movement_good_pensions	ca1bd22ccbcb	가져옴	dc20166	노령연금 인상 운동
+movement_trinket_health_care	abef5683d57a	가져옴	dc20166	보건복지 확대 운동
+movement_low_health_care	abef5683d57a	가져옴	dc20166	보건복지 확대 운동
+movement_acceptable_health_care	abef5683d57a	가져옴	dc20166	보건복지 확대 운동
+movement_good_health_care	abef5683d57a	가져옴	dc20166	보건복지 확대 운동
+movement_low_schools	e7819283a70a	가져옴	dc20166	공립초등학교 설립 운동
+movement_acceptable_schools	e7819283a70a	가져옴	dc20166	공립초등학교 설립 운동
+movement_good_schools	e7819283a70a	가져옴	dc20166	공립초등학교 설립 운동
+POLITICS_MOVEMENTS	e4a34550b482	가져옴	dc20166	운동
+POLITICS_ECONOMIC_REFORMS	95de5f404d70	가져옴	dc20166	경제개혁
+POLITICS_MILITARY_REFORMS	fbd8465c843c	가져옴	dc20166	군사개혁
+NORMAL_CIVIL_WAR_NAME_USA_CSA_CSA	63d4c0de1f39	가져옴	dc20166	$ORDER$ 양키의 침공
+NORMAL_CIVIL_WAR_NAME_USA_CSA_USA	17fb08f77f11	가져옴	dc20166	$ORDER$ 딕시의 반란
+NORMAL_WAR_GUNBOAT_NAME	306f9f30de2f	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$의 $SECOND_COUNTRY$ 개입
+NORMAL_WAR_GUNBOAT_NAME_FRA_MEX	182eb7b14ff6	가져옴	dc20166	$ORDER$페이스트리 전쟁
+NORMAL_WAR_TAKE_NAME_USA_MEX_USA	e2816f125872	가져옴	dc20166	$ORDER$미국-멕시코 전쟁
+NORMAL_WAR_TAKE_NAME_USA_MEX_MEX	84ac85a544ea	가져옴	dc20166	$ORDER$멕시코-미국 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_USA_MEX_USA	e2816f125872	가져옴	dc20166	$ORDER$미국-멕시코 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_USA_MEX_MEX	84ac85a544ea	가져옴	dc20166	$ORDER$멕시코-미국
+NORMAL_WAR_GUNBOAT_NAME_ENG_CHI	be5fb4c641b0	가져옴	dc20166	$ORDER$아편 전쟁
+NORMAL_WAR_ADD_SPHERE_NAME_ENG_CHI	be5fb4c641b0	가져옴	dc20166	$ORDER$아편 전쟁
+NORMAL_WAR_INDEPENDENCE_NAME	79c9536a3cf2	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ 독립전쟁
+NORMAL_WAR_TAKE_NAME_CHL_PEU	c6a0b7bd5f5c	가져옴	dc20166	$ORDER$태평양 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_CHL_PEU	c6a0b7bd5f5c	가져옴	dc20166	$ORDER$태평양 전쟁
+NORMAL_WAR_TAKE_NAME_CHL_BOL	c6a0b7bd5f5c	가져옴	dc20166	$ORDER$태평양 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_CHL_BOL	c6a0b7bd5f5c	가져옴	dc20166	$ORDER$태평양 전쟁
+NORMAL_WAR_TAKE_NAME_ENG_TRN	3930ffed3b3c	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_TAKE_NAME_ENG_ORA	3930ffed3b3c	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_TAKE_NAME_ORA_ENG	3930ffed3b3c	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_TAKE_NAME_TRN_ENG	3930ffed3b3c	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_PUPPET_NAME_ENG_TRN	3930ffed3b3c	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_PUPPET_NAME_ENG_ORA	3930ffed3b3c	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_PUPPET_NAME	33a6bd0306d0	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 괴뢰화 전쟁
+NORMAL_WAR_PUPPET_NAME_ENG_USA	843102e1d32f	가져옴	dc20166	$ORDER$$SECOND$ 영미전쟁
+NORMAL_WAR_CONQUEST_NAME_ENG_USA	843102e1d32f	가져옴	dc20166	$ORDER$$SECOND_COUNTRY$ 영미전쟁
+NORMAL_WAR_HUMILIATE_NAME	4bc7769cb7e4	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 명예실추 전쟁
+NORMAL_WAR_UNIFICATION_NAME_PRU_FRA	b6b12ac89d3d	가져옴	dc20166	$ORDER$프로이센-프랑스 전쟁
+NORMAL_WAR_UNIFICATION_NAME_NGF_FRA	b6b12ac89d3d	가져옴	dc20166	$ORDER$프로이센-프랑스 전쟁
+CAN_INVEST_IN_RAILROADS	2987d74f8002	가져옴	dc20166	철도 투자 허용
+cut_down_to_size_boxer	93e96c16e3fc	가져옴	dc20166	의화단 진압
+cut_down_to_size_boxer_desc	89371613a04f	가져옴	dc20166	§Y중국§W의 군비를 제한하고 전쟁배상금을 상환받습니다.
+NUMBER_OF_REBELS_READY	ee9073dba77d	가져옴	dc20166	§Y반란시 참여할 여단§W
+NUMBER_OF_REBELS_ACTIVE	e8f1d43038c2	가져옴	dc20166	§Y반란에 참여한 여단§W
+TECH_YEAR_MODIFIER	e29d13615c5d	가져옴	dc20166	수년간의 연구점 변동: $VAL$
+ECONOMICREFORM_SETUP	003b5ef3dc4a	가져옴	dc20166	경제개혁을 시행했을 때
+ECONOMICREFORM_HEADER	c2d9fccb9d36	가져옴	dc20166	$COUNTRY$의 정치 소식
+ECONOMICREFORM_1	356e06945c7c	가져옴	dc20166	$COUNTRY$의 경제개혁 시행
+ECONOMICREFORM_2	7d8b6e2695e4	가져옴	dc20166	$MONARCHTITLE$, 드디어
+ECONOMICREFORM_3	9dc02c254b81	가져옴	dc20166	$CATEGORY$ 분야에 대해
+ECONOMICREFORM_4	af10ef20dd90	가져옴	dc20166	$ISSUE$을(를)
+ECONOMICREFORM_5	e984922ba10d	가져옴	dc20166	시행했습니다.
+ECONOMICREFORM_LOG	bb61e0b845c4	가져옴	dc20166	우리나라가 $CATEGORY$에 대해 $ISSUE$을(를) 시행했습니다.
+ECONOMICREFORM_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+ECONOMICREFORM_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+ECONOMICREFORM_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+ECONOMICREFORM_BAD_SETUP	9528478da62f	가져옴	dc20166	경제개혁을 후퇴시켰을 때
+ECONOMICREFORM_BAD_HEADER	c2d9fccb9d36	가져옴	dc20166	$COUNTRY$의 정치 소식
+ECONOMICREFORM_BAD_1	663ad7d7a6af	가져옴	dc20166	$COUNTRY$의 경제개혁 후퇴
+ECONOMICREFORM_BAD_2	4630a41a21be	가져옴	dc20166	$MONARCHTITLE$, 슬픈 소식입니다.
+ECONOMICREFORM_BAD_3	e984922ba10d	가져옴	dc20166	$CATEGORY$에 대한 개혁이
+ECONOMICREFORM_BAD_4	37277d7dac5a	가져옴	dc20166	$ISSUE$에서 $OLD$(으)로 후퇴했습니다.
+ECONOMICREFORM_BAD_LOG	5daa813131c2	가져옴	dc20166	우리나라가 $CATEGORY$에 대한 개혁을 $ISSUE$에서 $OLD$(으)로 후퇴시켰습니다.
+ECONOMICREFORM_BAD_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+ECONOMICREFORM_BAD_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+ECONOMICREFORM_BAD_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+MILITARYREFORM_SETUP	e120aac54eaa	가져옴	dc20166	군사개혁을 시행했을 때
+MILITARYREFORM_HEADER	c2d9fccb9d36	가져옴	dc20166	$COUNTRY$ 정치 소식
+MILITARYREFORM_1	0801c83efac0	가져옴	dc20166	$COUNTRY$ 군사개혁 시행
+MILITARYREFORM_2	7d8b6e2695e4	가져옴	dc20166	$MONARCHTITLE$, 드디어
+MILITARYREFORM_3	9dc02c254b81	가져옴	dc20166	$CATEGORY$에 대해
+MILITARYREFORM_4	af10ef20dd90	가져옴	dc20166	$ISSUE$(을)를
+MILITARYREFORM_5	e984922ba10d	가져옴	dc20166	시행했습니다.
+MILITARYREFORM_LOG	bb61e0b845c4	가져옴	dc20166	우리나라가 $CATEGORY$에 대해 $ISSUE$(을)를 시행했습니다.
+MILITARYREFORM_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+MILITARYREFORM_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+MILITARYREFORM_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+MILITARYREFORM_BAD_SETUP	5c03e5d1ef6e	가져옴	dc20166	군사개혁을 후퇴시켰을 때
+MILITARYREFORM_BAD_HEADER	c2d9fccb9d36	가져옴	dc20166	$COUNTRY$ 정치 소식
+MILITARYREFORM_BAD_1	d316bde2d36f	가져옴	dc20166	$COUNTRY$의 군사개혁 후퇴
+MILITARYREFORM_BAD_2	4630a41a21be	가져옴	dc20166	$MONARCHTITLE$, 슬픈 소식입니다.
+MILITARYREFORM_BAD_3	e984922ba10d	가져옴	dc20166	$CATEGORY$에 대한 개혁이
+MILITARYREFORM_BAD_4	37277d7dac5a	가져옴	dc20166	$ISSUE$에서 $OLD$(으)로 후퇴했습니다.
+MILITARYREFORM_BAD_LOG	5daa813131c2	가져옴	dc20166	우리나라가 CATEGORY$에 대한 개혁을 $ISSUE$에서 $OLD$(으)로 후퇴시켰습니다.
+MILITARYREFORM_BAD_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
+MILITARYREFORM_BAD_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
+MILITARYREFORM_BAD_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
+MODIFIER_CIVILIZATION_PROGRESS	b1c50783be9b	가져옴	dc20166	문명화 진행도
+SUPPRESSION_TECH	12a96dca0b34	가져옴	dc20166	억제 효율
+REFORM_RESEARCH_COST	42346d81fd7c	가져옴	dc20166	연구비: §Y$COST$§W
+POLITICS_CIVILIZE	c8f0bd921e97	가져옴	dc20166	문명화
+CIVILIZE_DESC	21aa6d5677a7	가져옴	dc20166	서양의 사상을 완전히 수용합니다. 그렇게 해 영향권 맹주의 기술적 진보에 더 가까이 다가갑니다.
+CIVILIZE_NO_MASTER_DESC	48dfd6b55d4c	가져옴	dc20166	서양의 사상을 완전히 수용합니다. 그렇게 해 전세계의 기술적 진보에 더 가까이 다가갑니다.
+INFLUENCE_RELATION	6519fe11ef74	가져옴	dc20166	관계
+NO_CIV_PROGRESS	d74240aa7050	가져옴	dc20166	문명화를 향한 진전이 없습니다. 군사/경제개혁을 시행해야 합니다.
+RESEARCH_POINTS_LABEL	a9ecff1ad5b6	가져옴	dc20166	연구점:
+MODIFIER_UNCIV_ECONOMIC	10b01c9eee0b	가져옴	dc20166	경제개혁비
+MODIFIER_UNCIV_MILITARY	747f71b62e23	가져옴	dc20166	군사개혁비
+MODIFIER_SELF_UNCIV_ECONOMIC	10b01c9eee0b	가져옴	dc20166	경제개혁비
+MODIFIER_SELF_UNCIV_MILITARY	747f71b62e23	가져옴	dc20166	군사개혁비
+MODIFIER_LAND_UNIT_START_EXPERIENCE	19d06cff4e8b	가져옴	dc20166	육군 초기 숙련도
+MODIFIER_NAVAL_UNIT_START_EXPERIENCE	f4b0be4c5c06	가져옴	dc20166	해군 초기 숙련도
+ARMY_TECHNOLOGY_LEVELS	bd3bbf2dc49d	가져옴	dc20166	육군 기술: $VAL$/$MAX$
+NAVY_TECHNOLOGY_LEVELS	0bb63c555249	가져옴	dc20166	해군 기술: $VAL$/$MAX$
+MODIFIER_TARIFF_EFFICIENCY	138755fb2392	가져옴	dc20166	관세 효율
+MODIFIER_MAX_LOAN_AMOUNT	18b8e57e50c0	가져옴	dc20166	최고 차관
+PROD_YOUR_CURRENT_BUDGET	88084b42dbe8	가져옴	dc20166	현재 예산:
+PROD_YOUR_INVESTMENT	d3a7e776ad37	가져옴	dc20166	우리의 투자:
+free_press_promised	f6fc830d6aef	가져옴	dc20166	자유언론 보장
+yes_meeting_promised	405f37f65940	가져옴	dc20166	집회권 보장
+trade_unions_promised	ab394016fd38	가져옴	dc20166	노동조합 보장
+free_press_promised_desc	27705117fc4b	가져옴	dc20166	대중들에게 언론을 꼭 자유화하겠다고 말했습니다.
+yes_meeting_promised_desc	c4874d8b4e85	가져옴	dc20166	대중들에게 집회권을 보장하겠다고 말했습니다.
+trade_unions_promised_desc	5d27f1f65d12	가져옴	dc20166	대중들에게 노동조합을 허락할 것이라고 약속했습니다. 이들은 약속을 지킬 것을 기대합니다.
+recent_safari	c3fbbf27928d	가져옴	dc20166	최근 여행
+recent_safari2	922d5079aed2	가져옴	dc20166	매우 많은 여행
+recent_safari_desc	533933f0380d	가져옴	dc20166	최근에 여행이 있었습니다.
+recent_safari2_desc	4de68445dc88	가져옴	dc20166	최근에 너무 많은 여행이 있었습니다.
+unciv_reactionary_rebels_title	1d5e4a61c31e	가져옴	dc20166	반동주의 반군
+unciv_reactionary_rebels_name	f602e8c8b19c	가져옴	dc20166	$COUNTRY$ 반동주의 반군
+unciv_reactionary_rebels_desc	bf31d941a37a	가져옴	dc20166	반동주의자 반군들은 조상들처럼 전통적인 방식으로 살기를 갈망하며 유럽인들의 방식을 모방하는 모든 개념을 거부합니다.
+unciv_reactionary_rebels_army	f26127208d6c	가져옴	dc20166	$COUNTRY$ 반동주의 반군
+SET_ECONOMIC_REFORM_EFFECT	55e527e44c78	가져옴	dc20166	 경제개혁(§Y$NAME$§W)을 실시합니다.\n
+SET_MILITARY_REFORM_EFFECT	8ad72ac6758c	가져옴	dc20166	 군사개혁(§Y$NAME$§W)을 실시합니다.\n
+DIPLOMACY_ALMOST_WESTERN_NATION_STATUS	0916a3915cd3	가져옴	dc20166	준문명국
+DIPLOMACY_PRIMITIVENATION_STATUS	57b6db554323	가져옴	dc20166	미개국
+UNCIV_CANT_RESEARCH	ee898781bec5	가져옴	dc20166	비문명국은 연구할 수 없습니다.
+TB_NATIONALFOCUS_CULTURE	96f44ae06b85	가져옴	dc20166	핵심/수용 문화에 속한 국민 §Y$NUM$§W명이 국가중점을 §Y$FOCUS$§W개 제공합니다.
+meiji_restoration_boost	a6c52430a933	가져옴	dc20166	메이지 유신
+meiji_restoration_boost_desc	b29b7a22b5c0	가져옴	dc20166	천황의 이름으로 전진하라!
+OTHER_PORT	6bf66f6c7d54	가져옴	dc20166	접근할 수 없는 해군기지입니다.
+MODIFIER_UNCIV_ECONOMIC_UH	e8ac0a9dab01	가져옴	dc20166	상원 후원
+MODIFIER_UNCIV_MILITARY_UH	e8ac0a9dab01	가져옴	dc20166	상원 후원
+MOVEMENT_RADICALISM_ADJUST	584a8fe897d3	가져옴	dc20166	§Y$MOVEMENT$§W 급진주의: $AMOUNT$
+MILITARY_REFORM_COST_DESC	9003a9a8ea6e	가져옴	dc20166	군사개혁으로 인한 연구점 변동: 
+ECONOMIC_REFORM_COST_DESC	c4f7225b2618	가져옴	dc20166	경제개혁으로 인한 연구점 변동: 
+MAPMODE_19	fcd84bddd1a3	가져옴	dc20166	문명도
+EVTOPTB23212	daa41ac571fe	가져옴	dc20166	계속 하늘을 지켜봐라!
+LOSE_CIVILIZED_EFFECT	dd8776a76fdc	가져옴	dc20166	 §Y비문명국§W으로 전락합니다.\n
+EVTNAME37226	f97ff791ddd1	가져옴	dc20166	인구 감소
+EVTDESC37226	c732751c549d	가져옴	dc20166	매우 긴 세월 동안 유럽의 모든 국가의 인구수가 증가한데 비해, 프랑스는 19~20세기 동안 이해할 수 없을 정도로 매우 낮은 출산율을 보여왔습니다. 빅토리아 시대가 저물어갈 무렵에야 프랑스는 러시아, 독일, 영국, 이탈리아가 자신들의 인구를 추월했음을 인식하기 시작했습니다.
+EVTOPTA37226	32f98176975d	가져옴	dc20166	엄청난 충격이군!
+MOVEMENT_RADICALISM	2d477f622b1c	가져옴	dc20166	운동 급진주의
+MOVEMENT_RADICALISM_DESC	4f83335d2d5d	가져옴	dc20166	정치/사회 운동을 펼치는 국민들이 정치적 과정을 얼마나 신뢰하는지를 설명합니다. 가치가 높은 운동(§Y100§W)을 진압하지 않으면 반란으로 전환됩니다.
+NUMBER_MOVEMENT_SUPPORTERS	978d901d38f5	가져옴	dc20166	지지자 수
+NUMBER_MOVEMENT_SUPPORTERS_DESC	5c08e21230bf	가져옴	dc20166	운동이 커질수록 억제하기가 어려워집니다. 지지층이 적은 개혁을 시행하면 지지층이 더 많은 모든 운동이 급진화합니다.
+PRODUCTION_CLOSE_FACTORY_BECAUSE_FOREIGN_TOOLTIP	6c87e7036541	가져옴	dc20166	외국인 공장은 폐쇄할 수 없습니다.\n
+CAN_NATIONALIZE	41835ada2aa8	가져옴	dc20166	해외 투자자 존재
+ACTIVATE_TECH_EFFECT	e2a1d1d66497	가져옴	dc20166	 기술 활성화: §Y$NAME$§W
+TECHNOLOGYVIEW_NO_RESEARCH_UNCIV_TOOLTIP	64f4a3641bcc	가져옴	dc20166	고도의 기술은 문명국들만 이용할 수 있습니다. §Y정치 항목§W에서 문명화를 통해 기초기술을 습득해야 스스로 연구를 시작할 수 있습니다.
+RELATION_BETWEEN	93a1b09d095e	가져옴	dc20166	$COUNTRY1$ - $COUNTRY2$ 관계: $RELATION$
+ADD_RELATIVE_INCOME_EFFECT	9a9ac7c2e9a4	가져옴	dc20166	 국고보유액: $VALUE$\n
+CORRUPTION_LESS_THAN	3661b0333c39	가져옴	dc20166	부패도 < 
+CORRUPTION_MORE_THAN	a53bd4c142ef	가져옴	dc20166	부패도 > 
+MOVEMENT_RADICALISM_FROM_SIZE	0085e3a30705	가져옴	dc20166	운동 급진주의 후원자: $VAL$ 
+dar_al_funun_desc	ae51184becd5	가져옴	dc20166	페르시아의 첫 현대대학입니다.
+BOL_2305	c38db4e0ac47	가져옴	dc20166	포토시
+BOL_2314	1b62ffc39143	가져옴	dc20166	포토시
+LEADERSHIP	f5427e8f6f25	가져옴	dc20166	지휘력
+XBI	1e306c59aa20	가져옴	dc20166	서북
+EVTNAME23213	8eade3e1374e	가져옴	dc20166	광기의 산
+EVTDESC23213	7deecf60ea66	가져옴	dc20166	우리 남극 탐사대원들이 어떤 공포를 느꼈습니다. 분간할 수 없는 어마어마한 이색적인 도시의 폐허에서 동식물을 발견했습니다. 고대에는 지구를 지배했던 것들이죠.
+EVTOPTA23213	e3a0bf586046	가져옴	dc20166	음 별로 좋치 않아...

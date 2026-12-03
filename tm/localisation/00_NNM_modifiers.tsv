@@ -1,0 +1,266 @@
+key	hash	status	source	ko
+ANY_ALL	a15fdc570462	가져옴	dc20166	하나/모두
+HAS_NOT_GOODS	3f0f8cf4116a	가져옴	dc20166	비생산품: 
+TRIGMOD_HEADER	a34c78b7a994	가져옴	dc20166	$head_of_government$의 보고에 의하면
+TRIGMODLOST_HEADER	a34c78b7a994	가져옴	dc20166	$head_of_government$의 보고에 의하면
+TRIGGER_CIV_PROGRESS_LESS	b37f8fc684ae	가져옴	dc20166	 문명화 진행도: §Y50§W%
+had_liberal_revolution	65b90e8c1391	가져옴	dc20166	자유주의 혁명 종료
+liberal_revolution_in_progress	518458c19b90	가져옴	dc20166	자유주의 혁명 진행 중
+indian_call_to_union	53ac1b0ed094	가져옴	dc20166	인도민족주의의 태동
+attending_berlin_congress	4c822e49112f	가져옴	dc20166	회의 소집
+oriental_crisis_support_OE	dcb730ba4207	가져옴	dc20166	오스만 지원
+oriental_crisis_support_Egypt	ca2b32ebf6a3	가져옴	dc20166	이집트 지원
+crimean_surrender	4333f9f0bb89	가져옴	dc20166	오스만 항복
+colonial_chaos	19e639b7ffe7	가져옴	dc20166	식민지 혼란
+colonial_chaos_desc	909def2b2e49	가져옴	dc20166	식민지가 혼란에 빠져 있습니다. 질서를 회복하지 못한다면, 그것에 대한 영향력을 완전히 잃을 위험에 처해 있습니다!
+loss_of_control	743fed363801	가져옴	dc20166	통제권 상실
+loss_of_control_desc	b201f8e6391d	가져옴	dc20166	식민지의 통제권을 상실했습니다.
+nationalist_agitation	5f9e3f27517d	가져옴	dc20166	민족주의 선동
+nationalist_agitation_desc	c57b60ef95e0	가져옴	dc20166	민족주의자들이 주 내에서 활동하며 무작위적인 폭력 행위로 문제를 일으키고 있습니다. 방치할 경우 우리에게 대항하는 반란을 일으킬 수 있습니다.
+patriot_uprising	39e2ccb0113b	가져옴	dc20166	애국자의 봉기
+patriot_uprising_desc	43fb1d5a3cf0	가져옴	dc20166	외국의 애국부대가 점령했습니다.
+the_ikhwan	a4e86bb4ae36	가져옴	dc20166	아크완
+the_ikhwan_desc	155175e925ec	가져옴	dc20166	베두인의 와하비파 수도회와 동맹하면 아라비아의 통합에 도움이 되어줄 것입니다.
+holy_city	48252371a5bd	가져옴	dc20166	성지
+holy_city_desc	a1f3b9888e85	가져옴	dc20166	메카는 모든 이슬람의 중심지입니다. 메카를 손에 넣는 것은 다른 모든 것들보다 우선이며, 그들에게 모든 이슬람의 운명이 우리 손에 달려있음을 증명합니다.
+self_strengthening_movement	9aea14e7a9c9	가져옴	dc20166	자강운동
+drive_to_reunify	ec1e95be8f5d	가져옴	dc20166	통일 진입
+drive_to_reunify_desc	a0b0bac5dac9	가져옴	dc20166	어떤 대가를 치르러서라도 반드시 통일해야 합니다!
+taiping_draft	db02d7527a93	가져옴	dc20166	비상 징병
+taiping_draft_desc	6deb9506d99a	가져옴	dc20166	싸울 수 있는 모든 남성을 모집해야 합니다!
+the_female_shortage	6ba277bdc598	가져옴	dc20166	여성 부족
+christian_pamphlets	f8b25f16870d	가져옴	dc20166	기독교 소책자
+flooding_modifier	e6090e5dd8cc	가져옴	dc20166	홍수
+small_country_draft	db02d7527a93	가져옴	dc20166	비상 징병
+small_country_draft_desc	6deb9506d99a	가져옴	dc20166	싸울 수 있는 모든 남자를 징병해야 합니다!
+daimyo_draft	db02d7527a93	가져옴	dc20166	비상 징집
+daimyo_draft_desc	6deb9506d99a	가져옴	dc20166	싸울 수 있는 모든 남성을 모집해야 합니다!
+sons_of_liberty	bc392ed87d7b	가져옴	dc20166	자유의 아들들
+sons_of_liberty_desc	136ba1048cfa	가져옴	dc20166	민주주의적 자유주의자들의 민병대는 미국이 민주주의 전통으로 돌아가지 않는다면 주를 연합에서 탈퇴시키겠다고 결심했습니다.
+peasant_revolt	4e1428f5abd8	가져옴	dc20166	반란 발발
+peasant_revolt_desc	c19e37df693c	가져옴	dc20166	폭동과 무차별 폭력 등 지역 정부가 진압에 어려움을 겪고 있는 동요가 커지고 있습니다.
+shastar_vidya	689d179439e9	가져옴	dc20166	샤스타 비디야
+shastar_vidya_desc	b8dfc14d7f2d	가져옴	dc20166	산스크리트어 '사스트라비디야(검에 대한 지식)'에서 따온 이 무술은 칼놀림을 사용한 시크교의 무술로, 시크교도 기마군을 현대적인 영국군마저도 두려워하는 대상으로 만들었습니다.
+gateway_to_harbor	144aac092455	가져옴	dc20166	신세계로의 관문
+gateway_to_harbor_desc	452b477b6db1	가져옴	dc20166	전세계의 이민자들이 위대한 우리 도시를 통과하며, 상당수가 그대로 눌러앉습니다.
+force_publique	912e9b7526fe	가져옴	dc20166	공화군
+force_publique_title	f69b0a9c236b	가져옴	dc20166	공화군
+force_publique_desc	ef1e9abcac23	가져옴	dc20166	공화군는 벨기에 국왕이 통치하는 콩고 자유국의 공식적인 군대입니다. 표면적으로는 아랍 노예상인들과 싸우기 위해 설립됐지만, 실상은 할당량을 채우지 못한 이들에게 잔인한 벌을 집행하는 데 쓰였습니다.
+rcmp	b9b7e86a91f4	가져옴	dc20166	캐나다 기마경찰
+rcmp_desc	7a702a86d690	가져옴	dc20166	루퍼트의 영토와 북서부의 영토를 취득함에 따라, 그 땅을 순찰하고 질서를 유지하기 위해 새로운 부대가 필요하다는 것이 점점 더 명백해지고 있습니다.
+national_instability	3a6a05c77de4	가져옴	dc20166	국가적 불안정
+national_instability_desc	a81fddc304f6	가져옴	dc20166	혼란 상태에 빠져, 반란의 위기에 처해있습니다.
+home_of_the_mormons	ea3a9d0173a9	가져옴	dc20166	모르몬교도들의 집
+home_of_the_mormons_desc	14f39ec20d09	가져옴	dc20166	모르몬교도들은 일부다처제를 믿으므로 많은 아내들을 데려가며 신도들에게 대가족을 장려합니다.
+gateway_to_america	6a64ffaee041	가져옴	dc20166	미국으로의 관문
+gateway_to_america_desc	947f1a67902e	가져옴	dc20166	유럽의 많은 이민자가 엘리스 섬의 관문을 통과할 것이며, 그들 중 상당수가 뉴욕 시에 머물게 될 것입니다.
+carlist_sympathies	af148a3df827	가져옴	dc20166	카를리스타를 향한 동정
+carlist_sympathies_desc	5ed192d0742c	가져옴	dc20166	카를리스타가 에스파냐 정부를 무너뜨리기를 원하는 이들에게 동정심을 얻고 있습니다.
+christino_sympathies	97f30d4eb47f	가져옴	dc20166	크리스티노에 대한 동정
+christino_sympathies_desc	cbecb9c2c6d5	가져옴	dc20166	카리스티노가 에스파냐 정부를 무너뜨리기를 원하는 이들에게 동정심을 얻고 있습니다.
+war_torn	470e744fd840	가져옴	dc20166	전쟁의 상흔
+war_torn_desc	538012aed4ae	가져옴	dc20166	이 주는 반란으로 인해 황폐화되었습니다.
+boxer_rebellion	8071943c3a2b	가져옴	dc20166	의화단의 난
+boxer_rebellion_desc	bf6c83a67d39	가져옴	dc20166	의화단 반군이 장악해 매우 혼란스러운 상태입니다.
+new_country	90d44e889495	가져옴	dc20166	신생 국가
+new_country_desc	65c5e6e1f292	가져옴	dc20166	이 국가는 방금 세워졌으며, 시민들은 당분간 국가를 유지하기 위해 더 열심히 일할 용의가 있습니다.
+jewish_diaspora	bcda4f3d710c	가져옴	dc20166	유대인 디아스포라
+jewish_diaspora_desc	3e9b2cf07fab	가져옴	dc20166	유대인 공동체가 이스라엘 건국에 반응하여 조직되고 있습니다.
+declaration_of_the_rights_of_man	1435ca236f60	가져옴	dc20166	인권 선언
+declaration_of_the_rights_of_man_desc	d59c7a82186d	가져옴	dc20166	프랑스 혁명의 기본권을 설명한 문서인 '인간의 권리와 시민의 권리 선언'은 왕국의 모든 재산의 개인과 집단적 권리를 보편적 권리로 규정했습니다.
+caste_privileges	e6c62c8ec214	가져옴	dc20166	카스트 특권
+caste_privileges_desc	ab29dd1ec013	가져옴	dc20166	인도의 영국 제국주의자들의 초기 목표는 자신들을 따르는 이들을 지역 엘리트 계층우로 만드는 것이었습니다. 식민지 내에서 두각을 나타냈던 부유한 인도인들은 성공적으로 새로운 카스트를 형성했습니다.
+sati_abolished	ad5974edc0a8	가져옴	dc20166	사티 폐지
+sati_abolished_desc	d86c4dad06c2	가져옴	dc20166	인도 일부 지역에서는 사티(살아있는 과부를 죽은 남편의 시신과 함께 화장하는 힌두교 풍습)의 폐지가 믿을 수 없을 정도로 인기가 없었습니다.
+pig_fat_cartridges	1a49a9ad0cd2	가져옴	dc20166	돼지기름 탄약통
+pig_fat_cartridges_desc	e6f9606df3fc	가져옴	dc20166	돼지기름으로 기름칠한 화약 탄약통은 세포이 병사들에게 모욕으로 여겨졌고, 인도와 식민제국 사이의 증가하는 문화적 균열의 더 큰 증거로 여겨졌습니다.
+carlism	4f9d9a8bc6e7	가져옴	dc20166	카를로스파
+carlism_desc	a8a7c80a28ec	가져옴	dc20166	카를로스파는 에스파냐의 전통주의적이며 정통주의적인 정치 운동으로, 카를로스 왕자의 왕위 상속법 분쟁과 보르본 왕가의 알폰소 가문에 대한 광범위한 불만을 통해 수립됐습니다.
+spirit_of_freedom	ce698e5fbc41	가져옴	dc20166	자유의 영혼
+spirit_of_freedom_desc	d17be460c965	가져옴	dc20166	어떤 문화권에서는 민주주의와 개인의 자유에 대한 개념이 바로 그들의 정신에 뿌리를 두고 있습니다.
+national_identity	ae327ab6e3b9	가져옴	dc20166	민족 정체성
+national_identity_desc	bf5088144637	가져옴	dc20166	국가라는 개념은 19세기 후반에 사람들이 특정 지역보다는 자신이 살고 있는 국가와 자신을 더 동일시하기 시작하면서 자리를 잡았습니다. 민족주의는 외세로부터의 독립이나 조국과의 재결합을 추구하는 반군을 빠르게 탄생시켰습니다.
+anti_jacobin_movement	2c1fa2a803b5	가져옴	dc20166	반 자코뱅
+anti_jacobin_movement_desc	ac46e3b972c5	가져옴	dc20166	자코뱅과 민주주의 투쟁에 대한 반동으로, 국가 내의 반동 세력들은 민주주의라는 개념에 대해 매우 완강하게 저항하게 되었습니다. 그들은 민주주의를 유용하거나 좋은 것이 아니라 '본질적으로 결함이 있고' 잘못된 것이며 혼란의 근원이라고 불렀습니다.
+sharia_law	c50286763fda	가져옴	dc20166	샤리아법
+sharia_law_desc	436940785871	가져옴	dc20166	샤리아는 이슬람의 엄격한 도덕 규범이자 종교법으로, 신의 무오한 법으로 간주됩니다. 이는 종교 지도자들에게 책임을 지는 이슬람 법관들에 의해 해석됩니다.
+ottoman_oppression	acf4aac94a8a	가져옴	dc20166	기독교도 억압
+ottoman_oppression_desc	8bd4ecbadf5f	가져옴	dc20166	지즈야(이교도에게 부과하는 인두세)와 일과에 대한 제한과 같은 제국 내의 기독교인들에 관한 많은 정책이 이후의 발칸반도 문제의 발판을 마련했습니다. 이러한 정책은 1839년에 탄지마트 개혁이 시행되면서 철회됐습니다.
+ottomanism_reform	325ab8be0ef3	가져옴	dc20166	제국 개혁 칙령
+ottomanism_reform_desc	184ded014e64	가져옴	dc20166	제국 개혁 칙령은 제국의 소수민족들 간의 종교적 평등을 확립했고, 국경 내의 민족주의자들의 우려를 잠재우기 위해 많은 노력을 기울였습니다.
+begin_revolution	0afa1e6780f6	가져옴	dc20166	혁명국
+begin_revolution_desc	487214df8a0e	가져옴	dc20166	비록 혼란과 반란의 와중에 세워진 신생국이지만, 국민들은 기꺼이 싸우려 합니다!
+zemene_mesafint_e	083749b496a3	가져옴	dc20166	제메네 메사핀트
+zemene_mesafint_e_desc	839431310e75	가져옴	dc20166	에티오피아의 통치자들이 단일 황제 아래 국가를 통합하기 위해 투쟁해야 하는 '왕자들의 시대'입니다.
+irish_integration	91c7f9f51b1d	가져옴	dc20166	아일랜드 통합
+irish_oppression	e35550d54892	가져옴	dc20166	아일랜드 억압
+irish_oppression_desc	c85c6d9a104d	가져옴	dc20166	부재자 토지소유제는 아일랜드에서 비효율성의 본보기였고, 이로 인해 아일랜드인들은 수세기 동안 영국의 지배에 맞서 싸우고 반항했습니다.
+land_of_opportunity	eea0e4622750	가져옴	dc20166	기회의 땅
+land_of_opportunity_desc	0b976380f3c0	가져옴	dc20166	자유의 땅이자 세계의 민주주의의 보루이자 가난하고 황폐한 사람들의 안식처이며 용사의 고향입니다.
+boer_republic	629254cb07f6	가져옴	dc20166	보어인 공화국
+integration_refusal	9b44d6938ae6	가져옴	dc20166	통합되지 않음
+integration_refusal_desc	7cbeb750d82d	가져옴	dc20166	다른 국가에 통합되지 않고 별도의 정체성을 유지합니다.
+core_integration	bba4d37397ee	가져옴	dc20166	코어 통합
+core_integration_desc	42c06343374c	가져옴	dc20166	국가의 일부분으로 통합되고 있습니다. 느린 진행으로 인해 문제가 발생할 수 있습니다.
+national_assimilation_complete	3743d3d17e0a	가져옴	dc20166	동화 완료
+national_assimilation	0f8912c9de66	가져옴	dc20166	국가적 동화
+national_assimilation_desc	4734c57c460c	가져옴	dc20166	다른 나라들의 영유권을 제거하기 위해 동화 과정을 밟고 있습니다.
+national_assimilation_rejection	ea948555fb1c	가져옴	dc20166	동화 거부
+national_assimilation_rejection_desc	a35f5801ee4a	가져옴	dc20166	소수집단들이 국가적 동화를 거부했습니다.
+national_assimilation_acceptance	7d3390eb5b4d	가져옴	dc20166	동화 수용
+national_assimilation_acceptance_desc	4633ea304d20	가져옴	dc20166	소수집단들이 국가적 동화를 수용했습니다.
+christian_repression	104fe068346d	가져옴	dc20166	기독교도 억압
+christian_repression_desc	6159e8fc7d6a	가져옴	dc20166	태평천국의 전도사들이 적극적으로 억압받고 있습니다.
+anti_manchu_sentiment	a2f9e62265b4	가져옴	dc20166	반만주감정
+anti_manchu_sentiment_desc	e51c4fe4108d	가져옴	dc20166	청나라 통치자들에 대한 원한이 대단합니다.
+expert_diplomat	54baa5615874	가져옴	dc20166	전문 외교관
+expert_diplomat_desc	d8a92b417b88	가져옴	dc20166	우리 지도자는 외교술의 전문가입니다.
+successful_industrialist	9cd41c1fafe8	가져옴	dc20166	성공한 사업가
+successful_industrialist_desc	c1acaf7fc1f6	가져옴	dc20166	우리 지도자는 사업과 금융 문제에 능숙한 부유한 기업가입니다.
+ivory_tower_intellectual	44d1db53f304	가져옴	dc20166	상아탑 지식인
+ivory_tower_intellectual_desc	815defcddfa1	가져옴	dc20166	우리 지도자는 지식인 계층 출신으로, 고등 교육을 받았습니다.
+man_of_the_people	cca6215fc554	가져옴	dc20166	인민의 정치인
+man_of_the_people_desc	8476ae6db44b	가져옴	dc20166	우리 지도자는 카리스마가 있으며, 소수만이 이해하는 방식으로 국가의 인민들과 소통하는 능력을 갖추고 있습니다.
+landed_gentleman	3e5b85a4e0ce	가져옴	dc20166	지주 신사
+landed_gentleman_desc	1fd7f24f480d	가져옴	dc20166	우리 지도자는 지주 귀족 계층 출신으로, 국가의 귀족 사회에 익숙한 교양 있는 사람입니다.
+military_man	dc0cff88fc06	가져옴	dc20166	군인
+military_man_desc	6d4cdb2e04a8	가져옴	dc20166	우리 지도자는 상당한 군사적 배경을 가지고 있으며 우리 군대의 요구 사항에 익숙합니다.
+lord_admiral	b0d11126162c	가져옴	dc20166	제독
+lord_admiral_desc	b230cf12fed4	가져옴	dc20166	우리 지도자는 상당한 해군 배경을 가지고 있으며 국가 해군의 요구 사항에 익숙합니다.
+raving_loon	69c46006eb32	가져옴	dc20166	미침
+raving_loon_desc	dbdab79c71e9	가져옴	dc20166	정중하게 말해서, 우리 지도자가 국가에 심각한 피해를 입히지 않는다면 운이 좋은 것입니다. 많은 이가 그를 미치광이로 간주합니다.
+luddite	ca9404a1172e	가져옴	dc20166	신기술 반대자
+luddite_desc	87d94b316ebc	가져옴	dc20166	우리 지도자는 진보와 기술의 우방이 아니며, 산업 발전보다 전통주의를 선호합니다.
+great_statesman	cc67b64f4279	가져옴	dc20166	위대한 정치인
+great_statesman_desc	0331582a7ca8	가져옴	dc20166	우리 지도자는 유능한 연설가이자 훌륭한 정치인으로, 다른 세계 지도자들에게 존경받습니다.
+backroom_boy	4cda54d65e04	가져옴	dc20166	밀실의 소년
+backroom_boy_desc	fb65c5eeead5	가져옴	dc20166	우리 지도자는 관료 계층 출신으로, 국가의 행정이 원활하게 운영되도록 보장하는 능력을 갖추고 있습니다.
+great_reformer	27f9ed73a4e1	가져옴	dc20166	위대한 개혁가
+great_reformer_desc	df72473ace4f	가져옴	dc20166	개혁의 옹호자인 우리 지도자는 국가에 중대한 변화를 일으킬 수 있는 인물로 여겨집니다.
+gauche_buffoon	e25dbdcb1b67	가져옴	dc20166	서투른 어릿광대
+gauche_buffoon_desc	e1e9c63072a0	가져옴	dc20166	제발 부탁이니 우리 지도자가 외국 사절들과 교류하게 두지 마십시오. 그는 말하자면, 잘못된 시간에 잘못된 말을 하는 재주가 있습니다.
+administrative_genius	f05f9c5771e3	가져옴	dc20166	행정 천재
+administrative_genius_desc	a85216154a69	가져옴	dc20166	우리 지도자의 지도하에 국가의 관료 체계는 그 어느 때보다 효율적으로 운영되고 있습니다. 그의 눈을 피할 수 있는 것은 아무것도 없습니다.
+visionary_thinker	44fe74f94c56	가져옴	dc20166	예지적 선지자
+visionary_thinker_desc	8ea4dea94b80	가져옴	dc20166	우리 지도자는 진정한 선구자이며, 그의 지도하에 우리는 거의 확실하게 기술적 진보의 비약적인 도약을 보게 될 것입니다.
+competent_placeholder	6bd1788e6fe3	가져옴	dc20166	공기
+competent_placeholder_desc	63f5c8be5cf1	가져옴	dc20166	우리 지도자에 대해 좋은 말을 하기는 어렵습니다. 다행히 그에 대해 나쁜 말을 하기도 어렵습니다.
+imperious_autocrat	c30877f2372a	가져옴	dc20166	무자비한 전제정치
+imperious_autocrat_desc	06228e98fa1e	가져옴	dc20166	그 어떤 이유로도 우리 지도자에게 도전하는 사람은 없습니다. 그렇긴 해도 그는 꽤 인상적인 인물입니다.
+prince_of_terror	108658680e32	가져옴	dc20166	공포의 왕자
+prince_of_terror_desc	7da9593c4279	가져옴	dc20166	우리 지도자의 야망을 가로막는 사람이나 국가는 화를 면치 못할 것입니다.
+efficient_sociopath	e24bd28b59de	가져옴	dc20166	반사회적 인격장애인
+efficient_sociopath_desc	ac3552868d28	가져옴	dc20166	우리 지도자의 지도하에 국가는 그 어느 때보다 원활하게 운영되고 있습니다. 모두가 동의합니다. 그들에게 물어보십시오. 모두 고개를 끄덕이며 웃고 있지 않습니까?
+pig_headed_isolationist	f6cb5cd485b3	가져옴	dc20166	돼지머리 고립주의자
+pig_headed_isolationist_desc	c5c03b90bd1b	가져옴	dc20166	우리 지도자는 국가를 고립시키기로 결심했으며, 다른 무엇보다 전통에 대한 맹목적인 고수를 선호합니다.
+ambitious_union_boss	9bed1e984f67	가져옴	dc20166	야망있는 조직보스
+ambitious_union_boss_desc	96a516b4071c	가져옴	dc20166	우리 지도자는 블루칼라 노동조합 출신으로, 밑바닥부터 시작해... 바로 정점까지 올라온 사람입니다.
+dour_economist	6d811c768115	가져옴	dc20166	음침한 경제학자
+dour_economist_desc	ea01479922dd	가져옴	dc20166	우리 지도자는 사람들을 대하는 데 특별히 능숙하지는 않지만, 숫자와 경제에 대해서는 강한 기호를 가지고 있습니다.
+louis_napoleon_iii	8b2b3dd02df6	가져옴	dc20166	루이나폴레옹 보나파르트
+louis_napoleon_iii_desc	513d5dc6104c	가져옴	dc20166	나폴레옹 1세의 조카이자 계승자인 루이나폴레옹은 자신을 무적의 존재로 만드는 유산을 지녔습니다. 비록 때때로 그의 결정이 무모해보이고 군사적 가치가 의심스럽더라도 말입니다.
+begin_disunited_states	bab2e9c2eeff	가져옴	dc20166	분열된 국가
+begin_disunited_states_desc	f83e01dcff76	가져옴	dc20166	미국이 민주주의에서 멀어지는 가운데, 폭정에 맞서 싸우기 위한 조직 이른바 자유의 아들들이 생겨났습니다. 이 저항이 진정되려면 시간이 걸릴 것이고, 그렇게 될 때까지는 연방 탈퇴에 대한 왈가왈부, 심지어는 공공연한 반란이 있을 것입니다.
+election_cooldown	a47fedeab9e4	가져옴	dc20166	선거 진행 중
+desc_election_cooldown	964ad4a30e99	가져옴	dc20166	유권자들이 중요한 모든 쟁점들에 대해 토론하고 또 토론하고 있습니다.
+violent_elections	a3113185af70	가져옴	dc20166	폭력선거
+desc_violent_elections	18edccdb66a4	가져옴	dc20166	선거운동이 폭력적으로 진행되고 있습니다.
+social_reform_movement	b333fa96a3be	가져옴	dc20166	사회개혁운동
+desc_social_reform_movement	e1fc45fcec77	가져옴	dc20166	사회주의자들과 공산주의자들은 더 나은 생활 환경을 위한 전국적인 의제를 상정했습니다.
+wartime_elections	5360685efdf4	가져옴	dc20166	전시선거
+wartime_elections_desc	ad22838ab46a	가져옴	dc20166	선거는 전쟁 시기에 치러지고 있습니다. 전쟁이라는 사건은 토론에서 중심적인 역할을 했습니다.
+loss_of_support	8fc53b64d1ed	가져옴	dc20166	지지 상실
+loss_of_support_desc	525d0d19ada1	가져옴	dc20166	여당이 지지를 잃었습니다.
+support_the_government	cb730c87a1e9	가져옴	dc20166	정부 지원
+support_the_government_desc	afe87de1603d	가져옴	dc20166	여당이 추가적인 지지를 받고 있습니다.
+nothing_stops_progress	259f4705f93a	가져옴	dc20166	멈추지 않는 진보
+nothing_stops_progress_desc	331177aa422b	가져옴	dc20166	반동주의 선동자들을 체포하고 계획대로 개혁을 진행하고 있습니다.
+slow_down_progress	fc15452f439b	가져옴	dc20166	개혁 제한
+slow_down_progress_desc	340610ea585c	가져옴	dc20166	개혁 속도에 제동을 거는 것이 최선같습니다. 국민들이 개혁의 속도를 따라잡을 수 있도록 해야합니다!
+ruling_party_scandal	7e2c105c759d	가져옴	dc20166	국가적 스캔들
+ruling_party_scandal_desc	bb48452d0f3a	가져옴	dc20166	최근의 스캔들이 정부를 뒤흔들고 집권당에 대한 지지를 깎아먹었습니다.
+party_scandal_evidence	53a110ba1510	가져옴	dc20166	중대한 국가적 스캔들
+party_scandal_evidence_desc	1b391728dc20	가져옴	dc20166	국가적 스캔들을 악화시키는 증거가 드러나, 선거를 치를 경우 정부가 심각한 위험에 처하게 되었습니다.
+border_incident	51fedf534c1d	가져옴	dc20166	최근 국경 분쟁
+border_incident_desc	8629a91509ed	가져옴	dc20166	최근 국경 사건을 겪으면서 강대국과 문제를 일으키고 있습니다.
+nv_enlightenment	78112dc2690b	가져옴	dc20166	계몽
+nv_progress	1b90271d66cf	가져옴	dc20166	진보
+nv_loyalty	e2b312e0ed6b	가져옴	dc20166	충성
+nv_independence	1db51a0f26de	가져옴	dc20166	독립
+nv_might	9da77c5e4939	가져옴	dc20166	힘
+nv_unity	d0866d1bcb12	가져옴	dc20166	단결
+nv_fraternity	2b7e659e1529	가져옴	dc20166	형제애
+nv_prosperity	b83c1af8e5bb	가져옴	dc20166	번영
+nv_freedom	51833174746e	가져옴	dc20166	자유
+nv_glory	d552072367b8	가져옴	dc20166	영광
+nv_supremacy	3a479e3da86e	가져옴	dc20166	패권
+nv_dominion	80f868a93b79	가져옴	dc20166	영토
+nv_enlightenment_modifier	78112dc2690b	가져옴	dc20166	국가제일가치 - 계몽
+nv_tradition_modifier	94cd71c046fa	가져옴	dc20166	국가제일가치 - 전통
+nv_progress_modifier	1b90271d66cf	가져옴	dc20166	국가제일가치 - 진보
+nv_loyalty_modifier	e2b312e0ed6b	가져옴	dc20166	국가제일가치 - 충성
+nv_independence_modifier	1db51a0f26de	가져옴	dc20166	국가제일가치 - 독립
+nv_might_modifier	9da77c5e4939	가져옴	dc20166	국가제일가치 - 힘
+nv_unity_modifier	d0866d1bcb12	가져옴	dc20166	국가제일주의 - 단결
+nv_fraternity_modifier	2b7e659e1529	가져옴	dc20166	국가제일가치 - 형제애
+nv_prosperity_modifier	b83c1af8e5bb	가져옴	dc20166	국가제일가치 - 번영
+nv_freedom_modifier	51833174746e	가져옴	dc20166	국가제일가치 - 자유
+nv_glory_modifier	d552072367b8	가져옴	dc20166	국가제일가치 - 영광
+nv_supremacy_modifier	3a479e3da86e	가져옴	dc20166	국가제일가치 - 패권
+nv_dominion_modifier	80f868a93b79	가져옴	dc20166	국가제일가치 - 영토
+nv_productivity_modifier	e140460ced64	가져옴	dc20166	국가제일가치 - 생산성
+the_british_raj	ccfff4e9787c	가져옴	dc20166	영국령 인도제국
+the_british_raj_desc	957abb27a11b	가져옴	dc20166	우리나라의 가장 큰 보석은 바로 인도입니다.
+dutch_east_india	43719f2aea8a	가져옴	dc20166	동인도
+dutch_east_india_desc	d51c11158e54	가져옴	dc20166	우리나라의 가장 큰 보석은 동인도회사입니다.
+vassal_nation	7b8b892c3be3	가져옴	dc20166	속국
+vassal_nation_desc	07fe62724166	가져옴	dc20166	외세의 속국인 우리는 항상 세계의 다른 나라들의 눈에 소국으로 비춰질 것입니다.
+coup_risk	a302ef2e75f1	가져옴	dc20166	정변 위험
+coup_risk_desc	95ba4a9b2626	가져옴	dc20166	국군 내에 존재하는 불화가 계급 뿐만 아니라 국가 질서의 붕괴로 이어지고 있습니다. 어떤 사람들은 군대가 일어나서 정부를 장악할 것을 두려워합니다.
+military_strife	79aed52822b8	가져옴	dc20166	군사적 불화
+military_strife_desc	8671a1a82ffb	가져옴	dc20166	군대의 정부 장악을 막기 위해 그들과 싸우고 있습니다. 숙청은 드물지 않으며 군인들이 반군에 합류하려 탈영할 가능성은 날이 갈수록 높아집니다.
+vangaurd_party	9d3bd1d64bea	가져옴	dc20166	전위당
+mixed_economy_desc	f984c5d070a5	가져옴	dc20166	20세기 들어 사회주의적 경제체제 등 자본주의적 틀이 아닌 경제발전 경제체제들이 곳곳에서 시행되기 시작했습니다. 일부 정치인은 자본주의적 경제체제와 계획경제체제의 장점을 조합하면 전체 사회에 큰 이익을 가져올 가능성이 있다며 그 실시를 주장하기 시작했습니다. 그 결과, 일부 국가에서는 경제체제의 핵심 부분에서는 기본적으로 자본주의적 요소를 남기면서도 경제활동의 특정 영역에서는 국가가 개입하도록 했습니다. 경제체제을 변화시킬 때 혼합경제라는 방식을 한층 더 추진해야 하는지, 혹은 종래의 자유방임주의에 가까운 상태로 되돌려야 할지를 둘러싸고 많은 이념적 논쟁이 일었습니다. 그러나 혼합경제체제를 구축한 결과는 경제 생산의 회복과 사회적 긴장완화라는 모든 관점에서 매우 인상적인 것이었습니다.
+the_dark_continent	435ad7f22d59	가져옴	dc20166	어둠의 대륙
+the_dark_continent_desc	2252590225d2	가져옴	dc20166	탐험전 아프리카의 별명이었던 '어둠의 대륙'은 아는 사람이 거의 없었던 아프리카의 내부를 가리켰습니다. 이 깊은 밀림과 황량한 폐허는 문명의 손길이 닫지 않은 원주민들이 사는 '사람'이 살지 않는 땅이었습니다. 식민지 탐험이 증가하면서 이전에 우리를 부정했던 지역을 식민화할 수 있게 됐습니다.
+fight_the_power	22983aae51d2	가져옴	dc20166	정부 저항운동
+fight_the_power_desc	164951efc101	가져옴	dc20166	국민과 군내 내에서 정부에 대한 반발이 커지고 있습니다. 이 상황이 지나갈 때까지는 질서를 유지하기 힘들 것입니다.
+nv_order_modifier	1d75774c0f96	가져옴	dc20166	국가제일가치 - 질서
+nv_equality_modifier	7a9900d84e14	가져옴	dc20166	국가제일가치 - 평등
+nv_liberty_modifier	a2b1f2a38b23	가져옴	dc20166	국가제일가치 - 해방
+national_confusion	e9bc17bfdbe9	가져옴	dc20166	국가적 혼란
+national_confusion_desc	42d1e89fc097	가져옴	dc20166	엄청난 변화가 있었습니다. 평소와 다름없는 사업이 재개되기까지 정리하려면 시간이 좀 걸릴 것입니다.
+neutrality	be2cec88438b	가져옴	dc20166	정치적 중립
+neutrality_desc	6f723c67fd48	가져옴	dc20166	우리나라는 일부러 편을 들지 않으며, 전세계에서 매도하더라도 전쟁을 하지 않습니다. 그래서 아무도 우리와 전쟁을 하려하지 않을 것입니다. 이는 우리가 결코 '거물'로 인정받지 못할 것임을 의미하지만, 우리를 보호해주기도 합니다. 국력과 영향력에 눈이 멀어 해당 원칙을 버리지 않을 것입니다.
+apache_raiders	2ca973e41fdf	가져옴	dc20166	아파치 침입자
+irish_republicans	f952d1a11b91	가져옴	dc20166	아일랜드인 공화주의자
+irish_republicans_desc	4724401f8174	가져옴	dc20166	"""군주제를 폐지하라! 아일랜드 자유국만이 유일한 해결책이다!"""
+irish_unionists	513ddd5f7f48	가져옴	dc20166	아일랜드인 연방주의자
+irish_unionists_desc	c2808ee80888	가져옴	dc20166	"""아일랜드는 영국의 일부분이다. 군주제에 등을 돌리지 않겠다!"""
+power_vacuum	51eb6603c840	가져옴	dc20166	힘의 공백
+power_vacuum_desc	8de23350f580	가져옴	dc20166	새 지도자를 찾거나 낙마시키는 과정에서 정부가 전환기에 접어들었습니다.
+chinese_substate	b662a77497cb	가져옴	dc20166	청나라의 압제
+chinese_substate_desc	d6ee9013d490	가져옴	dc20166	청나라 황제의 압제로 인해 우리 국가는 혼란에 빠졌습니다.
+recent_crisis	d2a81657a5ec	가져옴	dc20166	최근의 위기
+recent_crisis_desc	75062469c1ab	가져옴	dc20166	우리는 최근 위기의 주동자였습니다. 기억이 흐릿해질 때까지, 세계는 우리가 우리 영토에 대해 제기하는 추가적인 요구를 무시하는 경향을 보일 것입니다.
+switched_production_desc	eb4dbf7a1cdb	가져옴	dc20166	최근 주요 생산품을 변경했습니다. 주민들은 아직 적응하지 못했습니다.
+new_production	d49615a9e063	가져옴	dc20166	새로운 농장
+new_production_desc	d542ef3e3eab	가져옴	dc20166	원주민들이 전통적인 농업을 그만두고 현금작물로 옮겨가고 있습니다.
+emergency_tax_measures1	c114d033019d	가져옴	dc20166	비상 조치
+emergency_tax_measures1_desc	ce4727617690	가져옴	dc20166	우리의 재정 상황으로 인해 가혹하고 매우 인기 없는 세금 조치를 채택해야만 했습니다.
+emergency_tax_measures2	21a4492334f7	가져옴	dc20166	극단적 조치
+emergency_tax_measures2_desc	ce4727617690	가져옴	dc20166	우리의 재정 상황으로 인해 가혹하고 매우 인기 없는 세금 조치를 채택해야만 했습니다.
+boxer_presence	269f27143295	가져옴	dc20166	의화단 활동
+boxer_presence_desc	2f0cda872841	가져옴	dc20166	의화단원이 반외세활동을 통해 정기적인 무역을 방해하고 있습니다.
+boxer_agitation	c4b0181dfd9c	가져옴	dc20166	의화단 소요
+boxer_agitation_desc	6d49cd9ab400	가져옴	dc20166	해당 지역의 의화단원들을 탄압하려는 시도가 현지주민을 화나게 했고, 이 민족주의자들이 정부에 대항하게 만들었습니다.
+ruler_of_the_east	d2254e8b04e1	가져옴	dc20166	동방의 통치자
+may_day	fed2eae7d863	가져옴	dc20166	노동절
+may_day_desc	60cd993f0d42	가져옴	dc20166	사회주의를 기념하고 있습니다. 탐욕스러운 자본가들이 자신들의 장화를 흔들게 합시다!
+militant_trade_union	f0d3b5e4af38	가져옴	dc20166	전투적 노동조합
+dissatisfied_workers	c27aeba24634	가져옴	dc20166	불만있는 노동자
+worker_revolt	2740cd009abc	가져옴	dc20166	노동자 반란
+recruitment_cooldown	8572db74ead0	가져옴	dc20166	징집 대기시간
+recruitment_cooldown_desc	8d471488f3f2	가져옴	dc20166	더 많은 농민을 징집하려면 기다려야 합니다.
+great_depression_desc	b6abe97256c9	가져옴	dc20166	열강 중 한 곳의 주식 시장 붕괴가 대공황을 일으켰으며, 그 영향이 서구 세계 전역에서 느껴지고 있습니다.
+the_female_shortage_desc	e89061c4e593	가져옴	dc20166	인구 불균형으로 인해 중국에 여성보다 남성이 더 많아졌으며, 인구 증가가 둔화되고 가정을 이룰 수 없는 수많은 독신 남성을 화나게 하고 있습니다.

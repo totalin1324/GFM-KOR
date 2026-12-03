@@ -1,0 +1,429 @@
+key	hash	status	source	ko
+AGRESSION_WAR_NAME_REPARATIONS_PEU_CHL	b114192a3d12	가져옴	dc20166	$ORDER$태평양 전쟁
+AGRESSION_WAR_NAME_REPARATIONS_BOL_CHL	b114192a3d12	가져옴	dc20166	$ORDER$태평양 전쟁
+AGRESSION_WAR_NAME_REPARATIONS_CHL_PBC	4d8596518032	가져옴	dc20166	$ORDER$연방 전쟁
+NORMAL_WAR_NAME_REPARATIONS_CHL_PBC	4d8596518032	가져옴	dc20166	$ORDER$연방 전쟁
+NORMAL_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_CHL_PBC	4d8596518032	가져옴	dc20166	$ORDER$연방 전쟁
+AGRESSION_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_CHL_PBC	4d8596518032	가져옴	dc20166	$ORDER$연방 전쟁
+NORMAL_WAR_NAME_REPARATIONS	ae42f38bdbff	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+permanent_colonial_claim	3d2f333fd4e9	가져옴	dc20166	식민지 재정복
+permanent_colonial_claim_short	3d2f333fd4e9	가져옴	dc20166	식민지 재정복
+permanent_colonial_claim_desc	f4f513dbcb1d	가져옴	dc20166	강대국 회담에 따라 정당한 식민지인 §Y주§W를 획득합니다.
+permanent_colonial_claim_setup	c6421671e92c	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
+AGRESSION_WAR_NAME_REPARATIONS	027ec9f94a1e	가져옴	dc20166	$ORDER$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+colonial_conquest	ec21fb120ab3	가져옴	dc20166	제국주의 - 주 요구
+colonial_conquest_desc	3425f818fbb7	가져옴	dc20166	§Y식민지 영유권§W이 있는 §Y비문명국§W의 주를 식민주로 편성합니다. 이는 악명을 §R0.5~2§W 얻을 것이며, 다시 사용하려면 1년에서 5년의 시간이 필요합니다.
+colonial_conquest_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+colonial_conquest_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$에게서 $STATE$을(를) 획득합니다.
+war_reparations	2df77aef47df	가져옴	dc20166	전쟁배상금
+war_reparations_desc	97b19a83cf89	가져옴	dc20166	§Y적국§W에게 §Y배상금§W을 상환받습니다.
+war_reparations_short	ee968fd258a4	가져옴	dc20166	$RECIPIENT$에게 배상금 요구
+war_reparations_setup	97b19a83cf89	가져옴	dc20166	$RECIPIENT$에게 §Y배상금§W을 상환받습니다.
+install_democracy_make_puppet	1404570214f0	가져옴	dc20166	민주괴뢰화
+install_democracy_make_puppet_desc	7fe76c6e476e	가져옴	dc20166	적국의 수도에 §Y공화제§W 괴뢰국을 수립합니다.
+install_democracy_make_puppet_short	aa18e7ce391e	가져옴	dc20166	$RECIPIENT$ 민주괴뢰화
+install_democracy_make_puppet_setup	aa18e7ce391e	가져옴	dc20166	$RECIPIENT$을(를) 민주괴뢰화합니다.
+install_communism_make_puppet	c12f5ccaedfc	가져옴	dc20166	공산괴뢰화
+install_communism_make_puppet_desc	cf5d3f490a5d	가져옴	dc20166	적국의 수도에 §Y프롤레타리아독재제§W 괴뢰국을 수립합니다.
+install_communism_make_puppet_short	7b80fe98b836	가져옴	dc20166	$RECIPIENT$ 공산괴뢰화
+install_communism_make_puppet_setup	7b80fe98b836	가져옴	dc20166	$RECIPIENT$을(를) 공산괴뢰화합니다
+install_fascism_make_puppet	f4fa820f1e65	가져옴	dc20166	파쇼괴뢰화
+install_fascism_make_puppet_desc	7e1236545ee3	가져옴	dc20166	적국의 수도에 §Y파쇼독재제§W 괴뢰국을 수립합니다.
+install_fascism_make_puppet_short	781eef76aeb2	가져옴	dc20166	$RECIPIENT$ 파쇼괴뢰화
+install_fascism_make_puppet_setup	781eef76aeb2	가져옴	dc20166	$RECIPIENT$을(를) 파쇼괴뢰화합니다.
+NORMAL_WAR_LIBERATE_NAME_BOR_EGY	511db8259bc6	가져옴	dc20166	$ORDER$프랑스의 이집트 개입
+NORMAL_WAR_LIBERATE_NAME_FRA_EGY	511db8259bc6	가져옴	dc20166	$ORDER$프랑스의 이집트 개입
+NORMAL_WAR_LIBERATE_NAME_NET_EGY	dbcf26c5432b	가져옴	dc20166	$ORDER$네덜란드의 이집트 개입
+NORMAL_WAR_LIBERATE_NAME_SPA_EGY	fd3c3cb555bc	가져옴	dc20166	$ORDER$에스파냐의 이집트 개입
+NORMAL_WAR_LIBERATE_NAME_AUS_EGY	4e4fc7cacbc4	가져옴	dc20166	$ORDER$오스트리아의 이집트 개입
+NORMAL_WAR_LIBERATE_NAME_RUS_EGY	1d99e6809b2c	가져옴	dc20166	$ORDER$러시아의 이집트 개입
+NORMAL_WAR_LIBERATE_NAME_PRU_EGY	898db9e46078	가져옴	dc20166	$ORDER$프로이센의 이집트 개입
+NORMAL_WAR_LIBERATE_NAME_ENG_EGY	c950921824c2	가져옴	dc20166	$ORDER$영국의 이집트 개입
+AGRESSION_WAR_NAME_TUR_ITA	e35bb986c2de	가져옴	dc20166	$ORDER$이탈리아-튀르크 전쟁
+AGRESSION_WAR_CONQUEST_ANY_NAME_QNG_YNN	08bf60d37fa6	가져옴	dc20166	$ORDER$판타이 반란
+NORMAL_WAR_CONQUEST_ANY_NAME_QNG_YNN	08bf60d37fa6	가져옴	dc20166	$ORDER$판타이 반란
+AGRESSION_WAR_CONQUEST_ANY_NAME_QNG_XIN	6ec60468c47b	가져옴	dc20166	$ORDER$둥간 반란
+NORMAL_WAR_CONQUEST_ANY_NAME_QNG_XIN	6ec60468c47b	가져옴	dc20166	$ORDER$둥간 반란
+NORMAL_WAR_CONQUEST_ANY_NAME_QNG_XBI	6ec60468c47b	가져옴	dc20166	$ORDER$둥간 반란
+AGRESSION_WAR_CONQUEST_ANY_NAME_QNG_XBI	a7dd1db78b2e	가져옴	dc20166	칭하이의 둥간 반란
+AGRESSION_WAR_CONQUEST_ANY_NAME_BHR_QAT	b665def997f6	가져옴	dc20166	$ORDER$카타르-바레인 전쟁
+NORMAL_WAR_CONQUEST_ANY_NAME_BHR_QAT	b665def997f6	가져옴	dc20166	$ORDER$카타르-바레인 전쟁
+AGRESSION_WAR_CONQUEST_ANY_NAME_RUS_CIR	ff4547d00341	가져옴	dc20166	$ORDER$러시아-체르케스 전쟁
+NORMAL_WAR_CONQUEST_ANY_NAME_RUS_CIR	ff4547d00341	가져옴	dc20166	$ORDER$러시아-체르케스 전쟁
+AGRESSION_WAR_CONQUEST_ANY_NAME_RUS_DAG	a01e66d9ff70	가져옴	dc20166	$ORDER$무리드 전쟁
+NORMAL_WAR_CONQUEST_ANY_NAME_RUS_DAG	a01e66d9ff70	가져옴	dc20166	$ORDER$무리드 전쟁
+AGRESSION_WAR_CONQUEST_ANY_NAME_ENG_PNJ	256d58071348	가져옴	dc20166	$ORDER$영국-펀자브 전쟁
+NORMAL_WAR_CONQUEST_ANY_NAME_ENG_PNJ	256d58071348	가져옴	dc20166	$ORDER$영국-펀자브 전쟁
+NORMAL_CIVIL_WAR_NAME_ARC_ENT	a146d5ada128	가져옴	dc20166	$ORDER$내전
+AGRESSION_CIVIL_WAR_NAME_ARC_ENT	a146d5ada128	가져옴	dc20166	$ORDER$내전
+NORMAL_CIVIL_WAR_NAME_SOV_RUS	c9a7a12829ae	가져옴	dc20166	러시아 내전
+AGRESSION_CIVIL_WAR_NAME_SOV_RUS	c9a7a12829ae	가져옴	dc20166	러시아 내전
+NO_ALLOWED_STATES	af27ec053faa	가져옴	dc20166	(적용할 주가 없습니다)
+po_reduce_prestige	a39793d4dce5	가져옴	dc20166	위신이 §R$VALUE$§b 실추됩니다
+NORMAL_PUNITIVE_EXPEDITION_WAR_NAME	ae42f38bdbff	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_PUNITIVE_EXPEDITION_WAR_NAME	ae42f38bdbff	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_ISLAND_WAR_NAME	ae42f38bdbff	가져옴	dc20166	$ORDER$$FIRST$-$SECOND$ 전쟁
+AGRESSION_ISLAND_WAR_NAME	ae42f38bdbff	가져옴	dc20166	$ORDER$$FIRST$-$SECOND$ 전쟁
+NORMAL_PUNITIVE_EXPEDITION_WAR_NAME_ENG_QNG	106cfb0400ad	가져옴	dc20166	$ORDER$아편 전쟁
+AGRESSION_PUNITIVE_EXPEDITION_WAR_NAME_ENG_QNG	106cfb0400ad	가져옴	dc20166	$ORDER$아편 전쟁
+treaty_port_casus_belli	d4e983e20258	가져옴	dc20166	불평등조약
+treaty_port_casus_belli_desc	18268fdb2d0c	가져옴	dc20166	§Y국가§W에게 §Y조약항§W 할양과 §Y불평등조약§Y을 요구합니다.
+treaty_port_casus_belli_short	20ff7f311914	가져옴	dc20166	$RECIPIENT$에게 불평등조약 요구
+treaty_port_casus_belli_setup	18268fdb2d0c	가져옴	dc20166	$RECIPIENT$에게 조약항 할양과 불평등조약을 요구합니다.
+island_casus_belli	6a550f066382	가져옴	dc20166	도서 강탈
+island_casus_belli_desc	628a16f8f480	가져옴	dc20166	섬을 획득합니다
+island_casus_belli_short	284b1ba9e4dc	가져옴	dc20166	$RECIPIENT$로부터 섬을 획득합니다
+island_casus_belli_setup	b41863a178d8	가져옴	dc20166	적국의 §Y섬§W을 획득합니다
+NORMAL_WAR_CONQUEST_NAME_HAI_DOM	1af72c07ab3c	가져옴	dc20166	$ORDER$도미니카 독립 전쟁
+AGRESSION_WAR_CONQUEST_NAME_HAI_DOM	1af72c07ab3c	가져옴	dc20166	$ORDER$도미니카 독립 전쟁
+AGRESSION_WAR_GUNBOAT_NAME	2945c0531dc7	가져옴	dc20166	포함 외교
+status_quo	a3bae11757e6	가져옴	dc20166	원상복구
+AGRESSION_WAR_BOXER_NAME	2619db42bb45	가져옴	dc20166	의화단 전쟁
+call_allies_cb	ec18d237d7a0	가져옴	dc20166	동맹 참전
+call_allies_cb_desc	dff25d8299b3	가져옴	dc20166	동맹 참전
+AGRESSION_WAR_ALL_CORES_NAME	f4764aff64b8	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_ALL_CORES_NAME	f4764aff64b8	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_HUMILIATE_NAME	1cefdeb076f9	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_PUPPET_NAME	33a6bd0306d0	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_CUT_DOWN_TO_SIZE_WAR_NAME	73aba674e76e	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_CUT_DOWN_TO_SIZE_WAR_NAME	027ec9f94a1e	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_DISMANTLE_NAME	8f69e6891dfc	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_DISMANTLE_NAME	24d73f67559c	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_ZEMENE_MESAFINT_NAME	083749b496a3	가져옴	dc20166	판관시대
+AGRESSION_WAR_ZEMENE_MESAFINT_NAME	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_END_RADICALS_NAME	ecd601feba70	가져옴	dc20166	$ORDER$$SECOND$ 전쟁
+AGRESSION_WAR_END_RADICALS_NAME	ecd601feba70	가져옴	dc20166	$ORDER$$SECOND$ 전쟁
+NORMAL_WAR_GUILLOTINE_NAME	6afb21ac57c6	가져옴	dc20166	$ORDER$$SECOND$ 해방 전쟁
+AGRESSION_WAR_GUILLOTINE_NAME	6afb21ac57c6	가져옴	dc20166	$ORDER$$SECOND$ 해방 전쟁
+NORMAL_WAR_RECONQUISTA_NAME	85a636a8f255	가져옴	dc20166	스페인의 $SECOND$ 재정복
+AGRESSION_WAR_RECONQUISTA_NAME	85a636a8f255	가져옴	dc20166	스페인의 $SECOND$ 재정복
+NORMAL_WAR_AUSTRIAN_EMPIRE_NAME	359a5bb9ae11	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_AUSTRIAN_EMPIRE_NAME	359a5bb9ae11	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_FREE_BALKANS_NAME	8d0c37319f14	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 발칸 전쟁
+AGRESSION_WAR_FREE_BALKANS_NAME	8d0c37319f14	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 발칸 전쟁
+NORMAL_WAR_MONROE_DOCTRINE_NAME	0720a523df69	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_MONROE_DOCTRINE_NAME	0720a523df69	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_RESTORE_AMERICA_NAME	09b66fa62f96	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_RESTORE_AMERICA_NAME	09b66fa62f96	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_HOLY_LAND_NAME	4fcb02079d02	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 레반트 전쟁
+AGRESSION_WAR_HOLY_LAND_NAME	4fcb02079d02	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 레반트 전쟁
+NORMAL_WAR_BRITISH_RAJ_NAME	fa9b3ed6ffc7	가져옴	dc20166	$ORDER$$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_BRITISH_RAJ_NAME	fa9b3ed6ffc7	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_CIVIL_WAR_NAME_USA_FSA	f695e6ce8991	가져옴	dc20166	$ORDER$미국 내전
+NORMAL_CIVIL_WAR_NAME_USA_CSA	f695e6ce8991	가져옴	dc20166	$ORDER$ 남북전쟁
+NORMAL_CIVIL_WAR_NAME_CSA_USA	f695e6ce8991	가져옴	dc20166	$ORDER$ 남북전쟁
+NORMAL_WAR_CHINA_REUNIFICATION	9951141b33f1	가져옴	dc20166	$ORDER$중국 내전
+AGRESSION_WAR_CHINA_REUNIFICATION	9951141b33f1	가져옴	dc20166	$ORDER$중국 내전
+NORMAL_WAR_SAHEL_JIHAD_NAME	3d3d3428c4d0	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 성전
+AGRESSION_WAR_SAHEL_JIHAD_NAME	3d3d3428c4d0	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 성전
+NORMAL_WAR_RESTORE_ORDER_NAME_ARG_ENT	1500ef364a47	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_RESTORE_ORDER_NAME_ARG_ENT	1500ef364a47	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_CIVIL_WAR_NAME_JAP_SAT	089286d19705	가져옴	dc20166	$ORDER$보신 전쟁
+NORMAL_CIVIL_WAR_NAME_JAP_CHO	089286d19705	가져옴	dc20166	$ORDER$보신 전쟁
+NORMAL_CIVIL_WAR_NAME_JAP_TOS	089286d19705	가져옴	dc20166	$ORDER$보신 전쟁
+NORMAL_CIVIL_WAR_NAME_JAP_KAG	089286d19705	가져옴	dc20166	$ORDER$보신 전쟁
+NORMAL_CIVIL_WAR_NAME_JAP_SEN	089286d19705	가져옴	dc20166	$ORDER$보신 전쟁
+NORMAL_CIVIL_WAR_NAME_JAP_YZW	089286d19705	가져옴	dc20166	$ORDER$보신 전쟁
+NORMAL_WAR_RESTORE_ORDER_NAME_ENG_TRN	debb46fe1e67	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_RESTORE_ORDER_NAME_ENG_ORA	debb46fe1e67	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_RESTORE_ORDER_NAME_ENG_NAL	debb46fe1e67	가져옴	dc20166	$ORDER$보어 전쟁
+NORMAL_WAR_PUPPET_NAME_TUR_EGY	0f621e56763c	가져옴	dc20166	$ORDER$동방 위기
+AGGRESSION_WAR_PUPPET_NAME_TUR_EGY	0f621e56763c	가져옴	dc20166	$ORDER$이집트-오스만 전쟁
+NORMAL_WAR_EGYPT_OTTOMAN_NAME_EGY_TUR	1158ff1f8d54	가져옴	dc20166	이집트-오스만 전쟁
+AGRESSION_WAR_EGYPT_OTTOMAN_NAME_EGY_TUR	1158ff1f8d54	가져옴	dc20166	이집트-오스만 전쟁
+NORMAL_WAR_EGYPT_BRITISH_NAME_EGY_ENG	a7511edef4ea	가져옴	dc20166	이집트-영국 전쟁
+AGRESSION_WAR_EGYPT_BRITISH_NAME_EGY_ENG	a7511edef4ea	가져옴	dc20166	이집트-영국 전쟁
+NORMAL_WAR_BRITAIN_PERSIA_NAME_ENG_PER	14e201d1297a	가져옴	dc20166	$ORDER$앵글로-페르시아 전쟁
+AGRESSION_WAR_BRITAIN_PERSIA_NAME_ENG_PER	14e201d1297a	가져옴	dc20166	$ORDER$앵글로-페르시아 전쟁
+NORMAL_WAR_TAKE_NAME_ENG_QNG	106cfb0400ad	가져옴	dc20166	$ORDER$아편 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_SHW_GON	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_SHW_GON	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_SHW_TIG	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_SHW_TIG	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_GON_SHW	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_GON_SHW	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_GON_TIG	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_GON_TIG	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_TIG_SHW	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_TIG_SHW	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_TIG_GON	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_TIG_GON	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_TIG_GJM	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_TIG_GJM	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_GON_GJM	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_GON_GJM	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_SHW_GJM	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_SHW_GJM	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_GJM_TIG	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_GJM_TIG	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_GJM_GON	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_GJM_GON	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_GJM_SHW	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_GJM_SHW	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_WLO_TIG	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_WLO_TIG	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_WLO_GON	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_WLO_GON	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_WLO_SHW	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_WLO_SHW	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_WLO_GJM	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_WLO_GJM	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_TIG_WLO	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_TIG_WLO	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_GON_WLO	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_GON_WLO	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_SHW_WLO	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_SHW_WLO	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_TAKE_CORE_NAME_GJM_WLO	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_WAR_RESTORE_ORDER_NAME_GJM_WLO	083749b496a3	가져옴	dc20166	판관시대
+NORMAL_CUT_DOWN_TO_SIZE_WAR_NAME_RUS_TUR	2eab6abf6cc4	가져옴	dc20166	$ORDER$크림 전쟁
+AGRESSION_CUT_DOWN_TO_SIZE_WAR_NAME_RUS_TUR	2eab6abf6cc4	가져옴	dc20166	$ORDER$크림 전쟁
+NORMAL_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_RUS_TUR	60b9ace3b3a0	가져옴	dc20166	$ORDER$비잔틴 복원 전쟁
+AGRESSION_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_RUS_TUR	60b9ace3b3a0	가져옴	dc20166	$ORDER$비잔틴 복원 전쟁
+NORMAL_WAR_FREE_ALLIED_CORE_NAME	2243134942ec	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ $COUNTRY$ 해방 전쟁
+AGRESSION_WAR_FREE_ALLIED_CORE_NAME	2243134942ec	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ $COUNTRY$ 해방 전쟁
+NORMAL_WAR_CONQUEST_NAME_QNG_XIN	90c90410aac3	가져옴	dc20166	칠 코자 성전
+AGRESSION_WAR_CONQUEST_NAME_QNG_XIN	90c90410aac3	가져옴	dc20166	칠 코자 성전
+NORMAL_WAR_COLONIAL_RECONQUEST_NAME	aae1c06f9be8	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ 식민지 재정복 전쟁
+AGRESSION_WAR_COLONIAL_RECONQUEST_NAME	aae1c06f9be8	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ 식민지 재정복 전쟁
+NORMAL_WAR_PUPPET_NAME_TUR_ROM	85828598acc8	가져옴	dc20166	$ORDER$루마니아 독립 전쟁
+AGRESSION_WAR_PUPPET_NAME_TUR_ROM	85828598acc8	가져옴	dc20166	$ORDER$루마니아 독립 전쟁
+NORMAL_WAR_PUPPET_NAME_ENG_IRE	979daff0a3a4	가져옴	dc20166	$ORDER$아일랜드 독립 전쟁
+AGRESSION_WAR_PUPPET_NAME_ENG_IRE	979daff0a3a4	가져옴	dc20166	$ORDER$아일랜드 독립 전쟁
+NORMAL_CIVIL_WAR_NAME_NEJ_HAL	33e5a63e8c6e	가져옴	dc20166	$ORDER$아라비아 패권 전쟁
+NORMAL_CIVIL_WAR_NAME_HAL_NEJ	33e5a63e8c6e	가져옴	dc20166	$ORDER$아라비아 패권 전쟁
+NORMAL_WAR_NAME_ENG_USA	73aba674e76e	가져옴	dc20166	$ORDER$$SECOND_COUNTRY$ 영미전쟁
+NORMAL_WAR_TAKE_NAME_ENG_USA	1c42272fa8bb	가져옴	dc20166	$ORDER$$SECOND_COUNTRY$ 영미전쟁
+NORMAL_WAR_TAKE_CORE_NAME_ENG_USA	f69c5489331c	가져옴	dc20166	$ORDER$$SECOND_COUNTRY$ 영미전쟁
+AGRESSION_WAR_ALL_CORES_NAME_USA_MEX	9577693e7f72	가져옴	dc20166	$ORDER$미국-멕시코 전쟁
+NORMAL_WAR_ALL_CORES_NAME_USA_MEX	9577693e7f72	가져옴	dc20166	$ORDER$미국-멕시코 전쟁
+AGRESSION_CIVIL_WAR_NAME_QNG_TPG	a7c67140544d	가져옴	dc20166	$ORDER$태평천국의 난
+NORMAL_CIVIL_WAR_NAME_QNG_TPG	a7c67140544d	가져옴	dc20166	$ORDER$태평천국의 난
+punitive_effects	9851598bb3fd	가져옴	dc20166	국가적 모욕
+punitive_effects_desc	ee04d3b1554f	가져옴	dc20166	패전의 굴욕과 배상의 징벌적 영향은 국민들에게 큰 타격을 주었습니다. 누군가가 먼저 전쟁을 선포하지 않는 한 전쟁을 할 수 없습니다.
+no_more_war	e4d64ef7e4e7	가져옴	dc20166	염전주의
+no_more_war_desc	23078f48ded8	가져옴	dc20166	국민들은 전쟁에 지쳤습니다. 순식간에 국민들이 전쟁에 열정을 갇기란 어려울 것이기 때문에, 그 동안의 전쟁 수행능력은 매우 제한적일 것입니다.§Y경고: 해당 변동사항가 지속한 동안은 전쟁을 일으킬 수 있는 전쟁명분이 거의 없습니다!§W.
+end_the_war	2d33e9fb9c54	가져옴	dc20166	종전
+end_the_war_desc	6fa3721aaa64	가져옴	dc20166	적은 패배했습니다. 국민들은 의도한 모든 것을 얻지는 못하더라도 전쟁을 끝내라고 외칩니다.
+international_pariah	4e74f87f8716	가져옴	dc20166	국제적 왕따
+international_pariah_desc	bade121e126c	가져옴	dc20166	공격적인 대외정책으로 인해 국제사회에서 버림받았습니다.
+great_war	023b85aad03e	가져옴	dc20166	총력전
+great_war_desc	c9ef7c458548	가져옴	dc20166	적과 총력전을 벌이고 있습니다. 하나로 뭉쳐 일어서야 합니다. 그렇지 않으면 모든 생활방식이 파괴되고 말 것입니다.
+great_war2	2f56b7bba5e7	가져옴	dc20166	전쟁 요구
+great_war2_desc	6a5979b62399	가져옴	dc20166	엄청난 물자 부족이 국민들의 전쟁 열의를 식히고 있습니다.
+great_war3	79fede0bee40	가져옴	dc20166	모두를 위한 것인가§W
+great_war3_desc	d8fa4244db3b	가져옴	dc20166	전쟁을 빨리 끝내지 않는다면 상황이 점점 악화될 것입니다.
+dismantle_cb	f7eb12e2bcc0	가져옴	dc20166	국가 해체
+dismantle_cb_desc	edda73350709	가져옴	dc20166	적 §Y강대국§W의 식민제국을 해체하고 전쟁배상금을 지불받습니다.
+dismantle_cb_short	3b1b1c9f420d	가져옴	dc20166	$RECIPIENT$ 해체
+dismantle_cb_setup	3b1b1c9f420d	가져옴	dc20166	$RECIPIENT$을(를) 해체합니다.
+dismantle_cb_add	f7eb12e2bcc0	가져옴	dc20166	국가 해체
+dismantle_cb_add_desc	edda73350709	가져옴	dc20166	적 §Y강대국§W의 식민제국을 해제하고 전쟁배상금을 상환받습니다.
+dismantle_cb_add_short	3b1b1c9f420d	가져옴	dc20166	$RECIPIENT$ 해체
+dismantle_cb_add_setup	3b1b1c9f420d	가져옴	dc20166	$RECIPIENT$을(를) 해체합니다.
+dismantle_cb_add_new	f7eb12e2bcc0	가져옴	dc20166	국가 해체
+dismantle_cb_add_new_desc	edda73350709	가져옴	dc20166	적 §Y강대국§W의 식민제국을 해체하고 전쟁배상금을 상환받습니다.
+dismantle_cb_add_new_short	3b1b1c9f420d	가져옴	dc20166	$RECIPIENT$ 해체
+dismantle_cb_add_new_setup	3b1b1c9f420d	가져옴	dc20166	$RECIPIENT$을(를) 해체합니다.
+great_war_install_democracy	c5f455ac631f	가져옴	dc20166	민주화
+great_war_install_democracy_desc	f20b84e8551b	가져옴	dc20166	적국의 수도에 §Y우호적인 민주주의 정부§W를 수립합니다.
+great_war_install_democracy_short	da43e5a5422b	가져옴	dc20166	$RECIPIENT$ 민주화
+great_war_install_democracy_setup	da43e5a5422b	가져옴	dc20166	$RECIPIENT$에 우호적인 민주주의 정부를 수립합니다.
+great_war_install_fascism	13f1ea80b6dd	가져옴	dc20166	극우화
+great_war_install_fascism_desc	47fc3060fcaf	가져옴	dc20166	적국의 수도에 §Y우호적인 파쇼주의 정부§W를 수립합니다.
+great_war_install_fascism_short	eea67ec0acab	가져옴	dc20166	$RECIPIENT$ 극우화
+great_war_install_fascism_setup	eea67ec0acab	가져옴	dc20166	$RECIPIENT$에 우호적인 대중주의 정부를 수립합니다.
+great_war_install_communism	ce483f21da9a	가져옴	dc20166	공산화
+great_war_install_communism_desc	e112cd0260f3	가져옴	dc20166	적국의 수도에 §Y우호적인 공산주의 정부§W를 수립합니다.
+great_war_install_communism_short	a2e01e21d8a7	가져옴	dc20166	$RECIPIENT$ 공산화
+great_war_install_communism_setup	a2e01e21d8a7	가져옴	dc20166	$RECIPIENT$에 우호적인 공산주의 정부를 수립합니다.
+install_democracy	c5f455ac631f	가져옴	dc20166	민주화
+install_democracy_desc	f20b84e8551b	가져옴	dc20166	적국의 수도에 §Y우호적인 민주주의 정부§W를 수립합니다.
+install_democracy_short	da43e5a5422b	가져옴	dc20166	$RECIPIENT$ 민주화
+install_democracy_setup	da43e5a5422b	가져옴	dc20166	$RECIPIENT$에 우호적인 민주주의 정부를 수립합니다.
+install_fascism	13f1ea80b6dd	가져옴	dc20166	극우화
+install_fascism_desc	47fc3060fcaf	가져옴	dc20166	적국의 수도에 §Y우호적인 대중주의 정부§W를 수립합니다.
+install_fascism_short	eea67ec0acab	가져옴	dc20166	$RECIPIENT$ 극우화
+install_fascism_setup	eea67ec0acab	가져옴	dc20166	$RECIPIENT$에 우호적인 대중주의 정부를 수립합니다.
+install_communism	ce483f21da9a	가져옴	dc20166	공산화
+install_communism_desc	e112cd0260f3	가져옴	dc20166	적국의 수도에 §Y우호적인 공산주의 정부§W를 수립합니다.
+install_communism_short	a2e01e21d8a7	가져옴	dc20166	$RECIPIENT$ 공산화
+install_communism_setup	a2e01e21d8a7	가져옴	dc20166	$RECIPIENT$에 우호적인 공산주의 정부를 수립합니다.
+great_war_liberate	55301d318dc2	가져옴	dc20166	해방
+great_war_liberate_desc	a604c0b8d2b2	가져옴	dc20166	적국에 속한 §Y국가§W를 해방합니다.
+great_war_liberate_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ $STATE$ 회복
+great_war_liberate_setup	c003c281a1a0	가져옴	dc20166	$STATE$을(를) $RECIPIENT$에게서 $THIRD$에게 반환합니다.
+great_war_acquire_core	ff097fa2de6e	가져옴	dc20166	코어 탈환
+great_war_acquire_core_desc	04af527b2af6	가져옴	dc20166	적국에 속한 §Y코어 지역§W이 위치한 §Y주§W를 탈환합니다.
+great_war_acquire_core_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 탈환
+great_war_acquire_core_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 탈환합니다.
+great_war_place_in_the_sun	e58f2885bf45	가져옴	dc20166	태양이 비치는 곳
+great_war_place_in_the_sun_desc	541fbe6d5542	가져옴	dc20166	적국에 속한 §Y식민주§W를 획득합니다.
+great_war_place_in_the_sun_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+great_war_place_in_the_sun_setup	29d85b927934	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
+great_war_release_puppet	822042a36b8f	가져옴	dc20166	괴뢰국 해방
+great_war_release_puppet_short	05f24f1863c0	가져옴	dc20166	$THIRD$ 해방
+great_war_release_puppet_setup	67edab803007	가져옴	dc20166	$RECIPIENT$에 속한 $THIRD$을(를) 해방합니다.
+great_war_release_puppet_desc	a11f56403b59	가져옴	dc20166	적국에 속한 §Y괴뢰국§W을 해방합니다.
+great_war_take_from_sphere	0efb0e110613	가져옴	dc20166	영향권 강탈
+great_war_take_from_sphere_desc	cdb83dacaad5	가져옴	dc20166	적국의 §Y영향권§W에 속한 국가를 영향권에 편입합니다.
+great_war_take_from_sphere_short	4243ae934ed5	가져옴	dc20166	$THIRD$ 영향권 강탈
+great_war_take_from_sphere_setup	3699df055e27	가져옴	dc20166	$RECIPIENT$의 영향권에 속한 $THIRD$을(를) 영향권에 편입합니다.
+add_to_sphere_AI	50093a861d60	가져옴	dc20166	영향권 편입
+add_to_sphere_AI_desc	c18e4e1be844	가져옴	dc20166	국가를 §Y영향권§W에 편입합니다.
+add_to_sphere_AI_short	d4e40e7dc89d	가져옴	dc20166	$RECIPIENT$ 영향권 편입
+add_to_sphere_AI_setup	d4e40e7dc89d	가져옴	dc20166	$RECIPIENT$을(를) 영향권에 편입합니다.
+unification_add_to_sphere	261372ef6b79	가져옴	dc20166	문화권 영향권 편입
+unification_add_to_sphere_desc	eee4b7789f28	가져옴	dc20166	§Y같은 문화권§W에 속한 국가를 §Y영향권§W에 편입합니다.
+unification_add_to_sphere_short	d4e40e7dc89d	가져옴	dc20166	$RECIPIENT$ 영향권 편입
+unification_add_to_sphere_setup	d4e40e7dc89d	가져옴	dc20166	$RECIPIENT$을(를) 영향권에 편입합니다.
+take_from_sphere_AI	0efb0e110613	가져옴	dc20166	영향권 강탈
+take_from_sphere_AI_desc	cdb83dacaad5	가져옴	dc20166	적국의 §Y영향권§W에 속한 국가를 영향권에 편입합니다.
+take_from_sphere_AI_short	4243ae934ed5	가져옴	dc20166	$THIRD$ 영향권 강탈
+take_from_sphere_AI_setup	3699df055e27	가져옴	dc20166	$RECIPIENT$의 영향권에 속한 $THIRD$을(를) 영향권에 편입합니다.
+free_peoples_AI	b026766fe183	가져옴	dc20166	인민 해방
+free_peoples_AI_desc	dd4f73d63d4d	가져옴	dc20166	적국에 속한 §Y국가§W를 해방합니다.
+free_peoples_AI_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ $STATE$ 회복
+free_peoples_AI_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) $THIRD$에게 반환합니다.
+free_peoples	b026766fe183	가져옴	dc20166	인민 해방
+free_peoples_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$(이)가 $STATE$(을)를 획득
+free_peoples_setup	c003c281a1a0	가져옴	dc20166	$THIRD$(이)가 $RECIPIENT$에게서 $STATE$(을)를 수복합니다
+free_allied_cores	ba5b6661e9f0	가져옴	dc20166	동맹국 코어 해방
+free_allied_cores_desc	6405b3eb325f	가져옴	dc20166	영향권에 속한 §Y동맹국의§W 코어를 해방합니다.
+free_allied_cores_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ $STATE$ 회복
+free_allied_cores_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) $THIRD$에게 반환합니다.
+free_allied_cores_no_infamy	ba5b6661e9f0	가져옴	dc20166	동맹 핵심 해방
+free_allied_cores_no_infamy_desc	6405b3eb325f	가져옴	dc20166	당신의 영향권 내 §Y동맹국§W의 핵심 지역 해방하기
+free_allied_cores_no_infamy_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$가 $STATE$를 획득함
+free_allied_cores_no_infamy_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$로부터 $STATE$를 $THIRD$에게 반환하기
+release_puppet_AI	822042a36b8f	가져옴	dc20166	괴뢰국 해방
+release_puppet_AI_short	05f24f1863c0	가져옴	dc20166	$THIRD$ 해방
+release_puppet_AI_setup	67edab803007	가져옴	dc20166	$RECIPIENT$에 속한 $THIRD$을(를) 해방합니다.
+release_puppet_AI_desc	a11f56403b59	가져옴	dc20166	적국에 속한 §Y괴뢰국§W을 주권국으로 해방합니다.
+demand_concession_NI_casus_belli	fcbc67f5503d	가져옴	dc20166	조차지 요구
+demand_concession_NI_casus_belli_desc	0787e712d4ec	가져옴	dc20166	§Y비문명국§W에 속한 영토를 조차해 식민지로 삼습니다.
+demand_concession_NI_casus_belli_setup	1d64b9421ba9	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 조차해 식민지로 삼습니다.
+demand_concession_NI_casus_belli_short	69e7554bd001	가져옴	dc20166	$STATE$ 조차
+demand_concession_BC_casus_belli	fcbc67f5503d	가져옴	dc20166	조차지 요구
+demand_concession_BC_casus_belli_desc	a5201cdc36d1	가져옴	dc20166	§Y비문명국§W에 속한 영토를 조차해 식민지로 삼습니다.
+demand_concession_BC_casus_belli_setup	1d64b9421ba9	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 조차해 식민지로 삼습니다.
+demand_concession_BC_casus_belli_short	69e7554bd001	가져옴	dc20166	$STATE$ 조차
+establish_protectorate_NI_casus_belli	316bff54ec05	가져옴	dc20166	보호령 설립
+establish_protectorate_NI_casus_belli_desc	17c44747215e	가져옴	dc20166	§Y비문명국§W을 보호령으로 합병합니다.
+establish_protectorate_NI_casus_belli_setup	bde05ea83071	가져옴	dc20166	$RECIPIENT$을(를) 보호령으로 합병합니다.
+establish_protectorate_NI_casus_belli_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+establish_protectorate_BC_casus_belli	316bff54ec05	가져옴	dc20166	보호령 설립
+establish_protectorate_BC_casus_belli_desc	17c44747215e	가져옴	dc20166	§Y비문명국§W을 보호령으로 합병합니다.
+establish_protectorate_BC_casus_belli_setup	bde05ea83071	가져옴	dc20166	$RECIPIENT$을(를) 보호령으로 합병합니다.
+establish_protectorate_BC_casus_belli_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+unification_humiliate	411dabb8d758	가져옴	dc20166	패권 주장
+unification_humiliate_desc	cdb83dacaad5	가져옴	dc20166	적국에 §Y영향권§W에 속한 국가를 영향권에 편입합니다.
+unification_humiliate_setup	3699df055e27	가져옴	dc20166	$RECIPIENT$의 영향권에 속한 $THIRD$을(를) 영향권에 편입합니다.
+unification_humiliate_short	4243ae934ed5	가져옴	dc20166	$THIRD$ 영향권 편입
+claim_colonial_region	89ff50c4da98	가져옴	dc20166	실효 지배 - 주 요구
+claim_colonial_region_desc	914d1e3b9895	가져옴	dc20166	실효 지배의 원칙을 기술한 서아프리카회의 제35조에 따라, §Y비문명국§W의 주를 식민주로 편성합니다.
+claim_colonial_region_setup	de36035a09d2	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
+claim_colonial_region_short	69e7554bd001	가져옴	dc20166	$STATE$ 요구
+claim_colonial_region_full	7159b746404e	가져옴	dc20166	실효 지배 - 합병
+claim_colonial_region_full_desc	e0e0b87692a7	가져옴	dc20166	영향권의 원칙을 기술한 서아프리카회의 제33조에 따라, §Y비문명국§W을 보호령으로 합병합니다.
+claim_colonial_region_full_setup	54eecc3bad34	가져옴	dc20166	$RECIPIENT$을(를) 합병합니다.
+claim_colonial_region_full_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+colonial_conquest_full	14d95ac3243a	가져옴	dc20166	제국주의 - 합병
+colonial_conquest_full_desc	32566e055bc2	가져옴	dc20166	§Y식민지 영유권§W이 있는 §Y비문명국§W을 보호령으로 합병합니다.
+colonial_conquest_full_setup	24b0b8fb0220	가져옴	dc20166	$RECIPIENT$을(를) 합병합니다.
+colonial_conquest_full_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+annex_africa	0c8f11535bf5	가져옴	dc20166	아프리카 분할 - 주
+annex_africa_desc	67bf153fd8fc	가져옴	dc20166	강대국간의 회담에서 정한 규칙에 따라 §Y비문명국§W에게 주 할양을 요구합니다.
+annex_africa_setup	c64fd9a9e167	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 할양받습니다.
+annex_africa_short	69e7554bd001	가져옴	dc20166	$STATE$ 할양
+annex_africa_full	cb394a3d98dd	가져옴	dc20166	아프리카 분할 - 합병
+annex_africa_full_desc	0c1a38c5ae3f	가져옴	dc20166	강대국간의 회담에서 정한 규칙에 따라 §Y비문명국§W에게 보호령화를 요구합니다.
+annex_africa_full_setup	132a33ee8531	가져옴	dc20166	$RECIPIENT$을(를) 합병합니다.
+annex_africa_full_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+restore_austrian_empire	6bb6687257dc	가져옴	dc20166	오스트리아 코어 탈환
+restore_austrian_empire_desc	38b417dab875	가져옴	dc20166	§Y적국§W에 속한 §Y오스트리아가 전통적으로 다스리던§W의 코어를 탈환합니다.
+restore_austrian_empire_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+restore_austrian_empire_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$의 코어 획득
+zemene_mesafint	083749b496a3	가져옴	dc20166	판관시대
+zemene_mesafint_desc	9acd3d2a50e1	가져옴	dc20166	판관시대란 에티오피아의 통치자들이 단일 황제 아래 국가를 통합하려 투쟁하는 시대를 가리킵니다.
+zemene_mesafint_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+zemene_mesafint_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 핵심 영토 획득
+guillotine_cb	8f82daaa731f	가져옴	dc20166	자매 공화국 설치
+guillotine_cb_desc	75a0d0714ad3	가져옴	dc20166	적국의 §Y정부§W를 §Y급진 공화국§W으로 교체합니다.
+guillotine_cb_short	674e0f880626	가져옴	dc20166	정권 전복
+guillotine_cb_setup	c45f02a3990c	가져옴	dc20166	$RECIPIENT$에 자매 공화국 설치
+end_radicals	00767c53d2b9	가져옴	dc20166	급진 공화국 전복
+end_radicals_desc	65ae25f07f5a	가져옴	dc20166	적국의 §Y정부§W의 폭정을 종식시킵니다.
+end_radicals_short	674e0f880626	가져옴	dc20166	정권 전복
+end_radicals_setup	60b0e723fd61	가져옴	dc20166	$RECIPIENT$에서 급진 세력 제거
+spanish_reconquista	dbf452fd5bae	가져옴	dc20166	레콩키스타
+spanish_reconquista_desc	4605e626093b	가져옴	dc20166	스페인이 한때 지배했던 적국의 §Y국가§W를 병합합니다.
+spanish_reconquista_short	4b0c0b1d3577	가져옴	dc20166	$RECIPIENT$ 탈환
+spanish_reconquista_setup	acacc6653869	가져옴	dc20166	$RECIPIENT$의 옛 식민지를 재정복하라
+free_balkans	9b72e5eafc05	가져옴	dc20166	발칸 해방
+free_balkans_desc	7483736ee493	가져옴	dc20166	적국에 속한 §Y발칸의 모든 국가§W를 해방합니다.
+free_balkans_short	5e1475343922	가져옴	dc20166	$THIRD$ 해방
+free_balkans_setup	86622ed3ff15	가져옴	dc20166	$RECIPIENT$에 속한 $THIRD$을(를) 해방합니다.
+monroe_doctrine	65460cdc4672	가져옴	dc20166	먼로주의
+monroe_doctrine_desc	32e160154ada	가져옴	dc20166	§Y유럽 식민제국§W을 아메리카에서 축출합니다.
+monroe_doctrine_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ $STATE$ 탈환
+monroe_doctrine_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) $THIRD$에게 반환합니다.
+oriental_crisis	ec7fa3e74b77	가져옴	dc20166	동방 위기
+oriental_crisis_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ $STATE$ 획득
+oriental_crisis_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) $THIRD$에게 반환합니다.
+restore_america	b759c8beec92	가져옴	dc20166	미국 코어 탈환
+restore_america_desc	f62b77a1c5ed	가져옴	dc20166	§Y적국§W에 속한 §Y미국§W의 코어를 탈환합니다.
+restore_america_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+restore_america_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$ 획득
+claim_holy_land	ee9afd75ce25	가져옴	dc20166	레반트 영유권 주장
+claim_holy_land_desc	c822147ad503	가져옴	dc20166	§Y오스만 제국§W에 속했던 §Y레반트§W 지방의 주를 획득합니다.
+claim_holy_land_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+claim_holy_land_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
+restore_british_raj	0aff476ef5a2	가져옴	dc20166	영국령 인도 제국 주장
+restore_british_raj_desc	1a8e735758ad	가져옴	dc20166	§Y영국령 인도 제국§W의 정당한 영토에 속한 §Y적국§W을 괴뢰화합니다.
+restore_british_raj_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$ 괴뢰화
+restore_british_raj_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$을(를) 괴뢰화합니다.
+great_game_cb	bfeb8eb1de19	가져옴	dc20166	그레이트 게임
+great_game_cb_desc	4790b8a28eed	가져옴	dc20166	그레이트 게임의 일환으로 중앙아시아의 §Y비문명국§W을 §Y괴뢰국§W으로 삼습니다.
+great_game_cb_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$ 괴뢰화
+great_game_cb_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$을(를) 괴뢰화합니다.
+china_acquire_state	4e62606b1835	가져옴	dc20166	중국 재통합
+china_acquire_state_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+china_acquire_state_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다
+china_acquire_state_desc	bde76c038a4f	가져옴	dc20166	중국에 속한 §Y주§W를 획득합니다.
+unification_GP_humiliate	97cf8eb191fd	가져옴	dc20166	통일 모욕
+unification_GP_humiliate_short	04fa4b5e6ae3	가져옴	dc20166	$RECIPIENT$ 모욕
+unification_GP_humiliate_setup	04fa4b5e6ae3	가져옴	dc20166	$RECIPIENT$에게 모욕을 줍니다.
+unification_GP_humiliate_desc	d02644aaa1cc	가져옴	dc20166	§Y같은 문화권에 속한 강대국§W에게 굴욕감을 주고 우리의 군사력을 과시합니다. 우리의 §Y위신§W을 증가시키고 적의 위신을 감소시킵니다.
+colonial_reconquest_cb	dfef165d66f4	가져옴	dc20166	식민지 재정복
+colonial_reconquest_cb_desc	c4b124f9b021	가져옴	dc20166	§Y반란을 일으킨 식민지§W를 합병합니다.
+colonial_reconquest_cb_setup	5c0b9497d1de	가져옴	dc20166	$RECIPIENT$을(를) 합병합니다.
+colonial_reconquest_cb_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+acquire_any_state	44659afe09f8	가져옴	dc20166	주 할양
+acquire_any_state_desc	3af9d1d3eae3	가져옴	dc20166	적국에 속한 §Y주§W를 획득합니다.
+acquire_any_state_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+acquire_any_state_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
+conquest_any	61f21914cd65	가져옴	dc20166	정복
+conquest_any_desc	00da25e9da54	가져옴	dc20166	§Y적국§W을 합병합니다.
+conquest_any_setup	64a1a289129e	가져옴	dc20166	$RECIPIENT$을(를) 합병합니다.
+conquest_any_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
+sahel_jihad_cb	a9556a7ac6e5	가져옴	dc20166	사헬 성전
+sahel_jihad_cb_desc	1b7cba0b86f4	가져옴	dc20166	이교에 속한 §Y주§W를 획득합니다.
+sahel_jihad_cb_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
+sahel_jihad_cb_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
+AGRESSION_WAR_ALL_CORES_NAME_ENG_USA	749529a90078	가져옴	dc20166	$ORDER$영국-미국 전쟁
+NORMAL_WAR_ALL_CORES_NAME_ENG_USA	749529a90078	가져옴	dc20166	$ORDER$영국-미국 전쟁
+AGRESSION_HUMILIATE_NO_INFAMY_WAR_NAME	1cefdeb076f9	가져옴	dc20166	$ORDER$$FIRST$ $SECOND_COUNTRY$ 굴욕 전쟁
+NORMAL_HUMILIATE_NO_INFAMY_WAR_NAME	4bc7769cb7e4	가져옴	dc20166	$ORDER$$FIRST$-$SECOND$ 명예 전쟁
+NORMAL_LIBERATE_PUPPET_NO_INFAMY_WAR_NAME	b8553b82d536	가져옴	dc20166	$ORDER$$FIRST$ $COUNTRY_ADJ$ 자유 전쟁
+AGRESSION_LIBERATE_PUPPET_NO_INFAMY_WAR_NAME	2aa7b6f9dcb3	가져옴	dc20166	$ORDER$$FIRST$ $COUNTRY_ADJ$ 해방 전쟁
+liberate_puppet_no_infamy	1da559379117	가져옴	dc20166	국가 해방 및 괴뢰화
+liberate_puppet_no_infamy_desc	337137020e74	가져옴	dc20166	억압자로부터 §Y전국§W 해방 및 괴뢰화\n\n§Y주의: §R존재하지 않는 국가에 대해 일반 자유민 또는 국가 해방 CB와 함께 사용하지 마십시오.§W
+liberate_puppet_no_infamy_short	47df01b2cdde	가져옴	dc20166	$THIRD$가 $STATE$를 획득하고 괴뢰국이 됨
+liberate_puppet_no_infamy_setup	6cbc90ba21b8	가져옴	dc20166	$RECIPIENT$로부터 $STATE$를 $THIRD$에 괴뢰로 반환
+abolish_sound_dues_cb	73254d2f2cd0	가져옴	dc20166	사운드 관세 폐지
+abolish_sound_dues_cb_desc	de23a77157ee	가져옴	dc20166	Øresund의 §Y사운드 관세§W 강제 폐지
+abolish_sound_dues_cb_short	d503fef77c89	가져옴	dc20166	$RECIPIENT$가 사운드 관세 폐지
+abolish_sound_dues_cb_setup	dc7bf257a2e4	가져옴	dc20166	$RECIPIENT$에게 사운드 관세 폐지 강요
+NORMAL_ABOLISH_SOUND_DUES_CB_WAR_NAME	7a9bb2c3ef11	가져옴	dc20166	$ORDER$$FIRST$ 사운드 관세 폐지 전쟁
+AGRESSION_ABOLISH_SOUND_DUES_CB_WAR_NAME	7a9bb2c3ef11	가져옴	dc20166	$ORDER$$FIRST$ 사운드 관세 폐지 전쟁
