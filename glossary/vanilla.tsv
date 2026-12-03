@@ -66,7 +66,7 @@ Ivory Coast	동 코트디부아르	충돌	동 코트디부아르(1: FRA_1892) / 
 La Guardia Civil	La Guardia Civil(시민 경비대)	충돌	La Guardia Civil(시민 경비대)(1: establish_la_guardia_civil_title) / 시민 경비대(1: la_guardia_civil)	3	establish_la_guardia_civil_title la_guardia_civil
 Liberia	리베리아	충돌	리베리아(1: PROV2202) / 라이베리아(1: ENG_1887)	3	PROV2202 ENG_1887
 Neutral	중립적	충돌	중립적(1: PARTY_LOYALTY_DESC_NEUTRAL) / 중립 관계(1: REL_NEUTRAL)	3	PARTY_LOYALTY_DESC_NEUTRAL REL_NEUTRAL
-Political Reforms	정지 개혁	충돌	정지 개혁(1: POLITICS_POLITICAL_REFORMS) / 정치 개혁(1: political_reforms)	3	POLITICS_POLITICAL_REFORMS political_reforms
+Political Reforms	정치 개혁	검수	정지 개혁(1: POLITICS_POLITICAL_REFORMS) / 정치 개혁(1: political_reforms)	3	POLITICS_POLITICAL_REFORMS political_reforms
 Provinces	지방	충돌	지방(2: LEDGER_HEADER_PROVINCES) / 지역(1: MESSAGESETTINGS_PROVINCES)	3	LEDGER_HEADER_PROVINCES LEDGER_COUNTRY_PROVCOUNT MESSAGESETTINGS_PROVINCES
 Scientific Management	과학적 경영	충돌	과학적 경영(1: scientific_management) / 과학적 관리(1: i_scientific_management)	3	scientific_management i_scientific_management
 Secondary Power	선진국	충돌	선진국(2: second_power) / 중견국(1: BE_SECOND_RANK)	3	second_power BE_SECOND_RANK DIPLOMACY_COLONIALNATION_STATUS
@@ -78,14 +78,12 @@ The Liberal Party	자유당	충돌	자유당(4: ANN_liberal_3) / 진보 정당(1
 Transigenti	온건파	충돌	온건파(2: TRE_conservative) / 보수당(1: LOM_conservative)	3	LOM_conservative TRE_conservative VEN_conservative
 Very Easy	매우 쉬움	충돌	매우 쉬움(2: VERY_EASY) / 아주 쉬움(1: DIFF_VERY_EASY)	3	DIFF_VERY_EASY VERY_EASY very easy
 Very Hard	매우 어려움	충돌	매우 어려움(2: VERY_HARD) / 아주 어려움(1: DIFF_VERY_HARD)	3	DIFF_VERY_HARD VERY_HARD very hard
-Air Units	개의 공군 유닛	충돌	개의 공군 유닛(1: AIRWINGS) / 항공 부대(1: OL_AIR_UNITS)	2	AIRWINGS OL_AIR_UNITS
 Allied with:	동맹국:	충돌	동맹국:(1: DIPLOMACY_ALLIES) / 동맹:(1: ALLIED_WITH)	2	DIPLOMACY_ALLIES ALLIED_WITH
 Ally	동맹국	충돌	동맹국(1: DIPLOMACY_WARDIALOG_ALLY) / 동맹(1: AIREASON_ALLY)	2	DIPLOMACY_WARDIALOG_ALLY AIREASON_ALLY
 Artillery	포병	충돌	포병(1: LEDGER_ARMY_ARTILLERY) / 대포(1: artillery)	2	LEDGER_ARMY_ARTILLERY artillery
 At war with:	전쟁중:	충돌	전쟁중:(1: DIPLOMACY_AT_WAR_WITH) / 전쟁:(1: AT_WAR_WITH)	2	DIPLOMACY_AT_WAR_WITH AT_WAR_WITH
 Blockaded	봉쇄	충돌	봉쇄(1: BLOCKADED_PEACE) / 봉쇄됨(1: blockaded)	2	BLOCKADED_PEACE blockaded
 Boxer Rebels	의화단의 난	충돌	의화단의 난(1: boxer_rebels_name) / 의화단(1: boxer_rebels_army)	2	boxer_rebels_name boxer_rebels_army
-Build	건설 -	충돌	건설 -(1: PROJECT_BUILD) / 건설(1: PRODUCTION_BUILD_NEW)	2	PROJECT_BUILD PRODUCTION_BUILD_NEW
 Call Ally	참전 요청	충돌	참전 요청(1: CALLALLY_DI) / 동맹군 소집(1: CALLALLY_BUTTON)	2	CALLALLY_DI CALLALLY_BUTTON
 Cancel War Subsidies	전비 지원을 중단	충돌	전비 지원을 중단(1: CANCEL_WARSUBSIDIESTITLE) / 전시 보조금 철회(1: CANCEL_WARSUBSIDIES_BUTTON)	2	CANCEL_WARSUBSIDIESTITLE CANCEL_WARSUBSIDIES_BUTTON
 Censored Press	검열 언론	충돌	검열 언론(1: censored_press) / 검열언론(1: censored_press_l)	2	censored_press censored_press_l
@@ -93,12 +91,9 @@ Chiang Mai	치앙 마이	충돌	치앙 마이(1: SIA_1355) / 치앙마이(1: PRO
 Connecting...	접속중...	충돌	접속중...(1: CONNECTING) / 연결 중 ...(1: MS_CONNECTING)	2	CONNECTING MS_CONNECTING
 Connection failed!	접속 실패!	충돌	접속 실패!(1: CONNECTION_FAILED) / 연결 실패!(1: MS_CONNECTION_FAILED)	2	CONNECTION_FAILED MS_CONNECTION_FAILED
 Consciousness	정치의식	충돌	정치의식(1: POPV_SORT_BY_CON) / 정치 의식(1: CONCIOUSNESS)	2	POPV_SORT_BY_CON CONCIOUSNESS
-Controls	컨트롤	충돌	컨트롤(1: SM_CONTROLS) / 통치하고있다(1: CONTROLS)	2	SM_CONTROLS CONTROLS
 Corporative Industrialism	산업 기업들	충돌	산업 기업들(1: industrial_tech_school) / 공업기업군(1: switch_to_industry_tech_title)	2	industrial_tech_school switch_to_industry_tech_title
-DEMOBILIZE	동원 해제	충돌	동원 해제(1: DEMOBILIZE) / 동원 해제를 결정했습니다.(1: WE_DEMOBILIZE_1)	2	DEMOBILIZE WE_DEMOBILIZE_1
 Discredit	신용 실추	충돌	신용 실추(1: DISCREDIT_DI) / 훼방(1: DISCREDIT_BUTTON)	2	DISCREDIT_DI DISCREDIT_BUTTON
 Disgruntled Rabble	불만분자	충돌	불만분자(1: disgruntled_rabble_title) / 불온분자(1: disgruntled_rabble_name)	2	disgruntled_rabble_title disgruntled_rabble_name
-Expand	확장 -	충돌	확장 -(1: PROJECT_EXPAND) / 확장하기(1: PROVINCEVIEW_EXPAND)	2	PROJECT_EXPAND PROVINCEVIEW_EXPAND
 Factory Cost	공장 비용	충돌	공장 비용(1: MODIFIER_FACTORY_COST) / 공장 코스트(1: TECH_FACTORY)	2	MODIFIER_FACTORY_COST TECH_FACTORY
 Formosa	타이완	충돌	타이완(1: CHI_2562) / 포르모사(1: PROV2366)	2	CHI_2562 PROV2366
 Free Press	자유 언론	충돌	자유 언론(1: free_press) / 자유언론(1: free_press_l)	2	free_press free_press_l
@@ -107,7 +102,7 @@ Gerrymandering	선거구조작	충돌	선거구조작(1: gerrymandering) / 선�
 Give Military Access	통행권 주기	충돌	통행권 주기(1: GIVEMILITARYACCESS_BUTTON) / 군사통행권 제안(1: OFFERMILACCTITLE)	2	GIVEMILITARYACCESS_BUTTON OFFERMILACCTITLE
 Goods	상품	충돌	상품(1: LEDGER_GOODS) / 물품(1: TRADE_GOODS)	2	LEDGER_GOODS TRADE_GOODS
 Government	정부 체제	충돌	정부 체제(1: LEDGER_COUNTRY_GOVERNMENT) / 정부(1: TRADE_GOVERNMENT)	2	LEDGER_COUNTRY_GOVERNMENT TRADE_GOVERNMENT
-Host	호스트t	충돌	호스트t(1: FE_HOST) / 호스트(1: HOST_BUTTON)	2	FE_HOST HOST_BUTTON
+Host	호스트	검수	호스트t(1: FE_HOST) / 호스트(1: HOST_BUTTON)	2	FE_HOST HOST_BUTTON
 Increase Opinion	발언력이 증대	충돌	발언력이 증대(1: INCREASEOPINIONTITLE) / 영향력 확장(1: INCREASEOPINION_BUTTON)	2	INCREASEOPINIONTITLE INCREASEOPINION_BUTTON
 Increase Relations	관계개선	충돌	관계개선(1: INCREASERELATIONTITLE) / 관계 개선(1: INCREASERELATION_BUTTON)	2	INCREASERELATIONTITLE INCREASERELATION_BUTTON
 Industrial Goods	가공품	충돌	가공품(1: TRADE_INDUSTRIAL_GOODS) / 공업 자원(1: industrial_goods)	2	TRADE_INDUSTRIAL_GOODS industrial_goods
@@ -118,7 +113,6 @@ Konya	코냐	충돌	코냐(1: TUR_873) / 코니아(1: PROV873)	2	TUR_873 PROV873
 Leadership Modifier	통솔값 변동	충돌	통솔값 변동(1: MODIFIER_LOCAL_LEADERSHIP_MODIFIER) / 솔값 변동(1: MODIFIER_GLOBAL_LEADERSHIP_MODIFIER)	2	MODIFIER_LOCAL_LEADERSHIP_MODIFIER MODIFIER_GLOBAL_LEADERSHIP_MODIFIER
 Liberal Agitation	자유주의의 선동	충돌	자유주의의 선동(1: global_liberal_agitation) / 자유 주의자 선동(1: liberal_agitation)	2	global_liberal_agitation liberal_agitation
 Literacy:	식자율:	충돌	식자율:(1: BE_LITERACY) / 식자율(1: TB_TECH_LITERACY)	2	BE_LITERACY TB_TECH_LITERACY
-MOBILIZE	동원	충돌	동원(1: MOBILIZE) / 동원이(1: WE_MOBILIZE_1)	2	MOBILIZE WE_MOBILIZE_1
 Military Access	통행권 요청	충돌	통행권 요청(1: ASKMILITARYACCESS_BUTTON) / 군사 통행권(1: DIPRELCH_HASACCESS)	2	ASKMILITARYACCESS_BUTTON DIPRELCH_HASACCESS
 Minas Gerais	미나스 제라이스	충돌	미나스 제라이스(1: BRZ_2446) / 미나스제라이스(1: BRZ_2246)	2	BRZ_2446 BRZ_2246
 Minimum Wage	최저 임금	충돌	최저 임금(1: MODIFIER_MINIMUN_WAGE) / 최저임금(1: wage_reform)	2	MODIFIER_MINIMUN_WAGE wage_reform
@@ -154,18 +148,14 @@ State Press Only	국가 언론	충돌	국가 언론(1: state_press) / 국가언�
 Strength	병력수	충돌	병력수(1: SUBTT_STRENGTH) / 상태(1: MILITARY_SORT_STRENGTH)	2	SUBTT_STRENGTH MILITARY_SORT_STRENGTH
 Supply Range	보급 거리	충돌	보급 거리(1: SHIP_SUPPLY_RANGE) / 보급 범위(1: SUPPLY_RANGE_TECH)	2	SHIP_SUPPLY_RANGE SUPPLY_RANGE_TECH
 The Homestead Act	홈스테드 법	충돌	홈스테드 법(1: enact_the_homestead_act_title) / 홈스테드법(1: the_homestead_act)	2	enact_the_homestead_act_title the_homestead_act
-Trouble is brewing	말썽이 생기다	충돌	말썽이 생기다(1: CRISIS_OFFER_OTHER_ACCEPT_2) / 문제가 생기다(1: BACK_CRISIS_OTHER_ACCEPT_2)	2	CRISIS_OFFER_OTHER_ACCEPT_2 BACK_CRISIS_OTHER_ACCEPT_2
 Unionist Party	통일당	충돌	통일당(2: IRE_reactionary) / 통합당(1: SAF_conservative_2)	2	IRE_reactionary SAF_conservative_2 SCO_conservative_3
 Units	군사	충돌	군사(1: MESSAGESETTINGS_UNITS) / 유닛(1: PW_UNITS)	2	MESSAGESETTINGS_UNITS PW_UNITS
 Very Easy Difficulty	매우 쉬운 난이도	충돌	매우 쉬운 난이도(1: very_easy_player) / 아주 쉬운 난이도(1: very_easy_ai)	2	very_easy_player very_easy_ai
-at least	다음의 숫자 이상:	충돌	다음의 숫자 이상:(1: GREATER_THAN) / 이하보다 높은 :(1: TECHNOLOGY_HIGHER_THAN)	2	GREATER_THAN TECHNOLOGY_HIGHER_THAN
-is	있습니다	충돌	있습니다(1: MESSAGE_SETTING_TRUE) / 입니다.(1: TRIG_IS)	2	MESSAGE_SETTING_TRUE TRIG_IS
 Academic Training	사관 생도 훈련	충돌	사관 생도 훈련(1: army_academic_training) / 사관생도 훈련(1: academic_training)	1	army_academic_training academic_training
 Alternative Plans	대안 계획	충돌	대안 계획(1: army_alternative_plans) / 제 2 전술(1: alternative_plans)	1	army_alternative_plans alternative_plans
 Delegated Power	군 통수부	충돌	군 통수부(1: army_delegated_power) / 위임권(1: delegated_power)	1	army_delegated_power delegated_power
 Free people	민중 해방	충돌	민중 해방(1: crisis_free_peoples) / 해방(1: free_peoples)	1	crisis_free_peoples free_peoples
 Independent Command	독자적 지휘	충돌	독자적 지휘(1: army_independent_command) / 독립적인 결정(1: independent_command)	1	army_independent_command independent_command
-Inventions:	발명:	충돌	발명:(1: BE_INVENT) / 다음 기술들을 발명할 수 있다.(1: TECH_INVENTIONS_TOOLTIP)	1	BE_INVENT TECH_INVENTIONS_TOOLTIP
 Katholieke Partij	벨기에 천주교당	충돌	벨기에 천주교당(1: BEL_conservative) / 천주교당(1: FLA_conservative)	1	BEL_conservative FLA_conservative
 Komma Ethnikofronon	국민당	충돌	국민당(1: BYZ_conservative) / 민중당(1: GRE_conservative_2)	1	BYZ_conservative GRE_conservative_2
 Lesser Antilles	소 앤틸리스 제도	충돌	소 앤틸리스 제도(1: PROV2976) / 소앤틸리스 제도(1: ENG_2228)	1	PROV2976 ENG_2228
@@ -175,7 +165,6 @@ Partisans	유격병	충돌	유격병(1: partisans_title) / 빨치산(1: partisan
 Proportional Representation	비례 대표 제	충돌	비례 대표 제(1: proportional_representation) / 비례 대표제(1: proportional_representation_l)	1	proportional_representation proportional_representation_l
 Sariwon	사리원	충돌	사리원(1: KOR_1627) / 황주(1: PROV1627)	1	KOR_1627 PROV1627
 Wargames	모의 전쟁	충돌	모의 전쟁(1: army_wargames) / 모의전쟁(1: wargames)	1	army_wargames wargames
-is not	없습니다	충돌	없습니다(1: MESSAGE_SETTING_FALSE) / 이 아닙니다(1: TRIG_ISNOT)	1	MESSAGE_SETTING_FALSE TRIG_ISNOT
 Administrative reform	행정 개혁	충돌	행정 개혁(2: admin_reform) / 행정 개혁 실시(1: yes_admin_reform)	0	admin_reform admin_reform_l yes_admin_reform
 Anarcho Liberal	무정부주의	충돌	무정부주의(1: anarcho_liberal) / 무정부주의적 자유주의파(1: SER_anarcho_liberal)	0	anarcho_liberal SER_anarcho_liberal
 Constantine	콘스탄틴	충돌	콘스탄틴(1: ALD_1708) / 콩스탕틴(1: PROV1708)	0	ALD_1708 PROV1708
@@ -186,7 +175,6 @@ Luhansk	루한스크	충돌	루한스크(1: PROV980) / 루간스크(1: RUS_980)	
 Matruh	마트루흐	충돌	마트루흐(1: EGY_1753) / 마트루(1: PROV1752)	0	EGY_1753 PROV1752
 Military-Political Decision-making	군-정치적 정책입안	충돌	군-정치적 정책입안(1: army_military_political_decision_making) / 군사 의사결정(1: military_political_decision_making)	0	army_military_political_decision_making military_political_decision_making
 Nationality	민족	충돌	민족(2: NATIONALITY_DISTTITLE) / 국적(1: MAPMODE_13)	0	MAPMODE_13 NATIONALITY_DISTTITLE PV_POP_NATIONALITY
-Neighbours	인접국	충돌	인접국(1: DIPLOMACY_FILTER_NEIGHBOURS) / 에 인접해 있습니다.(1: IS_NEIGHBOUR_WITH)	0	DIPLOMACY_FILTER_NEIGHBOURS IS_NEIGHBOUR_WITH
 Organisation	조직력	충돌	조직력(2: DEFAULT_ORG) / 조직율(1: SUBTT_ORG)	0	DEFAULT_ORG TRAIT_ORGANISATION SUBTT_ORG
 The Command Principle	육군 체계화	충돌	육군 체계화(1: army_command_principle) / 해군 지휘 원리(1: the_command_principle)	0	army_command_principle the_command_principle
 #Channelname/Playerlist	#채널 이름 / 플레이어 목록	바닐라		1	MS_CHANNEL_PLAYER
@@ -324,6 +312,7 @@ Air	항공기	바닐라		4	plane_short
 Air Combat	항공전	바닐라		1	OL_AIR_COMBAT
 Air Organisation	공군 조직률	바닐라		0	MODIFIER_AIR_ORGANISATION
 Air Superiority	제공권	바닐라		0	t_air_superiority
+Air Units	항공 부대	바닐라		2	OL_AIR_UNITS
 Air wing	항공단	바닐라		1	EXP_SQUADRON
 Airplane	항공기	바닐라		1	plane
 Airplane icon	항공기 아이콘	바닐라		1	BP_TOOL_ICON_AIRPLANE
@@ -1110,6 +1099,7 @@ Buea	부에아	바닐라		0	PROV1957
 Buenaventura	부에나벤투라	바닐라		1	PROV2258
 Buenos Aires	부에노스아이레스	바닐라		3	PROV2348 ARG_2355
 Buffalo	버팔로	바닐라		1	PROV236
+Build	건설	바닐라		2	PRODUCTION_BUILD_NEW
 Build Cost	생산비용	바닐라		1	BUILD_COST
 Build Factories	공장 건설	바닐라		1	RULE_BUILD_FACTORY
 Build Panama Canal	파나마 운하 건설	바닐라		0	build_panama_canal_title
@@ -1649,6 +1639,7 @@ Control	통치하고있다	바닐라		1	HAVE_CONTROL_OVER
 Controlled by	다음 국가가 통치하고있다 :	바닐라		1	CONTROLLED_BY
 Controlled:	통치국:	바닐라		1	SUPPLY_CONTROLLER
 Controller:	소유자:	바닐라		1	PV_CONTROLLER
+Controls	컨트롤	바닐라		2	SM_CONTROLS
 Conversion factors:	개종 요소	바닐라		1	POP_CONVERSION_FACTORS
 Converted-Hulk Carriers	개량 항모	바닐라		1	converted_hulk_carriers
 Convoy Sailing	수송선	바닐라		1	convoy_sailing
@@ -1777,6 +1768,7 @@ Cân Vuong	근왕파	바닐라		2	ANN_liberal
 Córdoba	코르도바	바닐라		4	PROV510
 Córdoba de Argentina	코르도바 데 아르헨티나	바닐라		0	PROV2379
 Cúcuta	쿠쿠타	바닐라		1	PROV2251
+DEMOBILIZE	동원 해제	바닐라		2	DEMOBILIZE
 DN	장갑전함	바닐라		1	dreadnought_short
 DNSAP	나치당	바닐라		0	AUS_fascist
 Dacca	다카	바닐라		1	PROV1254
@@ -2207,6 +2199,7 @@ Ewe	에웨Ewe	바닐라		3	ewe
 Excellent Safety Regulations	높은 안전규제	바닐라		0	good_safety
 Existentialism	실존주의	바닐라		1	existentialism
 Exit	종료	바닐라		1	FE_EXIT
+Expand	확장하기	바닐라		2	PROVINCEVIEW_EXPAND
 Expand Factories	공장 확장	바닐라		1	RULE_EXPAND_FACTORY
 Expand foreign factory	해외 공장 확장	바닐라		1	RULE_EXPAND_FACTORY_INVEST
 Expanding...	확장하는중...	바닐라		1	PROVINCEVIEW_EXPANDING
@@ -3044,6 +3037,7 @@ Inuit	이누이트	바닐라		1	inuit
 Inuvik	이누비크	바닐라		0	PROV10
 Invasion icon	침공 아이콘	바닐라		1	BP_TOOL_ICON_INVASION
 Invention!	발명!	바닐라		1	INVENTION_NEWS_TITLE_SMALL
+Inventions:	발명:	바닐라		1	BE_INVENT
 Inventory Planning	재고 계획	바닐라		1	inventory_planning
 Inverness	인버니스	바닐라		1	PROV267
 Invest	투자하기	바닐라		1	INVEST_PROJECT_CONFIRM
@@ -3793,6 +3787,7 @@ Lérida	레리다	바닐라		1	PROV500
 Lübeck	뤼베크	바닐라		2	PROV530
 Lüneburg	뤼네부르크	바닐라		1	PROV532
 MO	수색함	바닐라		1	monitor_short
+MOBILIZE	동원	바닐라		2	MOBILIZE
 MW	전열함	바닐라		1	manowar_short
 Ma Family	마씨일족	바닐라		1	XBI_reactionary
 Maalaisliitto	중앙당	바닐라		1	FIN_conservative_3
@@ -4446,6 +4441,7 @@ Neighboring country	이웃	바닐라		1	NEIGHBOR_COUNTRY_STARTS
 Neighbors	인접국	바닐라		3	MSG_FILTER_NEIGHBOURS
 Neighbour bonus	이웃 보너스	바닐라		1	neighbor_bonus
 Neighbouring nation	이웃	바닐라		0	INFLUENCE_NEIGHBOUR
+Neighbours	인접국	바닐라		0	DIPLOMACY_FILTER_NEIGHBOURS
 Neighbours at Peace	평화 이웃	바닐라		0	DIPRELCH_NBOR_PEACE
 Nejd	네지드	바닐라		4	NEJ_1157
 Nellore	넬로르	바닐라		1	PROV1307

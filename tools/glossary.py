@@ -1,6 +1,6 @@
 """4단계: 바닐라 한패 CSV ↔ 게임 폴더 영어 CSV를 키로 맞대어 용어집 glossary/vanilla.tsv를 만든다.
 
-용어 = 영어 3단어 이하, `$변수$` 없음, 이벤트·뉴스·`_desc` 키 아님, JUNK_EN 아님. 같은 영어에 한글이 여럿이면
+용어 = 영어 3단어 이하, `$변수$` 없음, 이벤트·뉴스·`_desc` 키 아님, JUNK_EN·JUNK_KEY 아님. 같은 영어에 한글이 여럿이면
 status `충돌`, ko에는 가장 많이 쓰인 후보를 넣는다. 사용자가 ko를 고르고 status를 `검수`로 바꾼다.
 BOTH_EN은 같은 영어가 서로 다른 것을 가리켜 후보가 모두 맞는 줄: status `둘다맞음`, ko에 후보 전부.
 바닐라 원본은 바뀌지 않으므로 한 번만 만든다(검수 내용 보호를 위해 파일이 있으면 멈춘다).
@@ -24,7 +24,10 @@ JUNK_EN = {'*', 'in', 'against', 'Military Access.', 'Military Alliance', 'Milit
            'accepted', 'against us by', 'agreed', 'becomes', 'declared war', 'defected to', 'defected to us.',
            'for Military Access.', 'happened', 'has Failed!.', 'has defected to', 'its owner', 'regarding our country!',
            'rejected our', 'to enter a', 'to join their', 'to the despicable', 'to us.', 'us', 'was detected!', 'with',
-           '§YThe Great War§!.'}
+           '§YThe Great War§!.', 'is', 'is not', 'at least', 'Trouble is brewing'}
+# 영어는 용어인데 한글이 문장 조각인 키 (2026-12-03 사용자 승인): 이 키의 한글만 후보에서 뺀다
+JUNK_KEY = {'WE_MOBILIZE_1', 'WE_DEMOBILIZE_1', 'IS_NEIGHBOUR_WITH', 'CONTROLS', 'TECH_INVENTIONS_TOOLTIP', 'AIRWINGS',
+            'PROJECT_BUILD', 'PROJECT_EXPAND'}
 # 같은 영어, 다른 대상 (지역 둘, 선체/도시, 계층/우선순위, 색/장군 특성, 나라/섬)
 BOTH_EN = {'Bone', 'Georgia', 'Hull', 'Charleville', 'Onega', 'Middle', 'Yellow', 'Tonga'}
 
@@ -34,7 +37,8 @@ def load(d):
 
 
 def is_term(key, en):
-    return en and len(en.split()) <= 3 and '$' not in en and not SKIP_KEY.match(key) and en not in JUNK_EN
+    return en and len(en.split()) <= 3 and '$' not in en and not SKIP_KEY.match(key) and en not in JUNK_EN \
+        and key not in JUNK_KEY
 
 
 def build(ko_files, en_files, gfm_count):
@@ -90,6 +94,8 @@ def _selftest():
                  {'a.csv': b'h\nK1;Iron;x\nK1_desc;Iron;x\nK2;with;x\nK3;Hull;x\nK4;Hull;x\n'}, {})
     assert [(r['en'], r['status']) for r in rows] == [('Hull', '둘다맞음'), ('Iron', '바닐라')], rows
     assert rows[0]['ko'] == '철도(1: K3) / 철(1: K4)', rows
+    rows = build({'a.csv': b'h\nK1;\xc3\xb6;x\nCONTROLS;\xc3\xb6\xb5\xb5;x\n'}, {'a.csv': b'h\nK1;Iron;x\nCONTROLS;Iron;x\n'}, {})
+    assert [(r['en'], r['status']) for r in rows] == [('Iron', '바닐라')], rows
 
 
 if __name__ == '__main__':
