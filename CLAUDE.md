@@ -1,4 +1,4 @@
-# GFM-KO
+# GFM-KOR
 
 ## 작업 규칙
 - 세션 시작 시 `~/projects/Greater-Flavor-Mod`에서 `git fetch` 후 새 커밋 유무를 먼저 보고. pull은 사용자 확인 후

@@ -36,7 +36,7 @@ for (name, key), en in cur.items():
         continue
     text = ko_decode(ko)
     if ko_encode(text) != ko:
-        alt = b''.join(b'\xa1\xd7' if ch == '\u00a7' else ko_encode(ch) for ch in text)
+        alt = b''.join({'§': b'\xa1\xd7', '¤': b'\xa2\xb4'}.get(ch) or ko_encode(ch) for ch in text)
         (sect_fixed if alt == ko else roundtrip_bad).append((name, key))
     b = base_en.get((name, key))
     h = en_hash(b) if b is not None else ''
@@ -50,5 +50,5 @@ print(f'대상 (파일, 키): {len(cur)}  (현재 {head}, 먼저 읽힌 쪽만)'
 for k, v in count.most_common():
     print(f'  {k}: {v}')
 print(f'저장: {sum(map(len, rows.values()))}줄, {len(rows)}개 파일')
-print(f'`§`를 CP949 A1D7로 쓴 줄(빌드 때 A7로 바뀜): {len(sect_fixed)}')
+print(f'`§`·`¤`를 CP949 A1D7·A2B4로 쓴 줄(빌드 때 A7·A4로 바뀜): {len(sect_fixed)}')
 print(f'왕복 불일치(디시 쪽 깨진 바이트): {len(roundtrip_bad)}', roundtrip_bad)

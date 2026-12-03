@@ -4,6 +4,7 @@ import hashlib
 import os
 import re
 import subprocess
+import unicodedata
 
 GFM = os.path.expanduser('~/projects/Greater-Flavor-Mod')
 TM = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'tm')
@@ -59,7 +60,8 @@ def has_hangul(b):
 
 
 def ko_decode(b):
-    """한패 DLL처럼 CP949로 읽는다. `§`(A7)+ASCII는 색상 코드, CP949로 못 읽는 바이트는 cp1252 한 글자."""
+    """한패 DLL처럼 CP949로 읽는다. `§`(A7)+ASCII는 색상 코드, `¤`(A4)+ASCII·A7·끝은 화폐 기호,
+    CP949로 못 읽는 바이트는 cp1252 한 글자."""
     out, i = [], 0
     while i < len(b):
         c = b[i]
@@ -67,6 +69,8 @@ def ko_decode(b):
             out.append(chr(c)); i += 1
         elif c == 0xA7 and i + 1 < len(b) and b[i + 1] < 0x80:
             out.append('§'); i += 1
+        elif c == 0xA4 and (i + 1 == len(b) or b[i + 1] < 0x80 or b[i + 1] == 0xA7):
+            out.append('¤'); i += 1
         else:
             try:
                 out.append(b[i:i + 2].decode('cp949')); i += 2
@@ -76,17 +80,42 @@ def ko_decode(b):
 
 
 def ko_encode(s):
-    """ko_decode의 역. `§`는 A7 한 바이트, CP949에 없는 글자는 cp1252."""
+    """ko_decode의 역. `§`는 A7, `¤`는 A4 한 바이트(게임 확인: CP949 A2B4 `¤`는 안 보임), CP949에 없는 글자는 cp1252."""
     out = bytearray()
     for ch in s:
         if ch == '§':
             out.append(0xA7)
+        elif ch == '¤':
+            out.append(0xA4)
         else:
             try:
                 out += ch.encode('cp949')
             except UnicodeEncodeError:
                 out += ch.encode('cp1252')
     return bytes(out)
+
+
+# 결정 7: 한패 DLL 아래서 사라지는 라틴 확장 글자·문장 부호를 ASCII로. `§`(색상)·`¤`(화폐)는 그대로.
+FOLD = {'ß': 'ss', 'æ': 'ae', 'Æ': 'AE', 'œ': 'oe', 'Œ': 'OE', 'ø': 'o', 'Ø': 'O', 'ð': 'd', 'Ð': 'D',
+        'þ': 'th', 'Þ': 'Th', 'ł': 'l', 'Ł': 'L', 'đ': 'd', 'Đ': 'D', 'ı': 'i',
+        '–': '-', '—': '-', '‘': "'", '’': "'", '‚': "'", '´': "'", '“': '"', '”': '"', '„': '"',
+        '«': '"', '»': '"', '…': '...', '•': '*', '×': 'x', '\xa0': ' ', '¡': '', '¿': '', '¸': '', '¯': '', '¼': '1/4', '½': '1/2', '¾': '3/4'}
+
+
+def fold(s, seen=None):
+    """라틴 악센트 글자와 FOLD 표의 글자를 ASCII로. 한글·한자 등 다른 글자는 그대로. seen: Counter에 (원래, 바뀐) 개수."""
+    out = []
+    for ch in s:
+        r = ch
+        if ch in FOLD:
+            r = FOLD[ch]
+        elif 0x80 <= ord(ch) <= 0x24F and ch not in '§¤':
+            base = ''.join(c for c in unicodedata.normalize('NFKD', ch) if ord(c) < 0x80)
+            r = base or ch
+        if r != ch and seen is not None:
+            seen[(ch, r)] += 1
+        out.append(r)
+    return ''.join(out)
 
 
 def write_tm(path, rows):
