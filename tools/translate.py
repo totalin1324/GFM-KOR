@@ -1,0 +1,195 @@
+"""5단계 번역 도구: GFM CSV 하나의 번역 안 된 줄(저장소에 없음·영어 바뀜)을 `claude -p`로 번역 + 자동 검사.
+
+사용: python3 tools/translate.py <CSV 이름> [--model sonnet|opus] [--out 폴더]
+  --out 없으면 tm/localisation/<이름>.tsv에 status `기계`로 쓰고 의심 줄은 tm/flags.tsv에.
+  --out 있으면 저장소는 건드리지 않고 <폴더>/<이름>.tsv, flags.tsv, usage.txt에 쓴다 (모델 비교용).
+설계: docs/step5-design.md
+"""
+import argparse
+import csv
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+
+from loc import GFM, TM, en_hash, first_read, is_blank, ko_encode, read_tm, write_tm
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GLOSSARY = os.path.join(ROOT, 'glossary', 'vanilla.tsv')
+BATCH_LINES, BATCH_CHARS = 30, 8000
+
+RULES = """You translate English text from the Victoria II mod "Greater Flavor Mod" into Korean.
+Input: JSON object {key: English}. Output: the same keys, each with its Korean translation.
+Rules:
+- Keep these exactly as they are: $VARIABLE$ tokens, the color codes § + one character (e.g. §Y, §W, §!), the literal two characters \\n, and ¤.
+- Event descriptions and longer sentences use the formal 합니다 style, like the existing Korean translation. Titles and short labels are noun phrases.
+- After a $VARIABLE$ whose final consonant is unknown, write particles as 이(가), 은(는), 을(를), 와(과), (으)로.
+- Spacing follows standard Korean orthography (표준 맞춤법).
+- The glossary comes from the vanilla Korean game UI. Use a term when the English is used as that game term; ignore it when the word is used in its ordinary sense. When a term lists several candidates, pick the one that fits how the word is used in that sentence (e.g. a party name vs an ideology).
+- Person and place names: standard Korean transliteration. Do not leave English words untranslated unless they are code tokens above."""
+
+SCHEMA = json.dumps({'type': 'object', 'properties': {'t': {'type': 'object', 'additionalProperties': {'type': 'string'}}},
+                     'required': ['t']})
+
+VAR = re.compile(r'\$[^$\s]+\$')
+COLOR = re.compile(r'§.')
+WORD = re.compile(r'[A-Za-z]{3,}')
+
+
+def english(b):
+    try:
+        return b.decode('utf-8')
+    except UnicodeDecodeError:
+        return b.decode('cp1252', 'replace')
+
+
+def load_glossary():
+    with open(GLOSSARY, encoding='utf-8', newline='') as f:
+        rows = list(csv.DictReader(f, delimiter='\t'))
+    # 소문자 한 단어(and, our, we…)는 바닐라 UI 조각이라 문장 번역엔 방해 → 뺌
+    return [(re.compile(r'(?<![A-Za-z])' + re.escape(r['en']) + r'(?![A-Za-z])'), r) for r in rows
+            if not re.fullmatch(r'[a-z]+', r['en'])]
+
+
+def terms_for(text, glossary):
+    """묶음 영어에 나오는 용어 → 프롬프트 줄. 충돌(쓰임새가 갈림)은 후보 전부."""
+    out = []
+    for pat, r in glossary:
+        if pat.search(text):
+            out.append(f"{r['en']} => {r['candidates']}" if r['status'] == '충돌' else f"{r['en']} => {r['ko']}")
+    return out
+
+
+def check(en, ko, glossary_hits=()):
+    """자동 검사(결정 9 ①). 의심 사유 목록."""
+    why = []
+    if sorted(VAR.findall(en)) != sorted(VAR.findall(ko)):
+        why.append('변수')
+    if COLOR.findall(en) != COLOR.findall(ko):
+        why.append('색상 코드')
+    if en.count('\\n') != ko.count('\\n'):
+        why.append('줄바꿈')
+    if en.count('¤') != ko.count('¤'):
+        why.append('¤')
+    try:
+        ko_encode(ko)
+    except UnicodeEncodeError:
+        why.append('CP949 불가 글자')
+    rest = COLOR.sub('', VAR.sub('', ko)).replace('\\n', '')
+    if WORD.search(rest):
+        why.append('영어 잔존')
+    for r in glossary_hits:
+        if ' ' not in r['en']:
+            continue  # 한 단어(War, King…)는 문장에서 평범한 뜻으로도 쓰여 오탐이 많음 → 여러 단어 용어만 검사
+        cands = [r['ko']] + re.findall(r'(?:^| / )([^/(]+)\(', r['candidates'])
+        if not any(c.strip() and c.strip().replace(' ', '') in ko.replace(' ', '') for c in cands):
+            why.append(f"용어 {r['en']}")
+    return why
+
+
+def call(model, batch, terms):
+    prompt = ('Glossary:\n' + '\n'.join(terms) + '\n\n' if terms else '') + json.dumps(batch, ensure_ascii=False)
+    t = time.time()
+    p = subprocess.run(['claude', '-p', '--model', model, '--tools', '', '--no-session-persistence',
+                        '--setting-sources', '', '--strict-mcp-config', '--system-prompt', RULES,
+                        '--output-format', 'json', '--json-schema', SCHEMA],
+                       input=prompt, capture_output=True, text=True, cwd='/tmp')
+    d = json.loads(p.stdout)
+    assert not d.get('is_error'), d.get('result')
+    u = d['usage']
+    return d['structured_output']['t'], {'sec': round(time.time() - t, 1), 'in': u['input_tokens'] + u['cache_creation_input_tokens']
+                                          + u['cache_read_input_tokens'], 'out': u['output_tokens'], 'usd': d['total_cost_usd']}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('csv')
+    ap.add_argument('--model', default='sonnet')
+    ap.add_argument('--out')
+    a = ap.parse_args()
+
+    loc = os.path.join(GFM, 'GFM', 'localisation')
+    files = {n: open(os.path.join(loc, n), 'rb').read() for n in os.listdir(loc) if n.endswith('.csv')}
+    assert a.csv in files, a.csv
+    tm_path = os.path.join(TM, 'localisation', a.csv[:-4] + '.tsv')
+    tm = {r['key']: r for r in read_tm(tm_path)} if os.path.exists(tm_path) else {}
+    todo = {k: english(en) for (n, k), en in first_read(files).items()
+            if n == a.csv and not is_blank(en) and re.search(rb'[A-Za-z]', re.sub(rb'\$[^$]+\$', b'', en))  # 글자 없음·변수만 있는 줄은 영어 그대로
+            and (k not in tm or tm[k]['hash'] != en_hash(en))}
+    hashes = {k: en_hash(en) for (n, k), en in first_read(files).items() if n == a.csv}
+    print(f'{a.csv}: 번역 대상 {len(todo)}줄, 모델 {a.model}')
+
+    out_dir = a.out or None
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+        res_path, flag_path = os.path.join(out_dir, a.csv[:-4] + '.tsv'), os.path.join(out_dir, 'flags.tsv')
+        results = {}
+    glossary = load_glossary()
+    flags, usage = [], []
+
+    keys = list(todo)
+    while keys:
+        batch, size = {}, 0
+        while keys and len(batch) < BATCH_LINES and (not batch or size + len(todo[keys[0]]) <= BATCH_CHARS):
+            k = keys.pop(0)
+            batch[k] = todo[k]
+            size += len(todo[k])
+        text = '\n'.join(batch.values())
+        terms = terms_for(text, glossary)
+        ko, u = call(a.model, batch, terms)
+        usage.append(u)
+        print(f'  묶음 {len(usage)}: {len(batch)}줄 {size}자, 용어 {len(terms)}개 → {u}')
+        for k, en in batch.items():
+            t = ko.get(k)
+            if t is None:
+                flags.append((a.csv, k, '응답 누락'))
+                continue
+            hits = [r for pat, r in glossary if pat.search(en)]
+            flags += [(a.csv, k, w) for w in check(en, t, hits)]
+            row = {'key': k, 'hash': hashes[k], 'status': '기계', 'source': f'claude-{a.model}', 'ko': t}
+            if out_dir:
+                results[k] = row
+            else:
+                tm[k] = row
+        # 묶음마다 저장 → 끊겨도 이어서 실행
+        if out_dir:
+            write_tm(res_path, list(results.values()))
+        else:
+            write_tm(tm_path, list(tm.values()))
+
+    if not out_dir:
+        flag_path = os.path.join(TM, 'flags.tsv')
+        old = []
+        if os.path.exists(flag_path):
+            with open(flag_path, encoding='utf-8', newline='') as f:
+                old = [r for r in csv.reader(f, delimiter='\t')][1:]
+        done = {(a.csv, k) for k in todo}
+        flags = [tuple(r) for r in old if (r[0], r[1]) not in done] + flags
+    with open(flag_path, 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f, delimiter='\t', lineterminator='\n')
+        w.writerow(['file', 'key', 'reason'])
+        w.writerows(flags)
+    total = {x: round(sum(u[x] for u in usage), 4) for x in ('sec', 'in', 'out', 'usd')}
+    summary = f'{a.csv} {a.model}: {len(todo)}줄, 묶음 {len(usage)}, 합계 {total}, 의심 {len({f[1] for f in flags if f[0] == a.csv})}줄'
+    print(summary)
+    if out_dir:
+        open(os.path.join(out_dir, 'usage.txt'), 'w', encoding='utf-8').write(summary + '\n')
+
+
+def _selftest():
+    assert check('Hello $COUNTRY$', '$COUNTRY$ 안녕') == []
+    assert check('§YWar§W begins $X$', '§Y전쟁§W 시작') == ['변수']
+    assert check('§YWar§W', '전쟁') == ['색상 코드']
+    assert check('a\\nb', '가나') == ['줄바꿈']
+    assert check('The King', '그 King') == ['영어 잔존']
+    assert check('The King', '그 왕', [{'en': 'King', 'ko': '폐하', 'candidates': ''}]) == []  # 한 단어는 검사 안 함
+    r = {'en': 'The Fascist Faction', 'ko': '파시스트당', 'candidates': '파시스트당(80: A) / 파시스트(1: B)'}
+    assert check('The Fascist Faction rises', '파시스트 세력이 부상', [r]) == []  # 후보 '파시스트' 포함
+    assert check('The Fascist Faction rises', '극우 세력이 부상', [r]) == ['용어 The Fascist Faction']
+
+
+if __name__ == '__main__':
+    _selftest()
+    main()
