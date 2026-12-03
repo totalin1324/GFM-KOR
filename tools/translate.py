@@ -25,6 +25,7 @@ Input: JSON object {key: English}. Output: the same keys, each with its Korean t
 Rules:
 - Keep these exactly as they are: $VARIABLE$ tokens, the color codes § + one character (e.g. §Y, §W, §!), the literal two characters \\n, and ¤.
 - Event descriptions and longer sentences use the formal 합니다 style, like the existing Korean translation. Titles and short labels are noun phrases.
+- Country adjective variables ($X_ADJ$, e.g. $FROMCOUNTRY_ADJ$) render in Korean as "프랑스령" ("French territory"), which reads wrongly in most sentences. Keep $X_ADJ$ only when it names a colony or territory of that country (e.g. $COUNTRY_ADJ$ Burundi -> $COUNTRY_ADJ$ 부룬디 = 프랑스령 부룬디). Otherwise replace it with the country name variable without _ADJ (e.g. $FROMCOUNTRY_ADJ$ diplomats -> $FROMCOUNTRY$ 외교관들, $COUNTRY_ADJ$ government -> $COUNTRY$ 정부).
 - After a $VARIABLE$ whose final consonant is unknown, write particles as 이(가), 은(는), 을(를), 와(과), (으)로.
 - Spacing follows standard Korean orthography (표준 맞춤법).
 - The glossary comes from the vanilla Korean game UI. Use a term when the English is used as that game term; ignore it when the word is used in its ordinary sense. When a term lists several candidates, pick the one that fits how the word is used in that sentence (e.g. a party name vs an ideology).
@@ -65,7 +66,7 @@ def terms_for(text, glossary):
 def check(en, ko, glossary_hits=()):
     """자동 검사(결정 9 ①). 의심 사유 목록."""
     why = []
-    if sorted(VAR.findall(en)) != sorted(VAR.findall(ko)):
+    if sorted(set(v.replace('_ADJ$', '$') for v in VAR.findall(en))) != sorted(set(v.replace('_ADJ$', '$') for v in VAR.findall(ko))):  # _ADJ → 나라 이름 변수로 바꿔 씀
         why.append('변수')
     if COLOR.findall(en) != COLOR.findall(ko):
         why.append('색상 코드')
@@ -89,11 +90,11 @@ def check(en, ko, glossary_hits=()):
     return why
 
 
-def call(model, batch, terms):
+def call(model, batch, terms, rules=RULES):
     prompt = ('Glossary:\n' + '\n'.join(terms) + '\n\n' if terms else '') + json.dumps(batch, ensure_ascii=False)
     t = time.time()
     p = subprocess.run(['claude', '-p', '--model', model, '--tools', '', '--no-session-persistence',
-                        '--setting-sources', '', '--strict-mcp-config', '--system-prompt', RULES,
+                        '--setting-sources', '', '--strict-mcp-config', '--system-prompt', rules,
                         '--output-format', 'json', '--json-schema', SCHEMA],
                        input=prompt, capture_output=True, text=True, cwd='/tmp')
     d = json.loads(p.stdout)
@@ -182,6 +183,7 @@ def _selftest():
     assert check('Hello $COUNTRY$', '$COUNTRY$ 안녕') == []
     assert check('§YWar§W begins $X$', '§Y전쟁§W 시작') == ['변수']
     assert check('§YWar§W', '전쟁') == ['색상 코드']
+    assert check('$FROMCOUNTRY_ADJ$ diplomats', '$FROMCOUNTRY$ 외교관들') == []
     assert check('a\\nb', '가나') == ['줄바꿈']
     assert check('The King', '그 King') == ['영어 잔존']
     assert check('The King', '그 왕', [{'en': 'King', 'ko': '폐하', 'candidates': ''}]) == []  # 한 단어는 검사 안 함

@@ -45,7 +45,7 @@
 
 ## 바로 다음 할 일
 - 시작 시 GFM 원격 새 커밋 확인·보고
-- **5단계**: 설계 `docs/step5-design.md`, 도구 `tools/translate.py`(`--out`이면 저장소 안 건드림). `00_HPM_events.csv`로 Sonnet·Opus 비교 측정 완료(저장소엔 아직 안 넣음) → 사용자 모델 선택 대기 → 저장소 반영·빌드·게임 확인
+- **5단계**: 설계 `docs/step5-design.md`, 도구 `tools/translate.py`(Opus 확정). `00_HPM_events.csv` 133줄 저장소 반영·게임 확인 완료. 형용사 규칙 추가 후 27줄 재번역(게임 미반영). 다음: 2차 검토 붙이기 → 나머지 CSV 번역 / 지방 이름 바꾸기 저장 방식 설계(빌드 때 스크립트에 CP949 한글 직접) / 디시 문장의 "~령" 개수 확인 / 지방 창 "Culture" 등 영어 UI는 남은 CSV 번역에 포함
 - 추천 effort: **high** (설계 단계)
 
 ## 참고

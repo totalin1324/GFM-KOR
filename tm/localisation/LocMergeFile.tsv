@@ -1761,7 +1761,7 @@ book_burning	db614a82801f	가져옴	dc20166	분서
 book_burning_desc	c8e166793f99	가져옴	dc20166	우리는 불온한 문학을 불태워 위험한 사상의 확산을 저지했습니다.
 relentless_progress	a3de8998faf2	가져옴	dc20166	거침없는 진보
 relentless_progress_desc	0b3b59b84f7c	가져옴	dc20166	우리 사회에서 진보가 빠르게 일어나고 있으며 사회주의 사상이 국가의 구석구석으로 전달되고 있습니다.
-PROV2092	1d9794eaf885	가져옴	dc20166	보포르
+PROV2092	1d9794eaf885	기계	claude-opus	클레인로
 SPA_492	7ab33d82843f	가져옴	dc20166	바스크-아라곤
 SPA_495	36bf66ff0953	가져옴	dc20166	아라곤
 financial_services	7c49bc080734	가져옴	dc20166	금융서비스
@@ -2510,7 +2510,7 @@ EVT131710OPTA	c61f3ec60cd4	가져옴	dc20166	우려스러운 소식이군요.
 EVTNAME146198	377762c95d37	가져옴	dc20166	왈롱 통합
 EVTDESC146198	7af78888316f	가져옴	dc20166	옛 왈롱 땅을 정복함에 따라 우리 영토의 다른 곳에 적용되는 통합 정책을 시행할 때입니다. 결국 우리는 모두 프랑스인입니다.
 EVT146198OPTA	0a7e4d1489fc	가져옴	dc20166	훌륭합니다.
-PROV1180	e4c95b634034	가져옴	dc20166	타이즈
+PROV1180	e4c95b634034	기계	claude-opus	마리브
 EVTNAME6016856	a9ed2e1ff978	가져옴	dc20166	$FROMCOUNTRY$ 를 종속화하시겠습니까?
 EVTDESC6016856	33ad9347b151	가져옴	dc20166	어떤 국가를 종속화할지 선택하십시오.\n\n?참고: 여러 국가를 선택해도 가장 먼저 선택한 국가만 종속화됩니다. 시스템을 속이려 하지 마십시오!?
 EVT6016856OPTA	5397e0583f14	가져옴	dc20166	예

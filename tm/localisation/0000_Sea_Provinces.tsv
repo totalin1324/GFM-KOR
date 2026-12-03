@@ -17,7 +17,7 @@ PROV2758	fae426497914	가져옴	dc20166	가베스만
 PROV2757	c1f90361df1f	가져옴	dc20166	나폴리만
 PROV2751	5617ba89acf0	가져옴	dc20166	리구리아해
 PROV2749	79f4a5f7b5e4	가져옴	dc20166	리옹만
-PROV2750	9b7261ec1f68	가져옴	dc20166	코트다쥐르
+PROV2750	9b7261ec1f68	기계	claude-opus	사르데냐해
 PROV2752	fed3e721b0a0	가져옴	dc20166	마요르카만
 PROV2755	9c064037ff0a	가져옴	dc20166	봉곶
 PROV2754	bd761652be6b	가져옴	dc20166	바르바리해안
@@ -47,7 +47,7 @@ PROV2709	112eabd352fb	가져옴	dc20166	리가만
 PROV2710	72c78f439ccc	가져옴	dc20166	남발트해
 PROV2832	2a774bd082d6	가져옴	dc20166	타타르해협
 PROV2711	7e0979cfa64a	가져옴	dc20166	외레순해협
-PROV2833	1c52ed60cb87	가져옴	dc20166	아무르 삼각주
+PROV2833	1c52ed60cb87	기계	claude-opus	오호츠크 해안
 PROV2835	f8d7752378f0	가져옴	dc20166	코멘스코이예만
 PROV2834	8aab0cb702c2	가져옴	dc20166	야얀만
 PROV2836	e345dc86a228	가져옴	dc20166	캄차카해안
@@ -91,7 +91,7 @@ PROV2725	a7e214646d57	가져옴	dc20166	영국해협
 PROV2724	42aaca5288e6	가져옴	dc20166	도버해협
 PROV2723	5efd8f37ae7c	가져옴	dc20166	도거뱅크
 PROV2877	c20cfc3ebe1f	가져옴	dc20166	북태즈메이니아해
-PROV2732	50c9b10225ac	가져옴	dc20166	타인
+PROV2732	50c9b10225ac	기계	claude-opus	실버피트
 PROV3133	b72a0081f0b3	가져옴	dc20166	프리빌로프제도
 PROV2733	4a473c09d896	가져옴	dc20166	포스만
 PROV2881	2400d7a00da3	가져옴	dc20166	남극해
@@ -120,12 +120,12 @@ PROV2813	dcc58b54219b	가져옴	dc20166	카리마타해협
 PROV2801	394211299160	가져옴	dc20166	말라카해협
 PROV2809	7b99d7da605f	가져옴	dc20166	티모르해
 PROV2856	c3d1f2cae490	가져옴	dc20166	팔라우섬
-PROV2798	96450b2be0f4	가져옴	dc20166	이라와디 삼각주
+PROV2798	96450b2be0f4	기계	claude-opus	마르타반만
 PROV2800	93c453a2daa0	가져옴	dc20166	메르귀제도
 PROV2802	efc2df8858e0	가져옴	dc20166	니코바르섬
 PROV2799	d215772a870e	가져옴	dc20166	안다만해
 PROV2858	1bc710db8c89	가져옴	dc20166	빌리안해협
-PROV2817	2faef285e916	가져옴	dc20166	메콩 삼각주
+PROV2817	2faef285e916	기계	claude-opus	시암만 남부
 PROV2818	802554f74f4f	가져옴	dc20166	시암만
 PROV2815	8e0d6c7d2019	가져옴	dc20166	말레이해
 PROV2814	e64ac3589cc4	가져옴	dc20166	조호르해협
