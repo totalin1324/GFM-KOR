@@ -10,6 +10,7 @@
 - GitHub `totalin1324/GFM-KO`에 origin 추가, `main` push. `laptop` 브랜치(공통 이력 없음)의 보고서만 `docs/laptop-check-2026-12-03.md`로 가져옴(merge 안 함)
 - 보고서 반영(plan.md): 저장소 단위 (파일, 키), 해시 기준 `a18eb5f4` + 이후 변경은 "변경됨", 중복 키는 먼저 읽힌 쪽만(정황 근거), localisation replace_path 없음, 0단계 추가 시험 3가지, 파일별 인코딩 판별, 스크립트 문장 13,585건 / 바이트 문제 363줄, 6단계는 사실상 events만, 8단계는 과거→최신 재빌드로 시험
 - 0단계 추가 시험 완료 — 결과는 plan.md 0단계 칸. 요점: CSV 키 경유 한글은 `§` 색상 포함 정상, 스크립트 직접 한글은 깨짐(튕김은 재현 안 됨), 중복 키 먼저 읽힌 쪽 우선 + 바이트 순, 게임에 한패 CSV 없음, 악센트 글자 사라짐
+- 결정 8~12 확정(plan.md 결정 칸): 저장소에 스크립트 문장도, 스크립트는 기계 번역 후 사용자 검수, 장군·제독 이름 제외, 폰트 연결 0단계 방식, 모드 이름 `GFM_KO`
 - 시험 파일 8개는 사용자 지시로 삭제함(세션 3의 `localisation/zz_gfmko_test.csv`는 남김): `events/zz_gfmko_1_accent.txt`, `zz_gfmko_2_korean.txt`, `zz_gfmko_3_color.txt`, `zz_gfmko_4_csv.txt`, `localisation/zz_ord1.csv`, `zzm_ord2.csv`, `zzN_ord3.csv`, `zz_gfmko_test2.csv`
 
 ## 하던 일 (세션 3)
@@ -28,16 +29,14 @@
 - 커밋: `5237933` (첫 커밋: .gitignore, plan.md, HANDOFF.md, status.md)
 
 ## 막힌 곳
-- 유캎 바닐라 한패 `.7z` 압축 해제 못 함: `pip install py7zr`가 권한에서 거부됨. 7z 도구 없음
+- ~~유캎 바닐라 한패 `.7z` 압축 해제~~ → 사용자가 `sources/Victoria 2 HOD KOR 141211/`에 풀어 둠 (2026-12-03)
 - 로딩 문구 키를 "로그 문구 접두 매칭"으로 찾다가 잘린 로그 문자열 때문에 무관한 줄(텍사스 이벤트 등) 수십 개가 영어로 바뀜 → CSV 원복 후 키 명시 목록으로 재적용. 문구 매칭 방식은 쓰지 말 것
 - 디시 `text.csv`·`00_GSG_countries.csv`는 CP949로 엄격 디코딩이 안 됨(섞인 바이트) → 파일 단위가 아니라 줄 단위 바이트 처리 필요
 - 시험용 조립 스크립트(`overlay.py`, `loading_en.py`)는 세션 scratchpad에만 있음(저장소에 없음, 사라질 수 있음). 내용은 위 사실로 재현 가능
 
 ## 답 안 한 질문
-- 1단계(번역 저장소)를 바로 진행할지
 - 구현/검토 세션 분리: 검토 세션을 띄울지 (띄우면 이 세션 이름 `gfm-ko-fb`로 SendMessage 연결. 2단계부터 권장)
 - 배포 방식: 패처 vs 완성본 (배포 직전에 정하기로 함)
-- 7z 도구 설치/허용 여부 (바닐라 한패의 폰트 처리 확인용, 급하지 않음)
 - 미확인 게임 화면: 로딩 문구 영어 표시, 원장(ledger) — 다음 게임 실행 때
 
 ## 바로 다음 할 일
