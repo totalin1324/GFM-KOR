@@ -1,6 +1,15 @@
 # HANDOFF — GFM 한글화
 
-마지막 갱신: 2026-12-02 (세션 3 종료). 상태 요약 `docs/status.md`, 계획 `docs/plan.md`. 세션 1~3 상세 기록은 커밋 `5237933`의 이 파일.
+마지막 갱신: 2026-12-03 (세션 4). 상태 요약 `docs/status.md`, 계획 `docs/plan.md`. 세션 1~3 상세 기록은 커밋 `5237933`의 이 파일.
+
+## 작업 기준 커밋
+- **GFM `13d3b4df`** ("A master-only change", 2026-12-03, `git pull`로 받은 최신). 노트북 보고서 기준 `5a686e09`에서 바뀐 것은 `GFM More Cultures/decisions/MC_Setup.txt` 3줄뿐 → 보고서 수치 그대로 유효
+- 원문 해시 기준("가져옴"): `a18eb5f4` (2026-05-28). `git fetch --shallow-since=2026-05-01`로 이력 확보(593 커밋), `a18eb5f4`가 `13d3b4df`의 조상임 확인
+
+## 세션 4 (2026-12-03)
+- GitHub `totalin1324/GFM-KO`에 origin 추가, `main` push. `laptop` 브랜치(공통 이력 없음)의 보고서만 `docs/laptop-check-2026-12-03.md`로 가져옴(merge 안 함)
+- 보고서 반영(plan.md): 저장소 단위 (파일, 키), 해시 기준 `a18eb5f4` + 이후 변경은 "변경됨", 중복 키는 먼저 읽힌 쪽만(정황 근거), localisation replace_path 없음, 0단계 추가 시험 3가지, 파일별 인코딩 판별, 스크립트 문장 13,585건 / 바이트 문제 363줄, 6단계는 사실상 events만, 8단계는 과거→최신 재빌드로 시험
+- 게임 `localisation/` 간이 확인(읽기만): CSV 22개, 확인한 3개는 CP949 디코딩 실패 → 영어로 보임. 0단계에서 최종 확인
 
 ## 하던 일 (세션 3)
 - plan.md **0단계 실현 가능성 시험 완료**. 게임 `mod/GFM_KO_TEST` + `GFM_KO_TEST.mod`(런처 이름 "GFM KO Test", user_dir 분리, 약 555MB). 구성: 최신 GFM 사본 + 디시 20166 폰트 전부 + 디시 CSV 110개 + 최신 `core.gfx`에 디시 폰트 매핑만 이름 기준 적용(38개) + 이벤트 `54543342` 키 치환 + `localisation/zz_gfmko_test.csv`
@@ -31,9 +40,10 @@
 - 미확인 게임 화면: 로딩 문구 영어 표시, 원장(ledger) — 다음 게임 실행 때
 
 ## 바로 다음 할 일
+- 0단계 추가 시험(plan.md 0단계: 제목 3종, 중복 키 정렬, 게임 한패 CSV) — 게임 폴더 쓰기라 사용자 확인 후
 - **plan.md 1단계: 번역 저장소** — 저장소 형식(키, 영어 원문 해시, 한글, 상태, 출처) 정하고 디시 20166 CSV를 상태 "가져옴"으로 들여온 뒤 최신 GFM과 키 대조해 번역됨/영어/누락 개수 보고. CSV는 줄 단위 바이트 처리, 머리줄 주의
 - 추천 effort: **high** (저장소 형식 설계가 이후 단계 전부에 영향)
 
 ## 참고
-- 폴더: 프로젝트 `~/projects/GFM-KO`(`sources/`는 git 제외: 디시 20166·20163 zip, 유캎 한패 7z), GFM 원본 `~/projects/Greater-Flavor-Mod`(커밋 `3f706937`, shallow), 게임 `/mnt/c/Program Files (x86)/Victotria II`(철자 그대로), 게임 로그 `/mnt/c/Users/jh511/OneDrive/Documents/Paradox Interactive/Victoria II/GFM_KO_TEST/logs/`
+- 폴더: 프로젝트 `~/projects/GFM-KO`(`sources/`는 git 제외: 디시 20166·20163 zip, 유캎 한패 7z), GFM 원본 `~/projects/Greater-Flavor-Mod`(작업 기준 `13d3b4df`, 2026-05-01 이후 이력), 게임 `/mnt/c/Program Files (x86)/Victotria II`(철자 그대로), 게임 로그 `/mnt/c/Users/jh511/OneDrive/Documents/Paradox Interactive/Victoria II/GFM_KO_TEST/logs/`
 - 게임 `mod/GFM`(원본 사본)은 건드리지 않음. 게임 폴더에 쓰기 전 사용자 확인
