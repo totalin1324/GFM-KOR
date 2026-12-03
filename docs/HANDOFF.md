@@ -10,7 +10,7 @@
 - GitHub `totalin1324/GFM-KO`에 origin 추가, `main` push. `laptop` 브랜치(공통 이력 없음)의 보고서만 `docs/laptop-check-2026-12-03.md`로 가져옴(merge 안 함)
 - 보고서 반영(plan.md): 저장소 단위 (파일, 키), 해시 기준 `a18eb5f4` + 이후 변경은 "변경됨", 중복 키는 먼저 읽힌 쪽만(정황 근거), localisation replace_path 없음, 0단계 추가 시험 3가지, 파일별 인코딩 판별, 스크립트 문장 13,585건 / 바이트 문제 363줄, 6단계는 사실상 events만, 8단계는 과거→최신 재빌드로 시험
 - 0단계 추가 시험 완료 — 결과는 plan.md 0단계 칸. 요점: CSV 키 경유 한글은 `§` 색상 포함 정상, 스크립트 직접 한글은 깨짐(튕김은 재현 안 됨), 중복 키 먼저 읽힌 쪽 우선 + 바이트 순, 게임에 한패 CSV 없음, 악센트 글자 사라짐
-- 시험 파일(게임 `mod/GFM_KO_TEST` 안, 정리 대기): `events/zz_gfmko_1_accent.txt`, `zz_gfmko_2_korean.txt`, `zz_gfmko_3_color.txt`, `zz_gfmko_4_csv.txt`, `localisation/zz_ord1.csv`, `zzm_ord2.csv`, `zzN_ord3.csv`, `zz_gfmko_test2.csv`
+- 시험 파일 8개는 사용자 지시로 삭제함(세션 3의 `localisation/zz_gfmko_test.csv`는 남김): `events/zz_gfmko_1_accent.txt`, `zz_gfmko_2_korean.txt`, `zz_gfmko_3_color.txt`, `zz_gfmko_4_csv.txt`, `localisation/zz_ord1.csv`, `zzm_ord2.csv`, `zzN_ord3.csv`, `zz_gfmko_test2.csv`
 
 ## 하던 일 (세션 3)
 - plan.md **0단계 실현 가능성 시험 완료**. 게임 `mod/GFM_KO_TEST` + `GFM_KO_TEST.mod`(런처 이름 "GFM KO Test", user_dir 분리, 약 555MB). 구성: 최신 GFM 사본 + 디시 20166 폰트 전부 + 디시 CSV 110개 + 최신 `core.gfx`에 디시 폰트 매핑만 이름 기준 적용(38개) + 이벤트 `54543342` 키 치환 + `localisation/zz_gfmko_test.csv`
@@ -42,7 +42,6 @@
 
 ## 바로 다음 할 일
 - 작업 시작 시 GFM 원격에 새 커밋이 있는지 먼저 확인·보고 (pull은 사용자 확인 후)
-- 악센트 처리 결정(status.md 미정)
 - **plan.md 1단계: 번역 저장소** — 저장소 형식(키, 영어 원문 해시, 한글, 상태, 출처) 정하고 디시 20166 CSV를 상태 "가져옴"으로 들여온 뒤 최신 GFM과 키 대조해 번역됨/영어/누락 개수 보고. CSV는 줄 단위 바이트 처리, 머리줄 주의
 - 추천 effort: **high** (저장소 형식 설계가 이후 단계 전부에 영향)
 
