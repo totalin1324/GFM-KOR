@@ -257,7 +257,7 @@ Administration:	행정:	바닐라		0	TECHNOLOGYVIEW_ADMINISTRATION
 Administrative Efficiency	행정 효율	바닐라		2	MODIFIER_ADMINISTRATIVE_EFFICIENCY
 Administrative Mapmode	행정 지도	바닐라		1	MAPMODE_8
 Admiral	제독	바닐라		2	ADMIRAL MILITARY_ADMIRAL_TOOLTIP
-Admirals:	장군:	바닐라		1	MILITARY_ADMIRALS_LABEL
+Admirals:	제독:	검수		1	MILITARY_ADMIRALS_LABEL
 Admit Hegemony	패권의 인용	바닐라		1	unification_humiliate_cb_short
 Adolph Wagner	아돌프 바그너	바닐라		1	adolph_wagner
 Adopt 'Die Stem'	"""남아프리카의 외침""을 국가로 제정"	바닐라		1	adopt_die_stem_title
@@ -2503,7 +2503,7 @@ Gemena	게메나	바닐라		0	PROV1995
 General	장군	바닐라		2	GENERAL MILITARY_GENERAL_TOOLTIP
 General Strikes	총 파업	바닐라		1	general_strikes
 General's Aide	부관 출신	바닐라		0	generals_aide
-Generals:	제독:	바닐라		1	MILITARY_GENERALS_LABEL
+Generals:	장군:	검수		1	MILITARY_GENERALS_LABEL
 Generous Subsidies	높은 보조금	바닐라		1	good_subsidies
 Genetics: Heredity	유전학: 유전	바닐라		2	genetics:_heredity
 Geneva	제네바	바닐라		0	PROV607
