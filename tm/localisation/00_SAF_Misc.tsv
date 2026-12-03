@@ -331,3 +331,16 @@ cape_qualified_franchise_title	398990d7e87a	가져옴	dc20166	케이프 유자�
 cape_qualified_franchise_desc	431201332e94	가져옴	dc20166	1838년 케이프 식민지에서는 법이 인종이나 색깔에 따라 차별해서는 안 된다는 판결이 이미 내려졌습니다. 그러나 케이프 유자격 투표권은 $YEAR$년 케이프 식민지가 대의 정부를 승인받고 첫 의회를 선출하면서 등장했습니다. 이는 당시 기준 25파운드라는 비교적 적은 금액을 증명할 수 있는 사람들에게 투표권을 부여하여, 남아프리카 인구 대다수에게 투표권을 주고 최빈곤층만 제외하도록 했습니다.
 EVTNAME18531887	07f57894912a	가져옴	dc20166	인종주의의 발흥
 EVTDESC18531887	474fedfda39a	가져옴	dc20166	1853년부터 현재 웨스턴 케이프로 알려진 케이프 식민지는 피부색에 관계없이 모든 남성에게 참정권을 부여하는 대의 민주주의를 실시했습니다. 그러나 1887년부터 영국 식민주의자들은 흑인 투표를 방해하기 위해 투표법을 변경하기 시작했습니다. 백인 인구 사이에서 인종주의가 심화되고 있는 것으로 보이며, 그들의 요구에 응하지 않으면 분노를 살 수도 있습니다.
+SAF	c0fba6519738	기계	claude-opus	남아프리카 공화국
+SAF_ADJ	393913a3ff5a	기계	claude-opus	남아프리카
+SAF_absolute_monarchy	019ec92bf514	기계	claude-opus	아프리카너 왕국
+SAF_absolute_monarchy_ADJ	c313722ce5e1	기계	claude-opus	아프리카너
+SAF_prussian_constitutionalism	019ec92bf514	기계	claude-opus	아프리카너 왕국
+SAF_prussian_constitutionalism_ADJ	c313722ce5e1	기계	claude-opus	아프리카너
+SAF_hms_government	019ec92bf514	기계	claude-opus	아프리카너 왕국
+SAF_hms_government_ADJ	c313722ce5e1	기계	claude-opus	아프리카너
+SAF_absolute_empire	76c86b857b92	기계	claude-opus	남아프리카 연방
+SAF_semi_constitutional_empire	76c86b857b92	기계	claude-opus	남아프리카 연방
+SAF_constitutional_empire	76c86b857b92	기계	claude-opus	남아프리카 연방
+SAF_democracy_ADJ	5a8df3111af2	기계	claude-opus	보어
+SAF_presidential_dictatorship_ADJ	5a8df3111af2	기계	claude-opus	보어

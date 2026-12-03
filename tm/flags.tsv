@@ -1,2 +1,59 @@
 file	key	reason
 00_HPM_events.csv	EVTDESC90909	용어 Port Arthur
+0000Trigori_text.csv	CZH_radical	영어 잔존
+0000_GFM_Deer.csv	IRANANTHEMDESC	검토: Royal Salute는 왕에게 바치는 경례·인사의 뜻인데 '왕실 예포'(대포를 쏘는 의례)로 옮겨 곡의 성격을 오해하게 함 → '왕실 경례'(또는 '왕실 인사')
+000_HPM_Misc.csv	PROV2053	검토: Tete는 용어집에 따라 '테테'로 표기해야 하는데 '테트'로 잘못 옮김 → '테테'
+000_HPM_Misc.csv	PROV2002	검토: Malanje는 용어집에 따라 '말란제'로 표기해야 하는데 '말란지'로 잘못 옮김 → '말란제'
+000_persia_map.csv	PROV1205	검토: Kyzyl은 용어집에서 '키질'인데 '크질수'로 옮겨 같은 지명인 PROV1190(키질수)과 불일치 → '키질수'
+00_HPM_map.csv	PROV2693	검토: 용어집에 Essey는 '예세이'로 정해져 있는데 '에세이'로 표기됨 → '예세이'
+00_UncivReforms.csv	ddt	영어 잔존
+00_UncivReforms.csv	LCT_fascist	영어 잔존
+01_HGC_events.csv	EVTDESC500000	검토: Congress Poland(빈 회의에서 성립한 '의회 왕국')를 '폴란드 입헌왕국'으로 옮겨 의미가 달라졌으므로 → '폴란드 의회 왕국'(콩그레스 폴란드)
+0_Names.csv	RME_XKM	영어 잔존
+Colonial_country_names.csv	ACA_colonial_company	용어 Dominion of
+Colonial_country_names.csv	XIN_colonial_company_3	검토: Shinkyo는 일본어로 신경(新京, 長春)을 가리키는데 '신장'(新疆, 신장 위구르)으로 오역 → '신쿄 자치정부' 또는 '신경 자치정부'
+FlavoursMod_decisions.csv	kpm_shipping_desc	영어 잔존
+FlavoursMod_decisions.csv	establish_the_fuzhou_aresenal_desc	용어 Naval officers
+FlavoursMod_decisions.csv	ai_french_west_africa_desc	용어 West African
+FlavoursMod_decisions.csv	build_the_warsaw_vienna_railway_desc	CP949 불가 글자
+FlavoursMod_decisions.csv	build_the_warsaw_vienna_railway_desc	영어 잔존
+FlavoursMod_decisions.csv	ara_rivadavia_desc	영어 잔존
+FlavoursMod_decisions.csv	spanish_reconquest_vop_desc	영어 잔존
+FlavoursMod_decisions.csv	law_of_equality_desc	영어 잔존
+FlavoursMod_decisions.csv	german_west_africa_desc	용어 West African
+FlavoursMod_decisions.csv	clean_up_ai_eic_desc	용어 Sepoy Rebellion
+FlavoursMod_decisions.csv	papua_colony_title	용어 Occupation of
+FlavoursMod_decisions.csv	american_catholic_pop_growth_title	용어 Pop Growth
+FlavoursMod_decisions.csv	jules_ferry_laws_desc	영어 잔존
+FlavoursMod_decisions.csv	occupation_of_the_congo_title	용어 Occupation of
+FlavoursMod_decisions.csv	british_sierra_leone_title	용어 Occupation of
+FlavoursMod_decisions.csv	occupation_of_the_arabian_desert_title	용어 Occupation of
+FlavoursMod_decisions.csv	occupation_of_indonesia_title	용어 Occupation of
+FlavoursMod_decisions.csv	establish_bpm_oil_desc	영어 잔존
+FlavoursMod_decisions.csv	occupation_of_lake_balkhash_title	용어 Occupation of
+FlavoursMod_decisions.csv	conquest_of_the_kyzylkum_desert_title	용어 Occupation of
+FlavoursMod_decisions.csv	russian_army_reforms_desc	검토: 표트르 대제가 도입한 'military recruitment'(신병 징모제)를 '모병제'로 옮겨 징병제 도입 서술과 모순되고 뜻이 어긋남 → '징모제' 또는 '신병 징집제'
+FlavoursMod_decisions.csv	eastern_crisis_dismantle_ottomans_desc	검토: 원문은 '그리스정교 기독교인의 보호자의 보호자(protector of the Protector of Orthodox Christians)'인데 번역에서 한 겹이 누락됨 → '그리스정교 기독교인의 보호자를 보호하는 자로서'
+FlavoursMod_events.csv	EVTDESC60168151	영어 잔존
+FlavoursMod_events.csv	EVTDESC601681512	영어 잔존
+NAF.csv	EVTDESC44132223	용어 less than
+PagaesLoc.csv	EVTDESC600098	용어 Battle of
+PagaesLoc.csv	EVTDESC600104	용어 Battle of
+PagaesLoc.csv	EVTDESC600102	용어 Battle of
+PagaesLoc.csv	EVTDESC600118	용어 Battle of
+PagaesLoc.csv	EVTDESC600145	용어 Battle of
+PagaesLoc.csv	EVTDESC600145	용어 less than
+PagaesLoc.csv	EVTDESC600146	용어 Battle of
+PagaesLoc.csv	EVTDESC600147	용어 Battle of
+PagaesLoc.csv	EVTDESC600150	용어 Battle of
+PagaesLoc.csv	EVTDESC600160	용어 Battle of
+PagaesLoc.csv	chilean_sister_republic_desc	용어 Battle of
+PagaesLoc.csv	EVTDESC600223	용어 no longer be
+PagaesLoc.csv	sardinia_n_corsica_desc	영어 잔존
+PagaesLoc.csv	EVTDESC800924	용어 Battle of
+PagaesLoc.csv	restore_afrancesados_title	응답 누락
+PagaesLoc.csv	EVTDESC600280	용어 Battle of
+PagaesLoc.csv	EVTDESC801013	용어 is less than
+PagaesLoc.csv	EVTDESC801013	용어 less than
+PagaesLoc.csv	EVTDESC801048	용어 Orange River Convention
+PagaesLoc.csv	EVTDESC801087	줄바꿈

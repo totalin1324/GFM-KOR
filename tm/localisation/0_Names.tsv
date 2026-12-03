@@ -89,8 +89,8 @@ BARB_socialist_2	293bcd607d12	가져옴	dc20166	적색 상원
 BARB_socialist_3	ada6df2f8eeb	가져옴	dc20166	적색파
 BBD	93409af2f208	가져옴	dc20166	바베이도스
 BBD_ADJ	4ac349a359fa	가져옴	dc20166	바베이도스령
-BER	77c174dab983	가져옴	dc20166	베로다
-BER_ADJ	03fbf96ef08b	가져옴	dc20166	베로다령
+BER	5365cfd90fd3	기계	claude-opus	바로다
+BER_ADJ	1a9999d8c631	기계	claude-opus	바로다
 BGL	144f515616a6	가져옴	dc20166	바겔칸드
 BGL_ADJ	ba54a897fcd3	가져옴	dc20166	바겔칸드령
 BIJ	962e6b4e3acd	가져옴	dc20166	비자푸르
@@ -2931,3 +2931,8 @@ MGW_ADJ	bedf544bd60f	가져옴	dc20166	마긴다나오령
 LAR	a7f6aab017c5	가져옴	dc20166	라란투카
 LAR_absolute_monarchy	07eb28db1711	가져옴	dc20166	라란투카 왕국
 LAR_ADJ	a7f6aab017c5	가져옴	dc20166	라란투카령
+DAU	efb1a25b58d8	기계	claude-opus	도피네
+DAU_ADJ	efb1a25b58d8	기계	claude-opus	도피네
+HRE_fascist	e01b44f636a4	기계	claude-opus	국가사회주의 신성로마 노동자당
+PHA_ADJ	53f7da160740	기계	claude-opus	위
+RME_XKM	060643d56162	기계	claude-opus	XKM

@@ -862,3 +862,76 @@ benin_expedition_title	541127956be5	가져옴	dc20166	베냉 원정
 benin_expedition_desc	290a0b37dfe2	가져옴	dc20166	고무, 팜유, 상아가 풍부한 베냉 왕국은 니제르 코스트에서 우리의 가장 영향력 있는 무역 파트너입니다. 니제르 코스트 보호령의 부영사 헨리 갤웨이는 최근 자유 무역 조약을 체결하기 위해 그곳을 방문하여 그곳을 '죽음의 냄새가 나는 무분별한 야만의 장소'라고 묘사했습니다. 그러나 이 조약은 관세를 계속 요구한 베냉의 오바에 의해 즉시 파기되었습니다. 상인들이 이를 거부하자 그는 우리 보호령에 대한 무역을 차단하여 경제에 상당한 타격을 주었습니다. 대행 총영사 제임스 로버트 필립스는 오바를 축출하기 위해 왕국을 침공할 군대를 조직했습니다. 그러나 그들이 근처 마을에서 비무장 상태로 쉬고 있을 때 베냉군의 기습 공격으로 부대가 전멸당했습니다. 이제 런던 신문들의 헤드라인은 '베냉 학살'로 도배되어 있습니다. 이 극악무도한 행위를 복수하기 위한 조치가 취해져야 합니다.
 anglo_aro_war_title	a3f099e404da	가져옴	dc20166	앵글로-아로 전쟁
 anglo_aro_war_desc	c4b8bb10afa8	가져옴	dc20166	나이지리아 동부의 아로 연합은 우리 통치에 대한 마지막 저항 세력 중 하나입니다. 새로운 노예를 잡기 위한 우리 영토 외곽에 대한 약탈은 니제르 코스트 보호령의 안정에 위협이 되며 노예제의 악을 종식시키는 것은 우리의 도덕적 의무입니다. 니제르 코스트 보호령의 고등판무관 랄프 무어 경은 노예 약탈과 무역을 끝내고 영국 통치를 부과하여 기독교, 서구적 무역 및 정의를 전파하기 위해 침공할 것을 제안했습니다.
+treaty_of_cucuta_title	6db05d2dd615	기계	claude-opus	쿠쿠타 조약
+colombia_irredenta_title	05d7b223c67c	기계	claude-opus	미수복 콜롬비아
+colombian_central_america_title	f373a4b9c126	기계	claude-opus	콜롬비아령 중앙아메리카
+end_of_federation_title	fcef86d62346	기계	claude-opus	연방의 종말
+colombian_integration_title	899e5920ef13	기계	claude-opus	통합
+native_integration_ecuador_title	6e3c15c5ba02	기계	claude-opus	원주민 통합
+eject_sucre_title	9a814b6dbfe0	기계	claude-opus	볼리비아 정부 축출
+form_PBC_BOL_title	cc2cb2e40dc1	기계	claude-opus	페루-볼리비아 연합 결성
+form_PBC_PEU_title	cc2cb2e40dc1	기계	claude-opus	페루-볼리비아 연합 결성
+unite_with_chile_title	6382287d4670	기계	claude-opus	칠레와의 통합
+claim_antofagasta_title	5d9913013e7c	기계	claude-opus	안토파가스타 영유권 주장
+claim_cochinoca_title	85e0f9f5e3e0	기계	claude-opus	코치노카 영유권 주장
+legitimize_usca_title	3001add4f3cd	기계	claude-opus	중앙아메리카 합중국 정당화
+mexican_central_america_title	afaa6042d657	기계	claude-opus	멕시코령 중앙아메리카
+abolish_epirus_title	2a4ee0d4a25f	기계	claude-opus	에피루스 폐지
+legitimize_epirus_title	60f3f28168ba	기계	claude-opus	에피루스 정당화
+EPI_become_albania_title	8c93913ef355	기계	claude-opus	알바니아 수립
+EPI_claim_albania_title	bfb96b7e135c	기계	claude-opus	알바니아 영유권 주장
+demand_epirus_title	e6eccbad8aa3	기계	claude-opus	에피루스 요구
+ottoman_black_sea_title	547071c74829	기계	claude-opus	오스만령 흑해
+TUR_subjugate_egypt_title	9bf7951ce1d2	기계	claude-opus	이집트 복속
+greek_constantinople_title	ade0f53990e5	기계	claude-opus	그리스령 콘스탄티노폴리스
+greek_ionia_title	d2472b71d305	기계	claude-opus	그리스령 이오니아
+greek_nicaea_title	97d0ba25123b	기계	claude-opus	그리스령 니케아
+retreat_from_anatolia_title	833bf8875a9f	기계	claude-opus	아나톨리아에서의 철수
+appoint_venizelos_title	b51443c4fc69	기계	claude-opus	엘레프테리오스 베니젤로스 임명
+end_mamluk_iraq_title	6bdc4c2e920d	기계	claude-opus	이라크 맘루크 왕조 종식
+unite_caucasus_tribes_title	0323f36a31ec	기계	claude-opus	캅카스 부족 통합
+embrace_oromo_title	63a15300b043	기계	claude-opus	오로모 포용
+reorganize_new_zealand_title	24a143e17e8d	기계	claude-opus	뉴질랜드 영유권 주장
+PNJ_embrace_kashmiri_minority_title	a82620cee451	기계	claude-opus	카슈미르인 포용
+treaty_of_brescia_title	af7945083e53	기계	claude-opus	브레시아 조약
+refute_french_savoy_title	1db80b0a05c2	기계	claude-opus	프랑스의 영유권 주장 반박
+venetian_dalmatia_title	c0c8e19f23ad	기계	claude-opus	베네치아령 달마티아
+breslau_treaty_title	3dd5b2933c15	기계	claude-opus	브레슬라우 조약
+potsdam_treaty_title	1b5eabea9faf	기계	claude-opus	포츠담 조약
+czech_bohemia_title	67dbb542ead5	기계	claude-opus	체코의 보헤미아
+czech_moravia_title	01517cd17b21	기계	claude-opus	체코의 모라비아
+czech_opava_title	7a52bdc67ec6	기계	claude-opus	체코의 오파바
+czech_tesin_title	da47c5080c8e	기계	claude-opus	체코의 테신
+slovene_slovenia_title	88d9008ef1fc	기계	claude-opus	슬로베니아인의 슬로베니아
+german_carniola_title	67cbdf684cde	기계	claude-opus	독일의 크라인
+primus_inter_pares_title	777f30800664	기계	claude-opus	동등한 자 중 첫째
+tizenket_pont_title	ec04fb956403	기계	claude-opus	12개 조항
+dalmatian_patrimony_title	6fb7b6d5af0e	기계	claude-opus	달마티아 해안
+king_of_rama_title	b3f098a146d7	기계	claude-opus	라마 국왕
+king_of_galicia_title	826814a67cd0	기계	claude-opus	갈리시아 국왕
+croatian_compromise_title	ed763be0476f	기계	claude-opus	크로아티아 타협
+buda_pest_title	4b1167e976c7	기계	claude-opus	부다페스트
+hungarian_slovakia_title	cce1d78dd2d6	기계	claude-opus	헝가리의 슬로바키아
+hungarian_north_transylvania_title	dc19b4643d17	기계	claude-opus	헝가리의 북트란실바니아
+hungarian_south_transylvania_title	6d6d5bde871b	기계	claude-opus	헝가리의 남트란실바니아
+hungarian_banat_title	0faefa45a5df	기계	claude-opus	헝가리의 바나트
+serbian_vojvodina_title	baee5013b015	기계	claude-opus	세르비아의 보이보디나
+hungarian_vojvodina_title	82ed9684eee5	기계	claude-opus	헝가리의 보이보디나
+poznan_recognized_title	9c83b9405010	기계	claude-opus	대폴란드 승인
+greater_PLC_title	984d96e10a4e	기계	claude-opus	대폴란드-리투아니아
+polish_jews_title	9269a07ae315	기계	claude-opus	폴란드 유대인
+reinstate_ken_title	7c73eeaeae15	기계	claude-opus	국민교육위원회 복원
+2nd_treaty_of_hadiach_title	ac65f9277756	기계	claude-opus	제2차 하디아치 조약
+poland_reconcile_austria_title	771da798a04b	기계	claude-opus	오스트리아와 화해
+create_german_baltic_states_title	caa829564576	기계	claude-opus	발트해 연안 국가 만들기
+polish_poznan_title	a7a0353988a3	기계	claude-opus	폴란드령 포즈난
+german_posen_title	788aa5a33066	기계	claude-opus	독일령 포젠
+polish_opole_title	b9cb5cc23d5b	기계	claude-opus	폴란드령 오폴레
+german_oppeln_title	fbe669028c35	기계	claude-opus	독일령 오펠른
+polish_pomerelia_title	9e3928661b56	기계	claude-opus	폴란드령 포메렐리아
+german_west_prussia_title	41bc468b5588	기계	claude-opus	독일령 서프로이센
+polish_gdansk_title	e6953e14d847	기계	claude-opus	폴란드령 그단스크
+german_danzig_title	12452ddd0c04	기계	claude-opus	독일령 단치히
+polish_masuria_title	00873ce3ee74	기계	claude-opus	폴란드령 마주리아
+EVTDESC95674	0c23d14ad6d6	기계	claude-opus	아삼 왕을 석방하라는 요구를 우리가 거절하자, 버마 사절은 앞서 내비쳤던 전쟁 위협에서 교묘하게 물러서며 자리를 떠났습니다. 버마는 감히 우리를 공공연히 도발하지 못하는 것 같습니다.
+EVTDESC97133	d30a75da23c2	기계	claude-opus	$COUNTRY$ 총독이 $PROVINCENAME$에 도착함에 따라, $COUNTRY_ADJ$ $STATENAME$을(를) 더 큰 말라야 행정 체계에 편입하려는 노력이 시작되었습니다.

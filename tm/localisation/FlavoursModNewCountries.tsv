@@ -161,7 +161,7 @@ AUS_liberal_2	70be024d2a7f	가져옴	dc20166	대소유주연방당
 MLW_dominion	875876b7f2d5	가져옴	dc20166	니아살랜드
 NAL_dominion	e21a148aea31	가져옴	dc20166	나탈리아
 ZAM_dominion	2d8227d2b017	가져옴	dc20166	북로디지아
-ITA_theocracy	139b43392fd3	가져옴	dc20166	교황 왕국
+ITA_theocracy	34c3a528400a	기계	claude-opus	이탈리아 연합
 ITA_radical_republic	3f1f0e1bfe33	가져옴	dc20166	이탈리아 연합주
 SGP_liberal	1d4646213b31	가져옴	dc20166	노동전선
 SGP_conservative	447f9dca9288	가져옴	dc20166	인민행동당
@@ -374,3 +374,8 @@ GCF_absolute_empire	aee02b150ef1	가져옴	dc20166	신성 로마 제국
 GCF_semi_constitutional_empire	308f257c98de	가져옴	dc20166	독일 제국
 GCF_constitutional_empire	308f257c98de	가져옴	dc20166	독일 제국
 GCF_democracy	17d53e0e6a68	가져옴	dc20166	독일 연방
+FRA_democracy	946642ddc406	기계	claude-opus	프랑스 공화국
+FRA_radical_republic	946642ddc406	기계	claude-opus	프랑스 공화국
+GIZ_absolute_monarchy	f070ae4c3631	기계	claude-opus	먀오장
+GIZ_prussian_constitutionalism	f070ae4c3631	기계	claude-opus	먀오장
+GIZ_hms_government	f070ae4c3631	기계	claude-opus	먀오장

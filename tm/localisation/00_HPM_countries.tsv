@@ -806,7 +806,7 @@ CHD_radical	20a4474469aa	가져옴	dc20166	급진 차드
 CHD_communist	6173791c083c	가져옴	dc20166	진보당
 CHD_fascist	da28d28ecf3f	가져옴	dc20166	개혁국민연합
 CHI_presidential_dictatorship	1cb81069a12a	가져옴	dc20166	북양 중국
-CHI_proletarian_dictatorship	f0d6b569f7d6	가져옴	dc20166	중화인민공화국
+CHI_proletarian_dictatorship	172cc4bb11be	기계	claude-opus	중화 소비에트 공화국
 CHI_democracy	464c108856d3	가져옴	dc20166	중화민국
 CHI_absolute_empire	2fc36f055b82	가져옴	dc20166	중화제국
 CHI_semi_constitutional_empire	2fc36f055b82	가져옴	dc20166	중화제국
@@ -899,10 +899,10 @@ DAG	7ae7b76b963e	가져옴	dc20166	다게스탄
 DAG_ADJ	a485fbf58d6b	가져옴	dc20166	다게스탄령
 DAG_democracy	2a5da6275bd5	가져옴	dc20166	산악 공화국
 DAG_theocracy	1df6026346ef	가져옴	dc20166	코카서스 이맘국
-DAG_presidential_dictatorship	7ae7b76b963e	가져옴	dc20166	다게스탄
-DAG_proletarian_dictatorship	7ae7b76b963e	가져옴	dc20166	다게스탄
+DAG_presidential_dictatorship	2a5da6275bd5	기계	claude-opus	산악 공화국
+DAG_proletarian_dictatorship	2a5da6275bd5	기계	claude-opus	산악 공화국
 DAG_fascist_dictatorship	7ae7b76b963e	가져옴	dc20166	다게스탄
-DAG_liberal	412bf426057a	가져옴	dc20166	자유 다게스탄
+DAG_liberal	e2375228dc23	기계	claude-opus	자유당
 DAG_socialist	86c45cd4b342	가져옴	dc20166	사회주의 다게스탄
 DAG_reactionary	907f093abb52	가져옴	dc20166	국민 다게스탄
 DAG_radical	d4990125beb9	가져옴	dc20166	급진 다게스탄
@@ -933,9 +933,9 @@ DOI	bc1cd4f07d82	가져옴	dc20166	도미니카
 DOI_ADJ	6879492c5128	가져옴	dc20166	도미니카령
 DON	f32dbbc03419	가져옴	dc20166	카자크 공화국
 DON_prov_gov_conservative	0dc241df8256	가져옴	dc20166	돈 공화국
-DON_absolute_monarchy	9fe59981d1d4	가져옴	dc20166	카자크 헤트만국
+DON_absolute_monarchy	3d9b611479cc	기계	claude-opus	코사크 연합 군단
 DON_hms_government	c5a079013b71	가져옴	dc20166	카자크 연합
-DON_prussian_constitutionalism	9fe59981d1d4	가져옴	dc20166	카자크 헤트만국
+DON_prussian_constitutionalism	3d9b611479cc	기계	claude-opus	코사크 연합 군단
 DON_fascist_dictatorship	d41176568cca	가져옴	dc20166	카자키아
 DON_ADJ	75acec7896f9	가져옴	dc20166	카자크령
 DON_conservative	713f40804e90	가져옴	dc20166	보수 카자크
@@ -1320,7 +1320,7 @@ KMK_communist	84a0ac6f6456	가져옴	dc20166	칼미키야 인민 공화국
 KMK_fascist	ce821d8e05b5	가져옴	dc20166	파시스트 칼미키야
 KMT	49f91fe4223b	가져옴	dc20166	국민정부 중국
 KMT_ADJ	15dc18865567	가져옴	dc20166	중국령
-KMT_proletarian_dictatorship	e63ea9a88144	가져옴	dc20166	사회주의 중국 공화국
+KMT_proletarian_dictatorship	38cd70f04f9b	기계	claude-opus	중화민국 인민혁명정부
 KMT_conservative	35f5b8ea2b65	가져옴	dc20166	황제파 중국
 KMT_conservative_2	3ac292a91cbe	가져옴	dc20166	자강 중국
 KMT_liberal	82c4d77438da	가져옴	dc20166	개혁파 중국
@@ -1691,7 +1691,7 @@ PAP_democracy	05dd268ccad1	가져옴	dc20166	로마 공화국
 PAP_theocracy	4e8b16203936	가져옴	dc20166	교황령
 PAP_presidential_dictatorship	05dd268ccad1	가져옴	dc20166	로마 공화국
 PAP_parliamentary_republic	05dd268ccad1	가져옴	dc20166	로마 공화국
-PAP_proletarian_dictatorship	407d889ea9ba	가져옴	dc20166	로마 인민 공화국
+PAP_proletarian_dictatorship	20f740349b33	기계	claude-opus	로마 코뮌
 PAP_fascist_dictatorship	05dd268ccad1	가져옴	dc20166	로마 공화국
 PAP_absolute_monarchy	2e255ae0b264	가져옴	dc20166	라치오
 PAP_prussian_constitutionalism	2e255ae0b264	가져옴	dc20166	라치오
@@ -2493,7 +2493,7 @@ YAK_fascist	1786db83f68e	가져옴	dc20166	국민주의 야쿠티야
 YAP	aca1ffe82b36	가져옴	dc20166	야프
 YAP_ADJ	64852212d28d	가져옴	dc20166	야프령
 YNN_presidential_dictatorship	1ef35cc18700	가져옴	dc20166	운남 군벌
-YNN_theocracy	72145deb65c3	가져옴	dc20166	평남국
+YNN_theocracy	89349db48c97	기계	claude-opus	다리
 YNN_theocracy_ADJ	0a610f8c7bd9	가져옴	dc20166	회령
 YUC	59e4f242a88f	가져옴	dc20166	유카탄
 YUC_ADJ	89a19fca62fd	가져옴	dc20166	유카탄령
@@ -3275,8 +3275,8 @@ ATB_ADJ	2beb7c4af9be	가져옴	dc20166	작센령
 PLR	d0703c796a86	가져옴	dc20166	폴란드-리투아니아-루테니아
 PLR_ADJ	a527b52d27c8	가져옴	dc20166	폴란드-리투아니아-루테니아령
 PLR_democracy	b02b9d657136	가져옴	dc20166	삼민족 공화국
-PLR_fascist_dictatorship	266905bb3fcf	가져옴	dc20166	폴란드-리투아니아-루테니아 제국
-PLR_proletarian_dictatorship	f7a518b804b4	가져옴	dc20166	폴란드-리투아니아-루테니아 인민 연방
+PLR_fascist_dictatorship	9b24017e19bc	기계	claude-opus	대사르마티아
+PLR_proletarian_dictatorship	5ec7fcd62865	기계	claude-opus	인테르마리움 코뮌 연합
 PLR_absolute_monarchy	f912394dc5f8	가져옴	dc20166	폴란드-리투아니아-루테니아 연방
 PLR_prussian_constitutionalism	f912394dc5f8	가져옴	dc20166	폴란드-리투아니아-루테니아 연방
 PLR_hms_government	f912394dc5f8	가져옴	dc20166	폴란드-리투아니아-루테니아 연방
@@ -4087,11 +4087,11 @@ CLC_ADJ	3f437457b1e4	가져옴	dc20166	킬리키야령
 FRO	1082f8911562	가져옴	dc20166	페로
 FRO_ADJ	0e9430a5c15a	가져옴	dc20166	페로령
 SUD_absolute_empire	1da1f882e441	가져옴	dc20166	청색 왕국
-SUD_absolute_empire_ADJ	22fdc1256da0	가져옴	dc20166	수단령
+SUD_absolute_empire_ADJ	7d44bc449c2a	기계	claude-opus	푸른
 SUD_semi_constitutional_empire	1da1f882e441	가져옴	dc20166	청색 왕국
-SUD_semi_constitutional_empire_ADJ	22fdc1256da0	가져옴	dc20166	수단령
+SUD_semi_constitutional_empire_ADJ	7d44bc449c2a	기계	claude-opus	푸른
 SUD_constitutional_empire	1da1f882e441	가져옴	dc20166	청색 왕국
-SUD_constitutional_empire_ADJ	22fdc1256da0	가져옴	dc20166	수단령
+SUD_constitutional_empire_ADJ	7d44bc449c2a	기계	claude-opus	푸른
 TOG_absolute_empire	ca0c5d6d0a40	가져옴	dc20166	신
 TOG_absolute_empire_ADJ	14c3ad7685a0	가져옴	dc20166	세레르령
 TOG_semi_constitutional_empire	ca0c5d6d0a40	가져옴	dc20166	신
@@ -4298,3 +4298,55 @@ BOI_semi_constitutional_empire_ADJ	59010be0aefb	가져옴	dc20166	칼리드령
 BOI_constitutional_empire_ADJ	59010be0aefb	가져옴	dc20166	칼리드령
 BOI_theocracy	5acf899fe118	가져옴	dc20166	보이나
 BOI_theocracy_ADJ	5acf899fe118	가져옴	dc20166	보이나령
+SER_prov_gov_liberal	4fdaa05e22c2	기계	claude-opus	세르비아 공국
+SER_colonial_company	4fdaa05e22c2	기계	claude-opus	세르비아 공국
+BLC_prov_gov_conservative	58a8135524e8	기계	claude-opus	밤푸르
+BLC_prov_gov_conservative_ADJ	c98f62f1b222	기계	claude-opus	밤푸르
+CHI_fascist_dictatorship	cf90140ca6af	기계	claude-opus	한 공화국
+DAG_absolute_monarchy	c902f25acf2f	기계	claude-opus	다게스탄 에미르국
+DAG_prussian_constitutionalism	c902f25acf2f	기계	claude-opus	다게스탄 에미르국
+DAG_hms_government	c902f25acf2f	기계	claude-opus	다게스탄 에미르국
+DAG_absolute_empire	5123e9520a24	기계	claude-opus	북 카프카스 에미르국
+DAG_semi_constitutional_empire	5123e9520a24	기계	claude-opus	북 카프카스 에미르국
+DAG_constitutional_empire	5123e9520a24	기계	claude-opus	북 카프카스 에미르국
+DAG_absolute_empire_ADJ	76cb5a41ee63	기계	claude-opus	북 카프카스
+DAG_semi_constitutional_empire_ADJ	76cb5a41ee63	기계	claude-opus	북 카프카스
+DAG_constitutional_empire_ADJ	76cb5a41ee63	기계	claude-opus	북 카프카스
+DAG_democracy_ADJ	e0988463d295	기계	claude-opus	산악
+DAG_theocracy_ADJ	fd894a1c930a	기계	claude-opus	이맘국
+DAG_presidential_dictatorship_ADJ	e0988463d295	기계	claude-opus	산악
+DAG_proletarian_dictatorship_ADJ	e0988463d295	기계	claude-opus	산악
+KDS_absolute_empire	0c77aeece8c2	기계	claude-opus	메디아
+KDS_semi_constitutional_empire	0c77aeece8c2	기계	claude-opus	메디아
+KDS_constitutional_empire	0c77aeece8c2	기계	claude-opus	메디아
+KDS_absolute_empire_ADJ	b887ba2a5f48	기계	claude-opus	메디아
+KDS_semi_constitutional_empire_ADJ	b887ba2a5f48	기계	claude-opus	메디아
+KDS_constitutional_empire_ADJ	b887ba2a5f48	기계	claude-opus	메디아
+MLT_theocracy	7752c4a88684	기계	claude-opus	기사단
+MLT_theocracy_ADJ	960fbe526acd	기계	claude-opus	구호기사단
+SWK_absolute_empire	35561c34e7be	기계	claude-opus	보르네오 연합 라지
+SWK_absolute_empire_ADJ	eff902ff6b62	기계	claude-opus	보르네오
+SWK_semi_constitutional_empire	35561c34e7be	기계	claude-opus	보르네오 연합 라지
+SWK_semi_constitutional_empire_ADJ	eff902ff6b62	기계	claude-opus	보르네오
+SWK_constitutional_empire	35561c34e7be	기계	claude-opus	보르네오 연합 라지
+SWK_constitutional_empire_ADJ	eff902ff6b62	기계	claude-opus	보르네오
+SYR_conservative	26fdbc5e7a2c	기계	claude-opus	자미야트 알아라비야 알파타트
+YNN_absolute_monarchy	89349db48c97	기계	claude-opus	다리
+YNN_prussian_constitutionalism	89349db48c97	기계	claude-opus	다리
+YNN_hms_government	89349db48c97	기계	claude-opus	다리
+LEO_reactionary	0aa32f392e1c	기계	claude-opus	카를로스파
+LEO_communist	5bf640a50d86	기계	claude-opus	향토연방당
+FRC_conservative	7aebf7e06fd3	기계	claude-opus	팔라딘
+FRC_liberal	47f07cd926d8	기계	claude-opus	라인 동맹
+FRC_reactionary	a4de64a2a4ce	기계	claude-opus	마르텔파
+FRC_socialist	6e88ee04a941	기계	claude-opus	코뮌 길드
+FRC_communist	087c603e24ec	기계	claude-opus	붉은 마르텔 동맹
+FRC_radical	49bbc78c9381	기계	claude-opus	아헨 자코뱅
+FRC_fascist	e8f634d34aa0	기계	claude-opus	카롤링거 독수리단
+AUB_radical_republic	6266c5601108	기계	claude-opus	오스트로슬라비아
+MRV_absolute_empire	5a51111e83ed	기계	claude-opus	대모라비아 제국
+MRV_semi_constitutional_empire	5a51111e83ed	기계	claude-opus	대모라비아 제국
+MRV_constitutional_empire	5a51111e83ed	기계	claude-opus	대모라비아 제국
+PLR_fascist_dictatorship_ADJ	19ecfe918f58	기계	claude-opus	사르마티아
+PLR_proletarian_dictatorship_ADJ	b369710bf7d8	기계	claude-opus	인테르마리움
+PLR_radical_republic	513bd0e64591	기계	claude-opus	다민족 연방

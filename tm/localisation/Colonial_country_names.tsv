@@ -434,7 +434,7 @@ HAI_colonial_company_3	dc20cfd82ce5	가져옴	dc20166	아이티 도서 정부
 HAI_colonial_company_4	f919e260d609	가져옴	dc20166	아이티
 QUE_colonial_company	b3993040877a	가져옴	dc20166	퀘벡
 QUE_colonial_company_2	aae56aa68938	가져옴	dc20166	퀘벡
-COL_colonial_company	490e4f4efc87	가져옴	dc20166	컬럼비아
+COL_colonial_company	37720b9d5f89	기계	claude-opus	컬럼비아 데파트먼트
 COL_colonial_company_3	96cb9fc5043b	가져옴	dc20166	컬럼비아 지역
 COL_colonial_company_4	14ebc904cd5e	가져옴	dc20166	컬럼비아 성
 TEX_colonial_company	7d22a82164f3	가져옴	dc20166	텍사스
@@ -461,7 +461,7 @@ OCC_colonial_company	bc5ae2fc1cdd	가져옴	dc20166	옥시타니아
 BRT_colonial_company	13ed18fcd9be	가져옴	dc20166	브르타뉴
 TIB_colonial_company_3	f1dba0568f22	가져옴	dc20166	서장국
 YNN_colonial_company_3	43ccd9ef7082	가져옴	dc20166	경숙국
-CHI_colonial_company_3	25ba6858496c	가져옴	dc20166	중화국
+CHI_colonial_company_3	9fe701a0d9fb	기계	claude-opus	유신 정부
 GAB_colonial_company	a06dcd71328f	가져옴	dc20166	가봉
 GAB_colonial_company_2	a06dcd71328f	가져옴	dc20166	가봉
 GAB_colonial_company_3	a8771e122028	가져옴	dc20166	코모 강
@@ -514,7 +514,7 @@ BSH_colonial_company_3	f70773ae371c	가져옴	dc20166	바수토랜드
 TRN_colonial_company	ea4dadee6212	가져옴	dc20166	트란스발
 TRN_colonial_company_2	ea4dadee6212	가져옴	dc20166	트란스발
 TRN_colonial_company_3	8afff52d35c6	가져옴	dc20166	위르발
-ORA_colonial_company	6f3c6072e6b6	가져옴	dc20166	트란스오라녜
+ORA_colonial_company	fd5fc864d238	기계	claude-opus	오렌지강 식민지
 ORA_colonial_company_2	09fb6aaba794	가져옴	dc20166	오랑주
 ORA_colonial_company_3	09fb6aaba794	가져옴	dc20166	오랑주
 MLD_colonial_company	641b041dea46	가져옴	dc20166	몰디브
@@ -629,7 +629,7 @@ HUI_colonial_company_4	d54390f7436e	가져옴	dc20166	안휘 자치정부
 QNG_colonial_company_4	f19ff7003b50	가져옴	dc20166	대청 통감부
 TPG_colonial_company_4	a3cb27dc17cb	가져옴	dc20166	태평천국
 XBI_colonial_company_4	3d8ccda086bb	가져옴	dc20166	서북 지방
-XIN_colonial_company_4	1e7d6a5fefd4	가져옴	dc20166	신강 자치정부
+XIN_colonial_company_4	e4f8dc813b32	기계	claude-opus	동투르키스탄 지방
 YAK_colonial_company_4	62e73d12206a	가져옴	dc20166	야쿠트 자치구
 GRE_colonial_company_4	dc7a57e82ab0	가져옴	dc20166	그리스 왕국
 SAM_colonial_company_4	279f68ac7a96	가져옴	dc20166	사모스 영지
@@ -646,7 +646,7 @@ CLC_colonial_company	a0eed11e59d0	가져옴	dc20166	킬리키아
 CLC_colonial_company_2	0ef280cf0295	가져옴	dc20166	킬리키아
 CLC_colonial_company_3	dbea014d392d	가져옴	dc20166	킬리키아
 CLC_colonial_company_4	a0eed11e59d0	가져옴	dc20166	킬리키아
-ROM_colonial_company_4	dd86175d8329	가져옴	dc20166	루미니야
+ROM_colonial_company_4	e92334400e38	기계	claude-opus	다키아 공국
 WAL_colonial_company_4	3cf78f7a7d77	가져옴	dc20166	발라히야
 MOL_colonial_company_4	bdf22f6d009d	가져옴	dc20166	몰다비야
 SIE_colonial_company_4	8b734245fc04	가져옴	dc20166	트란실바니야
@@ -661,3 +661,34 @@ CRI_colonial_company_2	e01d7f128bce	가져옴	dc20166	크림 칸국
 CRI_colonial_company_3	9db8ccef82b1	가져옴	dc20166	크림 지역정부
 CRI_colonial_company_4	d30b91c923b2	가져옴	dc20166	타브리체스카야 현
 DAG_colonial_company	ccbabde4738f	가져옴	dc20166	다케스탄
+WLL_colonial_company_2	a923f8a79219	기계	claude-opus	왈롱 데파르트망
+ACA_colonial_company	06d374ec9a2f	기계	claude-opus	뉴아일랜드 자치령
+BER_colonial_company	5f5df938c7b6	기계	claude-opus	바로다 번왕국
+KUT_colonial_company	d21216722534	기계	claude-opus	쿠치 번왕국
+TRA_colonial_company	ac0eb9fe27ba	기계	claude-opus	트레번코르 번왕국
+DZG_colonial_company_2	eedf3811ccd5	기계	claude-opus	단치히 자유국
+PLC_colonial_company_2	154e8243666e	기계	claude-opus	양국 총연맹
+PLR_colonial_company	a19dd2794028	기계	claude-opus	폴란드-록솔라니아 차르국
+MGL_colonial_company_4	4b33d24685ac	기계	claude-opus	몽골 변경주
+LOM_colonial_company_2	df86f797b6e4	기계	claude-opus	트란스파다나 공화국
+CZH_colonial_company_2	5983d7d91d6d	기계	claude-opus	체코슬로바키아 연합
+CZH_colonial_company_3	dca39d4d3870	기계	claude-opus	체코슬로바키아 연맹
+CZH_colonial_company_4	3dc53fc8068f	기계	claude-opus	체코슬로바키아 연방
+BOH_colonial_company	e286eccdddba	기계	claude-opus	보헤미아 공국
+SLV_colonial_company_4	0d1fab0dfb2b	기계	claude-opus	슬로바키아 공국
+MRV_colonial_company_4	4ad1bffc47e8	기계	claude-opus	모라비아 공국
+LIT_colonial_company_2	4cadf4c16c44	기계	claude-opus	리투아니아 총독부
+LUC_colonial_company_2	544552d49f71	기계	claude-opus	루카 공화국
+PAP_colonial_company_2	3bb6c50573df	기계	claude-opus	교황령
+KMT_colonial_company_3	f03bb6da21e0	기계	claude-opus	개조 국민정부
+SCO_colonial_company	9b53ad9098e3	기계	claude-opus	스코틀랜드 자치령
+WHA_colonial_company	f904bee6c436	기계	claude-opus	웨일스 자치령
+CRN_colonial_company	6219d5262169	기계	claude-opus	콘월 공국
+SLG_colonial_company	26c409c1ac26	기계	claude-opus	슬랑오르 술탄국
+PHG_colonial_company	ce222c3cbf58	기계	claude-opus	파항 술탄국
+SWK_colonial_company	2e56fdb3153f	기계	claude-opus	사라왁 직할 식민지
+TNT_colonial_company	5dc750cffdf5	기계	claude-opus	우랑카이 변경주
+BRY_colonial_company	0f1b6df215d8	기계	claude-opus	자바이칼 카자크군
+XIN_colonial_company_3	1e7d6a5fefd4	기계	claude-opus	신장 자치정부
+WUR_colonial_company_2	0c33f7d842ee	기계	claude-opus	뷔르템베르크
+RGS_colonial_company_3	be363907a74d	기계	claude-opus	리우그란덴스 공화국

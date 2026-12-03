@@ -21,8 +21,8 @@ PAP_reactionary	1fbff55c4282	가져옴	dc20166	복고당
 USA_reactionary	dbdf178dfe64	가져옴	dc20166	남부 민주당
 USA_reactionary2	ae593f18420f	가져옴	dc20166	남부 민주당원
 ITP_reactionary	1fbff55c4282	가져옴	dc20166	추기경단
-KMT_fascist_dictatorship	49f91fe4223b	가져옴	dc20166	중화민국
-KMT_presidential_dictatorship	705f15ce6320	가져옴	dc20166	중화민국
+KMT_fascist_dictatorship	cf90140ca6af	기계	claude-opus	한 공화국
+KMT_presidential_dictatorship	49f91fe4223b	기계	claude-opus	국민당 중국
 KMT_democracy	705f15ce6320	가져옴	dc20166	중화민국
 BIA	512d9dbfea60	가져옴	dc20166	비아프라
 BIA_ADJ	64e8b98938b6	가져옴	dc20166	비아프라령
@@ -261,3 +261,11 @@ PGU_anarcho_liberal	527224bbe29a	가져옴	dc20166	급진당
 PGU_socialist	293f947687c6	가져옴	dc20166	사회당
 PGU_communist	d16be912a8f5	가져옴	dc20166	공산당
 PGU_fascist	d5ebffabeba5	가져옴	dc20166	파시스트당
+SCA_absolute_empire	db55d3e48f1c	기계	claude-opus	발토스칸디아
+SCA_absolute_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아
+SCA_semi_constitutional_empire	db55d3e48f1c	기계	claude-opus	발토스칸디아
+SCA_semi_constitutional_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아
+SCA_constitutional_empire	db55d3e48f1c	기계	claude-opus	발토스칸디아
+SCA_constitutional_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아
+HUN_democracy	e2980f69b35c	기계	claude-opus	헝가리국
+HUN_prov_gov_conservative	e2980f69b35c	기계	claude-opus	헝가리국

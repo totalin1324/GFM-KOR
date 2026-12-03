@@ -17,8 +17,8 @@ BMK_hms_government	886bff08f00a	가져옴	dc20166	카아르타
 BUK_fascist_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈베키스탄령
 BUK_presidential_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈베키스탄령
 BUK_proletarian_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈베키스탄령
-DJA	756b03f7f16c	가져옴	dc20166	잠비
-DJA_ADJ	756b03f7f16c	가져옴	dc20166	잠비령
+DJA	9f4cd753323d	기계	claude-opus	잠비
+DJA_ADJ	9f4cd753323d	기계	claude-opus	잠비
 CYR_theocracy	6f19a157c842	가져옴	dc20166	세누시
 CYR_theocracy_ADJ	a846a9357e76	가져옴	dc20166	세누시령
 GLN_ADJ	ea78d1fbdbe2	가져옴	dc20166	길란령

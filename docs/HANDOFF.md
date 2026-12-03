@@ -1,22 +1,25 @@
 # HANDOFF — GFM 한글화
 
-마지막 갱신: 2026-12-04 (세션 8 종료). 상태 요약 `docs/status.md`, 계획·결정 `docs/plan.md`, 5단계 설계 `docs/step5-design.md`. 세션 1~3 상세 기록은 커밋 `da6104a`, 세션 5는 `beb2804`, 세션 6은 `75ebd6f`, 세션 7은 `b3cfc5c`의 이 파일.
+마지막 갱신: 2026-12-04 (세션 9, 번역 도중 중단). 상태 요약 `docs/status.md`, 계획·결정 `docs/plan.md`, 5단계 설계 `docs/step5-design.md`. 세션 1~3 상세 기록은 커밋 `da6104a`, 세션 5는 `beb2804`, 세션 6은 `75ebd6f`, 세션 7은 `b3cfc5c`, 세션 8은 `4f50006`의 이 파일.
 
 ## 작업 기준
 - GFM 원본 작업 기준 커밋: **`13d3b4df`**. 세션 8 시작 시 원격 새 커밋 없음
 - "가져옴" 원문 해시 기준: `a18eb5f4` (2026-05-28)
 
-## 하던 일 (세션 8)
-- `a69a4ec`: 바닐라 오역 수정 `Generals:`→장군, `Admirals:`→제독 (용어집 + `tm/localisation/text.tsv`, status `검수`). 결정: 쓰임새가 갈리는 단어는 문맥대로, 띄어쓰기는 표준 맞춤법
-- `06f9147`: 5단계 번역 도구 `tools/translate.py` + 설계 `docs/step5-design.md`. `00_HPM_events.csv` 133줄로 Sonnet·Opus 비교 → **Opus 확정**(Sonnet 오역: Sublime Porte→"오스만 부관" 등). 용어집 소문자 한 단어 25개 제외, 용어 불일치 검사는 여러 단어 용어만. 변수 뒤 조사 `이(가)` 꼴, CSV 먼저·스크립트 문장은 6단계 추출 후 (사용자 승인)
-- 지방·주 이름 바꾸기(`change_province_name` 6,708 / `change_region_name` 1,174곳, 고유 약 6,300)를 1차 범위에 추가. 13,585건 집계에 없던 것. 이름은 그 나라 이름 소리대로(`Genzan`→겐잔)
-- `c3795dd`: 게임 시험 2회(파일 모두 삭제함)
-  - 이름 바꾸기 값은 CSV 키로 찾지 않고 글자 그대로 표시 → 빌드 때 스크립트에 CP949 한글 직접 넣는 방식으로 (사용자와 합의, 구현 전)
-  - 스크립트 직접 한글: 이름 바꾸기는 정상("시" 포함), 이벤트 제목은 **0xBD 바이트만 빠짐**(118자 영향) → 0단계 "시험" 깨짐 원인
-  - 주 이름 시험에서 튕김 = 시험 실수(`change_region_name`은 `state_scope` 안에서 걸어야 함)
-- `4855abd`: 133줄 저장소 반영 + **지방 이름 888곳 수정**(`tools/prov_names.py`: GFM이 바닐라 영어를 바꿨는데 한글이 바닐라 그대로인 1,247곳을 Opus가 판정, 예 다롄→뤼순, 순톈→베이징). 빌드 → 게임 `mod/GFM_KOR` 덮어씀 → 게임 확인(event 91170·90909, 지도 뤼순·베이징 정상)
-- 같은 커밋: 형용사 변수 규칙(`$X_ADJ$`=디시 "프랑스령" → 식민지·영토 이름 앞만 유지, 그 밖은 `$X$`). 27줄 재번역, 90909 제목 "랴오둥 조차". **이 둘은 아직 게임 미반영**
-- `4855abd`는 push 안 함
+## 하던 일 (세션 9)
+- `4855abd`·`9fc06c5`·`4f50006` push 완료
+- `faa7bba`: 2차 검토 `tools/review.py`(Sonnet, 의심 줄만 `tm/flags.tsv`에 `검토: …`). 심은 오류 7개 중 6개 검출(숫자 600→60 놓침), 오탐 0. 번역 모델은 Opus 유지(Fable은 한도 2배 이상, 사용자 동의)
+- **CSV 일괄 번역(Opus) + 파일마다 2차 검토: 54개 파일 중 41개 완료 + `PagaesLoc.csv` 번역 완료(검토 전)에서 사용자 요청으로 중단.** 남은 대상 647줄: `event_news.csv` 434, `text.csv` 104, `norway.csv` 45, 그 밖 작은 파일. 지금까지 의심 58줄(`tm/flags.tsv`)
+- 이어서 돌리기 (끝난 파일은 대상 0줄이라 건너뜀, 묶음마다 저장되므로 끊겨도 됨):
+  ```
+  for f in PagaesLoc.csv SarifLocContributions.csv USA_shield_l.csv beta1.csv darkness.csv darkness_3_03.csv event_news.csv housedivided.csv newspaper_text.csv newstext_3_01.csv newtext.csv norway.csv text.csv; do python3 tools/translate.py "$f" --model opus; python3 tools/review.py "$f"; done
+  ```
+- **번역이 끝난 뒤 할 일 (사용자 승인됨, 이 순서로):**
+  1. 용어집 지명 6개 수정(status `검수`): Sahara→사하라, West Sahara→서사하라, Ivory Coast→코트디부아르, Windward Coast→윈드워드 해안, Bayern→바이에른, Port Arthur→충돌(뤼순: 중국 / 포트아서: 태즈메이니아, `tasmania_penal_colony_desc`). 바닐라 한글이 주 이름(동중부사하라=알제리 남부 주 등)이나 다른 곳을 가리켜 문장 번역을 잘못 이끎. Opus 판정: 용어집 지명 3,648개 중 다른 곳 31, 같은 곳 다른 이름 49(묵덴→션양 등, 방침 문제로 보류), 문장에 실제 나오는 건 위 6개
+  2. `python3 tools/fix_adj.py --apply`: 디시 번역의 `$X_ADJ$`("프랑스령") 830줄을 `$X$`로. 식민지 이름 앞(콩고·기니·인도 등)은 유지. **translate.py 실행 중엔 금지**(같은 파일을 덮어씀)
+  3. 위 6개 지명이 영어에 든 `기계` 줄(약 80줄) 저장소에서 지우고 해당 파일 translate.py → review.py 다시
+  4. 의심 줄 사용자 검수, 빌드 후 게임 확인
+- 새로 찾음: **주 이름 151곳**이 지방 이름(세션 8, 888곳)과 같은 문제(GFM이 영어를 바꿨는데 한글은 바닐라). 예 ALD_1713 North Sahara→"남중앙사하라". 현지어 표기 변이(Alaska→Alyaska)도 섞여 있어 `prov_names.py` 방식 판정 필요
 
 ## 막힌 곳
 - 키 대소문자 구분 여부(43개 그룹) 미시험. 진행엔 지장 없음
@@ -30,9 +33,8 @@
 - 함정: 측정 파일은 키 이름이 아니라 실제 번역 대상 줄을 보고 고를 것 (`housedivided.csv`는 대상이 `*`·변수뿐이었음)
 
 ## 답 안 한 질문
-- `4855abd`·`9fc06c5` 및 이후 커밋 GitHub push 여부
-- 디시 기존 문장의 "~령"(형용사 변수) 처리 — 개수 세고 결정
-- 용어집에 `Port Arthur`→다롄처럼 다른 곳을 가리키는 바닐라 지명이 더 있는지 (안 찾음)
+- 바닐라 지명을 요즘 이름으로 쓴 49개(묵덴→션양, 실론→스리랑카) 그대로 둘지
+- 이번 세션 커밋 push 여부
 - 외교 창 제목 3개(`발언력이 증대` 등) 조각 여부 보류
 - (사용자) GFM_KOR로 `event 184900526` `¤` 아이콘 확인
 - 검토 세션 분리 여부 / 배포 방식(패처 vs 완성본, 배포 직전에) / 반자동 게임 확인 시도 여부
@@ -40,9 +42,9 @@
 
 ## 바로 다음 할 일
 - 시작 시 GFM 원격 새 커밋 확인·보고
-- **2차 검토 붙이기** (결정 9 ②: 다른 모델이 의심 줄 표시) → 이후 나머지 CSV 2,834줄 Opus 번역
-- 추천 effort: **high** (검토 방식 설계)
-- 그 뒤: 지방·주 이름 바꾸기 저장 형식·빌드 설계, 디시 "~령" 개수 확인, `docs/plan.md` 결정 9 문구 갱신
+- 위 "이어서 돌리기"로 남은 647줄 번역(약 40분, 백그라운드) → "번역이 끝난 뒤 할 일" 1~3
+- 추천 effort: **medium** (정해진 작업 실행)
+- 그 뒤: 주 이름 151곳 판정, 지방·주 이름 바꾸기 저장 형식·빌드 설계, `docs/plan.md` 결정 9 문구 갱신
 
 ## 참고
 - 폴더: 프로젝트 `~/projects/GFM-KOR`(`sources/` git 제외), GFM 원본 `~/projects/Greater-Flavor-Mod`, 게임 `/mnt/c/Program Files (x86)/Victotria II`(철자 그대로), 시험 모드 `mod/GFM_KO_TEST`(런처 이름 "GFM KO Test"), 한글판 `mod/GFM_KOR`(빌드 후 `rsync -a --delete --checksum build/GFM_KOR/`로 덮어씀), 로그 `.../Paradox Interactive/Victoria II/<GFM_KO_TEST|GFM_KOR>/logs/`

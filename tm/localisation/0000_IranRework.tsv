@@ -88,10 +88,10 @@ KSN	84c6b9acefa0	가져옴	dc20166	디르
 KSN_ADJ	f916f4fe8877	가져옴	dc20166	디르령
 RSH	45d8c4686e97	가져옴	dc20166	파미르
 RSH_ADJ	97f052ce1de8	가져옴	dc20166	파미르령
-SMD	279c771ae60c	가져옴	dc20166	타지키스탄
+SMD	76cec55d73ab	기계	claude-opus	사만
 SMD_ADJ	76cec55d73ab	가져옴	dc20166	타지크령
 SMD_absolute_monarchy	5378ec104921	가져옴	dc20166	사만 제국
-ILK	f58e82d010e1	가져옴	dc20166	이란자민
+ILK	72f0541662ed	기계	claude-opus	일 칸
 ILK_absolute_monarchy	d8b09b5d176d	가져옴	dc20166	일 칸국
 PROV921	0e4ab77a7b9c	기계	claude-opus	니이데
 PROV934	47f7dc2c354a	기계	claude-opus	디와니야
@@ -148,7 +148,7 @@ PROV3506	fe3ed24caca4	가져옴	dc20166	카란
 PROV3507	00583fd30b4f	가져옴	dc20166	판주르
 PROV3508	46206dd867fa	가져옴	dc20166	피슈칸
 PROV3509	402faef94baf	가져옴	dc20166	산다크
-PROV3510	857ff0bec15d	가져옴	dc20166	카치
+PROV3510	eccd9679c596	기계	claude-opus	간다바
 PROV3511	aeb23f91af4c	가져옴	dc20166	자란지
 PROV3512	0cc98c738a17	가져옴	dc20166	도즈다브
 PROV3513	c3acb3517ab5	가져옴	dc20166	라슈카르가
@@ -213,6 +213,11 @@ restore_ilkhanate_desc	895d9f8957ef	가져옴	dc20166	일 칸국에 대한 우�
 PROV3588	4adea403b39a	가져옴	dc20166	루이도소
 PROV3589	762de390aca2	가져옴	dc20166	라스크루세스
 protect_the_shiite_title	1eab36c0e6fd	가져옴	dc20166	시아파 아랍인의 보호자 선언
-protect_the_shiite_desc	5d4ad045f378	가져옴	dc20166	§R악명 5 획득§! 이라크 내 우리의 영유권 지역에 대한 통제권을 회복하고 울라마의 지지를 얻었으니, 이제 이라크의 나머지 지역에 있는 시아파 영토에 대한 권위를 주장할 수 있습니다. 전진합시다! 우리는 신앙의 형제들을 보호하고 카르발라의 복수를 해야 합니다.
+protect_the_shiite_desc	a1ecbc7b8f35	기계	claude-opus	§R악명 8 획득§! 이라크 내 우리 영유권 주장 지역에 대한 통제를 회복하고 울라마의 지지를 얻었으니, 이제 이라크의 나머지 지역에 있는 시아파의 땅에 대해서도 권한을 주장할 수 있습니다. 전진합시다! 우리는 신앙의 형제들을 보호하고 카르발라의 원수를 갚아야 합니다.
 iran_natural_borders_title	b4da3f480dd9	가져옴	dc20166	이란의 자연 국경 실현
 iran_natural_borders_desc	7e2d0b632ee5	가져옴	dc20166	§R악명 15 획득§! 쿠르드족은 그들의 이동이 터키 이웃들과의 수많은 국경 분쟁의 원인이 되어온 유목 민족입니다. 모술, 카르발라, 바그다드 도시들이 우리의 확고한 통제하에 들어왔으므로, 이제 티그리스강과 유프라테스강 동쪽의 쿠르드 영토로 우리의 영유권을 확장하고 쿠르드족을 우리 제국에 완전히 편입할 수 있는 위치에 섰습니다!
+SMD_prussian_constitutionalism	5378ec104921	기계	claude-opus	사만 제국
+SMD_hms_government	5378ec104921	기계	claude-opus	사만 제국
+ILK_ADJ	72f0541662ed	기계	claude-opus	일 칸
+ILK_prussian_constitutionalism	d8b09b5d176d	기계	claude-opus	일 칸국
+ILK_hms_government	d8b09b5d176d	기계	claude-opus	일 칸국

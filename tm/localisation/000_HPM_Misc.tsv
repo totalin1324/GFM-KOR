@@ -749,18 +749,18 @@ MNM_proletarian_dictatorship	b6248d5846ea	가져옴	dc20166	토르네달리아 �
 SVF	7a6365f8a06c	가져옴	dc20166	스벤스크핀란드
 SVF_ADJ	2001ad56d350	가져옴	dc20166	핀란드인령
 RMA	da7705caa156	가져옴	dc20166	로마
-RMA_proletarian_dictatorship	144794e680b6	가져옴	dc20166	로마 인민 공화국
-RMA_absolute_monarchy	720aec780226	가져옴	dc20166	로마 왕국
-RMA_prussian_constitutionalism	720aec780226	가져옴	dc20166	로마 왕국
-RMA_hms_government	720aec780226	가져옴	dc20166	로마 왕국
-RMA_democracy	b6b4ba388ade	가져옴	dc20166	로마 공화국
+RMA_proletarian_dictatorship	19d89f1d6c49	기계	claude-opus	로마 인민 공화국
+RMA_absolute_monarchy	7107c667cc3c	기계	claude-opus	로마 왕국
+RMA_prussian_constitutionalism	7107c667cc3c	기계	claude-opus	로마 왕국
+RMA_hms_government	7107c667cc3c	기계	claude-opus	로마 왕국
+RMA_democracy	05dd268ccad1	기계	claude-opus	로마 공화국
 RMA_absolute_empire	5d8460184de3	가져옴	dc20166	로마 제국
 RMA_semi_constitutional_empire	5d8460184de3	가져옴	dc20166	로마 제국
 RMA_constitutional_empire	5d8460184de3	가져옴	dc20166	로마 제국
 RMA_ADJ	396bd07890bc	가져옴	dc20166	로마령
 RMA_fascist_dictatorship	6ce1d4eeab30	가져옴	dc20166	대로마 국가
-RMA_presidential_dictatorship	57b4393bd19d	가져옴	dc20166	로마 국가
-RMA_theocracy	3f7b80c228b0	가져옴	dc20166	신의 제국
+RMA_presidential_dictatorship	6c791af3273a	기계	claude-opus	로마국
+RMA_theocracy	bf43890ccf0f	기계	claude-opus	신의 제국
 PLU	e5e0b68adfac	가져옴	dc20166	팔라우
 PLU_ADJ	1fa5b0646919	가져옴	dc20166	팔라우령
 CHM	72406f22fe14	가져옴	dc20166	차모로
@@ -1296,11 +1296,11 @@ guhh_polynesia_desc	9c820f1030cd	가져옴	dc20166	우리 조상들이 탐험하
 SARAWAKREBELLION	9b0d318763da	가져옴	dc20166	이 반란의 중심지인 쿠칭 지역에서 안티모니 광석이 발견된 후, 우리 위대한 술탄국의 대표인 판게란 인데라 마코타는 1824년에서 1830년 사이에 이 영토를 개발하기 시작했습니다. 안티모니 생산량이 증가하자 우리는 이익을 극대화하기 위해 사라왁에 더 높은 세금을 요구했고, 이는 곧 시민들의 불안과 혼란으로 이어졌습니다. 1839년 우리는 술탄의 삼촌인 펭기란 무다 하심을 임명하여 이 지역의 질서를 회복하려 했습니다. 그러나 쿠칭의 사람들은 반란군에게 새로운 동질감을 느끼게 되었고, 이제 그를 막기 위해 무기를 들고 일어섰습니다... 신이시여, 브루나이 술탄국에 자비를 베푸소서.
 SARAWAKREBELLIONGOESWELL	13f76a1e6b28	가져옴	dc20166	정글에서 몇 차례 전투를 치른 끝에, 우리는 사라왁 반란군에게 시망강을 빼앗겼습니다. 그들의 진격은 인근 도시인 쿠칭을 위협하고 있습니다.
 SARAWAKREBELLIONOCCUPIESBINTULU	7be356ef6063	가져옴	dc20166	양측 모두가 정글을 전략적으로 활용하며 벌인 몇 차례의 전투 끝에, 우리는 수도와 가장 가까운 주인 빈툴루를 잃었고, 이제 그들은 그 자랑스러운 브루나이인들을 모두 통제하게 되었습니다. 펭기란 무다 하심이 전쟁에서 패배한 후, 우리는 이 무자비한 사라왁인들에게 평화를 구걸해야 할지도 모릅니다.
-BRIISHSUPPORTREBELLIONQUESTION	dd849756cab8	가져옴	dc20166	브루나이 술탄국은 사라왁 반란군과 갈등을 빚고 있습니다. 안티모니 광맥이 풍부한 지역인 사라왁은 영국 투자자들을 끌어들여 제국에 막대한 이익을 가져다주었습니다. 우리의 이익을 보호하기 위해, 우리는 사라왁이 브루나이를 상대로 승리할 수 있도록 지원을 보낼 수 있습니다.
+BRIISHSUPPORTREBELLIONQUESTION	3048ac0fd2fd	기계	claude-opus	브루나이 술탄국은 오랫동안 사라왁의 반란과 분쟁을 벌여 왔습니다. 대규모 안티모니와 금 광맥이 있는 사라왁은 오래전부터 영국과 네덜란드의 관심을 끌어 왔습니다. 그런데 우리는 분쟁에 전혀 관여하지 않았음에도 결국 승자가 된 것으로 보입니다. 영국인 모험가 제임스 브룩이 이 지역을 장악하고, 일부 원주민의 지지까지 얻어 사라왁의 라자가 되었기 때문입니다. 브룩이 동인도 회사 출신의 베테랑이라는 점을 고려하면, 그와 협력하여 보르네오에서 우리의 이익을 지킬 수 있을 가능성이 매우 높습니다. 어쩌면 원조를 보내 우리가 그의 편이라는 것을 확실히 알려 줄 수도 있을 것입니다.
 BRIISHSUPPORTREBELLION	828ff4813d04	가져옴	dc20166	런던에서의 외교적 노력 끝에, 영국은 우리가 더러운 브루나이 술탄국을 물리치고 우리의 것을 되찾도록 돕고 있습니다. 이것이 그들이 우리의 동맹이라는 뜻은 아니지만, 우리는 여전히 그들의 보급품을 우리에게 유리하게 이용할 수 있습니다.
-SARAWAKREBELLIONBRUH	f48c7fb35aea	가져옴	dc20166	우리의 노력에도 불구하고, 사라왁 군대는 우리 수도를 점령하고 쿠칭에 대한 통제권을 포기하도록 강요했습니다. 지금은 패배했을지 모르나, 이 건방진 라자에게 복수할 날은 반드시 올 것입니다.
+SARAWAKREBELLIONBRUH	cd596cf4374e	기계	claude-opus	브룩과 그의 영국 악마들이 브루나이 시를 포격하여 술탄이 영국에 강화를 청할 수밖에 없게 만들었습니다. 이제 우리는 브룩과 그를 돕는 영국 해군 관리들이 우리 술탄국의 운명을 어떻게 결정할지 기다리는 수밖에 없습니다.
 BRIISHHELPSBRUNEIQUESTION	ba09ebcbe9b3	가져옴	dc20166	브루나이 술탄국 전체가 현재 사라왁에 밀리고 있습니다. 사라왁에는 영국인 지주들이 많으며, 그곳에서 채굴되는 안티모니 광석은 위대한 대영 제국에 이익을 가져다줍니다. 따라서 우리의 이익을 보호하기 위해, 사라왁을 대영 제국의 피할 수 없는 영향권 아래에 두어 대영 제국과 함께 성장하게 하거나, 아니면 브루나이를 도울 수 있습니다.
-SARAWAKREBELLIONWINS	de736e452ea7	가져옴	dc20166	사라왁의 '백인 라자'가 브루나이 술탄국을 상대로 승리를 거두었습니다. 우리는 이제 우리만의 왕국을 건설했으니, 술탄이 이를 되찾기 위해 최선을 다해 보라지!
+SARAWAKREBELLIONWINS	597ea4e87f3c	기계	claude-opus	제임스 브룩이 영국 왕립 해군의 도움을 받아 브루나이 술탄을 우리에게 항복시켰습니다! 최종적인 강화는 영국-브루나이 우호 조약으로 결정되겠지만, 우리는 라부안에서 예비 조약을 체결하여 향후 조약에 담길 내용을 정할 수 있습니다. 브룩은 북쪽으로 확장하려는 야심을 품고 있으나, 현재로서는 1844년에 합의한 조약을 회복하여 라부안을 영국에 할양하고 브루나이를 영국의 세력권에 두는 것에 집중해야 할 것입니다. 하지만 물론, 위험을 감수하고 브루나이를 희생시켜 우리의 영토를 넓힐 수도 있습니다!
 SIMANGGANGJESARAWAK	f637df72bf57	가져옴	dc20166	우리 라자국은 영토를 확장해야 합니다! 우리는 브루나이 술탄국에 시망강 주변 지역을 우리 라자국에 할양할 것을 요구해야 하며, 거부 시 전쟁도 불사해야 합니다.
 SARAWAKWSIMANGGANG	b981a2b0c5bd	가져옴	dc20166	사라왁 라자국이 시망강 주변 지역을 포기할 것을 요구했습니다. 이는 분노할 일이지만, 라자가 영국의 지원을 받고 있는 만큼 우리에게는 선택의 여지가 별로 없을지도 모릅니다...
 SARAWAKWSIMANGGANGYES	1c766b821399	가져옴	dc20166	브루나이 술탄국은 영국의 보복을 두려워하여 현명하게도 시망강 영토를 우리에게 넘겨주었습니다. 우리 라자국은 계속해서 전진합니다!
@@ -1326,10 +1326,10 @@ SARAWAKWMARUDINO	8f6f9acd300e	가져옴	dc20166	어리석은 브루나이 술탄
 SARAWAKWMARUDIENG	c757c1617fd8	가져옴	dc20166	사라왁의 '백인 라자'가 브루나이 술탄국과의 영토 분쟁에서 우리의 지원을 요청했습니다. 영국인으로서 사라왁의 주장을 지지하는 것이 당연하겠지만, 그 영토는 다소 외진 곳에 있습니다.
 SARAWAKWMARUDIWARYESENG	56a89c833e7a	가져옴	dc20166	영국이 잔혹한 술탄에 맞선 우리의 정당한 대의를 지원하겠다고 제안했습니다. 우리의 권리와 정복을 위해 전쟁을 향해 진군합시다!
 SARAWAKWMARUDIWARNOENG	6ec20ab11cb3	가져옴	dc20166	영국이 잔혹한 술탄에 맞선 우리의 정당한 대의에 대한 지원을 거부했습니다. 우리는 전쟁 계획을 계속 추진하거나 물러설 수 있습니다.
-SARAWAKABOUTTAGETREKT	5e264a1d7d2c	가져옴	dc20166	영국이 통치하는 사라왁 라자국이 보르네오 북부 해안을 따라 군사적 확장을 계속하고 있습니다. 전통적으로 영국과 매우 긴밀한 관계를 유지해 왔지만, 현재는 독립 국가입니다. 어쩌면 우리가 이 라자국을 보호령으로 삼을 수 있지 않을까요?
-SARAWAKABOUTTAGETREKTSWK	01ee919d1b7d	가져옴	dc20166	영국이 우리 영토에 대해 영국 보호령을 수립할 것을 제안했습니다. 제안은 매우 정중하게 이루어졌지만, 이를 거절할 경우 전쟁이 뒤따를 것임은 분명합니다…
-SARAWAKGOTTENREKT	47096a7631f7	가져옴	dc20166	사라왁의 라자가 우리의 제안을 현명하게 수락했으며, 사라왁 땅은 영국의 보호령이 되었습니다.
-SARAWAKGETTINREKT	495e3d019502	가져옴	dc20166	사라왁의 라자가 영국 신민으로서의 지위를 받아들이기를 거부했습니다. 통치자를 '설득'하기 위해 사라왁에 대한 군사 원정을 고려해야 합니다.
+SARAWAKABOUTTAGETREKT	7b43b2486a9b	기계	claude-opus	제임스 브룩이 사라왁의 라자 자리에 오른 이래, 우리는 영국과 좋은 관계를 유지하며 비공식적인 동맹을 누려 왔습니다. 비록 영국은 우리의 독립을 뒤늦게, 1863년에야 인정했지만 말입니다. 같은 시기에 브룩은 잇따른 재정난 속에서 사라왁을 영국에 매각하려 했으나 성공하지 못했습니다. 그 후 우리는 1869년과 1879년 두 차례에 걸쳐 보호국으로서 대영 제국의 일원이 되려 했지만, 두 번 모두 거절당했습니다. 이제 네덜란드가 보르네오에서 입지를 굳히고 프랑스와 독일의 세력이 이 지역에서 커지고 있는 만큼, 영국의 보호를 확보하는 것이 무엇보다 중요한 문제가 되었습니다!
+SARAWAKABOUTTAGETREKTSWK	1cd653cc2ba6	기계	claude-opus	영국인이 다스리는 사라왁 라지는 보르네오 북부 해안을 따라 군사적 팽창을 계속해 왔습니다. 사라왁은 전통적으로 영국과 상당히 긴밀한 관계를 유지해 왔으며, 한때는 통치자가 자신의 영토를 우리에게 매각하려 했고, 지난 10년 동안 두 차례나 영국의 보호국이 되려 했습니다. 그리고 이제 다시 한번 우리의 보호를 받고자 요청해 왔습니다. 우리는 그들의 제안을 그대로 받아들일 수도 있지만, 찰스 브룩에게 돈을 더 얹어 주고 그의 왕국을 통째로 사들여 사라왁을 직할 식민지로서 완전히 장악할 수도 있습니다.
+SARAWAKGOTTENREKT	5cd09961e2ec	기계	claude-opus	런던의 우리 친구들은 보호국으로서 그들의 제국에 합류하겠다는 우리의 제안을 받아들이는 대신, 20여 년 전 브룩이 그들에게 제안했던 대로 사라왁을 완전히 매입하겠다고 고집하고 있습니다. 이는 사라왁을 포기하는 것을 의미하지만, 동시에 우리의 라자인 찰스 브룩에게 막대한 부를 안겨 줄 것입니다.
+SARAWAKGETTINREKT	4552cc98eea5	기계	claude-opus	안타깝게도 우리의 제안은 거절당했습니다. 이제 사라왁은 그토록 일원이 되기를 바랐던 제국과 멀리 떨어진 채, 앞으로 스스로의 미래를 감당해야 합니다..
 LIMBANGJESARAWAK	9663bfd046dd	가져옴	dc20166	사라왁 라자국은 오랫동안 림방 지역에 대한 영유권을 주장해 왔습니다. 브루나이 술탄국보다 사라왁 라자국을 더 잘 통제할 수 있는 우리 입장에서, 양측 간의 지역 통제권 이전을 협상하는 것이 경제적 통제와 이익을 확보하는 데 유리할 것입니다.
 SARAWAKWLIMBANG	579c921a62b0	가져옴	dc20166	사라왁 라자국이 림방 주변 지역을 양도할 것을 요구했습니다. 이는 분노할 일이지만, 라자가 영국의 지원을 받고 있기에 우리에게는 선택의 여지가 별로 없을지도 모릅니다…
 SARAWAKWLIMBANGYES	e6ffcff95ce6	가져옴	dc20166	브루나이 술탄국은 영국의 보복을 두려워하여 현명하게도 림방 영토를 우리에게 양도했습니다. 우리의 라자국은 계속해서 전진합니다!
@@ -2487,7 +2487,7 @@ rinderpest_epizootic_big	5dbacecf8e26	가져옴	dc20166	우역 유행
 desc_rinderpest_epizootic_big	e5a30d6d9749	가져옴	dc20166	이 주에 우역이 유행하기 시작하여 확산될 조짐을 보이고 있습니다.
 RINDERPESTDESC	5bc27ad42706	가져옴	dc20166	우역 바이러스가 아프리카를 강타하여 $PROVINCE$의 가축 대부분을 죽이고 기근을 일으켜 현지 인구 상당수를 몰살시키고 있습니다.
 HATT_I_SHARIF_1833	5fe908dd228c	가져옴	dc20166	1830년, 우리는 세르비아에 광범위한 자치권을 부여하고 그곳의 모든 튀르크 소유 재산을 매각하며 밀로시 오브레노비치 공의 왕조 형성 권리를 인정하는 칙령인 하티 셰리프를 통과시켜야 했습니다. 이러한 굴욕적인 요구들은 모두 1828-29년 러-튀 전쟁 패배 후 체결된 아드리아노플 조약의 일부였습니다. 그러나 우리는 협상을 지연시킴으로써 조약의 최악의 부분인 세르비아 공국 남부 국경의 6개 나히야를 세르비아인들에게 할양하는 것을 피했습니다. 이제 러시아가 강경한 태도를 보이며 계속 지연할 경우 전쟁을 불사하겠다고 위협하고 있습니다. 안타깝게도 우리 제국의 현 상황을 고려할 때, 우리에게는 선택의 여지가 거의 없습니다.
-SERHATTSHARIF33	6f0f1c35d202	가져옴	dc20166	오스만 제국이 우리 남부 국경의 6개 나히야를 할양했습니다. 이는 1년 전 시작된 러-튀 전쟁 이후 체결된 1829년 아드리아노플 조약에 따른 마지막 의무를 이행한 것입니다. 이 지역들은 독립 전쟁 당시 세르비아의 고귀한 자유 투사들이 통제했으나 전쟁 직후 튀르크군이 탈환했던 곳입니다. 이제 러시아 동포들의 노력 덕분에 우리의 정당한 영토가 마침내 반환되었습니다.
+SERHATTSHARIF33	dfae6f3fbedf	기계	claude-opus	오스만 제국이 우리 남부 국경의 6개 나히야를 우리에게 할양했습니다. 이로써 오스만 제국은 그 1년 전에 시작된 러시아-터키 전쟁의 결과로 맺어진 1829년 아드리아노플 조약에 따른 마지막 의무를 이행했습니다. 이 지역들은 독립 전쟁 당시 고결한 세르비아 자유 투사들이 장악했으나, 얼마 지나지 않아 터키인들에게 다시 빼앗겼습니다. 이제 러시아 동포들의 노력 덕분에 마침내 우리의 정당한 영토가 반환되었습니다. \n\n그뿐만 아니라 터키인들은 티마르와 시파히 제도를 폐지하여 오스만 제국에 대한 모든 봉건적 공납과 의무를 사실상 철폐했으며, 한때 터키인 지주들이 소유했던 토지를 우리 농민들이 소유할 수 있도록 허용했습니다.
 FRANCEWARALGERIA	6303f6e2389d	가져옴	dc20166	프랑스가 우리 수도인 알제를 합병하기 위해 선전포고를 했고, 그사이 우리 봉신들은 스스로 독립했습니다. 우리는 혼란에 빠지거나 프랑스가 우리 영토를 침범하기 전에 왕국을 재건해야 합니다.
 founding_yola_title	b3abd06ff637	가져옴	dc20166	욜라 건국
 founding_yola_desc	57d64a0788dd	가져옴	dc20166	주변의 전쟁이 마침내 잦아들면서, 이제 지메타에 새로운 수도를 정할 수 있게 되었습니다.
@@ -3291,3 +3291,38 @@ start_wahabbi_larp_title	311fe20c2284	가져옴	dc20166	오스만 제국을 상�
 start_wahabbi_larp_desc	5bf5ef7aa7ee	가져옴	dc20166	§R악명 10 획득§! 오스만 제국은 칼리파국이 수행해야 할 의무를 따르지 않았으며, 너무나 오랫동안 이슬람 내의 불신앙을 방치해 왔습니다. 우리는 아라비아 반도에서 오스만 제국을 몰아내고, 오스만 제국이 초래한 종교적 혼란으로부터 이 땅을 마침내 해방해야 합니다.
 SAUDIWONAGAIN	a294de2dc930	가져옴	dc20166	우리는 오스만 제국과의 성전에서 승리했으며, 쿠르디스탄 남쪽의 모든 땅이 마침내 우리의 영향력 아래 들어왔습니다. 수 세기 동안 이슬람을 침범해 온 불신앙으로부터 이슬람을 구하기 위해, 우리 영토가 확장되는 만큼 와하비즘도 확장되어야 합니다.
 SAUDILOSTAGAIN	39df124f7eac	가져옴	dc20166	우리는 와하비파와의 전쟁에서 패배했고, 이제 우리 제국은 고통받고 있습니다. 우리의 칼리파국 칭호는 더 이상 손에 닿지 않는 곳에 있게 되었으며, 이는 전 세계 신자들에게 영향력을 행사할 수 있는 우리의 능력을 대부분 파괴하고 그 권한을 사우디에게 넘겨줄 것입니다.
+AGRESSION_WAR_PUPPET_NAME_JAP_CHO	ff9dfac9ad88	기계	claude-opus	$ORDER$조슈 원정대
+NORMAL_WAR_PUPPET_NAME_JAP_CHO	ff9dfac9ad88	기계	claude-opus	$ORDER$조슈 원정대
+AAN_absolute_monarchy	b67b69ea8b10	기계	claude-opus	그라나다 토후국
+AAN_prussian_constitutionalism	b67b69ea8b10	기계	claude-opus	그라나다 토후국
+AAN_hms_government	b67b69ea8b10	기계	claude-opus	그라나다 토후국
+AAN_absolute_monarchy_ADJ	c67255ecf678	기계	claude-opus	그라나다
+AAN_prussian_constitutionalism_ADJ	c67255ecf678	기계	claude-opus	그라나다
+AAN_hms_government_ADJ	c67255ecf678	기계	claude-opus	그라나다
+RMA_radical_republic	05dd268ccad1	기계	claude-opus	로마 공화국
+RMA_conservative	df54c529b574	기계	claude-opus	옵티마테스
+RMA_liberal	85a16577538b	기계	claude-opus	포풀라레스
+RMA_reactionary	85d5c9da7cdd	기계	claude-opus	보니
+RMA_radical	f7c43c85b170	기계	claude-opus	리베라토레스
+RMA_socialist	2f6fe068842e	기계	claude-opus	프라트레스 그라키
+RMA_communist	877ab9f9549d	기계	claude-opus	팍티오 스파르타키
+RMA_fascist	b09355041083	기계	claude-opus	팍티오 파스키움
+create_Andalus_title	3f399199cbd0	기계	claude-opus	알안달루스 만들기
+create_Andalus_desc	08e6866af945	기계	claude-opus	1492년, 그라나다가 함락되며 알안달루스는 역사 속으로 사라졌습니다. 그로부터 4세기가 넘게 흐른 지금, 마그레브는 우리의 것이 되었고 이베리아는 우리 손이 닿는 곳에 있습니다. 해협을 건너 코르도바로 돌아갑시다. 초승달이 다시 한번 반도를 비추게 하고, 수 세기에 걸친 망명을 끝냅시다.
+PROV3648	238bfb6502e0	기계	claude-opus	음콘도
+PROV3649	e39c8f5a19cb	기계	claude-opus	은사마세레
+PROV3650	93681e9bcf1d	기계	claude-opus	레펠레
+FWI_presidential_dictatorship	4aee80e0f76c	기계	claude-opus	카리브 연합
+FWI_democracy	45e086acb3f9	기계	claude-opus	카리브 연방
+FWI_absolute_monarchy	9e646da9d82a	기계	claude-opus	카리브 연방국
+FWI_prussian_constitutionalism	9e646da9d82a	기계	claude-opus	카리브 연방국
+FWI_hms_government	9e646da9d82a	기계	claude-opus	카리브 연방국
+FWI_absolute_empire	427b4437407d	기계	claude-opus	카리브 제국
+FWI_semi_constitutional_empire	427b4437407d	기계	claude-opus	카리브 제국
+FWI_constitutional_empire	427b4437407d	기계	claude-opus	카리브 제국
+FWI_proletarian_dictatorship	e33c1ddde4df	기계	claude-opus	카리브 도서 공화국 연방
+FWI_radical_republic	4aee80e0f76c	기계	claude-opus	카리브 연합
+FWI_fascist_dictatorship	457122dea030	기계	claude-opus	카리브국
+PROV3671	7e68b9b6de8b	기계	claude-opus	그시르나우
+PROV3672	f73d98a33d79	기계	claude-opus	프랑켄슈타트
+PROV3673	204a77cc9ca1	기계	claude-opus	라우하우

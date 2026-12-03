@@ -178,8 +178,8 @@ NORMAL_WAR_TAKE_CORE_NAME_GJM_WLO	083749b496a3	가져옴	dc20166	판관시대
 NORMAL_WAR_RESTORE_ORDER_NAME_GJM_WLO	083749b496a3	가져옴	dc20166	판관시대
 NORMAL_CUT_DOWN_TO_SIZE_WAR_NAME_RUS_TUR	2eab6abf6cc4	가져옴	dc20166	$ORDER$크림 전쟁
 AGRESSION_CUT_DOWN_TO_SIZE_WAR_NAME_RUS_TUR	2eab6abf6cc4	가져옴	dc20166	$ORDER$크림 전쟁
-NORMAL_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_RUS_TUR	60b9ace3b3a0	가져옴	dc20166	$ORDER$비잔틴 복원 전쟁
-AGRESSION_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_RUS_TUR	60b9ace3b3a0	가져옴	dc20166	$ORDER$비잔틴 복원 전쟁
+NORMAL_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_RUS_TUR	2eab6abf6cc4	기계	claude-opus	$ORDER$크림 전쟁
+AGRESSION_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_RUS_TUR	2eab6abf6cc4	기계	claude-opus	$ORDER$크림 전쟁
 NORMAL_WAR_FREE_ALLIED_CORE_NAME	2243134942ec	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ $COUNTRY$ 해방 전쟁
 AGRESSION_WAR_FREE_ALLIED_CORE_NAME	2243134942ec	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ $COUNTRY$ 해방 전쟁
 NORMAL_WAR_CONQUEST_NAME_QNG_XIN	90c90410aac3	가져옴	dc20166	칠 코자 성전
@@ -325,8 +325,8 @@ claim_colonial_region_desc	914d1e3b9895	가져옴	dc20166	실효 지배의 원�
 claim_colonial_region_setup	de36035a09d2	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
 claim_colonial_region_short	69e7554bd001	가져옴	dc20166	$STATE$ 요구
 claim_colonial_region_full	7159b746404e	가져옴	dc20166	실효 지배 - 합병
-claim_colonial_region_full_desc	e0e0b87692a7	가져옴	dc20166	영향권의 원칙을 기술한 서아프리카회의 제33조에 따라, §Y비문명국§W을 보호령으로 합병합니다.
-claim_colonial_region_full_setup	54eecc3bad34	가져옴	dc20166	$RECIPIENT$을(를) 합병합니다.
+claim_colonial_region_full_desc	585d382bb7fe	기계	claude-opus	세력권 원칙을 규정한 서아프리카 회의 제6장에 따라 §Y서구화된 국가§W를 보호령으로 만듭니다.
+claim_colonial_region_full_setup	0f85142598c8	기계	claude-opus	세력권 원칙을 규정한 서아프리카 회의 제6장에 따라 $RECIPIENT$을(를) 보호령으로 만듭니다.
 claim_colonial_region_full_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 colonial_conquest_full	14d95ac3243a	가져옴	dc20166	제국주의 - 합병
 colonial_conquest_full_desc	32566e055bc2	가져옴	dc20166	§Y식민지 영유권§W이 있는 §Y비문명국§W을 보호령으로 합병합니다.
@@ -427,3 +427,18 @@ abolish_sound_dues_cb_short	d503fef77c89	가져옴	dc20166	$RECIPIENT$가 사운
 abolish_sound_dues_cb_setup	dc7bf257a2e4	가져옴	dc20166	$RECIPIENT$에게 사운드 관세 폐지 강요
 NORMAL_ABOLISH_SOUND_DUES_CB_WAR_NAME	7a9bb2c3ef11	가져옴	dc20166	$ORDER$$FIRST$ 사운드 관세 폐지 전쟁
 AGRESSION_ABOLISH_SOUND_DUES_CB_WAR_NAME	7a9bb2c3ef11	가져옴	dc20166	$ORDER$$FIRST$ 사운드 관세 폐지 전쟁
+please_ask_pagaes_to_rework_the_greek_plan	60b9ace3b3a0	기계	claude-opus	$ORDER$비잔티움 복원 전쟁
+NORMAL_WAR_NAME_TUR_AUS	18fa73b144e3	기계	claude-opus	$ORDER$도나우 전쟁
+AGRESSION_WAR_NAME_TUR_AUS	18fa73b144e3	기계	claude-opus	$ORDER$도나우 전쟁
+NORMAL_WAR_NAME_TUR_AUB	18fa73b144e3	기계	claude-opus	$ORDER$도나우 전쟁
+AGRESSION_WAR_NAME_TUR_AUB	18fa73b144e3	기계	claude-opus	$ORDER$도나우 전쟁
+NORMAL_WAR_NAME_TUR_KUK	18fa73b144e3	기계	claude-opus	$ORDER$도나우 전쟁
+AGRESSION_WAR_NAME_TUR_KUK	18fa73b144e3	기계	claude-opus	$ORDER$도나우 전쟁
+NORMAL_WAR_NAME_TUR_HUN	18fa73b144e3	기계	claude-opus	$ORDER$도나우 전쟁
+AGRESSION_WAR_NAME_TUR_HUN	18fa73b144e3	기계	claude-opus	$ORDER$도나우 전쟁
+AGRESSION_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_USA_ENG	749529a90078	기계	claude-opus	$ORDER$영미 전쟁
+NORMAL_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_USA_ENG	749529a90078	기계	claude-opus	$ORDER$영미 전쟁
+steal_puppet_no_infamy	bbb7647c4a4c	기계	claude-opus	괴뢰국 탈취
+steal_puppet_no_infamy_short	cc0870ee9317	기계	claude-opus	$THIRD$ 괴뢰국화
+steal_puppet_no_infamy_desc	2e5637234a98	기계	claude-opus	제3국의 §Y괴뢰국§W을 빼앗아 우리의 괴뢰국으로 만듭니다.
+steal_puppet_no_infamy_setup	334d3fec0447	기계	claude-opus	$THIRD$이(가) $ACTOR$의 괴뢰국이 됩니다.

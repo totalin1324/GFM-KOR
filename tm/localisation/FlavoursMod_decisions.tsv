@@ -4,3 +4,825 @@ enact_dual_monarchy_title	e43f3fed33b0	가져옴	dc20166	대타협
 form_north_german_confederation_title	77871237887b	가져옴	dc20166	북독일 연방
 form_south_german_confederation_title	0ad40546befe	가져옴	dc20166	남독일 연방
 build_panama_canal_title	e0cac2356682	가져옴	dc20166	파나마 운하 건설
+bessarabia_rename_rus_title	950fa38a1187	기계	claude-opus	베사라비아 개칭!
+bessarabia_rename_rus_desc	6093c1340008	기계	claude-opus	베사라비아는 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+bessarabia_rename_rom_title	950fa38a1187	기계	claude-opus	베사라비아 개칭!
+bessarabia_rename_rom_desc	6093c1340008	기계	claude-opus	베사라비아는 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+bukovina_rename_rus_title	fcd9012065f6	기계	claude-opus	부코비나 개칭!
+bukovina_rename_rus_desc	cbad6e87f86e	기계	claude-opus	부코비나는 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+bukovina_rename_rom_title	fcd9012065f6	기계	claude-opus	부코비나 개칭!
+bukovina_rename_rom_desc	cbad6e87f86e	기계	claude-opus	부코비나는 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+bukovina_rename_aus_title	fcd9012065f6	기계	claude-opus	부코비나 개칭!
+bukovina_rename_aus_desc	cbad6e87f86e	기계	claude-opus	부코비나는 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+rename_sicily_title	0d0c6878dda7	기계	claude-opus	시칠리아 개칭!
+rename_sicily_desc	5352f108d50d	기계	claude-opus	시칠리아는 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+rename_provence_title	ffede65f7623	기계	claude-opus	프로방스 개칭!
+rename_provence_desc	ac1760834d35	기계	claude-opus	프로방스는 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+rename_rhone_title	ace2584887fc	기계	claude-opus	론 개칭!
+rename_rhone_desc	0aa5c8edde90	기계	claude-opus	론은 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+burgenland_rename_title	8aac886f1e89	기계	claude-opus	부르겐란트 개칭
+burgenland_rename_desc	330b3bad2112	기계	claude-opus	부르겐란트는 정당한 $COUNTRY$의 영토이며, $COUNTRY$식 지명을 사용해야 합니다.
+qingdao_treaty_port_ger_title	5b4774d87817	기계	claude-opus	자오저우 만 조차지
+qingdao_treaty_port_ger_desc	3367cff22570	기계	claude-opus	"1897년 11월, 대도회가 산둥 남부 쥐예 현에서 슈타일 선교회 소속의 독일인 로마 천주교 신부 두 명을 잔혹하게 살해했습니다. 이 사건은 ""쥐예 사건""으로 알려졌습니다. 독일 동아시아 순양함 전대 사령관 폰 디더리히스 제독은 1897년 11월 7일 해군성에 ""이 사건을 더 큰 목표를 추구하는 데 이용해도 되겠습니까?""라는 전보를 보냈습니다. 디더리히스의 전보를 받은 클로트비히 폰 호엔로에 재상은 외교적 해결을 선호하며 신중할 것을 권고했습니다. 그러나 카이저 빌헬름 2세가 개입했고, 해군성은 디더리히스에게 ""즉시 전 함대를 이끌고 자오저우로 진격하라...""는 명령을 보냈으며, 제독은 ""최대한의 기세로... 진격하겠습니다.""라고 답했습니다."
+tianjin_treaty_port_title	669acd6677d5	기계	claude-opus	톈진 조계
+tianjin_treaty_port_desc	9774e67d655b	기계	claude-opus	"""하늘의 나루""라는 뜻의 톈진은 동쪽으로 황해의 보하이 만과 맞닿은 주요 항구입니다. 이곳은 중요한 곡물 집산지로, 화북 지방에 발판을 마련하기에 훌륭한 항구가 될 것입니다."
+kwangchowan_treaty_port_fra_title	5e5fca9eeb78	기계	claude-opus	광저우완 조차지
+kwangchowan_treaty_port_fra_desc	6fb8b5bf7b01	기계	claude-opus	"""광저우 만""이라는 뜻의 광저우완은 광저우 지역(광둥 성)의 레이저우 반도 동쪽, 하이난 북쪽에 위치해 있습니다. 현재 이곳의 도시들은 상업적으로 중요하지 않지만 전략적 요충지에 자리 잡고 있으며, 이 지역에서 성장하고 있는 경쟁 상업 열강들에 맞서기 위해 우리는 이곳을 확보해야 합니다."
+begin_pax_britannica_title	61d6d2383e2b	기계	claude-opus	팍스 브리타니카
+begin_pax_britannica_desc	540540a63b3e	기계	claude-opus	나폴레옹 전쟁 이후 영국은 의미 있는 경쟁자가 없는 세계 최강의 해양 국가가 되었습니다. 영국의 경제적, 전략적 힘은 함대가 뒷받침했으며, 국지적인 군사 행동은 완전히 평화롭지만은 않았던 '팍스 브리타니카'의 일상이었습니다. 또한 해군력의 위협은 외교에서도 중요한 요소였습니다.\n19세기 후반 영국 외교 정책의 주된 목표는 유럽의 세력 균형을 유지하고, 그 균형이 무너질 경우 개입하는 것이었습니다. 부차적인 목표는 자유 무역이 제국을 지탱했기에 식민지와 자치령에 있는 해외 이권을 보호하는 것이었습니다. 식민지로 향하는 해상 항로, 특히 영국과 인도를 잇는 항로는 매우 중요했습니다.\n§R참고: 이 결정을 내리면 영국은 다른 신흥 열강의 위협을 받거나 벨기에가 합병되지 않는 한 모든 열강과의 동맹을 거부하게 됩니다.§W
+pax_britannica_desc	4a51914fc119	기계	claude-opus	왕립 해군의 힘이 우리 해안을 지키고 있으니, 우리는 대신 제국과 식민지에 관심을 집중할 것입니다!
+claim_wallonia_title	885c13cc0b5b	기계	claude-opus	왈롱 영유권 주장
+claim_wallonia_desc	4def35824b0c	기계	claude-opus	§R악명 6 증가§! 라인 강의 자연 국경을 확보한 지금, 프랑스어권 통일이라는 목표를 달성하려면 프랑스어를 사용하는 왈롱인들을 품에 안아야 합니다. 그러나 이는 분명 다른 열강들 사이에서 큰 소동을 일으킬 것이며, 우리가 왈롱을 프랑스의 영토라고 선포한다면 유럽에 또 다른 위기를 불러올 것입니다.
+annex_united_baltic_duchy_title	3977c492c0af	기계	claude-opus	연합 발트 공국
+annex_united_baltic_duchy_desc	8e916b3328c5	기계	claude-opus	§R악명 12 증가§! 이제 발트해 연안을 독일 제국의 제국 구성국으로 편입할 때가 왔습니다. 메클렌부르크슈베린 공작이자 연합 발트 공국의 공작인 아돌프 프리드리히 1세 전하께서는 제국의회와 독일 황제에게 자신의 발트해 영지를 독일 제국의 구성국으로 인정해 줄 것을 요청하였습니다.
+ober_ost_title	1e05ab8abfb7	기계	claude-opus	오버 오스트 리타우엔
+ober_ost_desc	042e57b632ee	기계	claude-opus	§R악명 1 증가§! 동부에서 러시아군을 상대로 거둔 군사적 승리로 더 많은 동부 영토가 우리의 통치 아래 들어왔습니다. 에스토니아와 라트비아는 현지 독일인 귀족에게 맡길 수 있지만, 리투아니아는 훨씬 더 직접적인 통제 방식이 필요할 것입니다. '동부 전선 독일군 최고 사령부'인 오버 오스트가 이 지역에 배치되어 현지 주민을 평정하는 한편, 독일의 이상과 문화로 그들을 교화할 것입니다.
+demand_russian_latvia_title	2b093ffb7b54	기계	claude-opus	러시아령 라트비아 요구
+demand_russian_latvia_desc	725affb6ede2	기계	claude-opus	우리는 러시아로부터 발트해 연안의 지배권을 성공적으로 빼앗았지만, 러시아의 패배 이후에도 아직 우리에게 할양되지 않은 라트비아의 분쟁 지역이 남아 있습니다. 러시아인들이 아직 상처를 핥고 있는 동안, 우리는 발트해 연안의 완전한 이양을 요구해야 합니다!
+kpm_shipping_title	e3c7705cd9bd	기계	claude-opus	왕립 정기선 회사 설립
+kpm_shipping_desc	e41bc5268280	기계	claude-opus	왕립 정기선 회사(코닌클레이커 파케트바르트 마츠하페이, KPM)는 인도네시아 제도에서 지역 해운 노선을 운영하기 위해 네덜란드인들이 설립한 회사입니다. 이 회사는 식민지 시대 마지막 반세기 동안 인도네시아의 섬 간 해운을 주도하였습니다. KPM은 인도네시아의 섬들을 서로 연결하였으며, 네덜란드가 인도네시아 제도 전역으로 영토를 확장함에 따라 네덜란드 식민지 경제의 통합을 뒷받침하였습니다.
+notre_dame_afrique_title	6e2d4107b8b8	기계	claude-opus	노트르담 다프리크 건설
+notre_dame_afrique_desc	017b38eeac6c	기계	claude-opus	"§G악명 1 감소§! 노트르담 다프리크(아프리카의 성모)는 프랑스 식민 통치 시기 교회 건축물의 수석 건축가였던 장 외젠 프로마조가 설계하였습니다. 1846년부터 1866년까지 알제 주교를 지낸 루이앙투안오귀스탱 파비가 건설의 길을 열었으며, 대성당을 완공하는 데에는 14년이 걸렸고 1872년에 봉헌되었습니다. 이 성당의 상징적, 종교적 중요성은 후진에 새겨진 ""노트르담 다프리크 프리에 푸르 누 에 푸르 레 뮈쥘망""(""아프리카의 성모여, 우리와 무슬림을 위해 기도하소서"")이라는 문구로 요약할 수 있습니다."
+claim_luxembourg_title	f3abdd0f1bf1	기계	claude-opus	룩셈부르크 매입
+claim_luxembourg_desc	f80b7201379f	기계	claude-opus	§R악명 2 증가§! 보오 전쟁 동안 나폴레옹 3세는 프로이센 총리 오토 폰 비즈마크에게 프랑스의 중립을 약속하였는데, 이처럼 의도를 공공연히 밝히면 라인강 서안에 관한 프랑스의 협상 입지가 강화되리라 기대했기 때문입니다. 비즈마크는 나폴레옹이 원했던 라인란트의 땅은 단 한 뼘도 내주지 않았습니다. 하지만 문서로 약속하지는 않았어도 벨기에와 룩셈부르크에 대한 프랑스의 패권을 암시하기는 하였습니다. \n\n이제 전쟁이 끝났으니, 룩셈부르크에 우리의 영향력을 행사할 때입니다. 우리는 네덜란드에 룩셈부르크 매입을 제안할 것입니다.
+request_military_aid_title	2130d1a238f1	기계	claude-opus	군사 원조 요청
+request_military_aid_desc	f616dcdde241	기계	claude-opus	우리는 전쟁 중이지만, 우리 편에 선 열강이 없습니다! 어떤 뻔뻔한 이유에서인지, 우리와 손잡은 열강은 우리의 대의에 힘을 보태지 않았습니다. 서둘러 그들로부터 어떤 형태로든 지원을 얻어내야 하며, 그렇지 않으면 이 전쟁에서 우리의 전망은 어두울 것입니다. 군사 원조를 요청하더라도 지원이 도착하기까지는 시간이 걸릴 것이니, 그때까지 우리 힘으로 버텨야 합니다.
+adopt_western_calendar_title	e79678b3c77a	기계	claude-opus	서양력 채택
+adopt_western_calendar_desc	3849a679bedf	기계	claude-opus	서구 열강과 대등한 존재로 인정받으려는 우리 국가의 목표의 일환으로, 우리는 지금까지 사용해 온 태음력 체계를 서양력으로 바꾸어야 합니다. 이를 통해 다른 열강과의 교역이 원활해지고 관계도 개선될 것이며, 이제 새해는 1월 1일에 기념하게 될 것입니다.
+repeal_ban_on_christianity_title	89895901427a	기계	claude-opus	기독교 금지령 철폐
+repeal_ban_on_christianity_desc	188fc7e23706	기계	claude-opus	17세기 전반 도쿠가와 이에야스가 제정한 정부의 기독교 금지령을 철폐해야 합니다. 특히 나가사키의 기독교 공동체에 대한 박해로 우리 정부가 국제적으로 좋지 않은 평판을 얻은 상황에서, 이 금지령의 철폐는 서구 열강과의 관계에 중요할 것입니다.
+technical_fine_arts_school_title	1b3983b62717	기계	claude-opus	공부미술학교 설립
+technical_fine_arts_school_desc	ad45af5ecbac	기계	claude-opus	공부미술학교(고부 비주츠 갓코)를 설립하면 우리 국가의 발전을 더욱 촉진할 수 있을 것입니다. 수많은 외국인 건축가, 화가, 조각가를 고용하여 일본 학생들에게 서양의 미술 기법과 매체를 가르치게 할 것입니다. 이들은 향후 수십 년간 일본 미술과 건축의 발전에 결정적인 역할을 할 것입니다.
+build_reichstag_title	6640668f0fae	기계	claude-opus	독일 연방의회
+build_reichstag_desc	1938ba860b4e	기계	claude-opus	"제국의회 의사당(라이히스타크스게보이데)은 독일 제국의 제국의회(라이히스타크)를 수용하기 위해 건설되었습니다. 건물의 건설은 독일 통일 이후 한참이 지나서야 시작되었으며, 부지 매입과 관련한 여러 문제와 건설 방식을 둘러싼 빌헬름 1세, 오토 폰 비즈마크, 제국의회 의원들 간의 논쟁으로 많은 지연을 겪은 끝에 1894년에 문을 열었습니다. \n\n 1916년에는 건물 정면 위에 ""뎀 도이첸 폴케""(""독일 국민에게"")라는 상징적인 문구가 새겨졌는데, 이는 그 민주주의적 의미 때문에 문구를 새기는 것을 막으려 했던 빌헬름 2세를 크게 불쾌하게 하였습니다."
+russian_army_reforms_title	2684d850f902	기계	claude-opus	드미트리 밀류틴의 육군 개혁
+russian_army_reforms_desc	6b69f131e55f	기계	claude-opus	크림 전쟁의 여파 속에서 전쟁부 장관 드미트리 밀류틴 백작은 절실히 필요했던 군사 개혁을 도입하였습니다. 밀류틴의 오랜 재임 기간 동안 이어진 개혁으로 아동 징집 제도가 폐지되었고, 러시아에 징병제가 도입되었으며 전국에 군관구가 설치되었습니다. 군사 교육 체계 역시 개혁되어 모든 징집병이 초등 교육을 받을 수 있게 되었습니다. \n\n밀류틴의 개혁은 러시아 역사의 이정표로 여겨집니다. 이 개혁은 표트르 대제가 도입한 모병제와 직업 군대를 폐지하고, 21세기까지 이어지는 러시아군의 모습을 만들어 냈습니다. 드미트리 밀류틴의 개혁 이전까지 러시아 육군에는 상설 병영이 없어 토굴과 오두막에서 숙영하였습니다.
+russian_navy_reforms_title	27a6de3b3bb4	기계	claude-opus	제국 해군 개혁
+russian_navy_reforms_desc	6d1f3301c33d	기계	claude-opus	크림 전쟁 이후 러시아는 증기 동력 장갑함, 모니터함, 부유 포대의 건조에 착수하였습니다. 이 함선들은 강력한 포와 두꺼운 장갑을 갖추었지만, 내항성과 속도, 원양 항해 능력이 부족하였습니다. 1861년에는 최초의 강철 장갑 포함인 오피트를 건조하였습니다. 1869년에 러시아는 최초의 원양 장갑함 중 하나인 표트르 벨리키(표트르 대제)의 건조를 시작하였습니다.
+singapore_strategy_title	e65eedf371d0	기계	claude-opus	싱가포르 전략
+singapore_strategy_desc	3dd21a850b75	기계	claude-opus	싱가포르 전략은 1919년부터 1941년까지 일련의 전쟁 계획을 통해 발전해 온 영국 제국의 해상 방위 정책입니다. 이 전략은 극동에 왕립 해군 함대의 기지를 마련하여, 인도나 오스트레일리아를 향해 남하하는 일본군을 차단하고 격파함으로써 일본 제국의 침략을 억제하는 것을 목표로 하였습니다. 이 전략이 효과를 거두려면 잘 갖추어진 기지가 필요하였습니다.
+berlin_baghdad_railway_title	d431cd7b7347	기계	claude-opus	베를린-바그다드 철도
+berlin_baghdad_railway_desc	67bc6fb80af0	기계	claude-opus	바그다드 철도라고도 불리는 베를린-바그다드 철도는 1903년부터 1940년까지 건설되었으며, 베를린과 오스만 제국의 도시 바그다드를 연결하기 위한 것이었습니다. 독일인들은 바그다드에서 오늘날의 튀르키예, 시리아, 이라크를 관통하는 1,600킬로미터(1,000마일) 길이의 노선을 통해 페르시아 만에 항구를 세우고자 하였습니다. 자금과 기술은 주로 독일 제국의 은행과 기업들이 제공하였는데, 이들은 1890년대에 콘스탄티노폴리스, 앙카라, 코냐를 잇는 아나톨리아 철도(아나톨리셰 아이젠반)를 건설한 바 있었습니다. 오스만 제국은 아라비아반도에 대한 지배를 유지하고, 홍해 너머로 명목상 오스만 제국령이었던 이집트 헤디브국까지 영향력을 확대하고자 하였는데, 이집트는 1882년 우라비 반란 이후 영국의 군사적 통제 아래 있었습니다.
+weihaiwei_treaty_port_eng_title	5d72fce8059c	기계	claude-opus	웨이하이웨이 조차
+weihaiwei_treaty_port_eng_desc	c587eb6aa635	기계	claude-opus	웨이하이웨이항은 청나라 북양 함대(북해 함대)의 기지 역할을 합니다. 1898년 3월 러시아 제국이 중국으로부터 다롄을 25년간 조차하자, 영국은 중국 정부를 압박하여 웨이하이웨이를 조차하였으며, 조약 조건에는 러시아가 다롄을 점유하는 것이 허용되는 기간 동안 조약이 유효하다고 명시되었습니다. 이 항구는 주로 영국 해군 중국 함대의 여름 정박지로 사용되었으며, 휴양지로도 이용되었습니다. 또한 극동에서 영국 해군 함선들의 기항지 역할을 하였습니다(남쪽의 홍콩에는 크게 못 미쳤지만). 군사 문제와 직접 관련되지 않은 행정의 일부 측면은 중국의 관할로 남겨졌으며, 항구 자체는 1923년까지 자유항으로 유지되었습니다.
+the_ever_victorious_army_title	09be93e1699b	기계	claude-opus	상승군
+the_ever_victorious_army_desc	d114840d1584	기계	claude-opus	상승군은 미국인과 유럽인 장교단이 훈련하고 지휘한 중국인 병사들로 구성되었습니다. 상승군은 1860년부터 1864년까지 불과 몇 년 동안만 활동했지만, 태평천국의 난을 진압하는 데 결정적인 역할을 하였습니다. 상승군은 유럽식 기술, 전술, 전략으로 훈련받은 최초의 중국 군대였습니다. 그리하여 이후 중국 군대들의 본보기가 되었습니다. \n\n 상승군은 최전성기에 약 5,000명의 병력을 보유하였습니다. 상승군은 더 나은 무장, 더 나은 지휘, 더 나은 훈련 덕분에 수적으로 훨씬 우세한 반란군을 자주 격파하였습니다. 상승군은 서양식 훈련과 전술, 근대식 무기, 그리고 무엇보다도 적보다 빠르게 움직일 수 있는 경쾌한 기동 보병 부대라는 개념을 도입한 최초의 중국 군대였습니다.
+franco_prussian_war_memorial_title	ee1d057320e8	기계	claude-opus	프랑크푸르트 조약
+franco_prussian_war_memorial_desc	cd1677afb71c	기계	claude-opus	§G악명 1 감소§! 프랑크푸르트 조약은 보불 전쟁이 끝날 무렵인 $YEAR$에 프랑크푸르트에서 체결되었습니다. 우리는 새로 얻은 제국령과 프랑스 사이의 국경을 확정하고, 마땅히 받아야 할 전쟁 배상금을 청구해야 합니다. \n\n 전쟁의 여파로 남은 또 다른 문제는 프랑스와 독일 땅 양쪽에 잠든 전사자들에 관한 것으로, 프랑크푸르트 조약에 따라 프랑스와 독일 정부는 각자의 영토에 묻힌 병사들의 묘를 존중하고 관리하기로 상호 합의할 것입니다.
+franco_prussian_war_memorial2_title	90c0bc6dd5da	기계	claude-opus	파리 조약($YEAR$)
+franco_prussian_war_memorial2_desc	5886e632f7ea	기계	claude-opus	§G악명 1 감소§! 파리 조약은 프랑스-$COUNTRY$ 전쟁이 끝날 무렵인 $YEAR$에 파리에서 체결되었습니다. 우리는 프랑스와의 국경을 확정하고, 마땅히 받아야 할 전쟁 배상금을 청구해야 합니다. \n\n 전쟁의 여파로 남은 또 다른 문제는 프랑스와 독일 땅 양쪽에 잠든 전사자들에 관한 것으로, 파리 조약에 따라 프랑스와 $COUNTRY$ 정부는 각자의 영토에 묻힌 병사들의 묘를 존중하고 관리하기로 상호 합의할 것입니다.
+the_manufacturing_belt_title	1c4f9936fab2	기계	claude-opus	제조업 벨트 육성
+the_manufacturing_belt_desc	786b3230604b	기계	claude-opus	내전 이후 수십 년 동안 미국은 산업 대국으로 부상하였습니다. 기존 산업이 확장되었고, 석유 정제, 철강 제조, 전력을 비롯한 많은 새로운 산업이 등장하였습니다. 철도가 크게 확장되어 나라의 외딴 지역까지 전국적인 시장 경제에 편입되었습니다. 산업 성장은 미국 사회를 변화시켰습니다. 산업 성장은 부유한 산업가라는 새로운 계층과 번영하는 중산층을 만들어 냈습니다. 또한 엄청나게 늘어난 육체노동자 계층도 만들어 냈습니다. 산업화를 가능하게 한 노동력은 수백만 명의 새로 도착한 이민자들과 그보다 더 많은 농촌 출신 이주민들로 이루어져 있었습니다. 미국 사회는 그 어느 때보다도 다양해졌습니다.
+expel_turks_title	0a64699280cb	기계	claude-opus	튀르크인 추방
+expel_turks_desc	44e7aca2e8e9	기계	claude-opus	§R악명 5 증가§! 세월이 흐르고 또 흘러, 마침내 다시 한번 그 땅이 우리의 것이 되었습니다. 반천년이 넘는 세월 끝에 콘스탄티노폴리스와 아나톨리아의 그리스 땅을 마침내 튀르크인들로부터 되찾았습니다! 이제 우리 땅에서 튀르크인들을 영원히 몰아낼 때가 왔습니다.
+organize_algeria_departments_title	522002ff3dc3	기계	claude-opus	알제리 데파르트망 조직
+organize_algeria_departments_desc	bd8c96c33c6b	기계	claude-opus	우리는 알제리의 식민지 지위를 끝내고 알제리를 $COUNTRY$의 불가분의 일부로 선포해야 합니다. 알제, 오랑, 콩스탕틴은 민간 정부 아래 프랑스의 데파르트망으로 조직될 것입니다. \n\n알제리의 프랑스 시민들은 자신들의 의회 의원과 시장을 선출할 수 있게 될 것입니다. 무슬림들은 임명직으로만 참여하며, 의회 의석의 3분의 1 이상을 차지하거나 시장 또는 부시장을 맡을 수 없을 것입니다. 프랑스인 정착 지역 밖의 행정은 계속 프랑스 육군의 관할로 남을 것입니다. 새로 평정된 지역에서는 질서 유지를 맡은 육군의 감독 아래 현지 무슬림 행정이 계속 허용될 것입니다. \n\n§R툴팁과 달리, 알제, 베자이아, 본, 오랑에서 프랑스인이 최대 인구 집단이어야 합니다.§W
+british_imperial_airways_title	5247bcc61394	기계	claude-opus	임페리얼 항공 설립
+british_imperial_airways_desc	32b5887c248f	기계	claude-opus	임페리얼 항공은 식민지를 오가는 여행을 더 빠르게 하여 해외 정착을 촉진하고, 그때까지 선박에 의존하던 식민지 행정과 무역 역시 항공으로 신속하게 하려는 맥락에서 설립되었습니다. 이 항공사의 출범은 제1차 세계 대전 이후 대영 제국 전역에서 활발하게 이루어진 항공로 조사와, 제국의 변방까지 이어진 몇 차례의 실험적인(그리고 종종 위험했던) 장거리 비행에 뒤이은 것이었습니다.
+spanish_reconquest_title	6b874cbdfbf0	기계	claude-opus	식민지 정부 재편!
+spanish_reconquest_desc	87b01327baeb	기계	claude-opus	스페인 왕실이 남아메리카에서 다시 권위를 확립하였으니, 우리는 즉시 신대륙의 부왕령들을 복원해야 합니다.
+japanese_mck_title	ae74feccad43	기계	claude-opus	만주국 수립!
+japanese_mck_desc	015bdfcb1d12	기계	claude-opus	만주국, 즉 '만주 국가'는 중국 동북부와 내몽골에 세워진 괴뢰 국가로, 입헌 군주제 형태로 통치되었습니다. 서양인과 일본인들이 통틀어 만주라고 부르던 이 지역은 중국의 옛 청나라가 지배 가문의 민족인 만주족의 '고향'으로 지정한 곳이었습니다. 우리는 아이신기오로 푸이를 내세워 우리에게 충성하는 괴뢰 정부를 세울 것입니다.
+taiping_intervention_title	5ec8726a6025	기계	claude-opus	서양 열강에 군사 개입 요청
+taiping_intervention_desc	fd1e0aeb122a	기계	claude-opus	태평천국 반란군과의 전쟁은 우리가 바랐던 만큼 순조롭게 진행되지 않았으며, 나라의 상당 부분이 무정부 상태에 빠졌고 홍수전의 반란이 성공할 가능성마저 있습니다... \n\n 다른 선택지가 없습니다. 우리는 서양 열강에 개입을 요청해야 합니다.
+claim_monaco_title	939d8c5ef338	기계	claude-opus	모나코에 대한 영유권 주장
+claim_monaco_desc	751b048bcbab	기계	claude-opus	§R악명 0.5 증가§! 니스에 대한 우리의 지배가 의심의 여지 없이 굳건해졌으니, 이제 이 지역에 남은 유일한 미해결 문제인 이른바 모나코 '공국'을 정리할 때가 왔습니다. 그곳은 실상 작고 낙후된 해변 마을에 불과합니다. 그들의 작은 바위 위에서 이어지는 대공들의 통치는 점점 지나간 시대의 유물처럼 보이며, 그들의 영토를 성장하는 우리 국가에 통합하는 것은 우리의 의무입니다. 물론 모나코인들 자신의 이익을 위해서입니다.\n\n§R이 결정을 내리기 전에 모나코가 몬테카를로 카지노를 건설했다면, 이 휴양지가 공국에 가져다준 위신, 부, 인맥의 증가로 인해 악명이 추가로 1 증가합니다.§!
+tonkin_campaign_title	a6da182408a8	기계	claude-opus	앙리 리비에르의 통킹 원정
+tonkin_campaign_desc	c21ec7f979cf	기계	claude-opus	극동에서 베트남 관리들이 통킹에서 활동하는 프랑스 상인들에 대해 수많은 불만을 제기하였습니다. 우리는 앙리 리비에르 소령이 지휘하는 소규모 군대를 하노이에 파견하여 이러한 주장을 조사해야 합니다.
+hundred_days_reform_title	571c8dacb420	기계	claude-opus	광서제의 황실 개혁
+hundred_days_reform_desc	578c150520d4	기계	claude-opus	지난 60년 동안 우리 천조가 겪은 굴욕은 변화가 필요하다는 것을 분명히 보여 줍니다. \n\n단순히 근대식 무기, 함선, 대포를 구매하는 것만으로는 충분하지 않으며, 중국이 서양 열강과 경쟁하려면 보다 진보적인 정책을 채택하도록 정부 구조 자체를 바꾸어야 할 것입니다.
+imperial_decree_of_war_title	4d200b130867	기계	claude-opus	외국 열강에 대한 선전 포고 조서
+imperial_decree_of_war_desc	3b0235f2b5dd	기계	claude-opus	외국 열강에 '의화단의 난'으로 알려진 의화권 운동의 활동으로 인해, 우리는 청 제국의 명예를 지키기 위해 외국 열강에 선전 포고하고 중국에서 그들의 영향력을 몰아내는 것 외에는 선택의 여지가 없게 되었습니다.
+establish_the_beiyang_fleet_title	be61e13536fb	기계	claude-opus	북양 함대 창설
+establish_the_beiyang_fleet_desc	87210615c2cf	기계	claude-opus	"북양 함대, 또는 북해 함대는 청나라 말기에 근대화된 중국의 4대 해군 함대 중 하나였습니다. 넷 가운데 북양 함대는 특히 서태후가 가장 신임하던 신하 중 한 명이자 중국 북부 ""양무운동""의 주요 후원자였던 리훙장의 후원을 받았습니다. \n\n다른 중국 함대와 달리 북양 함대는 대부분 독일과 영국에서 수입한 전함으로 구성되었습니다. 기함 딩위안과 전위안을 독일에서 구입하면서 북양 함대의 전력 우위는 분명해졌는데, 당시 독일은 신흥 세계 강국으로서 신형 군함 건조에서 바다를 지배하던 영국과 경쟁하고 있었기 때문입니다."
+establish_the_fuzhou_aresenal_title	e761e5a7ddc3	기계	claude-opus	푸저우 조선소
+establish_the_fuzhou_aresenal_desc	81351b6680d4	기계	claude-opus	푸저우 조선소는 양무운동의 일환으로 청나라에 세워진 여러 조선소 중 하나였습니다. 이 조선소는 리훙장과 쭤쭝탕의 명령으로 건설되었으며, 푸저우 관할의 항구 도시인 마미(현재의 마웨이)에 자리 잡았습니다. \n\n 조선소와 푸저우 해군 학당 및 기타 시설의 계획은 1866년에 시작되었고, 건설은 1867년에 착수되었습니다. 프랑스 제국 해군에서 휴직 중이던 프랑스 해군 장교 프로스페르 지켈과 폴 데그벨 두 사람이 약 40명의 유럽인 기술자와 기계공을 모집하고, 금속 가공 단조 공장의 건설과 서양식 해군 조선소의 조성을 감독하는 계약을 맺었습니다.
+establish_the_maritime_customs_service_title	c6c12948fae4	기계	claude-opus	해관
+establish_the_maritime_customs_service_desc	4dddb9dc107f	기계	claude-opus	해관은 정부의 세금 징수 기관이자 정보 기관이었습니다. \n\n해관은 사실상 1854년 상하이 주재 외국 영사들에 의해 설립되었는데, 이는 타이핑 천국의 난 동안 중국 관리들이 해상 무역세를 징수하지 못해 체납되고 있던 세금을 거두기 위해서였습니다. 해관의 업무는 곧 국내 관세 행정, 우편 행정, 항만 및 수로 관리, 기상 보고, 밀수 단속 작전으로까지 확대되었습니다. 
+ai_french_west_africa_title	2122ba646603	기계	claude-opus	서아프리카 정복을 개시하라!
+ai_french_west_africa_desc	31602dd6132e	기계	claude-opus	아프리카 쟁탈전이 시작된 지금, 우리는 우리의 세력권 아래에 있는 서아프리카 왕국들에 대한 통제권을 확고히 해야 합니다.
+ai_french_west_africa_stage_2_title	fe27590351cb	기계	claude-opus	아프리카 정복을 계속하라!
+ai_french_west_africa_stage_2_desc	e0adb374cb04	기계	claude-opus	첫 정복에서 몇 가지 실책을 범했지만, 아프리카에 문명을 전파하기 위해 다시 한번 시도해야 합니다!
+eng_ai_annex_egypt_title	1e4d83d5c51b	기계	claude-opus	이집트에 보호령 수립
+eng_ai_annex_egypt_desc	ab69ecf2e6b1	기계	claude-opus	19세기 내내 이집트의 지배 왕조는 이집트를 발전시키는 데 막대한 자금을 쏟아부었습니다. 그러나 군사적이고 외래적인 그 기원에 걸맞게, 왕조의 경제 개발은 거의 전적으로 군사적 이중 용도 목표를 지향했습니다. 그 결과 $COUNTRY$의 막대한 자본이 투입되었음에도 이로부터 얻은 수입은 차관을 상환하기에 부족했고, 결국 경제가 붕괴하고 말았습니다. 이에 $COUNTRY$ 금융계가 이집트의 국고를 장악하고, 수에즈 운하의 통제권을 넘겨받는 대가로 부채를 탕감했으며, 경제 개발의 방향을 자본 이득 쪽으로 재편했습니다. \n\n그러나 $YEAR$년, 이집트 내 유럽의 영향력과 정착에 대한 이슬람 및 아랍 민족주의자들의 반발이 일어났으므로, 상황을 안정시키고 $COUNTRY$의 이익을 보호하기 위해 이집트에 보호령을 수립해야 합니다.
+eng_ai_west_africa_title	2122ba646603	기계	claude-opus	서아프리카 정복을 개시하라!
+eng_ai_west_africa_desc	ab79345a48b0	기계	claude-opus	아프리카 쟁탈전이 시작된 지금, 우리는 이집트와 서아프리카에 대한 통제권을 확고히 해야 합니다.
+treaty_of_vienna_title	cb36cce78d23	기계	claude-opus	빈 조약 ($YEAR$년)
+treaty_of_vienna_desc	32ef4452aebb	기계	claude-opus	§R악명 5 획득§! 대독일 통일이 눈앞에 다가왔습니다. 오스트리아인들은 완전히 패배했으며, 오스트리아 왕국이라는 구성국으로서 독일 제국에 통합될 것입니다. \n\n통일된 대독일은 의심할 여지 없이 유럽 전체에서 가장 강력한 열강이 될 것입니다. 다만 다른 열강들을 달래기 위해, 빈 조약의 한 조항에 따라 보헤미아 왕관령을 제외한 모든 비독일계 영토에 옛 오스트리아 제국으로부터의 독립을 부여할 것입니다.
+bohemian_question_title	6b1da81af9ac	기계	claude-opus	보헤미아 문제
+bohemian_question_desc	c8d84c151a5d	기계	claude-opus	"§G악명 5 감소 가능§! 체코인들은 보헤미아가 신성 로마 제국에 편입된 이래로 줄곧 독일 세계의 일부였습니다. 그럼에도 이 지역은 여전히 대부분 슬라브계로 남아 있어, 독일어권 국가 안에서 소수 민족으로서 그들의 위치에 대한 의문이 제기되고 있습니다. ""보헤미아 문제""에 대해 여러 차례 논쟁이 있었으며, 독일인들조차 $COUNTRY$ 아래에서의 체코 자치라는 구상에 점점 더 개방적인 태도를 보이고 있습니다. 체코 땅은 귀중하지만, 이제는 그 땅과 그곳 사람들의 운명을 결정할 때일지도 모릅니다. \n\n다만 그들에게 자치권을 부여한다면, 독일어권 지역인 주데텐은 이 자치 지역의 통치를 받지 않고 외스터라이히 주의 통치 아래에 놓일 것입니다."
+greater_germany_hungarian_border_treaty_title	d50dae0e33cf	기계	claude-opus	독일-헝가리 국경 조약
+greater_germany_hungarian_border_treaty_desc	4df684e5f0cf	기계	claude-opus	독일 통일이 완수된 지금, 이웃한 헝가리인들과의 국경을 확정할 때입니다. 옛 오스트리아 제국이 쇠퇴하는 동안, 헝가리인들은 합스부르크 가문을 상대로 군사 행동을 벌여 일부 분쟁 지역을 차지하는 데 성공했습니다. \n\n그러나 이제 오스트리아 땅이 정당하게 $COUNTRY$의 영토가 되었으니, 그 땅의 반환을 요구하고 헝가리인들과 합리적인 합의에 이르기를 기대할 때입니다.
+restore_republic_south_america_title	8f1966199423	기계	claude-opus	남아메리카에 민주주의 회복
+restore_republic_south_america_desc	8cba0226946f	기계	claude-opus	붉은 위협이 남아메리카에 뿌리를 내렸습니다. 이웃 나라 하나가 장악당했고 공산주의 정부가 수립되었습니다. \n\n 우리 민주주의의 이상을 지키려면 신속히 행동해야 합니다. '도미노 효과'를 막고 붉은 위협을 요람에서 질식시키기 위해 군사 행동을 취해야 합니다.
+build_the_warsaw_vienna_railway_title	d8d7fd49200b	기계	claude-opus	바르샤바-빈 철도 건설
+build_the_warsaw_vienna_railway_desc	ba3ab682dfd0	기계	claude-opus	바르샤바-빈 철도(폴란드어: Kolej Warszawsko-Wiedeńska, 독일어: Warschau-Wiener Eisenbahn)는 러시아 제국의 일부였던 폴란드 입헌 왕국에서 운영된 철도망이었습니다. 이 철도망의 핵심은 바르샤바에서 오스트리아와의 국경에 있는 그라니차역까지 이어지는 총연장 327.6km의 노선이었습니다. 이 노선은 그곳에서 오스트리아 철도망과 연결되어 빈 등지로 이어지는 연결편을 제공했습니다(노선의 이름도 여기서 유래했습니다). \n\n이는 폴란드 입헌 왕국에서 건설된 최초의 철도 노선이자, 1837년에 개통된 차르스코예셀로와 상트페테르부르크 사이의 27km 단거리 구간(상트페테르부르크-차르스코예셀로 철도)에 이어 러시아 제국에서 두 번째로 건설된 철도 노선이었습니다.
+build_the_st_petersburg_moscow_railway_title	2cf868f1d7d5	기계	claude-opus	상트페테르부르크-모스크바 철도 건설
+build_the_st_petersburg_moscow_railway_desc	d7c85493e39f	기계	claude-opus	상트페테르부르크-모스크바 철도는 바르샤바-빈 철도와 상트페테르부르크와 차르스코예셀로를 잇는 단거리 노선에 이어 러시아에서 세 번째로 건설된 철도 노선이었습니다. 이 철도는 건설을 감독한 기술자이자 행정가인 파벨 멜니코프(1804-1880)가 특히 아끼던 사업이었습니다. \n\n두 수도를 잇는 철도라는 구상은 오랜 논란을 불러일으켰으며, 일부 반동적인 관리들은 대중이 자유롭게 여행하게 되면 사회적 격변이 일어날 것이라고 예언했습니다. 결국 부유층만 이 노선을 이용할 수 있도록 결정되었고, 모든 승객은 엄격한 여권 검사와 경찰 통제를 받아야 했습니다.
+build_the_northern_railway_title	c7d9a54cf0d1	기계	claude-opus	카이저 페르디난트 철도 건설
+build_the_northern_railway_desc	0663b528ed3f	기계	claude-opus	카이저 페르디난트 북부 철도는 오스트리아 최초의 증기 철도 회사로, 잘로몬 마이어 폰 로트실트(1774-1855)가 자금을 댔습니다. 최초의 선로는 1837년 플로리츠도르프와 도이치바그람 사이에 건설되었습니다. 빈까지의 연장선은 1838년에, 브제츨라프(룬덴부르크)를 거쳐 브륀까지 이어지는 선로는 1839년에 건설되었습니다. 빈에서 출발한 첫 열차는 1839년 6월 6일에 브제츨라프에 도착했습니다.
+build_the_southern_railway_title	a16f1135e17f	기계	claude-opus	남부 철도 건설
+build_the_southern_railway_desc	b1c32874f648	기계	claude-opus	1829년, 오스트리아의 철도 개척자 프란츠 크사버 리플은 빈에서 아드리아 해까지 이어지는 철도를 제안했습니다. 이 철도는 동알프스를 우회하여 브루크안데어라이타, 서부 헝가리의 머저로바르와 솜버트헤이, 그리고 마리보르와 류블랴나를 거쳐 트리에스테에 이르는 노선이었습니다. 그의 계획은 기업가 게오르기오스 시나스가 채택했으며, 시나스는 1836년 기술자 마티아스 폰 쇠네러에게 빈에서 헝가리의 죄르(라프)에 이르고 브라티슬라바로 갈라지는 지선을 갖춘 첫 철도 구간을 설계하게 했습니다.
+minas_gerais_title	6e044031b2f7	기계	claude-opus	미나스제라이스급 전함 발주
+minas_gerais_desc	01390baea172	기계	claude-opus	경쟁국에 걸맞게 해군을 현대화하려면 현대식 전함 두 척을 확보해야 합니다. '장갑전함'급 전함이 동시대의 다른 전함보다 우월하다는 것은 너무나 분명하므로, '미나스제라이스'와 '상파울루' 두 척의 전함을 주문할 것입니다. \n\n이 두 척의 강력한 전함을 운용하면 브라질의 위신은 분명 높아지겠지만, 이웃 나라들 사이에서는 큰 소동이 일어날 것입니다.
+ara_rivadavia_title	b51bcad19ecc	기계	claude-opus	리바다비아급 전함 주문
+ara_rivadavia_desc	ad89889a26f2	기계	claude-opus	경쟁국에 걸맞게 해군을 현대화하려면 현대식 전함 두 척을 확보해야 합니다. '장갑전함'급 전함이 동시대의 다른 전함보다 우월하다는 것은 너무나 분명하므로, 'ARA 리바다비아'와 'ARA 모레노' 두 척의 전함을 주문할 것입니다.
+almirante_latorre_title	28d5e1b1cf87	기계	claude-opus	라토레급 전함 주문
+almirante_latorre_desc	8f781d4c7f23	기계	claude-opus	경쟁국에 걸맞게 해군을 현대화하려면 현대식 전함 두 척을 확보해야 합니다. '장갑전함'급 전함이 동시대의 다른 전함보다 우월하다는 것은 너무나 분명하므로, '알미란테 라토레'와 '알미란테 코크런' 두 척의 전함을 주문할 것입니다.
+japan_fruits_title	054cbb381d6a	기계	claude-opus	일본에 과일 재배 도입
+japan_fruits_desc	196bcdcc12cd	기계	claude-opus	일본에서 사과 재배가 널리 퍼진 것은 외국 상인들이 과일을 들여온 이후인 메이지 시대부터였습니다.
+found_suez_canal_company_eng_ai_title	70e455696a6e	기계	claude-opus	수에즈 운하 회사 설립
+found_suez_canal_company_eng_ai_desc	290a89812b28	기계	claude-opus	수에즈에 운하를 건설한다는 전망은 이 지역과 운하가 가져올 잠재적 이익에 대한 진지한 관심을 불러일으켰습니다. $COUNTRY$ 운하 회사를 설립하면 이집트에서 우리의 우위를 확고히 하고 운하 건설에 한 걸음 더 다가갈 수 있을 것입니다.
+ger_ai_banat_title	461c3ad0eab8	기계	claude-opus	바나트를 $COUNTRY$에 편입
+ger_ai_banat_desc	a61ea0f62644	기계	claude-opus	§R악명 5 증가§! 바나트와의 동맹만으로는 이 지역을 노리는 외세의 야심을 저지하기에 충분하지 않다는 것이 명백해졌습니다. 바나트를 보호하기 위해 바나트를 $COUNTRY$의 구성 자치주로 편입할 것입니다.
+the_irish_dominion_title	afa33d5efae8	기계	claude-opus	아일랜드 자치령
+the_irish_dominion_desc	3ad085bd7b2e	기계	claude-opus	아일랜드 독립 전쟁은 진압되었고 아일랜드는 다시 우리의 품으로 돌아왔습니다. \n\n 추가적인 반란을 막기 위해 아일랜드 자치령을 수립하여 어느 정도의 자치를 허용해야 합니다. 다만 모든 카운티는 자치령에 합류할지, 아니면 영국의 완전한 통치로 돌아갈지를 스스로 결정할 수 있습니다.
+dutch_prussian_alliance_title	94e618df5d24	기계	claude-opus	네덜란드-프로이센 동맹($YEAR$)
+dutch_prussian_alliance_desc	f26a26452a78	기계	claude-opus	§R악명 3 증가§! 네덜란드가 플랑드르와 왈롱 지방에 대한 지배권을 되찾기 위해 다시 한번 전쟁에 나섰습니다. 그들이 성공할지는 두고 볼 일입니다. \n\n하지만 이번 전쟁의 발발은 우리에게 유리할 수도 있습니다. 룩셈부르크가 독일 관세 동맹에 가입하는 대가로 네덜란드에 군사 지원을 제안해야 합니다.
+treaty_of_amsterdamn_title	0574afee8c21	기계	claude-opus	암스테르담 조약($YEAR$)
+treaty_of_amsterdamn_desc	d4b6f22c5e8a	기계	claude-opus	§R악명 3 증가§! 우리의 도움으로 네덜란드는 벨기에 왕국을 무찌르고 남부 지방에 대한 지배권을 되찾았습니다. \n\n전쟁이 끝난 지금, 우리는 $COUNTRY$의 지원에 대한 대가로 요구 사항을 관철해야 합니다. 룩셈부르크 대공국 전체가 독일 관세 동맹(촐페라인)에 가입하고 오라녜나사우 가문과의 동군연합하에 통치될 것입니다.
+end_qing_rebellions_title	bfddd0ba83b2	기계	claude-opus	반란 종식
+end_qing_rebellions_desc	cb93454f27ec	기계	claude-opus	타이핑 반란 동안 우리는 동시에 일어난 여러 반란을 효과적으로 진압하지 못했습니다. 그러나 이제 타이핑이 진압되었으니 반군이 장악한 지역을 다시 우리의 통제하에 둘 때가 되었습니다. 기회주의적인 봉기들은 마침내 종말을 맞이할 것이며 중국에 질서가 회복될 것입니다.
+unciv_balance_qng	5237761aaee8	기계	claude-opus	중국의 쇄국
+unciv_balance_qng_title	5237761aaee8	기계	claude-opus	중국의 쇄국
+unciv_balance_qng_desc	79311de1ce63	기계	claude-opus	우리 천조(天朝)는 모든 것을 풍족하게 갖추고 있으며 국경 안에 없는 물산이 없습니다. 그러므로 우리의 산물과 맞바꾸어 바깥 오랑캐의 제품을 들여올 필요가 없으며, 외국 상인과 무역상을 우리 땅에 들일 필요도 없습니다.
+the_jade_purchase_title	e6b049c8a3a1	기계	claude-opus	야데 조약
+the_jade_purchase_desc	f3aa1711bfa8	기계	claude-opus	우리는 빈 회의에서 독일 북해 연안의 영토를 되찾지 못했습니다. 북해에 적합한 대양 항구가 없다는 것이 이전에는 큰 문제가 되지 않았지만, 수입품에 대한 의존도가 높아짐에 따라 우리 상인들은 점점 더 해외에서 활동하고 있습니다. \n\n따라서 국제 항로와 해안을 방어하는 것이 $COUNTRY$ 정부의 중요한 임무로 인식되기 시작했습니다. 우리는 프리슬란트의 야데만 근처 토지 315헥타르를 매입하겠다고 제안하여 해군 강국으로서 커져 가는 우리의 야망에 걸맞은 항구를 건설할 수 있습니다. 올덴부르크 대공은 분명 반대하지 않을 것입니다.
+break_alliance_AI_title	1cce9e5def61	기계	claude-opus	영광스러운 고립
+break_alliance_AI_desc	ef11d413d5e3	기계	claude-opus	지리적 위치상 이러한 처지에 놓인 이 나라 정부의 의무는 주변의 모든 국가와 우호 관계를 유지하되, 그중 어느 한 나라와도 단독적이거나 독점적인 동맹에 얽매이지 않는 것이며, 무엇보다도 어떤 외국의 내정에도 불필요하고 성가시게 간섭하지 않도록 노력하는 것입니다. - 외무장관 에드워드 스탠리 경
+reconquer_the_west_title	d64cc25ed768	기계	claude-opus	명백한 운명의 재현
+reconquer_the_west_desc	1b06f7e3c360	기계	claude-opus	때가 왔습니다. 프랑스의 힘은 쇠퇴하고 있으며, 우리 군대는 위대한 조국의 두 반쪽을 다시 하나로 잇고 프랑스인을 북아메리카에서 몰아낼 준비가 되었습니다!
+treaty_of_dc_title	6bd340c64ae7	기계	claude-opus	워싱턴 조약
+treaty_of_dc_desc	38cbf9b73487	기계	claude-opus	우리 군대는 승리했고 프랑스는 정당한 우리 영토를 모두 돌려주었습니다. 프랑스의 위협이 우리 땅에서 사라진 지금, 서부 주들의 자치를 끝낼 때가 왔습니다.
+texas_vassal_join_csa_title	a48fd8b4e7df	기계	claude-opus	아메리카 연합국에 가입하라!
+texas_vassal_join_csa_desc	36198da52309	기계	claude-opus	루이지애나의 상실은 연방이 약하며 실패할 운명이라는 명백한 신호입니다. 우리의 주권과 생활 방식을 지키려면 우리는 탈퇴해야 합니다.
+sykes_picot_agreement_no_great_war_title	4fd63535e425	기계	claude-opus	사이크스-피코 협정
+sykes_picot_agreement_no_great_war_desc	d23714d06dd4	기계	claude-opus	§R악명 6 증가§!사이크스-피코 협정은 공식적으로 소아시아 협정으로 알려진 영국과 프랑스 사이의 비밀 협정으로, 서남아시아에서 양국이 상호 합의한 세력권과 통제 지역을 규정했습니다. 오스만 왕조가 붕괴한 지금, 우리는 우리의 이익을 위해 아랍 지방들을 장악하도록 시도해야 합니다.
+the_asia_minor_agreement_title	ee700419f7d2	기계	claude-opus	소아시아 협정
+the_asia_minor_agreement_desc	950fe7c5d4c7	기계	claude-opus	§R악명 6 증가§! 오스만 왕조가 붕괴한 지금, 우리는 우리의 이익을 위해 아랍 지방들을 장악하도록 시도해야 합니다. 동맹국과 협력하여 서남아시아에서 상호 합의한 세력권과 통제 지역을 설정해야 하며, 중동에 군대를 배치하기 전에 협상이 순조롭게 진행되기를 바랍니다.
+clean_up_fra_vassal_title	5a7b9cc0eede	기계	claude-opus	입헌 군주제!
+clean_up_fra_vassal_desc	8956b1b32599	기계	claude-opus	우리는 프랑스 왕관 아래의 입헌 군주국이 될 것입니다.
+ric_reorganize_title	806ac5c323e5	기계	claude-opus	왕립 아일랜드 경찰대
+ric_reorganize_desc	be43f4499fda	기계	claude-opus	아일랜드 최초의 조직화된 경찰력은 로버트 필 경(1788-1850)이 주도한 1814년의 치안 유지법을 통해 등장했으며, 1822년의 아일랜드 경찰법으로 지방 경찰대가 창설되었습니다. 1822년 법은 각 지방에 경찰대를 설치하고, 더블린성 행정부가 관할하는 아일랜드 민정 아래에 경찰서장과 감찰총감을 두었습니다. \n\n최초의 경찰대는 1836년 법에 따라 재편되었으며, 1837년에 최초의 경찰 규정집이 발간되었습니다. 규율은 엄격했고 급여는 낮았습니다. 경찰은 아일랜드 농촌 빈민들의 시민 소요에 직면했으며, 십일조 전쟁 기간에는 유혈 충돌에 휘말렸습니다. 그 밖에도 지주와 그들의 재산 및 가축을 공격하던 리본맨 같은 조직에 대응하여 투입되기도 했습니다.
+india_penal_code_title	0e4e8843000d	기계	claude-opus	인도 형법전 ($YEAR$)
+india_penal_code_desc	25219447f41e	기계	claude-opus	인도 형법전은 인도의 주요 형법입니다. 이는 형법의 모든 실체적 측면을 포괄하도록 의도된 종합적인 법전입니다. 이 법전은 1833년 특허법에 따라 1834년 토머스 배빙턴 매콜리를 위원장으로 설립된 인도 제1차 법률위원회의 권고에 따라 1860년에 기초되었습니다. 이 법은 영국령 인도 제국 초기인 1862년에 영국령 인도에서 시행되었습니다. 그러나 1940년대까지 자체 법원과 법체계를 갖추고 있던 번왕국들에는 자동으로 적용되지 않았습니다.
+the_irish_republic_title	fc215057d78a	기계	claude-opus	아일랜드 공화국!
+the_irish_republic_desc	cf7799acb9fb	기계	claude-opus	우리는 영국의 지배에서 벗어났습니다! 아일랜드는 공화국이 될 것입니다!
+clean_up_fra_rhineland_title	c86ebbbb627b	기계	claude-opus	라인란트
+clean_up_fra_rhineland_desc	21911006931c	기계	claude-opus	프랑스가 승리하여 라인강 좌안이 프랑스의 통제 아래 들어왔습니다.
+claim_andorra_title	eb9062155067	기계	claude-opus	안도라 영유권 주장
+claim_andorra_desc	e95782601257	기계	claude-opus	§R악명 0.1 증가§! 카탈루냐가 우리의 통제 아래 들어온 지금, 소국 안도라의 독립을 끝낼 때입니다.
+rhineland_reacquire_title	80d0e478cd38	기계	claude-opus	라인란트 회복
+rhineland_reacquire_desc	7ba91a388ac8	기계	claude-opus	프랑스가 패배했습니다! 엘자스로트링겐은 다시 한번 정당한 독일의 손에 돌아왔으며, 이제 라인의 프랑스 괴뢰 정부를 제거하고 독일 통일에 한 걸음 더 다가갈 때입니다!
+jap_ai_ships_title	ce9b094b436f	기계	claude-opus	대일본제국 해군
+jap_ai_ships_desc	7bf4460730b7	기계	claude-opus	열강으로 인정받으려면 우리나라에는 강력한 해군이 필요합니다. 일본 제국 해군이 태평양을 지배할 것입니다!
+eic_ai_transports_title	2bed221a4860	기계	claude-opus	수송선을 동원하라!
+eic_ai_transports_desc	75594d73f63a	기계	claude-opus	위대한 대영 제국의 전쟁을 지원하려면, 우리 군대를 해외로 실어 나를 충분한 수송선을 보유해야 합니다!
+colonial_reconquista_title	dddd45734894	기계	claude-opus	제3차 레콘키스타 개시
+colonial_reconquista_desc	cef992bf446d	기계	claude-opus	§R우리는 1860년까지 재정복을 완수해야 합니다.§! 스페인에서 벌어진 나폴레옹 전쟁의 혼란으로 인해 많은 식민지들이 스페인으로부터 더 큰 자치나 독립을 추구했습니다. 1814년, 복위한 스페인 국왕 페르난도 7세는 아메리카에서의 이러한 사태를 불법으로 선언하고 여전히 반란 중인 지역을 진압하기 위해 군대를 파견했습니다. 그러나 왕정복고는 오래가지 못하고 1820년에 뒤집혔으며, 스페인은 신대륙의 영토 거의 전부를 잃었습니다. 페르난도의 건강이 악화되고 왕위 계승을 둘러싼 분쟁이 싹트는 지금, 이것이 옛 영토를 재정복할 마지막 기회일지도 모릅니다. 지금이 아니면 결코 없습니다!
+colonial_reconquista_frca_title	bb53cd687fe0	기계	claude-opus	과테말라에 스페인의 통치 회복
+colonial_reconquista_frca_desc	a289708adbd7	기계	claude-opus	§R악명 8 증가§! 이른바 '중앙아메리카 연방 공화국'은 스페인으로부터 불법적으로 분리된 이후 빠르게 실패한 국가가 되어 가고 있습니다. 우리는 이 기회를 신속히 붙잡아, 이 내전을 구실로 남아메리카 본토에 스페인의 권위를 회복해야 합니다.
+spanish_reconquest_vns_title	95877cf6b4a5	기계	claude-opus	누에바에스파냐 부왕령
+spanish_reconquest_vns_desc	ae0275f10dba	기계	claude-opus	누에바에스파냐는 스페인이 아메리카에 세운 네 개의 부왕령 중 첫 번째로, 멕시코, 중앙아메리카, 미국 남서부와 중부의 상당 부분, 스페인령 플로리다는 물론 필리핀, 괌, 마리아나 제도와 캐롤라인 제도를 포함했습니다. 이제 스페인의 패권이 누에바에스파냐에 돌아왔으니, 카리브 제도를 제외하고 옛 부왕령과 비슷하게 이 영토를 조직해야 합니다.
+spanish_reconquest_vng_title	dd2d34587eac	기계	claude-opus	누에바그라나다 부왕령
+spanish_reconquest_vng_desc	484b1f12bd1e	기계	claude-opus	누에바그라나다 부왕령의 영토는 일련의 군사적·정치적 투쟁 끝에 1819년에서 1822년 사이에 스페인으로부터 사실상 독립하였으며, 오늘날 그란콜롬비아로 알려진 단명한 공화국으로 통합되었습니다. \n\n이제 이 지역이 우리의 통제하에 들어왔으니, 분리되어 나간 국가들을 하나의 더 강력한 식민지로 재통합해야 합니다.
+spanish_reconquest_vop_title	827d34c07039	기계	claude-opus	페루 부왕령
+spanish_reconquest_vop_desc	df8849ff04d8	기계	claude-opus	페루는 페르난도 7세가 남아메리카를 재정복하려 했던 수많은 헛된 시도의 무대였습니다. 그러나 이번에는 반란을 일으킨 식민지들이 완전히 패배하였습니다. '해방자(El Libertador)'의 이름을 딴 볼리비아 공화국은 독립된 실체로서 소멸해야 하며, 페루 부왕령에 편입될 것입니다.
+spanish_reconquest_cgc_title	d3be7231608d	기계	claude-opus	칠레 총독령
+spanish_reconquest_cgc_desc	f2f3a2f9bc52	기계	claude-opus	칠레 총독령은 신대륙의 다른 모든 스페인 영토와 마찬가지로 카스티야 왕관령에 편입되었습니다. 칠레 총독령은 처음에는 누에바에스트레마두라(이 이름은 이후 멕시코의 일부 지역에 붙여졌습니다)로, 그다음에는 인디아스의 플란데스로 알려졌습니다. 총독령은 페루 부왕령의 일부였으나, 이제 우리는 이를 페루와 별개의 실체로 편성할 것입니다.
+spanish_reconquest_vlp_title	5b96bd0cf0ec	기계	claude-opus	리오데라플라타 부왕령
+spanish_reconquest_vlp_desc	7de71374abb6	기계	claude-opus	리오데라플라타 부왕령은 아메리카 대륙의 스페인 제국 부왕령 가운데 가장 마지막으로 편성되었으며 가장 단명한 부왕령이기도 합니다. 이제 이 지역에서 분리되어 나간 세 나라가 우리의 통제하에 들어왔으니, 이 지역을 보다 효과적으로 통치하기 위해 부왕령을 재건해야 합니다.
+japanese_img_title	7c01b3dc1eed	기계	claude-opus	몽강 조직
+japanese_img_desc	0824fbe54df8	기계	claude-opus	몽강, 즉 몽골연합자치정부는 내몽골에 있던 자치 지역으로, 명목상 중국의 주권 아래에 있으면서 일본 제국의 괴뢰국으로 존재하였습니다. 이 지역은 내몽골 중부에 해당하는 성들로 구성되었습니다.
+colony_rebel_again_title	7b29f42e6ac6	기계	claude-opus	우리는 자유다
+colony_rebel_again_desc	544ca18eb4ad	기계	claude-opus	스페인인들이 다시 한번 우리 땅에서 쫓겨났습니다! 공화국 만세!
+claim_ulster_title	519aae3fc124	기계	claude-opus	얼스터 영유권 주장
+claim_ulster_desc	b41ff8efb6ec	기계	claude-opus	얼스터에는 스코틀랜드계 혈통의 사람들이 많이 살고 있습니다. 이는 외세의 지배로부터 우리 동포 스코틀랜드인들을 보호하기 위해 이 지역에 대한 정당한 영유권을 주장할 근거가 됩니다.
+rename_texas_mexico_title	0462572dbc9a	기계	claude-opus	텍사스 개명
+rename_texas_mexico_desc	e3b72bd0d779	기계	claude-opus	이제 텍사스가 다시 우리의 정당한 통제하에 들어왔으니, 이 지역과 그 지방들의 이름을 보다 적절한 이름으로 공식 변경해야 합니다.
+rename_texas_usa_title	0462572dbc9a	기계	claude-opus	텍사스 개명
+rename_texas_usa_desc	e3b72bd0d779	기계	claude-opus	이제 텍사스가 다시 우리의 정당한 통제하에 들어왔으니, 이 지역과 그 지방들의 이름을 보다 적절한 이름으로 공식 변경해야 합니다.
+embraced_jews_in_austria_title	9aad6f4999f6	기계	claude-opus	유대인에게 동등한 권리 부여
+embraced_jews_in_austria_desc	9629f9e2486e	기계	claude-opus	"오스트리아의 황제 프란츠 요제프 1세는 ""시민권과 국가 정책은 국민의 종교에 좌우되지 않는다""고 선언하며 제국의 유대인들에게 완전한 시민적 평등을 부여한 것으로 알려져 있습니다. 황제는 오스트리아 유대인들에게 큰 사랑을 받았으며, 그들은 감사의 표시로 황제에 관한 기도문과 노래를 지어 유대교 기도서에 싣기도 하였습니다. 1849년 황제는 유대인들이 자신들의 이익을 옹호하기 위해 정치적으로 조직하는 것을 금지한 조치를 폐지하였고, 1852년에는 오스트리아 유대인의 시민권을 공식화하는 최초의 새로운 법령이 시행되었습니다. 1867년, 유대인들은 마침내 공식적으로 완전한 시민적 평등을 얻었습니다."
+the_xiang_army_title	d1286b476831	기계	claude-opus	상군 창설
+the_huai_army_title	f403c6b9122b	기계	claude-opus	회군 창설
+annex_rhineland_title	c90d45d7d2ca	기계	claude-opus	라인 병합
+annex_rhineland_desc	e7c14ae36fca	기계	claude-opus	§R악명 8 획득§! 라인란트를 되찾으려던 독일의 시도는 실패로 돌아갔습니다. 이제 라인 괴뢰국을 해체하고 라인란트를 $COUNTRY$에 통합하기 시작할 때가 왔습니다. 프랑스 만세!
+law_of_equality_title	3cc7e58b1194	기계	claude-opus	코레만스-더브린트 법 (평등법)
+law_of_equality_desc	77af12f9162a	기계	claude-opus	평등법(네덜란드어: Gelijkheidswet)이라고도 불리는 코레만스-더브린트 법은 1898년에 통과된 벨기에 법으로, 국내에서 네덜란드어와 프랑스어의 공식적인 법적 평등을 시행하였습니다. 이 법은 플랑드르 운동과 벨기에 언어 평등의 역사에서 획기적인 사건으로 여겨집니다.\n\n이 법은 법안을 발의한 두 플랑드르 출신 의원 쥘리안 더브린트와 에드바르트 코레만스의 이름을 따서 명명되었습니다. 이 법은 프랑스어와 네덜란드어로 작성된 법률 문서에 동등한 효력을 부여하고, 플랑드르 지역에 이중 언어 표지판을 의무화하였습니다. 그 결과 의회 토론은 두 언어로 진행될 수 있게 되었으며, 이후 모든 법률은 법적으로 동등한 프랑스어판과 네덜란드어판으로 표결, 통과 및 공포되었습니다.
+swiss_federation_title	4cbef419d61d	기계	claude-opus	스위스 연방 헌법
+swiss_federation_desc	79e5b3adaf28	기계	claude-opus	분리동맹 전쟁 이후, 스위스 연방 헌법은 스위스 연방을 26개 칸톤(주)으로 이루어진 연방 공화국으로 확립하였습니다. 이 헌법은 개인 및 국민의 권리 목록(연방 법률과 헌법 개정에 대한 국민투표를 요구할 권리 포함)을 담고 있으며, 칸톤과 연방의 책임을 규정하고 연방 정부 기관을 설립합니다.
+dual_monarchy	73036acb6f18	기계	claude-opus	아우스글라이히
+sonderbund	3f074fd7e913	기계	claude-opus	분리동맹 전쟁이 일어났음
+india_colonial_to_republic_title	d0e80644834c	기계	claude-opus	인도 공화국!
+india_colonial_to_republic_desc	2bcad01780f4	기계	claude-opus	인도에 대한 영국의 통치가 마침내 막을 내렸습니다! 영국령 인도 제국은 더 이상 존재하지 않으며, 인도는 공화국으로서 스스로 운명을 개척해 나갈 것입니다!
+claim_liechenstein_title	86ee31141158	기계	claude-opus	리히텐슈타인을 $COUNTRY$에 초청
+claim_liechenstein_desc	f09e8b6e5549	기계	claude-opus	작은 리히텐슈타인 공국은 이중 내륙국인 독일어권 소국입니다. 우리는 리히텐슈타인이 $COUNTRY$에 합류하도록 초청해야 합니다.
+rupert_land_act_title	be88b9dadaca	기계	claude-opus	$YEAR$년 루퍼트랜드 법
+rupert_land_act_desc	f1189dd42a3f	기계	claude-opus	브리티시컬럼비아와 온타리오 사이에 있는 북아메리카의 모든 식민지 영토, 즉 루퍼트랜드 전역을 캐나다 자치령에 넘겨주는 법안이 영국 의회를 통과하고 있습니다. 현재 이 땅은 허드슨베이 회사가 관리하고 있으므로 캐나다 정부가 이를 매입해야 합니다. 캐나다가 매입을 택한다면 우리 동맹국은 크게 강해지고, 지나치게 확장된 우리 식민지의 부담도 덜 수 있을 것입니다.
+rupert_land_act_alternate_title	be88b9dadaca	기계	claude-opus	$YEAR$년 루퍼트랜드 법
+rupert_land_act_alternate_desc	9a729d884dfa	기계	claude-opus	브리티시컬럼비아와 온타리오 사이에 있는 북아메리카의 모든 식민지 영토, 즉 루퍼트랜드 전역을 식민성의 통치 아래 두는 법안이 영국 의회를 통과하고 있습니다. 현재 이 땅은 허드슨베이 회사가 관리하고 있으므로 정부가 이를 매입해야 합니다.
+return_adana_to_turkey_title	e99915be692f	기계	claude-opus	아다나를 터키에 반환
+return_adana_to_turkey_desc	a80151e5eaa0	기계	claude-opus	§G악명 3 감소§! 소아시아 협정에 따라 $COUNTRY$ 군대가 터키의 아다나 지역을 점령했습니다. 우리는 레반트에서 우리의 세력권을 인정받는 대가로 이 지역을 터키에 반환하여 터키와의 관계를 정상화할 기회를 얻었습니다.
+sino_japanese_war_title	0b7dd7a3976d	기계	claude-opus	타이완 문제
+sino_japanese_war_desc	40e0864b5a19	기계	claude-opus	최근 타이완 근해에서 일본 선원들이 살해된 사건으로 $COUNTRY$ 정부 내에서 한 가지 문제가 제기되었습니다. 이를 구실 삼아 개입하여 남쪽의 이 섬을 빼앗아야 할까요? 이익선은 분명하며, 이 땅이 우리의 목표에 매우 귀중하다는 점을 보여 줍니다. 하지만 우리는 그러한 전쟁의 위험을 감수할 각오가 되어 있을까요?
+reclaim_alsace_title	562884e1762b	기계	claude-opus	알자스로렌 수복
+reclaim_alsace_desc	c3d5f3db290c	기계	claude-opus	알자스로렌은 프랑스의 불가분한 일부이며, 우리는 잃어버린 영토를 결코 잊어서는 안 됩니다! 언젠가 이 땅은 정당한 프랑스의 통치 아래로 돌아올 것입니다!
+slovene_rename_slo_title	769aaa212739	기계	claude-opus	슬로베니아 지명 변경!
+slovene_rename_slo_desc	15032047cd02	기계	claude-opus	슬로베니아의 도시들은 $COUNTRY$식 지명을 사용해야 합니다!
+slovene_rename_aus_title	769aaa212739	기계	claude-opus	슬로베니아 지명 변경!
+slovene_rename_aus_desc	585f2fc8cd6e	기계	claude-opus	라이바흐와 마르부르크는 정당한 독일의 도시이며, 독일식 지명을 사용해야 합니다.
+vojvodina_rename_ser_title	00b18f4c68b6	기계	claude-opus	보이보디나 지명 변경!
+vojvodina_rename_ser_desc	952e7ebdbde6	기계	claude-opus	보이보디나는 정당한 $COUNTRY$의 땅이며, $COUNTRY$식 지명을 사용해야 합니다.
+vojvodina_rename_hun_title	00b18f4c68b6	기계	claude-opus	보이보디나 지명 변경!
+vojvodina_rename_hun_desc	952e7ebdbde6	기계	claude-opus	보이보디나는 정당한 $COUNTRY$의 땅이며, $COUNTRY$식 지명을 사용해야 합니다.
+vojvodina_rename_aus_title	00b18f4c68b6	기계	claude-opus	보이보디나 지명 변경!
+vojvodina_rename_aus_desc	6f2b398c0323	기계	claude-opus	보이보디나는 정당한 $COUNTRY$의 땅이며, 독일식 지명을 사용해야 합니다.
+banat_rename_ser_title	260a2b38ea1c	기계	claude-opus	바나트 지명 변경!
+banat_rename_ser_desc	cd2870f8cc56	기계	claude-opus	바나트는 정당한 $COUNTRY$의 땅이며, $COUNTRY$식 지명을 사용해야 합니다.
+banat_rename_hun_title	260a2b38ea1c	기계	claude-opus	바나트 지명 변경!
+banat_rename_hun_desc	cd2870f8cc56	기계	claude-opus	바나트는 정당한 $COUNTRY$의 땅이며, $COUNTRY$식 지명을 사용해야 합니다.
+banat_rename_rom_title	260a2b38ea1c	기계	claude-opus	바나트 지명 변경!
+banat_rename_rom_desc	cd2870f8cc56	기계	claude-opus	바나트는 정당한 $COUNTRY$의 땅이며, $COUNTRY$식 지명을 사용해야 합니다.
+banat_rename_aus_title	260a2b38ea1c	기계	claude-opus	바나트 지명 변경!
+banat_rename_aus_desc	ca8ca3c655bd	기계	claude-opus	바나트는 정당한 $COUNTRY$의 영토이므로, 독일어 지명을 사용해야 합니다.
+istria_rename_slo_title	575e441a4f4b	기계	claude-opus	이스트리아 지명 변경!
+istria_rename_slo_desc	9294f4ae1b7c	기계	claude-opus	이스트리아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+istria_rename_ita_slo_title	575e441a4f4b	기계	claude-opus	이스트리아 지명 변경!
+istria_rename_ita_slo_desc	9294f4ae1b7c	기계	claude-opus	이스트리아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+istria_rename_cro_title	575e441a4f4b	기계	claude-opus	이스트리아 지명 변경!
+istria_rename_cro_desc	9294f4ae1b7c	기계	claude-opus	이스트리아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+istria_rename_ita_cro_title	eb715e950f1e	기계	claude-opus	리예카 지명 변경!
+istria_rename_ita_cro_desc	d07b58775fa1	기계	claude-opus	리예카는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+istria_rename_yug_title	487fc0c9a401	기계	claude-opus	이스트리아 지명 변경
+istria_rename_yug_desc	a0e9275e5b10	기계	claude-opus	이스트리아는 정당한 $COUNTRY$의 영토이므로, 크로아티아어와 슬로베니아어 지명을 사용해야 합니다.
+istria_rename_aus_title	575e441a4f4b	기계	claude-opus	이스트리아 지명 변경!
+istria_rename_aus_desc	da3aa2e7acd9	기계	claude-opus	이스트리아는 정당한 $COUNTRY$의 영토이므로, 독일어 지명을 사용해야 합니다.
+northern_transylvania_rename_hun_title	907067789d39	기계	claude-opus	북부 트란실바니아 지명 변경
+northern_transylvania_rename_hun_desc	586d3bcb536d	기계	claude-opus	북부 트란실바니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+northern_transylvania_rename_rom_title	907067789d39	기계	claude-opus	북부 트란실바니아 지명 변경
+northern_transylvania_rename_rom_desc	586d3bcb536d	기계	claude-opus	북부 트란실바니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+northern_transylvania_rename_aus_title	907067789d39	기계	claude-opus	북부 트란실바니아 지명 변경
+northern_transylvania_rename_aus_desc	586d3bcb536d	기계	claude-opus	북부 트란실바니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+southern_transylvania_rename_hun_title	0e92ff7ea960	기계	claude-opus	남부 트란실바니아 지명 변경
+southern_transylvania_rename_hun_desc	af9b4205c523	기계	claude-opus	남부 트란실바니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+southern_transylvania_rename_rom_title	0e92ff7ea960	기계	claude-opus	남부 트란실바니아 지명 변경
+southern_transylvania_rename_rom_desc	af9b4205c523	기계	claude-opus	남부 트란실바니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+southern_transylvania_rename_aus_title	0e92ff7ea960	기계	claude-opus	남부 트란실바니아 지명 변경
+southern_transylvania_rename_aus_desc	af9b4205c523	기계	claude-opus	남부 트란실바니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
+qeshm_treaty_port_alternate_title	731d0995c24c	기계	claude-opus	케심 조약항
+qeshm_treaty_port_alternate_desc	eacbbf28bc4b	기계	claude-opus	§G악명 3 감소§! 호르무즈 해협의 중심부에 자리한 케심 섬과 도시는 인도, 동아프리카, 페르시아로 이어지는 중요한 항로이자 교역 거점입니다. 페르시아 만에서의 위치 덕분에 이곳은 호르무즈 해협을 통제하는 데 핵심적인 곳입니다.
+monte_carlo_casino_title	5a85d28d1ba0	기계	claude-opus	몬테카를로 카지노
+monte_carlo_casino_desc	e0f6a2862c2b	기계	claude-opus	모나코에 도박 카지노를 열자는 구상은 플로레스탕 1세 대공의 영리하고 사업 수완이 뛰어난 배우자 카롤린 대공비에게서 나왔습니다. 이 사업에서 나올 수입으로 그리말디 가문을 파산에서 구할 생각이었습니다. 지배 가문의 고질적인 재정 문제는 1848년 모나코로부터 독립을 선언하고 그리말디 가문이 부과한 올리브유와 과일 세금의 납부를 거부한 두 도시, 망통과 로크브륀의 세수를 잃은 뒤 특히 심각해졌습니다. \n1854년, 플로레스탕의 아들이자 훗날 모나코 대공이 되는 샤를은 작가 알베르 오베르와 사업가 나폴레옹 랑글루아로 이루어진 프랑스인들을 모아 개발 계획을 세우고 투자 설명서를 작성하게 했습니다. 이는 각종 질병 치료를 위한 온천, 바트홈부르크 카지노를 본뜬 도박 카지노, 그리고 영국식 별장을 짓는 데 필요한 400만 프랑을 유치하기 위한 것이었습니다.
+demanded_access_bur_title	f77e20e1213f	기계	claude-opus	AI: 버마 통행권 요구
+demanded_access_bur_desc	622de055d4b8	기계	claude-opus	중국 땅에 더 빨리 도달하려면 버마에 군사 통행권을 요구해야 합니다
+eic_transfer_money_to_eng_title	4df134b08286	기계	claude-opus	AI: 영국으로 자금 송금
+eic_transfer_money_to_eng_desc	7fe4931a0cf2	기계	claude-opus	인도에서 거둔 수익의 배당금을 주주들에게 지급해야 합니다
+cleanup_tibet_title	7cd80f912418	기계	claude-opus	AI: 올바른 정부 체제 설정
+cleanup_tibet_desc	e23c4db3c02e	기계	claude-opus	티벳에 올바른 신정 정부 체제를 설정합니다
+cleanup_taiping_war_title	29930a387322	기계	claude-opus	AI: 타이핑 반란 개시
+cleanup_taiping_war_desc	d9aff3400efe	기계	claude-opus	발동되어야 할 국가 이벤트가 발생하지 않을 경우를 대비합니다
+clean_up_france_lost_rhine_crisis_title	001a284c61af	기계	claude-opus	AI: 라인 분쟁 종료
+clean_up_france_lost_rhine_crisis_desc	005b3b7aa6f8	기계	claude-opus	프랑스가 라인 분쟁에서 패배했습니다
+silesia_rename_german_title	dd14df7e465c	기계	claude-opus	슐레지엔 지명 변경!
+silesia_rename_german_desc	7232099d8a88	기계	claude-opus	슐레지엔은 정당한 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+silesia_rename_polish_title	dd14df7e465c	기계	claude-opus	슐레지엔 지명 변경!
+silesia_rename_polish_desc	80acfa15e636	기계	claude-opus	슐레지엔은 정당한 $COUNTRY$의 땅이므로 폴란드식 지명을 사용해야 합니다.
+silesia_rename_czech_title	dd14df7e465c	기계	claude-opus	슐레지엔 지명 변경!
+silesia_rename_czech_desc	b384788c1ee8	기계	claude-opus	슐레지엔은 정당한 $COUNTRY$의 땅이므로 체코식 지명을 사용해야 합니다.
+japan_ai_dye_title	42dbad99dc3e	기계	claude-opus	AI: 염료
+japan_ai_dye_desc	c2f5fb4eb451	기계	claude-opus	이 결정은 무엇보다도 직물 공장을 짓기 좋아하는 일본 AI를 돕기 위한 것입니다.
+viet_remove_sphere_title	465ff98ad429	기계	claude-opus	영향권 이탈
+viet_remove_sphere_desc	717d209b1c17	기계	claude-opus	우리나라에 미치는 외세의 영향력을 몰아내야 합니다!
+clean_up_unciv_monarchy_title	3f977e7febb0	기계	claude-opus	AI: 정부 체제 수정
+clean_up_unciv_monarchy_desc	87da9203b634	기계	claude-opus	이 비문명국의 정부 체제는 절대 군주제여야 합니다
+clean_up_colonial_government_title	3f977e7febb0	기계	claude-opus	AI: 정부 체제 수정
+clean_up_colonial_government_desc	54e9c950b592	기계	claude-opus	이 정부 체제는 식민 정부여야 합니다
+option_spectator_title	5fb5e380600f	기계	claude-opus	옵션: 관전을 위해 비문명국 이벤트 비활성화
+option_spectator_desc	aebddfd67b4b	기계	claude-opus	비문명국으로 관전하는 게임에서 '서구화의 바람' 이벤트를 비활성화합니다.
+literacy_EIC_title	426c433f5c38	기계	claude-opus	설정: 동인도 회사
+literacy_EIC_desc	d37427ea609e	기계	claude-opus	동인도 회사 식자율 설정
+eic_effects_title	426c433f5c38	기계	claude-opus	설정: 동인도 회사
+eic_effects_desc	2ec0ecc0a8a7	기계	claude-opus	동인도 회사 수정자 설정
+imperial_japanese_navy_title	f5f048fb5f6b	기계	claude-opus	해군 확장에 관한 의견
+imperial_japanese_navy_desc	076c436cab91	기계	claude-opus	일본의 정치가 이와쿠라 도모미는 일본의 안보를 유지하려면 강력한 해군이 필수적이라고 주장하는 「해군 확장에 관한 의견」이라는 문서를 태정관에 제출했습니다. 이와쿠라는 이 주장을 뒷받침하며, 국내 반란은 더 이상 일본의 주된 군사적 관심사가 아니며 해군 문제를 육군 문제보다 우선해야 한다고 역설했습니다.
+slovakia_rename_hun_title	3440b3ff20ae	기계	claude-opus	슬로바키아의 지명을 바꾸자!
+slovakia_rename_hun_desc	c631f10ea89f	기계	claude-opus	슬로바키아는 당연히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+slovakia_rename_czhslo_title	3440b3ff20ae	기계	claude-opus	슬로바키아의 지명을 바꾸자!
+slovakia_rename_czhslo_desc	c631f10ea89f	기계	claude-opus	슬로바키아는 당연히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+slovakia_rename_aus_title	3440b3ff20ae	기계	claude-opus	슬로바키아의 지명을 바꾸자!
+slovakia_rename_aus_desc	c631f10ea89f	기계	claude-opus	슬로바키아는 당연히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+zanzibar_protectorate_title	2cb344d01d8b	기계	claude-opus	잔지바르 보호령 수립
+zanzibar_protectorate_desc	943d0e11b4e3	기계	claude-opus	§R악명 1 증가§! $COUNTRY$와(과) 독일 사이에 헬리골란트-잔지바르 조약이 체결된 이후, 잔지바르 술탄국은 $COUNTRY$의 세력권에 들어왔습니다. 우리는 그 뒤로 술탄국의 주권을 인정해 왔지만, 술탄 하마드 빈 투와이니가 갑자기 세상을 떠났습니다. 그러자 일부에게서 술탄 암살의 배후로 의심받던 그의 29세 조카 할리드 빈 바르가시가 영국의 승인도 없이 잔지바르 타운의 궁전 단지에 들어앉았는데, 이는 이전 술탄들과 합의한 조약을 위반하는 행위입니다. \n\n우리는 신속하고 단호하게 행동하여 반항적인 술탄을 몰아내고 잔지바르에 보호령을 수립해야 합니다.
+british_east_africa_title	cfa2af7a8449	기계	claude-opus	동아프리카 보호령
+british_east_africa_desc	c20a9cf916d9	기계	claude-opus	"1885년, 영국 정부는 이미 술탄과 협정을 맺고 있었으며 자신의 해운 회사를 통해 아프리카 대호수 지역에서 활발히 교역하던 윌리엄 매키넌에게 이 지역에 영국의 영향력을 확립하도록 권했습니다. 그는 영국 동아프리카 협회를 결성했고, 이를 계기로 1888년 제국 영국 동아프리카 회사가 특허를 받아 이 속령을 관리할 최초의 권한을 부여받았습니다. 영국의 ""세력권""은 해안을 따라 올라가며 훗날의 케냐 내륙 전역으로 확장되었고, 1890년 이후에는 우간다까지 포함하게 되었습니다. \n\n그러나 회사는 경영난에 빠지기 시작했고, $YEAR$년 영국 정부는 보호령을 선포하여 행정권을 외무부로 이관했습니다."
+expand_kenya_title	647f14271201	기계	claude-opus	동아프리카 보호령 확장하기
+expand_kenya_desc	a98192b6c169	기계	claude-opus	베를린 회의에서 우리가 획득한 케냐의 영유권 지역에는 아직 대부분 채굴되지 않은 풍부한 광물 자원이 매장되어 있습니다. 다른 식민 열강들이 우리의 영유권을 잠식하기 시작했으니, 이제 우리 몫을 차지할 때가 된 듯합니다.
+east_africa_company_title	394d363124fe	기계	claude-opus	독일 동아프리카 회사
+east_africa_company_desc	21c7fd3571a2	기계	claude-opus	§R악명 3 증가§! 독일 식민화 협회는 독일 동아프리카 회사를 설립하고 여러 스와힐리 부족과 조약을 맺으며 수년간 잔지바르 해안을 식민화하려고 시도해 왔습니다. 이제 그들은 반란으로 어려움을 겪고 있는 듯하며, 우리에게 개입을 요청해 왔습니다. 우리가 개입한다면 해안 지대에 대한 권한을 주장하는 잔지바르의 술탄이 분명 반발하겠지만, 그의 실제 권한은 미미할 뿐입니다. 그가 반발한들 무슨 상관이겠습니까? 이는 흥미로운 기회가 될 수 있습니다.
+become_romania_title	d2132d1ac5b2	기계	claude-opus	$YEAR$년 루마니아 헌법
+become_romania_desc	cf1f64c418be	기계	claude-opus	$YEAR$년 루마니아 헌법은 크림 전쟁 이후 통합된 도나우 공국들의 국가 건설기를 마무리 지은 기본법이었습니다. 당시 유럽에서 가장 자유주의적이라고 평가받던 1831년 벨기에 헌법을 본보기로 삼아 짧은 기간에 초안이 작성되었으며, 카롤 공(훗날 국왕)이 이를 크게 수정한 뒤 제헌 의회에서 채택되었습니다. \n\n새로 즉위한 공은 7월 1일 이 헌법을 공포했는데, 이는 여전히 루마니아에 대한 형식상의 종주권을 보유하던 오스만 제국을 비롯한 열강의 의견을 전혀 구하지 않은 채 이루어졌습니다. \n\n이후 1881년, 헌법이 개정되어 루마니아는 왕국으로 선포되었습니다.
+bulgaria_rename_rumelia_title	867495a0d963	기계	claude-opus	동루멜리아의 지명 변경
+bulgaria_rename_rumelia_desc	d6725f4aaaf8	기계	claude-opus	동루멜리아는 $COUNTRY$ 민족을 갈라놓기 위해 만들어진 인위적인 이름입니다! 이 이름의 사용을 중단해야 합니다!
+greek_rename_epirus_title	663b88be7aad	기계	claude-opus	이피로스의 지명을 바꾸자!
+greek_rename_epirus_desc	ab0fba704f36	기계	claude-opus	이피로스는 당연히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+albanian_rename_epirus_title	c4b87b637a14	기계	claude-opus	에피리의 지명을 바꾸자!
+albanian_rename_epirus_desc	88deb0cbd223	기계	claude-opus	에피리는 당연히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+turkish_rename_epirus_title	663b88be7aad	기계	claude-opus	에피루스의 지명을 바꾸자!
+turkish_rename_epirus_desc	ab0fba704f36	기계	claude-opus	에피루스는 당연히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+turkish_rename_rumelia_title	867495a0d963	기계	claude-opus	동루멜리아의 지명 변경
+greek_rename_rumelia_title	8228c5b4224c	기계	claude-opus	북트라키아의 지명 변경
+greek_rename_rumelia_desc	d6fe48f61223	기계	claude-opus	북트라키아는 당연히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+turkish_rename_rumelia_desc	eb4463c74698	기계	claude-opus	동루멜리아는 당연히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+greek_rename_s_macedonia_title	3c93ae5a8661	기계	claude-opus	남마케도니아 지명 변경
+greek_rename_s_macedonia_desc	90f1e2425803	기계	claude-opus	남마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+serbian_rename_s_macedonia_title	3c93ae5a8661	기계	claude-opus	남마케도니아 지명 변경
+serbian_rename_s_macedonia_desc	90f1e2425803	기계	claude-opus	남마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+turkish_rename_s_macedonia_title	3c93ae5a8661	기계	claude-opus	남마케도니아 지명 변경
+turkish_rename_s_macedonia_desc	04f2bb3abb85	기계	claude-opus	남마케도니아는 정당한 터키의 영토이므로 터키식 지명을 사용해야 합니다.
+greek_rename_n_macedonia_title	e65b87fa90fe	기계	claude-opus	북마케도니아 지명 변경
+greek_rename_n_macedonia_desc	526a8a327416	기계	claude-opus	북마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+bulgarian_rename_n_macedonia_title	e65b87fa90fe	기계	claude-opus	북마케도니아 지명 변경
+bulgarian_rename_n_macedonia_desc	526a8a327416	기계	claude-opus	북마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+serbian_rename_n_macedonia_title	e65b87fa90fe	기계	claude-opus	북마케도니아 지명 변경
+serbian_rename_n_macedonia_desc	526a8a327416	기계	claude-opus	북마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+turkish_rename_n_macedonia_title	e65b87fa90fe	기계	claude-opus	북마케도니아 지명 변경
+turkish_rename_n_macedonia_desc	526a8a327416	기계	claude-opus	북마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+rename_cyprus_title	9ee35022767a	기계	claude-opus	키프로스 지명 변경
+rename_cyprus_desc	a674116a74d3	기계	claude-opus	키프로스는 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+turkish_rename_e_macedonia_title	312510f52212	기계	claude-opus	동마케도니아 지명 변경
+turkish_rename_e_macedonia_desc	cee90851c61c	기계	claude-opus	동마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+bulgarian_rename_e_macedonia_title	312510f52212	기계	claude-opus	동마케도니아 지명 변경
+bulgarian_rename_e_macedonia_desc	cee90851c61c	기계	claude-opus	동마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+greek_rename_e_macedonia_title	312510f52212	기계	claude-opus	동마케도니아 지명 변경
+greek_rename_e_macedonia_desc	cee90851c61c	기계	claude-opus	동마케도니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+serbian_rename_albania_title	64037fe2883e	기계	claude-opus	알바니아 지명 변경
+serbian_rename_albania_desc	768416cf0165	기계	claude-opus	알바니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+muslim_rename_albania_title	64037fe2883e	기계	claude-opus	알바니아 지명 변경
+muslim_rename_albania_desc	768416cf0165	기계	claude-opus	알바니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+serbian_rename_slo_title	71f7e4b33b21	기계	claude-opus	슬로베니아 지명 변경
+serbian_rename_slo_desc	8c4355cb63f7	기계	claude-opus	슬로베니아는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+istria_rename_serbian_title	80d6f5e68337	기계	claude-opus	슬로베니아 연안 지방 지명 변경
+istria_rename_serbian_desc	5ca3f723baff	기계	claude-opus	슬로베니아 연안 지방은 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+istria_rename_ser_title	487fc0c9a401	기계	claude-opus	이스트리아 지명 변경
+istria_rename_ser_desc	9294f4ae1b7c	기계	claude-opus	이스트리아는 마땅히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+istria_rename_slovene_title	487fc0c9a401	기계	claude-opus	이스트리아 지명 변경
+istria_rename_slovene_desc	9294f4ae1b7c	기계	claude-opus	이스트리아는 마땅히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+serbian_rename_cro_cores_title	df39204b3572	기계	claude-opus	크라이나 지명 변경
+serbian_rename_cro_cores_desc	337106f3b8ba	기계	claude-opus	크라이나는 마땅히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+serbian_rename_cro_title	1ffe3eaee9d3	기계	claude-opus	크로아티아 지명 변경
+serbian_rename_cro_desc	4bf65e7123a7	기계	claude-opus	크로아티아는 마땅히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+slavonia_rename_ser_title	be1298bd7ea5	기계	claude-opus	슬라보니아 지명 변경
+slavonia_rename_ser_desc	b482bf255c75	기계	claude-opus	슬라보니아는 마땅히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+dalmatia_rename_ser_title	b3d66505b19d	기계	claude-opus	달마티아 지명 변경
+dalmatia_rename_ser_desc	43291dc03daa	기계	claude-opus	달마티아는 마땅히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+enable_debug_decision_title	1b11404a356e	기계	claude-opus	디버그: 테스트 결정 활성화
+enable_debug_decision_desc	7825f083dc91	기계	claude-opus	이 결정은 테스트용이며, 아무런 효과가 없습니다.
+test_dec_title	6ddbc94cc2da	기계	claude-opus	디버그: 테스트 결정
+test_dec_desc	4c5551872c92	기계	claude-opus	이 결정은 테스트용입니다.
+abolish_slavery_romania_title	d0ba76448bd8	기계	claude-opus	루마니아의 노예제 폐지
+abolish_slavery_romania_desc	063fc726df97	기계	claude-opus	일부 노예를 해방한 최초의 법은 1843년 3월 왈라키아에서 제정되었습니다. 이 법은 교도 당국이 소유하던 국가 노예의 관리권을 지방 당국으로 넘겼고, 이에 따라 그들은 정착하여 농민이 되었습니다. 1년 뒤인 1844년에는 몰다비아의 미하일 스투르자 공이 교회와 국가가 소유한 노예를 해방하는 법을 제안했습니다. \n\n1847년 왈라키아에서는 디반이 게오르게 비베스쿠 공의 법을 채택하여 교회가 소유한 노예와 국가 기관이 소유한 나머지 노예를 해방했습니다.\n\n몰다비아에서는 1855년 12월 그리고레 알렉산드루 기카 공의 제안에 따라 미하일 코갈니체아누와 페트레 마브로게니가 작성한 법안이 디반에서 채택되었습니다.
+peace_of_prague_title	22a20739078b	기계	claude-opus	프라하 평화 조약($YEAR$)
+peace_of_prague_desc	f29647d50b0c	기계	claude-opus	§R악명 5 증가§! 프로이센이 프로이센-오스트리아 전쟁에서 평화를 청해 왔으니, 베를린 조약을 통해 프로이센이 다시는 일어나 독일 연방 내 우리의 지위를 위협하지 못하도록 해야 합니다.
+become_german_confederation_title	b759dd78165b	기계	claude-opus	독일 연방 수립
+become_german_confederation_desc	e3bc00e91745	기계	claude-opus	자신들의 깃발 아래 독일을 통일하려던 프로이센의 시도는 실패했습니다. 이제 독일 연방이 하나로 뭉칠 때가 왔습니다. \n\n§R주의 사항: 대독일 이벤트는 아직 독일 연방에서 작동하도록 업데이트되지 않았습니다. 남독일 연방으로 플레이 중이며 오스트리아를 합류시키고 싶다면, '대독일의 운명' 이벤트가 발생할 때까지 기다린 뒤 오스트리아의 모든 코어를 확보하고 나서 이 결정을 실행하십시오.§W
+italian_somaliland_title	0d4103bdbf85	기계	claude-opus	소말릴란드 보호령 설치!
+italian_somaliland_desc	889db2076c3e	기계	claude-opus	아프리카 쟁탈전이 진행 중인 지금, 이탈리아를 식민 강국으로 세우고자 한다면 동부 아프리카 해안의 항구들에 눈을 돌려 전략적으로 중요한 수에즈 운하와 아덴만으로 나아갈 길을 확보해야 합니다. \n\n호보요 술탄국과 마지르틴 술탄국의 술탄 유수프 알리 케나디드와 오스만 마하무드는 이탈리아의 무기와 연간 보조금을 제공받고, 각 술탄국의 행정에 간섭하지 않는다는 조건으로 이탈리아의 보호령이 될 의사가 있음을 내비쳤습니다.
+ai_get_british_wyoming_title	ad22ab624218	기계	claude-opus	몬트리올 조약
+ai_get_british_wyoming_desc	ad44e4902eec	기계	claude-opus	이제 컬럼비아가 우리의 통제 아래 들어왔으니, 컬럼비아의 새 국경을 정리해야 합니다.
+bohemia_rename_czh_title	632e17a56aca	기계	claude-opus	보헤미아 지명 변경
+bohemia_rename_czh_desc	fd06fa564ed1	기계	claude-opus	보헤미아는 마땅히 $COUNTRY$의 땅이므로 체코식 지명을 사용해야 합니다.
+bohemia_rename_aus_title	632e17a56aca	기계	claude-opus	보헤미아 지명 변경
+bohemia_rename_aus_desc	4c751b11e0f2	기계	claude-opus	보헤미아는 마땅히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+sudetes_rename_czh_title	249332945244	기계	claude-opus	주데텐 명칭 변경
+sudetes_rename_czh_desc	a353796b245b	기계	claude-opus	주데텐은 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+sudetes_rename_aus_title	249332945244	기계	claude-opus	주데텐 명칭 변경
+sudetes_rename_aus_desc	3442c17594c7	기계	claude-opus	주데텐은 정당한 $COUNTRY$의 영토이므로 독일식 지명을 사용해야 합니다.
+rename_languedoc_title	99aff24edcd6	기계	claude-opus	랑그도크 명칭 변경
+rename_languedoc_desc	bbc98ff97ffb	기계	claude-opus	랑그도크는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+rename_pyr_title	99f147d8bd73	기계	claude-opus	미디피레네 명칭 변경
+rename_pyr_desc	9c2250738b0f	기계	claude-opus	미디피레네는 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+rename_aquitaine_title	39ed9b1e8429	기계	claude-opus	아키텐 명칭 변경
+rename_aquitaine_desc	1c405c2a9d39	기계	claude-opus	아키텐은 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+rename_limousin_title	1f5aa7b383a3	기계	claude-opus	리무젱 명칭 변경
+rename_limousin_desc	ea4c1db9fea5	기계	claude-opus	리무젱은 정당한 $COUNTRY$의 영토이므로 $COUNTRY$식 지명을 사용해야 합니다.
+british_somaliland_title	dfbfabddd2bb	기계	claude-opus	소말릴란드 보호령 수립
+british_somaliland_desc	7e2ac71d71f8	기계	claude-opus	와르상갈리 술탄국의 땅은 아덴 보호령에 육류를 공급하는 공급원으로 적합하며, 이 지역에서 다른 유럽 열강의 영향력을 견제하는 완충지대 역할도 할 수 있습니다. 즉시 술탄과 협상을 시작해야 합니다.
+ARC_1836_setup_title	0dc8c2e494e1	기계	claude-opus	AI: 설정
+ARC_1836_setup_desc	5454a030d674	기계	claude-opus	임시 현지화 문구
+QNG_setup_title	0dc8c2e494e1	기계	claude-opus	AI: 설정
+QNG_setup_desc	5454a030d674	기계	claude-opus	임시 현지화 문구
+1836_switzerland_setup_title	0dc8c2e494e1	기계	claude-opus	AI: 설정
+1836_switzerland_setup_desc	5454a030d674	기계	claude-opus	임시 현지화 문구
+constantinople_conference_title	ebaaa9fb3821	기계	claude-opus	콘스탄티노폴리스 회의 소집
+constantinople_conference_desc	825dd8bd57a3	기계	claude-opus	§G악명 1 감소§! 슬라브 민족의 보호자로서 우리는 발칸반도에서 기독교 세계를 상대로 자행된 만행에 대응해야 합니다. 하지만 먼저 유럽의 다른 열강들과 회합하여 다가오는 튀르크와의 전쟁에 그들이 개입하지 않도록 확실히 해 두어야 합니다.
+eastern_crisis_dismantle_ottomans_title	3dc8fd9f786b	기계	claude-opus	발칸반도 해방
+eastern_crisis_dismantle_ottomans_desc	ea5cda6d7543	기계	claude-opus	§R악명 3 증가§! 오스만이 여전히 지배하는 영토에서 최근 기독교 세계를 상대로 자행된 만행은 파리 조약이 튀르크에 너무 관대했다는 사실을 명백히 보여 주었습니다. 그리스정교 기독교인의 보호자로서 우리는 이러한 일이 다시는 일어나지 않도록 해야 합니다.
+disable_microstates_title	575215076ef1	기계	claude-opus	옵션: 소국 비활성화
+disable_microstates_desc	d42173c78aa8	기계	claude-opus	안도라, 리히텐슈타인, 모나코 같은 소국이 게임에 등장하지 않기를 원한다면 이 옵션을 활성화하십시오. 다만 제대로 테스트해 보지는 않았다는 점에 유의하십시오. 이 옵션은 해당 국가들의 코어를 제거하고 가장 가까운 국가에 합병시킵니다.
+the_reichstadt_agreement_title	f69d4452b43a	기계	claude-opus	라이히슈타트 협정
+the_reichstadt_agreement_desc	547c18ec6883	기계	claude-opus	러시아가 오스만 제국의 운명을 결정하기 위한 회의를 소집했습니다. 우리는 러시아에 협정을 제안하여 보스니아에서 우리의 이익을 확보해야 합니다.
+turks_defy_congress_title	cfa0cede685e	기계	claude-opus	회의에 반기를 든 오스만 제국
+turks_defy_congress_desc	6dee38c001e1	기계	claude-opus	§G악명 2 감소§! 튀르크가 어리석게도 유럽 열강의 중재를 거부했습니다. 이제 우리는 발칸반도에서 원하는 대로 행동할 수 있게 되었습니다.
+dismantle_ottomans_title	2850a67c9b71	기계	claude-opus	콘스탄티노플 조약
+dismantle_ottomans_desc	cc3eb33cc4ff	기계	claude-opus	§R악명 5 증가§! 튀르크인과의 전쟁이 끝났고, 발칸반도에 대한 우리의 지배는 확고해졌습니다. 이제 '유럽의 병자'의 죽어 가는 잔해를 분할하여 영원히 끝장낼 때가 왔습니다.
+prussian_settlement_commission_title	a7e253fc3a91	기계	claude-opus	프로이센 왕립 정착 위원회 설립
+prussian_settlement_commission_desc	6a428c770d21	기계	claude-opus	프로이센 정착 위원회는 1886년부터 활동한 프로이센 정부 위원회였습니다. 이 위원회는 오토 폰 비스마르크가 폴란드 민족 말살을 목표로 한 더 큰 노력의 일환으로, 독일 제국의 동부 주인 서프로이센과 포젠에서 경제적·정치적 수단을 통해 폴란드인을 희생시켜 독일인의 토지 소유를 늘리기 위해 설립하였습니다. \n\n위원회는 역사적으로 폴란드 땅이었던 서프로이센(옛 왕령 프로이센)과 해체된 포젠 대공국에 대한 공식 독일화 정책에서 프로이센의 주요 수단 중 하나였습니다. 위원회는 결국 독일인 소유주로부터 613개, 폴란드인으로부터 214개의 영지를 매입하였는데, 공표된 민족적 사명을 수행하기보다는 독일인 채무자를 구제하는 역할을 하는 경우가 많았습니다.
+revoke_germanization_title	9b898281f63d	기계	claude-opus	국민도서관협회 지원
+revoke_germanization_desc	d0f541db93cf	기계	claude-opus	§R(50,000¤ 지불)§! 독일인들이 포즈난을 독일화하려 하자, 이 지역의 폴란드인들은 대중교육협회를 창설하여 이에 맞섰습니다. 이 단체는 마을에 공공 도서관을 운영하여 폴란드 국민의 문맹과 싸우는 한편, 폴란드 애국심과 기독교적 가치를 장려하였습니다. 대중교육협회는 결국 부실한 운영으로 몰락하여 국민도서관협회에 자리를 내주었는데, 국민도서관협회는 몇 차례의 행정 개혁을 거친 후 훨씬 더 큰 성공을 거두었습니다. 포즈난을 장악한 지금, 우리는 국민도서관협회를 지원하여 우리 영토 전역에 우리 문화와 문해력을 증진할 수 있습니다.
+rumelia_unite_with_bulgaria_title	49419530566e	기계	claude-opus	불가리아와 통합
+rumelia_unite_with_bulgaria_desc	1c1f44f780fa	기계	claude-opus	이제 우리는 자유로운 민족이 되었으니, 불가리아와 다시 통합할 때가 왔습니다!
+call_the_congress_of_berlin_title	ee458f00bb51	기계	claude-opus	베를린 회의 소집!
+call_the_congress_of_berlin_desc	00d2ab626126	기계	claude-opus	러시아가 오스만 제국을 결정적으로 격파하여 유럽의 발칸반도 내 세력 균형이 위태로워졌습니다. 러시아의 팽창주의를 억제하기 위해 회의를 소집해야 합니다.
+the_treaty_of_san_stefano_const_title	b2644c11e35d	기계	claude-opus	산스테파노 조약
+the_treaty_of_san_stefano_const_desc	70bd9b2e33b9	기계	claude-opus	우리는 승리하였습니다. 이제 오스만 제국에 우리의 요구를 관철할 때가 왔습니다.
+clean_up_ai_fengtian_title	4ab06d64cf1c	기계	claude-opus	불평등 조약 협상
+clean_up_ai_fengtian_desc	8db079c5176d	기계	claude-opus	펑톈 지역은 우리에게 쓸모가 없습니다. 중국인과 협상하여 더 나은 항구를 얻어야 합니다.
+purchase_lindi_title	1ec73628f341	기계	claude-opus	린디 매입
+purchase_lindi_desc	0a5fd6b78faf	기계	claude-opus	동아프리카에서 우리의 이익을 더 잘 공고히 하기 위해, 외교적 수단을 통해 린디를 획득하도록 노력해야 합니다.
+german_west_africa_title	fb5726dc8173	기계	claude-opus	카메룬 영유권 주장
+german_west_africa_desc	65407a02e794	기계	claude-opus	"§R악명 2 증가§! 카메룬강 삼각주의 두알라 지역에 최초의 독일 교역소가 세워진 것은 1868년 함부르크의 무역 회사 C. 뵈르만에 의해서였습니다. 1884년, 모든 서아프리카 회사를 대표하는 대변인이었던 아돌프 뵈르만은 제국 외무부에 독일 제국의 ""보호""를 청원하였습니다. \n\n 독일의 탐험가이자 의사, 제국 영사이자 서아프리카 판무관이었던 구스타프 나흐티갈은 식민지 설립의 원동력이었습니다. 그 무렵에는 함부르크와 브레멘에 기반을 둔 십여 개가 훨씬 넘는 독일 회사들이 카메룬에서 무역과 플랜테이션 사업을 벌이고 있었습니다."
+cleanup_ant_title	bcdce584ed9c	기계	claude-opus	그리스와 통합
+cleanup_ant_desc	8ce78b37434e	기계	claude-opus	통일이 눈앞에 있습니다!
+cleanup_eic_title	c241860c07c3	기계	claude-opus	AI: 동맹군 요청
+cleanup_eic_desc	051a6c95e217	기계	claude-opus	이는 동인도 회사가 영국과 전쟁 중인 모든 국가와 전쟁 상태에 있도록 하기 위한 것입니다.
+the_treaty_of_milan_title	768982e63b31	기계	claude-opus	토리노 조약($YEAR$)
+the_treaty_of_milan_desc	7247e79c9584	기계	claude-opus	§R악명 3 증가§! 이탈리아인들을 격파한 지금, 그들이 사부아와 아오스타 계곡에 대한 영유권 주장을 포기하는 대가로 우리가 주장하지 않는 영토를 이탈리아인들에게 반환하는 협정을 맺어야 합니다.
+reconquer_taiwan_title	69c81f437c87	기계	claude-opus	포르모사 재정복
+reconquer_taiwan_desc	411506ba19ea	기계	claude-opus	타이완 민족주의자들이 포르모사섬을 장악하였습니다. 즉시 일본의 통제를 확립해야 합니다.
+found_suez_canal_company_allied_with_tur_title	70e455696a6e	기계	claude-opus	수에즈 운하 회사 설립
+found_suez_canal_company_allied_with_tur_desc	b9247cbc0c47	기계	claude-opus	수에즈에 운하를 건설한다는 전망으로 인해 이 지역과 운하가 가져올 잠재적 이익에 대한 관심이 크게 높아졌습니다. $COUNTRY$ 운하 회사를 설립하면 오스만 제국으로부터 거액을 들여 시나이의 건설권을 매입하려 시도할 수 있으며, 운하 건설 착수에 한 걸음 더 다가갈 수 있습니다.
+cleanup_pru_military_access_title	8efab5373ae6	기계	claude-opus	메클렌부르크 군사 통행권 요구!
+cleanup_pru_military_access_desc	fb5ce6580864	기계	claude-opus	이 지역을 통과하는 군사 통행권은 우리의 전쟁 수행에 필수적입니다.
+begin_austro_prussian_war_title	1fff9621deed	기계	claude-opus	독일 연방에 대한 패권의 확립
+begin_austro_prussian_war_desc	11833a65d4bd	기계	claude-opus	나폴레옹 전쟁의 여파 속에서 독일 연방이 창설된 이래, 독일의 두 강대국인 오스트리아와 프로이센 사이의 긴장은 계속 고조되어 왔습니다. 이제 슐레스비히-홀슈타인 문제가 해결되었으니, 마침내 독일에서 오스트리아의 영향력을 완전히 몰아낼 때가 왔습니다.
+prussian_italian_alliance_title	38ebde73ac40	기계	claude-opus	프로이센-이탈리아 동맹 제안
+prussian_italian_alliance_desc	23a0f94fb0b4	기계	claude-opus	오스트리아의 군사력을 두 전선으로 분산시키기 위해, 우리는 이탈리아 왕국에 베네치아 지역을 대가로 오스트리아를 별도로 공격하도록 동맹을 제안해야 합니다.
+prussian_italian_alliance_claim_udine_title	0cbd55728323	기계	claude-opus	빈 조약 ($YEAR$)
+prussian_italian_alliance_claim_udine_desc	8b047f7eed94	기계	claude-opus	빈 조약에 따라 베네치아 지역이 우리에게 할양되었습니다.
+duchy_of_lorraine_title	6b604def811f	기계	claude-opus	로렌 공국 창설
+duchy_of_lorraine_desc	28278d625105	기계	claude-opus	§R악명 8 획득§! 프랑슈콩테 지역에 대한 우리의 통치가 공고해지면서 $COUNTRY$ 정착민들이 이 지역에 거주하기 시작했습니다. 이 지역에 대한 우리의 정착에 어느 정도 정당성을 부여하기 위해, 이 지역의 군정을 끝내고 로렌 공국을 복원하여 $COUNTRY$의 행정 구역으로 편입해야 합니다.
+proclamation_of_islaz_title	c46af5f93c6c	기계	claude-opus	이슬라즈 선언
+proclamation_of_islaz_desc	4159c0646af7	기계	claude-opus	이슬라즈 선언은 $YEAR$년 루마니아 혁명가들이 채택한 헌법적 문서입니다. 이 선언은 22개 조항으로 이루어져 있었으며, 그중 가장 주목할 만한 것은 행정부와 입법부의 독립, 권력 분립, 국민의 평등권, 그리고 5년 임기의 책임 있는 돔니토르 선출이었습니다.
+ioan_cuzas_reforms_title	57b1ea1e80a0	기계	claude-opus	알렉산드루 이오안 쿠자의 개혁
+ioan_cuzas_reforms_desc	c2806a2e9f72	기계	claude-opus	$COUNTRY$ 통일의 핵심 인물인 알렉산드루 이오안 쿠자는 $COUNTRY$ 사회와 국가 구조의 근대화에 기여한 일련의 개혁을 시작했습니다. 그의 개혁은 대규모 토지 개혁, 수도원 자산의 세속화, 교육 개혁, 그리고 나폴레옹 법전에 기초한 형법과 민법의 채택을 아우를 것입니다. \n\n이러한 개혁은 $COUNTRY$ 사회의 근대화에 있어 중요한 디딤돌이 될 것입니다.
+turkification_title	37b5c7aaab2a	기계	claude-opus	튀르크화
+turkification_desc	7ae1038e3288	기계	claude-opus	아르메니아어, 그리스어, 불가리아어 등 비무슬림 민족의 언어로 이름 붙여진 주, 군, 도시, 마을, 산, 강의 이름을 터키어로 바꾸기로 결정되었습니다. 이 적절한 시기를 활용하기 위해 이 목표는 적시에 달성되어야 합니다. - 엔베르 파샤의 명령 \n\n 우리가 진정 우리 나라의 주인이 되고자 한다면, 가장 작은 마을의 이름까지도 터키어로 바꾸어야 하며 아르메니아어, 그리스어, 아랍어 이름을 남겨 두어서는 안 됩니다.
+claim_pontus_title	3b47cff1207d	기계	claude-opus	폰토스 영유권 주장
+claim_pontus_desc	6eb5bf4f69b2	기계	claude-opus	§R악명 3 획득§! 폰토스 지역에는 고대부터 그리스인들이 정착해 살아왔지만, 폰토스 그리스인들은 17세기 이래 오스만의 억압을 받아 왔습니다. 이제 폰토스 그리스인들을 하나의 깃발 아래 다시 통합할 때입니다.
+abolish_volga_region_title	919711ac2b3b	기계	claude-opus	볼가 자치구 폐지
+abolish_volga_region_desc	268fd1b063ab	기계	claude-opus	우리 나라의 안보를 위해 볼가 독일인들이 누리는 특권을 끝낼 때가 왔습니다.
+new_dehli_renovation_title	dad55aa76d79	기계	claude-opus	뉴델리 건설
+new_dehli_renovation_desc	88afeb662e7e	기계	claude-opus	델리는 고대 인도의 여러 제국과 델리 술탄국, 그중에서도 특히 1649년부터 1857년까지 무굴 제국의 정치적, 금융적 중심지 역할을 해 왔습니다. 1900년대 초, $COUNTRY$ 행정부에 $COUNTRY_ADJ$ 인도 제국의 수도를 옮기자는 제안이 제출되었습니다. 우리 정부의 많은 이들은 북인도의 중심에 있는 델리에서 인도를 통치하는 것이 물류상 더 쉬울 것이라고 생각합니다.
+wilhelmshaven_imperial_shipyard_title	d705bb385f8b	기계	claude-opus	빌헬름스하펜 제국 조선소
+wilhelmshaven_imperial_shipyard_desc	a8e1ace114c2	기계	claude-opus	빌헬름스하펜 제국 조선소(카이저리헤 베르프트 빌헬름스하펜)는 1871년 빌헬름스하펜에 설립된 독일의 조선 회사였습니다. 단치히 제국 조선소, 킬 제국 조선소와 함께 $COUNTRY$ 해군을 위한 군함만을 전문으로 건조한 세 조선소 중 하나였습니다.
+danzig_imperial_shipyard_title	c146967a049f	기계	claude-opus	단치히 왕립 조선소
+danzig_imperial_shipyard_desc	990fe1936e47	기계	claude-opus	단치히 왕립 조선소(쾨니클리헤 베르프트 단치히, 이후 단치히 제국 조선소로 개칭)는 킬 제국 조선소, 빌헬름스하펜 제국 조선소와 함께 독일 제국 해군 군함의 정비, 수리, 건조를 담당한 세 조선소 중 하나였습니다.
+landship_committee_title	101f6c44530a	기계	claude-opus	육상전함 위원회 구성
+landship_committee_desc	6201a9b24324	기계	claude-opus	육상전함 위원회는 영국 육군을 위한 장갑 전투 차량을 개발하기 위해 구성된 영국의 소규모 위원회였습니다. 그 최종 결과물이 오늘날 전차라고 불리는 것의 탄생이었습니다. 1915년 2월 해군 장관 윈스턴 처칠이 설립한 육상전함 위원회는 주로 해군 장교, 정치인, 기술자들로 구성되었습니다.
+royal_aircraft_factory_title	058d7eb1863a	기계	claude-opus	왕립 항공기 공장 건설
+royal_aircraft_factory_desc	51b57e7f6659	기계	claude-opus	항공기의 군사적 잠재력은 부정할 수 없습니다. $COUNTRY$ 전쟁부는 군사 항공의 잠재력을 활용하기 위해 영국 육군 항공기를 위한 연구 개발 시설을 설립해야 한다는 결론을 내렸습니다.
+anglification_title	ec2f9eab4f67	기계	claude-opus	영국화
+cleanup_morocco_title	eb9dd0fa0209	기계	claude-opus	탕헤르 의정서
+cleanup_morocco_desc	a576d4295e62	기계	claude-opus	탕헤르 의정서로 모로코의 국경이 정해졌으므로, 우리가 보유한 모로코 영토를 매각해야 합니다.
+form_mittelafrika_title	08a493aa0def	기계	claude-opus	미텔아프리카 결성
+form_mittelafrika_desc	4dd007cb6a3b	기계	claude-opus	"미텔아프리카(""중앙아프리카"")는 중앙아프리카와 동아프리카의 지정학적 지역을 가리키기 위해 만들어진 이름입니다. 미텔오이로파와 마찬가지로, 이는 기나긴 19세기 말 독일의 외교 정책 목표를 표현한 것이었습니다. 둘의 차이점은 미텔아프리카가 아프리카 내 독일 식민지들의 집합체가 될 것이었던 반면, 미텔오이로파는 독일과 러시아 사이에 괴뢰국들로 채워질 지정학적 완충 지대로 구상되었다는 점입니다. \n\n독일의 전략적 구상은 독일령 동아프리카, 독일령 남서아프리카, 카메룬 식민지 사이의 지역을 병합할 수 있다면 대서양에서 인도양에 이르기까지 아프리카 대륙을 가로지르는 하나의 연속된 영역을 만들 수 있다는 것이었습니다. 벨기에령 콩고 하나만 보더라도 천연자원이 풍부하다는 점을 고려하면, 이 지역은 천연자원 개발을 통해 식민 지배국에 막대한 부를 가져다줄 것이며, 경제적 자급자족이라는 독일의 또 다른 목표에도 기여할 것입니다."
+cleanup_colonial_infamy_title	851aeea51d5e	기계	claude-opus	정리: AI 악명
+cleanup_colonial_infamy_desc	5e184849c56e	기계	claude-opus	아프리카 국가들과의 휴전 협정 파기로 인해 AI의 악명이 치솟는 것을 막기 위한 것입니다.
+cleanup_war_with_non_existing_country_title	7e934803764a	기계	claude-opus	정리: 존재하지 않는 국가와의 전쟁
+cleanup_war_with_non_existing_country_desc	5d6ebc32b9fe	기계	claude-opus	존재하지 않는 아프리카 국가와의 모든 전쟁을 종료하기 위한 것입니다.
+establish_panslavism_rus_title	6a28cb629daf	기계	claude-opus	범슬라브주의 확립
+establish_panslavism_rus_desc	128ef6ad7ee8	기계	claude-opus	19세기 중반에 구체화된 운동인 범슬라브주의는 슬라브어를 사용하는 민족들의 통합과 단결의 증진을 추구하는 정치 이념입니다. 그 주된 영향은 비잔티움 제국, 오스트리아-헝가리, 오스만 제국, 베네치아 등 비슬라브계 제국들이 수 세기 동안 남슬라브인들을 지배해 온 발칸반도에서 나타났습니다. \n\n본격적인 범슬라브주의는 범게르만주의와 매우 유사하게 시작되었는데, 둘 다 프랑스 혁명과 그에 뒤이은 유럽 군주국들과의 나폴레옹 전쟁 이후 민족 집단 내에서 형성된 일체감과 민족주의로부터 성장했습니다. 다른 낭만주의적 민족주의 운동과 마찬가지로, 슬라브 지식인과 학자들은 역사학, 문헌학, 민속학 등 새로이 발전하던 분야에서 공통의 정체성과 혈통에 대한 열정을 적극적으로 고취했습니다. 범슬라브주의는 남슬라브인들의 독립운동과도 공존했습니다.
+create_zapadoslavia_title	ba6c7983c156	기계	claude-opus	자파도슬라비아 수립
+create_zapadoslavia_desc	1cb4e9edb58f	기계	claude-opus	§R악명 2 증가§! 범슬라브 운동의 일환으로, 서슬라브인들은 $COUNTRY$의 보호 아래 하나의 깃발 아래 통합되어야 합니다. 모든 슬라브인은 외세의 지배로부터 해방될 것입니다!
+claim_galicia_lodomeria_title	d9e1678bb512	기계	claude-opus	갈리시아-로도메리아 영유권 주장
+claim_galicia_lodomeria_desc	823fe8cb1422	기계	claude-opus	§R악명 5 증가§! 르비우 주가 $COUNTRY$의 일부로 성공적으로 통합되었으므로, 이제 쇠퇴하는 오스트리아의 국력을 이용하여 갈리시아의 나머지 영토를 획득해야 합니다.
+mexican_american_war_alternate_treaty_title	b0c3a73ed038	기계	claude-opus	대멕시코 할양
+mexican_american_war_alternate_treaty_desc	f20fcdfccf7b	기계	claude-opus	§R악명 1~3 증가 가능§! 멕시코인들이 관대한 과달루페 이달고 조약을 거부하자, 우리 정부 내 일부는 미국이 멕시코 전체를 병합하는 '멕시코 전체' 방안을 밀어붙이고 있습니다. 멕시코 전체를 병합하는 것은 분명 비현실적이겠지만, 국경에 인접한 멕시코의 주들을 더 많이 요구할 수는 있을 것입니다.
+the_roman_question_title	19e889bc896c	기계	claude-opus	로마 문제
+the_roman_question_desc	514e3fe91144	기계	claude-opus	§R악명 1 증가§! 이탈리아 왕국의 통일로 로마시의 지위가 문제로 떠올랐습니다. 이탈리아인들은 로마를 새 국가의 정당한 수도로 선언했지만, 로마는 교황의 거처입니다. 우리는 로마가 이탈리아인들의 손에 넘어가도록 둘 수 없으며, 가능한 한 빨리 $COUNTRY$ 군대를 로마에 파견해야 합니다.
+san_marino_question_title	7cab44e47c85	기계	claude-opus	산마리노 문제
+san_marino_question_desc	0b44a4bdac28	기계	claude-opus	이탈리아의 성립이 눈앞에 다가오면서 산마리노의 독립이 문제로 떠올랐습니다. 우리는 새로운 이탈리아 국가와 협상하여 $COUNTRY$의 독립을 인정받아야 합니다.
+rebel_tech_1850_title	97e4cfcbb5aa	기계	claude-opus	토큰 현지화
+rebel_tech_1850_desc	5facceff1469	기계	claude-opus	반란군 육군 기술 활성화
+rebel_tech_1870_title	97e4cfcbb5aa	기계	claude-opus	토큰 현지화
+rebel_tech_1870_desc	5facceff1469	기계	claude-opus	반란군 육군 기술 활성화
+rebel_tech_1900_title	97e4cfcbb5aa	기계	claude-opus	토큰 현지화
+rebel_tech_1900_desc	5facceff1469	기계	claude-opus	반란군 육군 기술 활성화
+rebel_tech_1920_title	97e4cfcbb5aa	기계	claude-opus	토큰 현지화
+rebel_tech_1920_desc	5facceff1469	기계	claude-opus	반란군 육군 기술 활성화
+irish_land_reform_title	b0b39376953b	기계	claude-opus	토지 개혁 시행
+irish_land_reform_desc	8327888fe4f4	기계	claude-opus	낡은 인클로저 제도를 폐지할 것입니다!
+taiwan_administration_china_title	0c396f165e0a	기계	claude-opus	중국령 타이완
+taiwan_administration_china_desc	140c9ce9954c	기계	claude-opus	우리는 타이완섬의 통제권을 되찾았습니다. 섬에 남아 있는 일본 통치의 상징들을 없애야 합니다.
+establish_the_new_army_title	81ef4f2246ab	기계	claude-opus	신군 창설
+establish_the_new_army_desc	9f24fb7592d6	기계	claude-opus	외국 열강과 경쟁하려면 우리 군대를 근대화해야 합니다. 서양식 무기와 훈련을 갖춘 야전군을 창설하는 것이 군 근대화에 반드시 필요한 첫걸음이 될 것입니다.
+abolish_the_eight_banners_title	2fe0758450d1	기계	claude-opus	팔기 폐지
+abolish_the_eight_banners_desc	65bd84f3b374	기계	claude-opus	팔기는 청나라 시대의 행정 및 군사 조직으로, 모든 만주족 가구가 여기에 편성되었습니다. 전시에는 팔기가 군대 역할을 했지만, 팔기 제도는 만주족 사회 전체의 기본 조직 체계이기도 했습니다. \n\n우리 군대를 근대화하려면 낡은 팔기군 제도를 폐지해야 합니다.
+return_cores_MIT_title	94728573d798	기계	claude-opus	아프리카 식민지
+return_cores_MIT_desc	f0661c0f33a9	기계	claude-opus	우리 아프리카 식민지 중 일부는 아직 우리가 직접 통치하고 있습니다. 보다 효율적으로 통치하려면 이 지역들을 미텔아프리카 식민 정부의 관할로 넘겨야 합니다.
+brunei_protectorate_title	d77d25472ced	기계	claude-opus	브루나이 보호령
+brunei_protectorate_desc	720020f3c96c	기계	claude-opus	§R악명 0.5 증가§! 브루나이의 술탄 하심 잘릴룰 알람 아카마딘이 사라왁의 적들이 브루나이 영토를 더 이상 잠식하지 못하도록 우리에게 보호를 요청했습니다. 이는 우리가 브루나이의 국정을 사실상 장악할 수 있는 절호의 기회입니다.
+british_matabale_title	03951de21004	기계	claude-opus	마타벨렐란드 장악
+british_matabale_desc	f84974581756	기계	claude-opus	우리는 남아프리카에서 우리 영토를 공고히 해야 합니다.
+become_the_fsa_french_lousiana_title	7217bcbdb1c3	기계	claude-opus	갈라진 연방
+become_the_fsa_french_lousiana_desc	96376d571ca0	기계	claude-opus	아메리칸 드림이 가장 암울한 순간을 맞았습니다. 구대륙의 식민 열강이 신대륙에서 다시 세력을 떨치고, 노예제라는 악으로 이득을 보는 자들이 남부에서 반기를 들고 있습니다. 전쟁으로 황폐해지고 둘로 갈라진 대륙에서 중앙 정부를 유지하기란 사실상 불가능합니다. 그럼에도 아메리칸 드림은 미국 자유주에서 계속 살아 숨 쉴 것입니다!
+clean_up_raj_title	3f4295a7cb38	기계	claude-opus	라즈푸타나 관리청 병합
+clean_up_raj_desc	e9ec73edb9a9	기계	claude-opus	영국령 라즈푸타나 관리청이 완전히 우리 통제하에 들어왔습니다. 서둘러 이 지역을 병합해야 합니다.
+clean_up_ai_eic_title	575c2ce5dd05	기계	claude-opus	동인도 회사의 종말
+clean_up_ai_eic_desc	8445580faa4a	기계	claude-opus	세포이 항쟁이 끝난 뒤, $YEAR$년 인도 통치법에 따라 영국 정부는 동인도 회사를 국유화했고, 이로써 영국 왕실이 회사의 인도 영토와 행정 권한 및 기구, 군대를 넘겨받았습니다. 인도에서 회사가 통치하던 시대가 막을 내렸습니다. \n\n 이 회사는 인류 역사를 통틀어 다른 어떤 무역 회사도 시도하지 못했으며, 앞으로도 어떤 회사도 시도하지 못할 것이 분명한 위업을 이루었다. \n\n - 더 타임스
+unified_south_africa_title	6f3d977fd064	기계	claude-opus	남아프리카 연방 선포
+unified_south_africa_desc	c9270e77222d	기계	claude-opus	이제 케이프의 영국계 정착민들과의 반목을 접어 둘 때가 왔습니다. 유럽계 혈통의 모든 민족은 남아프리카에서 하나 되어 번영할 것입니다!
+unified_south_africa_zou_title	6f3d977fd064	기계	claude-opus	남아프리카 연방 선포
+unified_south_africa_zou_desc	dfd0aa869c8e	기계	claude-opus	이제 케이프의 영국계 정착민들과의 반목을 접어 둘 때가 왔습니다. 케이프의 모든 민족은 남아프리카에서 하나 되어 번영할 것입니다!
+leipzig_congress_title	a755640b04c0	기계	claude-opus	$YEAR$년 라이프치히 회의 
+leipzig_congress_desc	6ecd178c2787	기계	claude-opus	§R악명 5 증가§! 우리끼리 싸우는 동안 프랑스는 점점 더 강해질 뿐입니다. 이제 모든 독일인의 대의를 위해 우리의 반목을 접어 둘 때가 왔습니다.
+purchase_alaska_title	ecf95689fe0a	기계	claude-opus	알래스카 매입
+purchase_alaska_desc	c91179c52a25	기계	claude-opus	러시아가 식민지 알래스카를 매각하겠다는 뜻을 밝혔습니다. 북아메리카 영토를 넓힐 좋은 기회일지도 모릅니다.
+establish_the_peking_field_force_title	5175b1387a04	기계	claude-opus	신기영 창설
+establish_the_peking_field_force_desc	044e951e4b00	기계	claude-opus	신기영은 제2차 아편 전쟁 말기 외국 열강에게 굴욕적인 패배를 당한 뒤인 1862년에 창설되었습니다. 그 전쟁 이후 증국번, 이홍장, 문상(만주족) 같은 청나라 고관들은 서양의 신식 무기를 들여오고 서양의 군사 조직을 본뜨려고 노력했습니다. 신기영은 문상이 창설했으며, 왕조에 가장 충성스러운 병사들인 만주 기인들이 병력의 대부분을 이루었습니다. 신기영은 러시아제 소총과 프랑스제 대포로 무장했고 영국 장교들에게 훈련을 받았습니다.
+german_veneto_title	f4c4849c55c6	기계	claude-opus	베네치아 지명 변경
+german_veneto_desc	218b328e3794	기계	claude-opus	베네치아 지역의 통제권을 손에 넣었으니, 거리 이름도 바꾸는 것을 고려해 봐야 하지 않겠습니까? $COUNTRY$의 새로운 베네치아 행정 체제를 세웁시다!
+italian_veneto_title	6d2ff7473d06	기계	claude-opus	베네토를 되찾자!
+italian_veneto_desc	8f1f5b2d269a	기계	claude-opus	베네토가 우리 위대한 국가의 정당한 자리로 돌아왔으니, 거리 표지판도 원래대로 되돌려야 할 것입니다.
+german_lombardy_title	8a8f5dbd3dad	기계	claude-opus	롬바르디아 지명 변경
+german_lombardy_desc	406e1b898e8e	기계	claude-opus	우리가 롬바르다이 지역을 손에 넣었으니, 거리 이름도 바꾸는 것을 고려해야 하지 않겠습니까? 새로운 $COUNTRY_ADJ$ 롬바르디아 행정부를 세웁시다!
+italian_lombardy_title	e3a12edc3bdd	기계	claude-opus	롬바르디아 복원!
+italian_lombardy_desc	a2defe85eb14	기계	claude-opus	롬바르디아가 우리 위대한 국가의 정당한 자리로 돌아왔으니, 거리 표지판도 원래대로 되돌려야 할 것입니다.
+new_policies_title	1cb4a0829ab1	기계	claude-opus	신정
+new_policies_desc	478625f8e498	기계	claude-opus	신정(新政), 또는 청나라 말기의 새로운 행정은 청말 개혁이라고도 하며, 의화단 운동에서 굴욕적인 패배를 당한 뒤 왕조의 권력을 유지하기 위해 청 왕조의 마지막 10년 동안 시행된 일련의 문화, 경제, 교육, 군사, 정치 개혁입니다. 개혁은 1901년에 시작되었으며, 서태후의 지지를 받아 시행되었기 때문에 서태후의 신정이라고도 불립니다.
+ai_give_warships_steamer_title	8bae8f723bf6	기계	claude-opus	해군 군함 취역
+ai_give_warships_steamer_desc	bd195a03c83b	기계	claude-opus	새로운 군함들이 우리 해군에 취역했습니다!
+ai_give_warships_steamer_secondary_power_title	8bae8f723bf6	기계	claude-opus	해군 군함 취역
+ai_give_warships_steamer_secondary_power_desc	bd195a03c83b	기계	claude-opus	새로운 군함들이 우리 해군에 취역했습니다!
+latvia_rename_title	e48d713d97d4	기계	claude-opus	라트비아 지명 변경
+latvia_rename_desc	c1e31bf993a8	기계	claude-opus	라트비아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$식 지명을 사용해야 합니다.
+lorraine_rename_title	5a57104a6526	기계	claude-opus	로렌 지명 변경
+lorraine_rename_desc	1e42ed1fa9ab	기계	claude-opus	로렌은 정당한 $COUNTRY$의 영토이므로, $COUNTRY$식 지명을 사용해야 합니다.
+swh_rename_title	01500fc8b8e9	기계	claude-opus	슐레스비히-홀슈타인 지명 변경
+swh_rename_desc	84fcf0a585d8	기계	claude-opus	슐레스비히-홀슈타인은 정당한 $COUNTRY$의 영토이므로, $COUNTRY$식 지명을 사용해야 합니다.
+estonia_rename_ger_title	163c7d12c703	기계	claude-opus	에스토니아 지명 변경
+estonia_rename_ger_desc	6cb4ce2ec84e	기계	claude-opus	에스토니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$식 지명을 사용해야 합니다.
+estonia_rename_est_title	163c7d12c703	기계	claude-opus	에스토니아 지명 변경
+estonia_rename_est_desc	6cb4ce2ec84e	기계	claude-opus	에스토니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$식 지명을 사용해야 합니다.
+lithuania_rename_title	379735f56e32	기계	claude-opus	리투아니아 지명 변경
+lithuania_rename_desc	b816e63193fe	기계	claude-opus	리투아니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$식 지명을 사용해야 합니다.
+pomorye_fin_title	55105985f93d	기계	claude-opus	포모리예 지명 변경
+pomorye_fin_desc	27c152df6f34	기계	claude-opus	포모리예는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$식 지명을 사용해야 합니다.
+swiss_partition_title	029f6ba19759	기계	claude-opus	스위스의 운명
+swiss_partition_desc	b38d53969ef2	기계	claude-opus	스위스 연방은 해체되었지만, 그 영토의 상당 부분에는 우리가 별로 관심이 없는 소수 민족들이 살고 있습니다. 이제 이 소수 민족 지역들을 어떻게 처리할지에 대한 문제를 해결하여 스위스 문제를 완전히 매듭지어야 할 때입니다.
+EVTDESC330404	746cd92d5d3f	기계	claude-opus	스위스 정복의 여파가 가라앉으면서, 우리는 마침내 우리와 같은 문화를 공유하는 지역들을 통합하기 시작했습니다. 안타깝게도 그러한 지역은 나라의 일부에 불과하며, 대부분의 지역에는 독일인들이 살고 있어 우리나라에 통합되는 것을 결코 반기지 않을 것입니다. 논의 끝에 우리에게는 두 가지 선택지가 있다는 결론에 이르렀습니다. 스위스 연방에 대한 점령을 끝내고 베른에 우호적인 정부를 남겨 두거나, 다른 유럽 열강들과 스위스 분할에 관한 협상을 시작하여 스위스라는 국가와 정체성을 영원히 끝장내는 것입니다!
+likin_taxation_title	594e603c0824	기계	claude-opus	이금세
+likin_taxation_desc	321f5fee5a55	기계	claude-opus	리킨 또는 리진이라고도 불리는 이금(釐金)은 청 제국과 중화민국에서 시행된 일종의 국내 관세로, 처음에는 타이핑 반란을 진압하기 위해 대부분 현지에서 모집된 군대의 자금을 마련하는 수단으로 도입되었습니다.
+hanyang_arsenal_title	0b4d03a8b3f5	기계	claude-opus	한양 병기창
+hanyang_arsenal_desc	db294c728d46	기계	claude-opus	원래 후베이 병기창으로 알려졌던 이 병기창은 1891년 청나라 관료 장즈둥이 광저우의 난양 함대에 배정된 자금을 전용하여 세웠습니다. 이곳에서는 탄창식 소총과 그루존 속사포, 탄약통을 생산했으며, 해마다 50만 냥이 투입되었습니다. 병기창은 마우저 소총을 생산했고, 한양 일대 제철소의 강철을 사용했습니다. 주변 지역에는 철광과 탄광이 있었습니다. 중국군은 산포와 소구경 화포와 함께 마우저 소총 16만 정을 사들였습니다.
+end_war_lan_kor_eng_title	414e4c74394d	기계	claude-opus	쇄국
+end_war_lan_kor_eng_desc	a77df7e5597a	기계	claude-opus	청나라와 외세 사이의 전쟁은 우리와 상관이 없습니다.
+clean_up_freed_colonial_govt_title	7b29f42e6ac6	기계	claude-opus	우리는 자유다
+clean_up_freed_colonial_govt_desc	c938fbf367ef	기계	claude-opus	우리 땅은 외세의 압제에서 벗어났습니다. 이제 독립을 선언할 때입니다!
+end_mughals_title	c864b3d9ede1	기계	claude-opus	세포이 항쟁
+end_mughals_desc	10226873d87a	기계	claude-opus	무굴 황제가 우리 제국에 맞서 지하드를 선포했습니다. 이제 그를 진압할 때입니다.
+anglo_afghan_war_title	885a7d002e05	기계	claude-opus	심라 선언
+anglo_afghan_war_desc	6a693870b04d	기계	claude-opus	러시아가 중앙아시아로 세력을 넓힐 가능성이 커지면서 인도에 있는 영국의 이익이 위협받고 있습니다. 인도의 영토를 지키려면 아프가니스탄을 우리 영향권 아래에 두어야 합니다.
+appoint_yuan_shikai_title	761fc0a6d9e7	기계	claude-opus	위안스카이 임명
+appoint_yuan_shikai_desc	0650298169c6	기계	claude-opus	새로 창설한 근대식 군대를 제대로 조직하려면 위안스카이를 신군의 사령관으로 임명해야 합니다.
+establish_china_merchants_group_title	02042498e08c	기계	claude-opus	윤선초상국 설립
+establish_china_merchants_group_desc	7bb721349be2	기계	claude-opus	윤선초상국은 청나라 말기 양무운동의 일환으로 당시 북양대신이던 리훙장이 설립한 운송 회사였습니다. 설립 자본의 80%를 중국인이 출자했기 때문에, 외국인 소유가 아니면서 근대 기술을 활용한 최초의 운송 회사가 되었습니다.
+abolish_the_imperial_examinations_title	69ef9d853d73	기계	claude-opus	과거제 폐지
+abolish_the_imperial_examinations_desc	ab8ecc5045cc	기계	claude-opus	이미 1738년에 병부상서는 건륭제에게 과거제가 비효율적이라고 상소했습니다. 그러나 당시 더 나은 대안을 내놓은 사람이 없었기 때문에 이 제도는 오늘날까지 유지되고 있습니다. 과거제는 갈수록 어려워지는 여러 단계의 시험을 거쳐 백성 가운데 특히 유능한 관리를 가려내는 제도입니다. 가장 어려운 마지막 시험까지 통과하면 관리가 됩니다. 이 제도가 가장 많이 비판받는 점은 시험을 준비해 합격하는 능력이 반드시 행정 능력으로 이어지지는 않는다는 것입니다. 합격자 중 많은 이들이 공부는 잘하지만, 실제로 행정을 맡거나 다른 사람과 협력하는 데에는 재능이 없습니다. 또 다른 결점은 감독관에게 뇌물만 주면 시험에 합격할 수 있을 만큼 부정부패가 만연하다는 것입니다. 대안으로 제안된 것은 '유학생 과거제'로, 최소 3년 이상 해외에서 공부한 사람만 외국어와 과학을 중시하는 시험에 응시할 수 있게 하는 제도입니다.
+treaty_of_paris_anglo_persian_title	90c0bc6dd5da	기계	claude-opus	파리 조약($YEAR$년)
+treaty_of_paris_anglo_persian_desc	870b9c862501	기계	claude-opus	§G악명 2 감소§! 우리 군대는 중앙아시아의 세력 균형을 페르시아에 맞서 우리에게 결정적으로 유리하게 바꾸어 놓았습니다. 이제 페르시아인들에게 우리의 요구를 관철할 때입니다.
+second_herat_expedition_title	f2a60ce29284	기계	claude-opus	헤라트 점령
+second_herat_expedition_desc	e964c836ab91	기계	claude-opus	지난번 헤라트 원정은 실패했지만, 이 지역을 완전히 우리 손에 넣기 위해 다시 원정에 나서야 합니다.
+form_kingdom_of_egypt_title	deda4c70ffff	기계	claude-opus	이집트 일방적 독립 선언
+form_kingdom_of_egypt_desc	b016bc88b6b2	기계	claude-opus	§G악명 8 감소§! $COUNTRY$ 정부가 이집트에 보내는 선언:\n\n$COUNTRY$의 이집트 보호령을 종료하며, 이집트가 독립 주권 국가임을 선언한다. \n\n다음 사항은 $COUNTRY$와(과) 이집트 정부가 자유로운 논의와 상호 우호적인 타협을 통해 관련 협정을 체결할 수 있을 때까지 전적으로 $COUNTRY$ 정부의 재량에 맡긴다.\n\n(가) 이집트 내 $COUNTRY$ 교통로의 안전\n(나) 직간접적인 모든 외세의 침략이나 간섭으로부터 이집트의 방위\n(다) 이집트 내 외국인 이익의 보호와 소수 민족의 보호\n(라) 수단\n\n이러한 협정이 체결될 때까지 위의 모든 사항은 현상을 유지한다.
+bowring_treaty_title	f4c917bb2fc7	기계	claude-opus	영국-시암 우호 조약
+bowring_treaty_desc	21516f905c7a	기계	claude-opus	아편 전쟁 이후 동아시아에서 영국의 영향력이 커지자, 홍콩 총독 존 보링 경은 시암을 영국 무역에 개방하는 조약을 제안했습니다. 이 조약으로 영국 신민은 영사 재판권의 적용을 받게 되었고, 자유 무역권과 방콕 영주권을 얻었습니다. 이로써 시암은 처음으로 외국인에게 치외 법권을 인정했습니다.
+gwadar_treaty_title	aad18fdc822f	기계	claude-opus	과다르 조약
+gwadar_treaty_desc	68a183b18f3b	기계	claude-opus	발루치어로 '바람의 관문'이라는 뜻의 과다르는 아라비아해 남서부 해안에 자리한 전략적 부동항이자 심해항이며 도시입니다. 1783년 칼라트의 칸 미르 누리 나시르 칸 발로치는 패배한 무스카트의 통치자 타이무르 술탄에게 과다르의 종주권을 넘겨주었습니다. 과다르는 인도와 아프리카 사이에서 방어하기 좋고 위치도 뛰어난 석탄 보급항이 될 것입니다.
+enact_ismail_pasha_reforms_title	c7eec982c0ca	기계	claude-opus	이스마일 파샤의 개혁
+enact_ismail_pasha_reforms_desc	21d38a5ad225	기계	claude-opus	"'위대한 이스마일'로 알려진 이스마일 파샤는 1863년 이집트와 수단의 헤디브가 되었습니다. 그는 할아버지 무함마드 알리 파샤처럼 큰 야망을 품고 산업, 경제 발전, 도시화 사업에 막대한 투자를 하여 재위 기간 동안 이집트와 수단을 크게 근대화했습니다. \n\n그의 철학은 1879년에 남긴 다음 말에서 엿볼 수 있습니다. ""우리나라는 더 이상 아프리카에 있지 않다"
+establish_the_egyptian_railways_title	7ea642df8221	기계	claude-opus	로버트 스티븐슨 고용
+establish_the_egyptian_railways_desc	22d5580dc813	기계	claude-opus	$YEAR$년, 아바스 1세는 이집트 최초의 표준궤 철도를 건설하기 위해 로버트 스티븐슨과 계약을 맺었습니다. 지중해 연안의 알렉산드리아와 나일강 로제타 지류의 카프르엘자이야트를 잇는 첫 구간은 3년 뒤에 개통되었습니다. 이는 오스만 제국은 물론 아프리카와 중동을 통틀어 최초의 철도가 될 것입니다.
+vassalize_lanfang_title	5dac6bd96e8f	기계	claude-opus	란팡 조공국 재건
+vassalize_lanfang_desc	9b2cdc4ac420	기계	claude-opus	오랜 세월에 걸친 내부 혼란으로 청 황제가 해외에 행사할 수 있는 영향력이 크게 줄어들었고, 결국 조공국이었던 란팡 공화국과의 관계도 끝나고 말았습니다.\n\n이제 대청이 마침내 서양 오랑캐들과 다시 대등한 위치에 서게 되었으니, 남중국해에서 청의 종주권을 다시 확립할 때가 왔습니다.
+reclaim_lanfang_title	c1fe71928fa7	기계	claude-opus	란팡 재건
+reclaim_lanfang_desc	138325f46f21	기계	claude-opus	§R악명 3 증가§! 오랜 세월에 걸친 내부 혼란으로 청 황제가 해외에 행사할 수 있는 영향력이 크게 줄어들었고, 결국 조공국이었던 란팡 공화국과의 관계가 끝나고 그 영토마저 병합되고 말았습니다.\n\n이제 대청이 마침내 서양 오랑캐들과 다시 대등한 위치에 서게 되었으니, 무력으로 남중국해에서 청의 종주권을 다시 확립할 때가 왔습니다.
+enact_rama_iv_reforms_title	910abb1b0a6f	기계	claude-opus	몽꿋 왕의 개혁
+enact_rama_iv_reforms_desc	f495e409d08d	기계	claude-opus	"영어권 국가에서 몽꿋 왕으로 알려진 프라 밧 솜뎃 프라 뽀라멘트라 마하 몽꿋 프라 촘 끌라오 짜오 유 후아, 즉 라마 4세는 짜끄리 왕조의 네 번째 시암 군주로, 1851년에 왕위에 올랐습니다. 그의 치세에 시암은 처음으로 서구 팽창주의의 압력을 느꼈습니다. 몽꿋은 서구의 혁신을 받아들여 기술과 문화 양면에서 나라의 근대화를 시작하였고, 이로 인해 시암에서 ""과학 기술의 아버지""라는 별칭을 얻었습니다. \n\n 몽꿋의 치세는 분낙 가문의 권세가 정점에 달하여 시암에서 가장 강력한 귀족 가문이 된 시기이기도 했습니다."
+three_principles_of_the_people_title	2433f6f6268a	기계	claude-opus	삼민주의
+three_principles_of_the_people_desc	cba1f207869c	기계	claude-opus	"삼민주의는 중국을 자유롭고 번영하며 강력한 국가로 만들기 위한 사상의 일환으로 쑨원이 발전시킨 정치 철학입니다. 세 가지 원칙은 흔히 민족주의, 민주주의, 민생으로 번역되고 요약됩니다. 그는 국민의 경제적 생계가 미국 경제학자 헨리 조지의 가르침을 받아들이는 데 달려 있다고 믿었습니다. \n\n쑨원이 발전시킨 세 가지 원칙은 ""민족(民族)"", ""민권(民權)"", ""민생(民生)""으로, 각각 ""민족주의"", ""민주주의"", ""국민의 생계""로 번역됩니다. \n\n이 사상은 수많은 중국 정치 단체와 정부의 초석으로 내세워졌지만, 각자의 정치 이념에 맞추어 매우 다양한 형태로 해석되었습니다."
+magha_puja_title	4182337398e9	기계	claude-opus	마가 푸자
+magha_puja_desc	1c693f88cdd5	기계	claude-opus	"마가 푸자는 마가월 보름날에 기념하는 중요한 불교 축일입니다. 이날의 영적인 목표는 어떠한 죄도 짓지 않고, 오직 선만을 행하며, 마음을 정화하는 것입니다. \n\n마가 푸자일은 부처가 깨달음을 얻은 지 10개월 후 북인도 라자가하 근처의 벨루바나 죽림에서 일어난 네 가지 상서로운 일을 기념합니다. 마하사마야경의 주석서에 기록된 바에 따르면 그때 네 가지 놀라운 일이 일어났습니다. \n\n1. 그날 저녁 1,250명의 제자가 부름을 받지 않았는데도 부처를 뵈러 왔습니다.\n2. 그들은 모두 깨달음을 얻은 아라한이었습니다.\n3. 모두 부처에게 직접 계를 받은 에히 비구였습니다.\n4. 그날은 보름날이었습니다.\n\n이때 부처는 아라한들에게 ""오바다빠띠목카""라 불리는 불교의 원칙을 설하였습니다. 그 원칙은 다음과 같습니다. 모든 악을 멈추는 것"
+thai_constitution_title	266636a85e9b	기계	claude-opus	타이 왕국 헌법
+thai_constitution_desc	20b3aee91cb4	기계	claude-opus	"라따나꼬신 왕국과 전통적으로 그에 앞선 것으로 꼽히는 네 왕국, 즉 통칭 시암은 $YEAR$년까지 성문화되지 않은 헌법을 가지고 있었습니다. 쭐랄롱꼰 왕(라마 5세)은 형법전 서문에서 다음과 같이 밝혔습니다. ""옛날 시암 민족의 군주들은 당시 인도와 그 인접 국가 주민들 사이에 널리 통용되던 마누의 다르마샤스트라에서 비롯된 법으로 백성을 다스렸다.""\n\n헌법은 이어서 주권이 시암 국민에게 있다고 명시하였습니다. 그러나 임시 헌장과 달리 이제는 정부 기관이 아니라 군주가 그 권력을 직접 행사하게 되었습니다. 이 왕권은 인민 의회, 국가 평의회(내각), 법원의 조언과 동의를 얻어 이들을 통해 행사되었습니다. 하지만 군주는 어떠한 정부 기관의 구성에도 관여할 수 없었고, 국왕의 거부권은 여전히 기각될 수 있었습니다. 또한 임시 헌장과 달리 군주는 ""신성불가침""한 존재로 규정되었습니다."
+enact_rama_v_reforms_title	e6d8472599ca	기계	claude-opus	라마 5세의 개혁
+enact_rama_v_reforms_desc	16c441693d38	기계	claude-opus	쭐랄롱꼰 왕은 짜끄리 왕조의 다섯 번째 시암 군주로, 1868년에 왕위에 올랐습니다. 그의 치세는 시암의 근대화, 정부 및 사회 개혁, 그리고 영국과 프랑스에 대한 영토 할양으로 특징지어집니다. 시암이 서구 팽창주의의 위협을 받는 가운데, 쭐랄롱꼰은 여러 정책과 조치를 통해 시암을 식민지화로부터 지켜 냈습니다. \n\n그의 모든 개혁은 서구 식민주의에 맞서 시암의 생존을 보장하는 데 바쳐졌으며, 이로써 쭐랄롱꼰은 프라 삐야 마하랏(위대한 사랑받는 왕)이라는 칭호를 얻었습니다.
+thesaphiban_reforms_title	f0d5c600c71c	기계	claude-opus	테사피반 개혁 시행
+thesaphiban_reforms_desc	4e8d67aa29d2	기계	claude-opus	테사피반 개혁 이전의 시암은 므앙이라 불리는 반독립적인 도시들로 이루어져 있었는데, 일부는 수도에 직접 종속되었고, 일부는 더 큰 므앙이나 하나 이상의 조공 왕국에 종속되어 있었습니다. 개혁 이전에는 지방 장관들이 가문의 혈통에 따라 직위를 세습하였고, 자기 지역에서 거둔 세금으로 생활하였는데, 이러한 관행을 공식적으로 징세 청부라고 불렀습니다. 중국의 원, 명, 청 시대 통치자들이 처음에는 토사(부족 지도자)를 제국의 관리로 인정하였다가 이후 제국이 임명한 관리로 교체하였던 것처럼, 이들 세습 지방 장관직도 정부가 임명하는 관직으로 바뀌었습니다. 그 결과 지방 장관은 중앙 정부가 임명하고 급여를 지급하게 되었으며, 므앙은 주(州)로 발전하였습니다. \n\n이러한 개혁에 대한 반발로 이후 수년간 왕국 곳곳에서 전통적인 지방 지도자들이 봉기를 일으키게 됩니다.
+kansu_braves_title	a6f424c4e704	기계	claude-opus	감군
+kansu_braves_desc	73833d8a8dfa	기계	claude-opus	감군(甘軍)은 북서부 간쑤성 출신의 중국 무슬림 병사 1만 명으로 구성된 부대였습니다. 청에 충성하는 이 부대는 간쑤의 무슬림 반란을 진압하기 위해 모집되었습니다. 둥푸샹 장군(1839–1908)의 지휘 아래 1898년 베이징 수도권으로 옮겨졌고, 그곳에서 제국의 수도를 수호하는 근대식 군대인 무위군의 후군 사단으로 공식 편성되었습니다. \n\n감군은 전통적인 군복을 입었지만 근대식 소총과 대포로 무장하였으며, 19세기 말 청나라가 동원할 수 있었던 가장 용맹한 부대 중 하나였습니다.
+treaty_of_tientsin_title	05f0eae45f4b	기계	claude-opus	톈진 조약($YEAR$)
+treaty_of_tientsin_desc	e3a978dc6400	기계	claude-opus	§G악명 3 감소§! 톈진 조약($YEAR$)은 톈진에서 체결되어 제2차 아편 전쟁을 끝낸 여러 문서를 통칭하는 이름입니다. 중국인들이 이른바 불평등 조약 중 하나로 꼽는 이 조약들은 더 많은 중국 항구를 외국 무역에 개방하고, 중국의 수도 베이징에 외국 공사관 설치를 허용하였으며, 기독교 선교 활동을 허가하고, 아편 수입을 합법화하였습니다.
+wakhan_treaty_title	a10869360325	기계	claude-opus	와칸 조약
+wakhan_treaty_desc	ee95624f245a	기계	claude-opus	최근 아프가니스탄에서 러시아가 보인 행보로 인해 러시아의 영국령 인도 침공에 대한 우려가 사상 최고조에 달했습니다. 긴장을 완화하고 중앙아시아에서 러시아와의 대규모 전쟁을 막기 위해 $COUNTRY_ADJ$ 인도와 러시아 사이에 중립 완충 지대를 설정해야 합니다. \n\n러시아가 타협을 거부한다면 전쟁은 피할 수 없을 것입니다.
+persia_treaty_title	ddf8233c5829	기계	claude-opus	테헤란 조약
+persia_treaty_desc	f24e517c3c3a	기계	claude-opus	최근 러시아가 페르시아에서 영토를 획득함에 따라 러시아의 영국령 인도 침공에 대한 우려가 높아졌습니다. 긴장을 완화하고 중앙아시아에서 러시아와의 대규모 전쟁을 막기 위해 $COUNTRY_ADJ$ 인도와 러시아 사이에 중립 완충 지대를 설정해야 합니다. \n\n러시아가 타협을 거부한다면 전쟁은 피할 수 없을 것입니다.
+yohannes_iv_title	a959bb700fe9	기계	claude-opus	요하네스 4세
+yohannes_iv_desc	30f11df8acf1	기계	claude-opus	본명이 리즈 카사 메르차인 요하네스 4세는 테워드로스 2세가 자결할 당시 티그레이 지방을 장악하고 있었습니다. 테워드로스가 죽자 그는 에티오피아에서 가장 강력한 세 제후 중 한 명이 되었습니다. 영국의 침공 이후 남겨진 혼란을 틈타 그는 재빨리 권력을 장악하고 황제로 즉위하였습니다.
+intervention_in_vietnam_title	d1c736f00b32	기계	claude-opus	베트남 개입
+intervention_in_vietnam_desc	e4a72bc92075	기계	claude-opus	외세, 베트남, 그리고 류융푸가 이끄는 흑기군 사이의 분쟁으로 인해 중국은 다시 한번 코앞에서 외세 제국주의의 위협을 받고 있습니다. 우리는 이 분쟁에 개입하여 인도차이나에서 외세를 몰아내야 합니다!
+treaty_of_tientsin_france_title	05f0eae45f4b	기계	claude-opus	톈진 조약($YEAR$년)
+treaty_of_tientsin_france_desc	19fa468a1da8	기계	claude-opus	§R악명 1 증가§! $YEAR$년에 체결된 톈진 조약으로 청불 전쟁이 공식적으로 종결되었습니다. 10개 조항으로 이루어진 이 불평등 조약은 앞서 프랑스와 중국 사이에 체결된 톈진 협정의 주요 조항을 더 상세하게 재확인했습니다. 제2조에 따라 중국은 후에 조약으로 수립된 안남과 통킹에 대한 프랑스의 보호령을 인정해야 했으며, 이로써 베트남에 대한 종주권 주장을 사실상 포기하게 되었으므로 이 조약은 청불 전쟁에서 프랑스의 승리를 공식화했습니다.
+treaty_of_tientsin_chinese_title	3ed6d735970c	기계	claude-opus	통킹 조약($YEAR$년)
+treaty_of_tientsin_chinese_desc	3009a66cf7a2	기계	claude-opus	§R악명 5 증가§! $YEAR$년에 체결된 통킹 조약으로 청불 전쟁이 공식적으로 종결되었습니다. 조약의 조건에 따라 프랑스군은 프랑스령 인도차이나에서 완전히 철수해야 했으며, 이 지역은 다시 한번 중국의 종주권 아래에 놓이게 되었습니다. 외세 제국주의에 맞선 공로에 대한 보상으로 류융푸는 청 정부의 공식적인 인정을 받아 통킹 지역에서 활동을 계속할 수 있게 되었습니다.
+establish_the_kaiping_tramway_title	7022dbd7ecb3	기계	claude-opus	카이핑 궤도와 중국 철도국 설립
+establish_the_kaiping_tramway_desc	968fe2ce9be4	기계	claude-opus	"흔히 중국 최초의 철도로 불리는, 중국에서 건설되어 살아남은 최초의 표준궤 철도는 즈리성 탕산에 위치한 카이핑 탄광 궤도였습니다. 그러나 이것이 진정한 중국 최초의 철도는 아니었습니다. 그보다 앞서 ""우쑹 도로 회사""로 알려진 상하이-우쑹 간 협궤 노선으로 철도를 도입하려는 시도가 있었으나 단명하고 말았습니다. \n\n중국에 철도가 늦게 도입된 것은 산업화의 부족과 청 정부의 회의적인 태도 때문이었습니다. 린쩌쉬와 태평천국의 반란 지도자 왕훙런 등 다양한 저명인사들이 19세기 중반 중국에 철도를 건설해야 한다고 주장했지만, 청 조정의 보수파는 증기 기관을 ""교묘하지만 쓸모없는"" 장치로 여기며 철도에 반대했습니다."
+establish_the_kiangnan_aresenal_title	9703fd751e59	기계	claude-opus	강남제조국
+establish_the_kiangnan_aresenal_desc	be012988535a	기계	claude-opus	강남제조국은 양무운동 시기에 설립된 병기창 중 가장 규모가 컸으며, 예산 또한 가장 많았습니다. $YEAR$년부터 연간 예산이 은 40만 냥을 넘었습니다. 쩡궈판, 쭤쭝탕, 장즈둥 등 여러 고위 관료가 책임자를 맡았으며, 청나라 시기 가장 오랫동안 재임한 인물은 리훙장이었습니다. 고위 기술진은 대부분 서양인이었는데, 초대 수석 기술자였던 미국인 T. F. 폴스가 대표적입니다. \n\n동치 연간에 강남제조국은 동아시아 최대의 무기 공장이었습니다. 이 밖에도 중국 최초의 국산 증기선(혜길호)과 중국 최초의 국산 강철을 생산하는 성과를 거두었습니다.
+treaty_of_managua_title	c231fa65b96d	기계	claude-opus	마나과 조약($YEAR$년)
+treaty_of_managua_desc	dc5a1b7f8258	기계	claude-opus	§G악명 2 감소§! 마나과 조약은 모스키토 왕국을 자치적인 미스키토 보호구역으로 인정하고 베이 제도를 양도함으로써, 오랫동안 분쟁 지역이었던 모스키토 해안과 베이 제도 문제를 마침내 매듭지을 것입니다. \n\n$YEAR$년에 서명된 보호구역의 자치 헌장은 조지 오거스터스 프레더릭 2세를 영토와 주민의 통치자로 확인했으나, 국왕이 아닌 세습 족장으로서만 인정했습니다. 국왕 칭호는 장군, 제독, 총독 칭호와 함께 폐지되었으며, 세습 족장은 임기 8년으로 선출되는 41명의 의원으로 구성된 평의회의 자문을 받게 되었습니다. 평의회의 구성원은 미스키토인으로 한정되지 않았습니다. 첫 평의회에는 다수의 모라비아 교회 선교사가 포함되었으며, 첫 회의는 이 교파의 연설로 시작되었습니다. \n\n조지 오거스터스 프레더릭 2세는 손실에 대한 보상으로 매년 1000¤를 지급받게 됩니다. 베이 제도는 케이먼 제도 출신의 옛 영국 노예들이 그곳에 정착했다는 구실로 우리가 병합했습니다. 이는 클레이턴-불워 조약을 위반하는 것이었기에, 미국은 강한 압력을 가하며 온두라스의 영유권 주장을 지지해 왔습니다.
+end_mahadist_war_title	4b046bfa0848	기계	claude-opus	수단 원정 개시
+end_mahadist_war_desc	5c29841514ca	기계	claude-opus	수단에 대한 이집트의 통제력은 이 지역이 사실상 독립한 상태나 다름없을 정도로 약화되었습니다. 우리는 수단에 대한 이집트의 영유권을 다시 주장해야 하며, 원정대를 파견하여 이 지역을 정당한 지배자에게 되돌려야 합니다.
+switch_bor_back_to_fra_title	dfff0a5576f4	기계	claude-opus	AI: 프랑스 태그 전환
+switch_bor_back_to_fra_desc	199b9b71172e	기계	claude-opus	부르봉 프랑스가 전복되었습니다
+remove_any_french_cores_title	f571579c7577	기계	claude-opus	AI: 프랑스 코어 수정
+remove_any_french_cores_desc	fa57bca5b193	기계	claude-opus	태그를 전환할 때 프랑스가 올바른 코어를 모두 가지도록 합니다.
+anglo_kuwait_treaty_title	84fd4e2b99f1	기계	claude-opus	$YEAR$년 영국-쿠웨이트 협정
+anglo_kuwait_treaty_desc	ee60bf3a4af7	기계	claude-opus	쿠웨이트 셰이크국은 18세기 초 건국 이래 사실상의 독립을 누려 왔습니다. 때로는 이 지역의 두 강대국인 리야드의 와하브파 이맘과 오스만 제국에 조공국 역할을 해야 했습니다. \n\n$YEAR$년, 셰이크 무바라크 알사바와 영국 대표 미드는 비밀리에 $YEAR$년 영국-쿠웨이트 협정에 서명했습니다. 협정 조건에 따라 셰이크와 그 후계자들은 외국의 첩자나 대표를 받아들이지 않기로 했으며, 영국의 사전 동의 없이 자신의 통제하에 있는 영토의 일부를 외국 정부나 시민에게 매각, 임대, 저당 또는 할양하는 것도 금지되었습니다. 그 대가로 영국은 쿠웨이트 셰이크에게 매년 1,000파운드 스털링을 지급하기로 했으며, 나아가 외부 위협으로부터 쿠웨이트의 영토 보전을 보호할 것을 약속했습니다.
+canada_rename_french_title	b008fb1fb882	기계	claude-opus	캐나다 지명 변경!
+canada_rename_french_desc	05cc15fe1e0d	기계	claude-opus	캐나다는 마땅히 $COUNTRY$의 땅이므로, $COUNTRY$식 지명을 사용해야 합니다.
+louisiana_rename_title	f85e29020cbc	기계	claude-opus	루이지애나 지명 변경!
+louisiana_rename_desc	7a469b799742	기계	claude-opus	루이지애나는 마땅히 $COUNTRY$의 땅이므로, $COUNTRY$식 지명을 사용해야 합니다.
+treaty_of_macao_title	0ec4b26f668c	기계	claude-opus	마카오 조약($YEAR$년)
+treaty_of_macao_desc	9960558ac4cf	기계	claude-opus	영국은 큰 패배를 당했으며, 광저우에서의 대외 무역 재개를 대가로 중국 내 아편의 전면 금지를 받아들일 용의가 있습니다.
+papua_colony_title	8e39c0316643	기계	claude-opus	파푸아 점령
+papua_colony_desc	a533a3d75f9f	기계	claude-opus	§R악명 1 증가§! $YEAR$년 퀸즐랜드 총리 토머스 매킬레이스 경은 서스데이섬의 치안 판사 헨리 체스터에게 포트모르즈비로 가서 영국 정부의 이름으로 뉴기니와 인근 섬들을 병합하라고 명령했습니다. 오스트레일리아 식민지들이 재정 지원을 약속한 뒤, 이 영토는 영국의 보호령이 되었습니다.
+american_catholic_pop_growth_title	425daa8ea0dd	기계	claude-opus	AI: 천주교 인구 성장
+american_catholic_pop_growth_desc	70808ca80d08	기계	claude-opus	천주교 인구가 증가합니다.
+chinese_substate_reform_title	2759ed9a1c09	기계	claude-opus	중국 종속국 개혁
+chinese_substate_reform_desc	cd633b107100	기계	claude-opus	황실 조정이 정한 정부 개혁을 시행합니다.
+foreign_advisors_title	7738d78da9a4	기계	claude-opus	외국 군사 고문단 초빙
+foreign_advisors_desc	436b1e339a88	기계	claude-opus	$COUNTRY$ 군대를 근대화하기 위해 외국 장교들을 초빙하여 우리 군대에 자문하고 훈련시키도록 해야 합니다. 그러나 이는 우리나라에 대한 외국의 영향력을 키우게 될 것입니다.\n\n§R참고: 이 결정을 내리려면 종주국이나 세력권 소유국이 필요한 기술을 보유하고 있어야 합니다.§W
+import_foreign_weapons_title	f78d45f1d72f	기계	claude-opus	외국 무기 구매
+import_foreign_weapons_desc	9a3b7f99d4a9	기계	claude-opus	$COUNTRY$ 군대를 근대화하기 위해 외국 열강으로부터 새로운 무기를 구매해야 합니다. 그러나 이는 우리나라에 대한 외국의 영향력을 키우게 될 것입니다.\n\n§R참고: 이 결정을 내리려면 종주국이나 세력권 소유국이 필요한 기술을 보유하고 있어야 합니다.§W
+import_naval_technology_title	4b900f457e65	기계	claude-opus	외국 함선 구매
+import_naval_technology_desc	aa594b51ac8e	기계	claude-opus	$COUNTRY$ 해군을 근대화하기 위해 외국 열강으로부터 새로운 함선을 구매하고 해군 고문을 초빙해야 합니다. 그러나 이는 우리나라에 대한 외국의 영향력을 키우게 될 것입니다.\n\n§R참고: 이 결정을 내리려면 종주국이나 세력권 소유국이 필요한 기술을 보유하고 있어야 합니다.§W
+sarawak_rangers_title	53d660d9a0c6	기계	claude-opus	사라왁 레인저 창설
+sarawak_rangers_desc	135028803029	기계	claude-opus	사라왁 레인저는 1862년 사라왁 왕국의 2대 백인 라자 찰스 앤서니 존슨 브룩이 창설한 준군사 조직입니다. 사라왁 레인저의 첫 지휘관은 윌리엄 헨리 로드웨이였습니다. 레인저는 정글전과 일반 치안 업무에 매우 능숙했으며, 다양한 서양식 소총과 대포, 토착 무기로 무장했습니다. \n\n이들은 도시와 강어귀의 전략적 요충지에 세워진 여러 요새에 주둔했습니다. 사라왁의 국경을 지키는 것 외에도 반란군과 싸우는 데 동원되었으며, 역사 속에서 여러 차례 원정에 참여했습니다. 비상시나 전시에는 현지 주민과 부족민의 지원을 받을 수 있었습니다.
+integrate_svaneti_title	cc82349e7ab7	기계	claude-opus	스바네티의 혼란 종식
+integrate_svaneti_desc	17836b597861	기계	claude-opus	§R악명 0.5 증가§! 1820년대에 스바네티 공국은 경쟁 관계에 있던 다데시켈리아니 가문 분파 간의 피의 복수로 인해 사실상 둘로 나뉘었습니다. 1833년 밍그렐리아 공들의 중재로 두 분파 모두 명목상 러시아의 종주권을 받아들였습니다.\n\n그러나 다데시켈리아니 가문 내의 왕조 분쟁이 계속되고 있으므로, 무력으로 이 지역을 제압하는 것이 최선의 방책일 것입니다.
+integrate_mingrelia_title	93c443b27c15	기계	claude-opus	밍그렐리아 공국 폐지
+integrate_mingrelia_desc	eb755e78050a	기계	claude-opus	§R악명 0.5 증가§! 밍그렐리아 공국은 1557년 레반 1세 다디아니가 세습 므타바리(공)로서 세운 독립 공국으로, 1803년 러시아의 종주권 아래 들어가기 전까지 독립을 유지했습니다. \n\n이 지역을 더 확실히 통제하기 위해 니콜라이 다비도비치 공에게 압력을 가하여 공국의 칭호를 포기하게 해야 합니다.
+selling_danish_ghana_title	9e7cc5a4d43a	기계	claude-opus	덴마크령 굴키스트 매각
+selling_danish_ghana_desc	1f16f0ab19dd	기계	claude-opus	1663년 4월 20일, 덴마크가 크리스티안스보르 요새와 칼스보르 요새를 점령하면서 스웨덴의 황금 해안 정착지 병합이 완료되었습니다. 1674년부터 1755년까지 이 정착지들은 덴마크 서인도-기니 회사가 관리했습니다. 1750년에 이 지역은 덴마크 왕실 식민지가 되었습니다. 황금 해안 식민지들은 한동안 쇠퇴해 왔으며, 이제 새 주인을 찾아야 할 때입니다. 우리의 추산으로는 황금 해안의 영토를 35,000¤에 팔 수 있을 것입니다.
+oman_protectorate_title	3f2294923aef	기계	claude-opus	오만 보호령
+oman_protectorate_desc	5a0ec74d14cc	기계	claude-opus	다른 유럽 경쟁국들이 걸프 지역에 영향력을 행사하지 못하도록, 무스카트 오만 술탄국에 대한 우리의 영향력을 더욱 키워야 합니다.
+renew_alliance_british_india_title	30ef87056db4	기계	claude-opus	보조 동맹 갱신
+renew_alliance_british_india_desc	d1611370981c	기계	claude-opus	인도 번왕국 속국들과의 동맹을 갱신해야 합니다.
+russia_ai_return_land_title	70ca9d8ff1cf	기계	claude-opus	동방 분쟁의 종결
+russia_ai_return_land_desc	219b615bce8b	기계	claude-opus	동방 분쟁이 끝났습니다.
+reclaim_hejaz_title	ceb1989b384d	기계	claude-opus	$COUNTRY_ADJ$ 헤자즈 중앙 집권화
+reclaim_hejaz_desc	0459728c3e12	기계	claude-opus	§R악명 2 증가§! 헤자즈는 수년간 우리의 속국으로 존재해 왔지만, 나라가 근대화됨에 따라 행정도 중앙 집권화해야 합니다. 이제 그들을 우리 품으로 거둘 때입니다.
+declare_kingdom_of_serbia_title	fd2c085e5c37	기계	claude-opus	세르비아 왕국 선포
+declare_kingdom_of_serbia_desc	65ba92abf0f4	기계	claude-opus	근대 세르비아의 역사는 1804년 세르비아 혁명에서 오스만의 점령으로부터 해방되기 위한 투쟁과 함께 시작되었습니다. 근대 세르비아는 1804년 제1차 세르비아 봉기와 1815년 제2차 세르비아 봉기를 통해 오스만 제국으로부터 어렵게 자치권을 얻어 냄으로써 수립되었으나, 터키군은 여전히 수도 베오그라드에 주둔했습니다. \n\n이제 우리 땅이 오스만의 지배에서 완전히 벗어났으니, 세르비아를 왕국으로 선포해야 합니다!
+appoint_louis_briere_title	f52438485503	기계	claude-opus	루이 브리에르 드 릴 임명
+appoint_louis_briere_desc	a30b08a2fad2	기계	claude-opus	§R악명 5 증가§! 브리에르 드 릴은 $YEAR$년에 세네갈 총독으로 임명되었습니다. 그는 니제르강 중류 유역으로 프랑스의 지배를 확장하는 데 전념했으며, 많은 전임자와 달리 영토의 직접 정복을 승인하거나 받아들이는 데 더 적극적이었습니다. 아이러니하게도 이 시기 생루이에 근거지를 둔 상인 회사들은 여전히 내륙 지역의 직접 지배를 꺼렸으며, 자신들의 무역망과 일련의 프랑스 군사 교역소를 통해 활동하는 쪽을 선호했습니다. \n\n이런 점에서도 브리에르 드 릴은 프랑스 식민주의의 다음 단계를 대표하는 인물입니다.
+royal_niger_company_title	e9c4b6f3241e	기계	claude-opus	니제르 회사
+royal_niger_company_desc	90d029e12709	기계	claude-opus	"§R악명 1 증가§! 조지 골디 경은 니제르강 지역에서 활동하는 영국 회사들을 하나의 독점 특허 회사로 통합해야 한다고 주장했는데, 당시 사람들은 이러한 방식이 세포이 반군 이후 동인도 회사의 최종적인 실패와 함께 사라졌다고 여기고 있었습니다. 곧 그는 모든 영국 회사를 하나의 연합 아프리카 회사로 합병하는 데 성공했고, 이후 이 통합 회사의 현지 대리인으로 활동했습니다.\n\n골디는 먼저 회사의 자본금을 100,000¤로 늘려 행정부의 우려를 해소하기 시작했습니다. 이어서 그는 새로운 회사인 국립 아프리카 회사에 1,000,000¤의 투자를 끌어모으는 데 성공했습니다. 자금이 넉넉해진 골디의 국립 아프리카 회사는 강을 따라 30개의 교역소를 유지하고 지역 내 경쟁 세력을 매수할 수 있었으며, 마침내 골디는 회사가 ""니제르-베누에 지역에서 논란의 여지 없는 유일한 상업적 소유자로 남았다""고 자랑할 수 있었습니다."
+fourth_ashanti_war_title	dbf96f2a5345	기계	claude-opus	황금 해안 영유권 주장
+fourth_ashanti_war_desc	5c3d6ea6ac7e	기계	claude-opus	덴마크령 황금 해안과 네덜란드령 황금 해안을 매입한 만큼, 이제 우리는 황금 해안 내륙으로 영향력을 넓혀 외세가 아샨티 영토에 영향력을 미치지 못하게 막아야 합니다. 또한 이 지역에서 벌어지는 인신 공양과 노예 무역, 약탈도 끝내야 합니다.
+niger_coast_protectorate_title	71213b6c6c7c	기계	claude-opus	니제르 해안 보호령 설립
+niger_coast_protectorate_desc	c32dd874e34b	기계	claude-opus	니제르강을 따라 내려오는 교역을 더 잘 통제하고 발전시키려면 니제르 해안을 따라 보호령을 세워야 합니다. 현지 통치자들은 계속 자기 영토를 다스리지만, 앞서 외국 상인 공동체들이 세운 형평법 법원의 관할권은 영국 영사 당국이 넘겨받습니다. 또한 경찰대를 창설하여 해안 지역을 평정할 것입니다.
+northern_nigeria_protectorate_title	c84a9dd47103	기계	claude-opus	북나이지리아 보호령 설립
+northern_nigeria_protectorate_desc	24cc84dc7cc0	기계	claude-opus	베를린 회의에서 합의한 대로 북나이지리아와 남나이지리아 지역은 우리의 세력권에 속합니다. 이 지역에 외세의 영향력이 미치지 못하도록 하루빨리 소코토 칼리파국을 실효적으로 지배해야 합니다.
+establish_karafuto_prefecture_title	49a9ae51cead	기계	claude-opus	가라후토청 설치
+establish_karafuto_prefecture_desc	e995e09b6f9b	기계	claude-opus	가라후토라는 이름은 아이누어 '카무이 카르 푸트 야 모시르'에서 왔으며, '신이 (아무르강) 하구에 만든 섬'이라는 뜻입니다. 이 섬은 예전에 '북쪽 에조'라는 뜻의 기타에조라고 불렸습니다(에조는 홋카이도의 옛 이름입니다).\n\n일본인이 사할린에 정착한 역사는 적어도 에도 시대까지 거슬러 올라갑니다. 1679년에 오도마리가 세워졌고, 마쓰마에번의 지도 제작자들이 섬의 지도를 그리면서 '기타에조'라는 이름을 붙였습니다. 1809년에는 일본의 지도 제작자이자 탐험가인 마미야 린조가 오늘날 마미야 해협(타타르 해협)이라 불리는 해협을 발견하여 사할린이 섬이라는 사실을 밝혀냈습니다. 일본은 1845년에 섬 전체에 대한 주권을 일방적으로 선포했지만, 러시아 제국은 이를 인정하지 않았습니다.\n\n가라후토는 공식적으로 $COUNTRY$의 외지로 지정되며, 그 행정과 개발은 척식성이 맡게 됩니다.
+cotonou_concession_title	3646c4b107e4	기계	claude-opus	쿠토누 조차지
+cotonou_concession_desc	e13f31a28205	기계	claude-opus	§R악명 0.5 획득§! '코토누'라는 이름은 폰어로 '죽음의 강가'라는 뜻입니다. 19세기 초, 쿠토누는 노퀘호와 대서양 사이의 해안 지대에 자리한 작은 어촌입니다. \n\n베냉의 글레 국왕을 압박하여 이 마을을 $COUNTRY$에 조차하도록 해야 합니다.
+libreville_protectorate_title	e17c43d36077	기계	claude-opus	리브르빌 보호령
+libreville_protectorate_desc	8901e85d70cf	기계	claude-opus	1846년, 콩고에서 노예를 싣고 가던 브라질 노예선 엘리지아호가 로안고 인근에서 프랑스 해군에게 나포되었습니다. 당시 프랑스 해군은 영국의 아프리카 봉쇄에 힘을 보태는 임무를 맡고 있었습니다. 풀려난 노예 가운데 52명이 리브르빌('자유의 도시')이 있는 자리에 재정착했습니다. 우리는 이 도시를 보호령으로 삼아 프랑스 국기 아래 다스려야 합니다.
+jules_ferry_laws_title	f2eeb80050af	기계	claude-opus	쥘 페리 법
+jules_ferry_laws_desc	5f25abbe9686	기계	claude-opus	19세기 프랑스 교육은 서로 분리된 두 체계로 나뉘어 있었는데, 하나는 중등학교 체계였고 다른 하나는 초등학교 체계였습니다. 그런데 두 체계 모두에서 천주교회가 세속 학교를 대신하는 학교를 운영했으며, 프랑스의 경제적으로 낙후된 지역에 사는 가정에는 이것이 유일한 선택지인 경우가 많았습니다. \n\n쥘 페리 법은 무상 교육을 도입하고, 이어서 의무 교육과 세속 교육을 확립한 일련의 프랑스 법률입니다. 1880년대에 공교육부 장관을 지낸 변호사 쥘 페리는 근대 공화국 학교(l'école républicaine)를 만든 인물로 널리 인정받습니다. 주로 성직자들이 교사를 맡던 국립 학교와 교회 학교의 이원 체계는 국립 학교와 일반인 교사 체계로 바뀌었습니다. 쥘 페리가 시행한 교육 개혁은 흔히 프랑스에서 벌어진 더 광범위한 반교권주의 운동의 일부로 여겨집니다.
+occupation_of_the_congo_title	ec35d4c60faf	기계	claude-opus	콩고 분지 점령
+occupation_of_the_congo_desc	95f2f1c7cb50	기계	claude-opus	콩고 분지는 콩고강의 퇴적 분지입니다. 열강이 앞다투어 아프리카를 나눠 가지는 지금, 외딴 지역까지도 국경을 제대로 정하고 확실히 통제하는 일이 필수가 되었습니다. 경쟁하는 열강 사이의 중립 지대로 콩고 자유국이 세워졌으니, 우리는 적도 아프리카 북부 지역을 점령하러 나서야 합니다.
+release_albania_title	5de8c660d49a	기계	claude-opus	알바니아 독립
+release_albania_desc	b7961659144d	기계	claude-opus	알바니아에 있는 우리 영토가 $COUNTRY$의 나머지 지역과 단절되었으니, 현지인들에게 더 많은 자치권을 주는 것이 마땅합니다. 알바니아인들이 $COUNTRY$에 봉사하는 한, 그들이 직접 군대를 일으키도록 허락합시다.
+ai_portugal_east_africa_title	57277ca6ead8	기계	claude-opus	동아프리카 정복
+ai_portugal_east_africa_desc	5dd522d0a42f	기계	claude-opus	열강이 앞다투어 아프리카를 나눠 가지는 지금, 동아프리카의 국경을 제대로 정하고 이 지역을 확실히 통제하는 일이 시급합니다.
+british_sierra_leone_title	f901fbeddb08	기계	claude-opus	시에라리온 내륙 점령
+british_sierra_leone_desc	75e274e9af4c	기계	claude-opus	19세기 들어 시에라리온 내륙에 대한 우리나라의 개입이 점점 커졌습니다. 특히 이 지역의 식민 정부는 관세와 각종 세금이라는 형태로 주요 수입원을 얻을 수 있는 교역 진흥에 관심이 많습니다. 그 결과 식민 정부는 아프리카 왕국들과 조약을 맺거나 그들을 상대로 원정군을 보내는 등 자연스럽게 관계를 맺게 되었습니다. 이제 우리는 이 지역을 합병하고자 합니다.
+purchase_annam_title	5dc989e62aff	기계	claude-opus	안남 매입
+purchase_annam_desc	36e9c4f03b8f	기계	claude-opus	인도차이나의 식민지를 넓히기 위해 안남 식민지 매입을 추진해야 합니다.
+support_troupes_de_marine_title	f5be4065c03f	기계	claude-opus	해병대
+support_troupes_de_marine_desc	4114596de4d9	기계	claude-opus	19세기 식민지 팽창기에 프랑스 수병과 해병은 동남아시아, 태평양, 서아프리카에서 함께 널리 활약했습니다. 명칭과 역할은 여러 번 바뀌었지만, 프랑스 해병대(트루프 드 마린) 또는 식민지군(트루프 콜로니알)은 강인함과 전문성으로 명성을 이어 갔습니다. 프랑스인이든 원주민이든 그들 대부분은 장기 복무하는 정규병이었기에 진정한 정예 부대를 이루었습니다. 병사들은 프랑스 본토나 제국의 프랑스인 정착민과 원주민 가운데에서 모집되었습니다.
+reforms_of_abdulmejid_i_title	8675a1e62b05	기계	claude-opus	압뒬메지트 1세의 군사 개혁
+reforms_of_abdulmejid_i_desc	73d51ebcabe5	기계	claude-opus	술탄 압뒬메지트 1세는 여러 해 동안 평화를 누린 덕분에 강력하고 규율 잡힌 군대를 만들 수 있었으며, 이 군대는 $YEAR$년 초에 창설되었습니다.\n\n각 군 참모부의 지휘 체계는 총사령관 1명, 중장 2명, 보병 여단장 3명(이 가운데 1명은 예비대를 지휘합니다), 기병 여단장 2명, 포병 여단장 1명으로 이루어졌습니다. 각 군단에는 보병 3개 연대, 기병 2개 연대, 포병 1개 연대가 있었으며, 대포는 33문이었습니다. \n\n이 12개 현역 연대의 총병력은 30,000명이었지만, 평시에는 휴가 때문에 6개 군 가운데 3개 군의 실병력은 약 25,000명, 나머지 3개 군은 15,000명으로 줄어들었습니다. 이는 징병 제도가 아직 오스만 제국 전역에 온전히 적용되지 못했기 때문입니다. 따라서 이 병과의 현역 정원은 모두 180,000명이지만, 현재 실병력은 123,000명입니다.
+abdulmejid_i_reforms	e68911efd9cf	기계	claude-opus	압뒬메지트 1세의 군사 개혁
+abdulmejid_i_reforms_desc	ec16f6a90361	기계	claude-opus	술탄 압뒬메지트 1세는 군 지휘 체계, 장교단, 군대의 편제와 구성, 징병 제도 등을 개혁했습니다.
+reforms_of_abdul_hamid_ii_title	9e127237d8d7	기계	claude-opus	압뒬하미트 2세의 개혁
+reforms_of_abdul_hamid_ii_desc	9a9f2a577392	기계	claude-opus	§R악명 2 증가§! 압뒬하미트 2세는 오스만 제국의 제34대 술탄입니다. 그는 특히 발칸 반도에서 반란이 잇따르던 쇠퇴기를 다스렸으며, $YEAR$년에 오스만 헌법과 의회를 모두 정지시키고 매우 효과적인 권력과 통제를 확립했습니다. \n\n그의 치세 동안 오스만 제국의 근대화가 이루어져 관료제 개혁, 루멜리아 철도와 아나톨리아 철도의 연장, 바그다드 철도와 히자즈 철도의 건설 등이 진행되었습니다. 또한 인구 등록 제도와 언론 통제 제도가 확립되었고, 1898년에는 최초의 근대식 법학교가 국내에 세워졌습니다. 이러한 개혁 중 가장 광범위한 것은 교육 분야였습니다. 법학교, 예술학교, 상업학교, 토목공학교, 수의학교, 세관학교, 농업학교, 어학교 등 수많은 전문학교가 설립되었습니다.\n\n압뒬하미트 2세는 군대 재편을 무엇보다 중요하게 여겼습니다. 일찍이 1880년부터 독일의 지원을 구했고 2년 뒤 이를 얻어 냈으며, 그 결과 콜러 중령과 마침내 콜마르 폰 데어 골츠가 군사 고문으로 임명되었습니다.
+OTTOMAN_NATIONAL_ANTHEMN_TITLE	ea2c290af81f	기계	claude-opus	$COUNTRY$의 제국 찬가
+OTTOMAN_NATIONAL_ANTHEMN_DESC	4489b86078c5	기계	claude-opus	오스만 제국은 13세기 후반 건국 이래 찬가를 사용해 왔지만, 지금까지 특정한 제국 찬가나 국가를 사용하지는 않았습니다. 군악대와 제국 악단이 서구식으로 재편되면서 주세페 도니체티가 초빙되어 찬가 작곡을 이끌게 되었습니다. 오스만 제국에서 도니체티 파샤로 알려진 그는 최초의 서구식 제국 찬가인 마흐무디예 행진곡을 만들었습니다.\n\n다른 많은 군주국과 마찬가지로 오스만 제국의 찬가는 국가가 아닌 제국 찬가였습니다. 따라서 특정 군주에게 경의를 표하는 곡이었으며, 황위가 계승될 때마다 새로운 찬가가 작곡되었습니다. 그러나 $YEAR$년, 탄지마트 개혁과 함께 메지디예 행진곡이 최초의 공식 오스만 국가로 인정되었습니다. 최초의 공식 오스만 국기 또한 확정적으로 채택되었습니다.
+civilize_ai_countries_title	2c75f6fe4067	기계	claude-opus	서구화의 바람
+civilize_ai_countries_desc	2f9b78b08118	기계	claude-opus	독립된 민족으로 남고자 한다면 $COUNTRY$의 옛 방식은 더 이상 유지될 수 없습니다. 우리는 $COUNTRY$의 생활 방식을 개혁해야 합니다.
+pahang_declare_independence_title	bc529ec956a9	기계	claude-opus	조호르로부터 독립 선언
+pahang_declare_independence_desc	21b0f989da14	기계	claude-opus	근대 파항 왕국은 조호르 제국이 점차 해체된 뒤 파항에서 벤다하라 가문이 권력을 공고히 하면서 성립되었습니다. 18세기 후반 파항에 자치 정부가 수립되었고, 툰 압둘 마지드가 초대 라자 벤다하라로 선포되었습니다. $YEAR$년, 제4대 라자 벤다하라 툰 알리는 조호르 술탄에 대한 충성을 철회하고 파항의 독립 군주가 되었습니다.
+occupation_of_the_arabian_desert_title	91866844d583	기계	claude-opus	아라비아 사막 점령
+occupation_of_the_arabian_desert_desc	9789c3690016	기계	claude-opus	아라비아 사막은 오랫동안 너무나 혹독하고 골치 아픈 땅이었기에, 여러 아랍 토후국과 셰이크들 사이에 명확한 국경이 그어진 적이 없었습니다. 그러나 이제는 외딴 지역까지도 적절한 국경을 정하고 제대로 통제하는 것이 필수가 되었습니다. 우리는 아라비아 사막에 대한 우리의 영유권 경계를 실질적으로 확정해야 합니다.
+revoke_coastal_emirate_autonomy_title	b78463895a9e	기계	claude-opus	해안 자치권 철폐
+revoke_coastal_emirate_autonomy_desc	5d3abce48852	기계	claude-opus	페르시아 해안은 오랫동안 명목상으로만 샤에게 충성하는 에미르들이 사실상 지배해 왔습니다. 해안에 대한 페르시아의 통제를 중앙 집권화하기 위해 우리는 이 토후국들의 자치권을 철폐해야 합니다.
+findland_rename_title	744138f3fe1e	기계	claude-opus	핀란드 지명 변경
+findland_rename_desc	fcf43cc9877a	기계	claude-opus	핀란드는 마땅히 $COUNTRY$의 땅이므로 $COUNTRY$식 지명을 사용해야 합니다.
+occupation_of_indonesia_title	8084322e56ad	기계	claude-opus	동인도 점령
+occupation_of_indonesia_desc	59a313028cdc	기계	claude-opus	동인도에서 유럽의 지배가 이어진 오랜 역사 동안, 외딴 데다 울창한 밀림 탓에 인도네시아 섬들의 많은 지역은 명목상으로만 영유되고 지배되었으며, 흔히 점령되지 않은 채 $COUNTRY$의 통치 밖에 남겨져 있었습니다. 새로운 기술의 발전과 섬들에 대한 $COUNTRY$의 영유권을 관철해야 할 절박한 필요에 따라, 우리는 인도네시아의 외딴 지역에서 식민 통치를 강화해야 합니다.
+mosquito_protectorate_title	43599b47203b	기계	claude-opus	모스키토 왕국 보호령
+mosquito_protectorate_desc	d0114938e56a	기계	claude-opus	$YEAR$년, 영국 정부는 모스키토 왕국에 대한 새로운 보호령을 선포하고 블루필즈에 주재하는 모스키토 해안 총영사로 패트릭 워커를 임명했습니다. 이 선포는 로버트 찰스 프레더릭의 사망 이후 모스키토 왕국이 무정부 상태에 빠진 데다, 미국의 텍사스 합병이 임박하고, 영국이 미국보다 먼저 중앙아메리카를 관통하는 운하를 건설하고자 했기 때문에 이루어졌습니다.\n\n보호령은 북쪽의 온두라스곶에서 남쪽의 산후안강 하구까지, 산후안델노르테를 포함하는 지역에 걸친다고 주장되었습니다. 니카라과는 다시 항의하며 산후안델노르테에 병력을 보냈고, 미스키토 국왕 조지 오거스터스 프레더릭 2세는 이에 맞서 모든 니카라과군의 철수를 요구하는 최후통첩을 보냈습니다.
+dissolve_riau_lingga_title	d804ecad62b9	기계	claude-opus	리아우 및 속령 레지던시 설치
+dissolve_riau_lingga_desc	12ff94d7a432	기계	claude-opus	§R악명 2 증가§! 19세기 내내 동인도에서 $COUNTRY$의 통치는 리아우-링가 술탄국에 대한 $COUNTRY$의 통제를 점점 더 강화해 왔습니다. $YEAR$년, $COUNTRY$은(는) 술탄에게 새로운 협정을 요구했는데, 이 협정은 리아우-링가 술탄국의 권한을 더욱 제한하고, $COUNTRY$ 국기를 리아우 국기보다 높이 게양하도록 하며, 네덜란드 관리들에게 그 땅에서 최고의 예우를 해야 한다고 명시했습니다.\n\n$COUNTRY$은(는) 술탄에게 협정에 서명할 것을 강요했지만, 술탄은 국가의 다른 통치자들과 지배층 인사들과 협의한 뒤 이를 거부하고, 섭정 왕자 텡쿠 우마르의 지휘 아래 군 연대를 창설하기로 결정했습니다. $COUNTRY$ 주재관이 프녱앗을 방문했을 때, 술탄은 $COUNTRY$의 승인 없이 독자적인 권한으로 현지 말레이 통치자들을 소집했고, 이에 주재관은 마치 술탄국에 포위당한 듯한 느낌을 받았습니다. \n\n$COUNTRY$의 입장은 분명합니다. 술탄의 이러한 반항은 처벌받아야 하며, 리아우-링가 술탄국은 해체되고 그 자리에 리아우 및 속령 레지던시가 설치될 것입니다.
+chiang_mai_integration_act_title	c37d1fbf20c7	기계	claude-opus	치앙마이 중앙 집권화
+chiang_mai_integration_act_desc	323640a9a04d	기계	claude-opus	§R악명 1 증가§! 치앙마이는 수십 년 동안 우리의 속국으로 존재해 왔지만, 우리나라가 근대화됨에 따라 행정 또한 중앙 집권화해야 합니다. 이제 그들을 우리 품으로 받아들일 때입니다.
+integrate_adamawa_title	8a13a372cafe	기계	claude-opus	아다마와 중앙 집권화
+integrate_adamawa_desc	4e964057abdc	기계	claude-opus	§R악명 2 증가§! 아다마와는 수십 년 동안 우리의 속국으로 존재해 왔지만, 우리나라가 근대화됨에 따라 행정 또한 중앙 집권화해야 합니다. 이제 그들을 우리 품으로 받아들일 때입니다.
+integrate_liptako_title	c5398a0b4f16	기계	claude-opus	립타코 중앙 집권화
+integrate_liptako_desc	28240b01c855	기계	claude-opus	§R악명 2 증가§! 립타코는 수십 년 동안 우리의 속국으로 존재해 왔지만, 우리나라가 근대화됨에 따라 행정 또한 중앙 집권화해야 합니다. 이제 그들을 우리 품으로 받아들일 때입니다.
+integrate_gwandu_title	52f8eef1841f	기계	claude-opus	과두 중앙 집권화
+integrate_gwandu_desc	05c2c184a39f	기계	claude-opus	§R악명 2 증가§! 과두는 수십 년 동안 우리의 속국으로 존재해 왔지만, 우리나라가 근대화됨에 따라 행정 또한 중앙 집권화해야 합니다. 이제 그들을 우리 품으로 받아들일 때입니다.
+integrate_gobir_title	6d1d8547ebb8	기계	claude-opus	고비르 중앙 집권화
+integrate_gobir_desc	0ceaf6443a1f	기계	claude-opus	§R악명 2 증가§! 고비르는 수십 년 동안 우리의 속국으로 존재해 왔지만, 우리나라가 근대화됨에 따라 행정 또한 중앙 집권화해야 합니다. 이제 그들을 우리 품으로 받아들일 때입니다.
+integrate_nejd_title	410de60c2a67	기계	claude-opus	네지드 중앙 집권화
+integrate_nejd_desc	d4fd25ea0390	기계	claude-opus	§R악명 2 증가§! 네지드는 수년간 우리의 속국으로 존재해 왔지만, 우리나라가 근대화됨에 따라 행정 또한 중앙집권화해야 합니다. 이제 그들을 우리 품으로 받아들일 때입니다.
+integrate_hail_title	958c7b9ba08c	기계	claude-opus	하일 중앙집권화
+integrate_hail_desc	67497d05af75	기계	claude-opus	§R악명 2 증가§! 하일은 수년간 우리의 속국으로 존재해 왔지만, 우리나라가 근대화됨에 따라 행정 또한 중앙집권화해야 합니다. 이제 그들을 우리 품으로 받아들일 때입니다.
+integrate_hedjaz_title	5689d8e9b087	기계	claude-opus	히자즈 중앙집권화
+integrate_hedjaz_desc	902351a778a8	기계	claude-opus	§R악명 2 증가§! 히자즈는 수년간 우리의 속국으로 존재해 왔지만, 우리나라가 근대화됨에 따라 행정 또한 중앙집권화해야 합니다. 이제 그들을 우리 품으로 받아들일 때입니다.
+establish_bpm_oil_title	775d0f4403bb	기계	claude-opus	바타프서 페트롤리윔 마츠하파이
+establish_bpm_oil_desc	9ef4903f3efb	기계	claude-opus	바타프서 페트롤리윔 마츠하파이(BPM)는 네덜란드어로 바타비아 석유 회사라는 뜻으로, $YEAR$년에 설립된 로열 더치 셸 석유 회사의 자회사이며 네덜란드령 동인도에서 석유를 채굴하고 정제했습니다. 이 회사는 인도네시아(당시 네덜란드령 동인도)에서 셸의 주요 석유 생산 법인이었으며 식민지 시대 인도네시아 석유 산업을 지배하여 식민지 경제에서 가장 큰 기업 중 하나가 되었습니다. BPM의 주요 유정은 팡칼란브란단(북수마트라)으로, 이곳은 로열 더치 셸의 발상지로 여겨집니다. 20세기 초 인도네시아 원유의 95% 이상이 BPM에 의해 상업적으로 생산되었습니다.
+sovereign_base_area_cyprus_title	b4f36b2adb83	기계	claude-opus	아크로티리 & 데켈리아 주권 기지 지역
+sovereign_base_area_cyprus_desc	255bb57e93a4	기계	claude-opus	§R악명 0.5 증가§! 키프로스인들에게 상당한 자치권이 주어졌지만, 지중해 동쪽 끝에 위치한 키프로스섬의 전략적 위치는 우리 해외 영토, 특히 수에즈 운하의 안보에 매우 중요합니다. $COUNTRY$은(는) 키프로스 국토 면적의 3%에 해당하는 아크로티리 & 데켈리아 지역에 대한 주권을 유지할 것입니다.
+st_nicolas_affair_title	fed5522a0347	기계	claude-opus	몰생니콜라 조차
+st_nicolas_affair_desc	1806229e3d66	기계	claude-opus	"""$COUNTRY$이(가) 몰생니콜라의 조차인으로 있는 한, 아이티 정부는 그 영토 내의 어떠한 항구나 항만 또는 기타 영토도 다른 어떤 열강, 국가 또는 정부에 조차하거나 달리 처분하지 않으며, 그 안에서의 어떠한 특권이나 사용권도 부여하지 않는다.""\n\n몰생니콜라는 아이티 북서부 해안에 있는 코뮌입니다. 크리스토퍼 콜럼버스의 첫 번째 아메리카 항해는 1492년 12월 6일 지금의 몰생니콜라 자리에 상륙했습니다. 이 도시는 1697년 프랑스가 이스파니올라섬 서부를 장악한 후 현재의 이름을 얻었습니다. \n\n이 도시의 위치는 카리브해에 $COUNTRY$의 해군 기지를 두기에 이상적인 곳입니다. 우리는 해군 소장 밴크로프트 제라디에게 그곳에 해군 기지를 세우는 것을 목표로 몰생니콜라 획득을 위해 아이티 정부와 협상하도록 임무를 맡겨야 합니다.\n\n협상이 우리에게 유리하게 진행되도록, 포 100문과 병력 2,000명의 함대를 포르토프랭스로 파견하여 아이티인들을 위협해 굴복시킬 것입니다."
+st_nicolas_affair_claims_title	cb245c7b5344	기계	claude-opus	몰생니콜라 할양
+st_nicolas_affair_claims_desc	5ba9d505667f	기계	claude-opus	포함 외교의 교과서적인 사례로, 아이티인들은 협상 테이블로 끌려 나왔습니다. 이제부터 몰생니콜라 코뮌은 $COUNTRY$의 국가 안보에 더 이상 필요하지 않을 때까지 영구히 $COUNTRY$에 조차되어 관리될 것입니다. 코뮌 조차의 대가로 아이티인들에게 넉넉한 비용이 선불로 지급될 것입니다.
+claim_olivenza_title	34826732430d	기계	claude-opus	올리벤사 영유권 주장
+claim_olivenza_desc	02158d67e779	기계	claude-opus	올리벤사는 포르투갈과 스페인 국경의 분쟁 구역에 위치한 도시로, 포르투갈은 이 도시와 주변 영토에 대한 영유권을 주장하고 있습니다. 올리벤사는 1297년부터 1801년까지 포르투갈의 주권 아래에 있었으나, 오렌지 전쟁 중 스페인의 침공을 받은 후 바다호스 조약에 따라 스페인에 할양되었습니다. \n\n이제 이 영토를 포르투갈의 정당한 일부로 되찾을 때가 왔습니다.
+the_treaty_of_erzurum_ii_title	01a8f5a4a090	기계	claude-opus	에르주룸 조약($YEAR$년)
+the_treaty_of_erzurum_ii_desc	3c1248d5daa0	기계	claude-opus	"1823년에 체결된 제1차 에르주룸 조약은 페르시아가 오스만 제국에 승리한 후 맺어졌습니다. 놀랍게도 페르시아는 오스만 제국 내 시아파의 보호자 지위를 계속 유지하는 것만을 요구했습니다. 직접적인 영토 요구는 없었지만, 페르시아군은 서쪽으로 진격하여 1639년의 옛 조하브 휴전선 너머의 영토를 점령했습니다.\n\n새 조약은 1821년 이래 국경을 점차 서쪽으로 밀어붙이며 오스만으로부터 빼앗은 모든 영토를 페르시아가 유지할 수 있도록 할 것입니다. 특히 두 가지 조항이 중요했는데, 첫째는 ""페르시아 정부는 술라이마니야 시와 주에 대한 모든 권리 주장을 포기한다""는 것이고, 둘째는 ""오스만 정부는 무하마라, 히즈르, 아바단, 그리고 동쪽 기슭, 즉 샤트알아랍강 좌안의 땅으로서 페르시아에 속하는 것으로 인정된 부족들이 소유한 땅에 대한 페르시아의 주권을 공식적으로 인정한다""는 것이었습니다."
+batavian_museum_title	18756c396189	기계	claude-opus	코닝클레이크 바타비아스 헤노츠하프 판 쿤스턴 언 베턴스하펀
+batavian_museum_desc	d58e05d1cbf6	기계	claude-opus	1778년 4월 24일, 네덜란드 지식인 단체가 바타비아스 헤노츠하프 판 쿤스턴 언 베턴스하펀(왕립 바타비아 예술 과학 협회)이라는 이름으로 과학 기관을 설립했습니다. 이 민간 단체는 예술과 과학 분야, 특히 역사학, 고고학, 민족지학, 물리학 분야의 연구를 장려하고 다양한 연구 결과를 출판하는 것을 목표로 했습니다.\n\n설립자 중 한 명인 J.C.M. 라더마허는 건물 한 채와 문화재 및 서적 소장품을 기증했는데, 이는 협회의 박물관과 도서관을 시작하는 데 큰 가치가 있었습니다. 소장품이 늘어나자 19세기 초 토머스 스탬퍼드 래플스 경은 잘란 마자파힛 3번지에 새 건물을 짓고 이를 문학 협회라고 명명했습니다.\n\n$YEAR$년, 네덜란드령 동인도 정부는 사무실로 쓰일 뿐 아니라 소장품을 보관, 보존, 전시하는 데에도 쓰일 수 있는 새 박물관을 짓기로 결정했습니다. 박물관은 $YEAR$년에 공식 개관했으며 흔히 그둥 가자(코끼리 건물) 또는 때때로 그둥 아르차(조각상의 집)로 불렸습니다. 그둥 가자라는 이름은 앞마당에 있는 청동 코끼리상 때문인데, 이는 시암의 쭐랄롱꼰 국왕이 바타비아에 선물한 것입니다. 또한 그둥 아르차라고 불린 것은 여러 시대의 매우 다양한 조각상들이 건물 안에 전시되어 있기 때문입니다.
+holy_roman_emperor_title	cd357d5c53c0	기계	claude-opus	신성 로마 제국 재건
+holy_roman_emperor_desc	fc7eb8181f5d	기계	claude-opus	신성 로마 제국(라틴어: 사크룸 로마눔 임페리움, 독일어: 하일리게스 뢰미셰스 라이히)은 중세 초기에 형성되어 1806년 해체될 때까지 존속한 중부 유럽의 다민족 영토 복합체였습니다. 962년 이후 제국의 가장 큰 영토는 독일 왕국이었지만, 보헤미아 왕국, 부르군트 왕국, 이탈리아 왕국 및 수많은 다른 영토도 포함하게 되었습니다. 오스트리아의 황제 프란츠 2세는 나폴레옹이 라인 동맹을 창설한 후 1806년 8월 6일 제국을 해체했습니다. \n\n유럽에서의 우리의 지배적인 위치를 바탕으로, 우리는 이 명예로운 칭호를 부활시키고 새로운 신성 로마 황제를 선포할 수 있습니다!
+claim_kokand_title	76ca4572e506	기계	claude-opus	코칸트 영유권 주장
+claim_kokand_desc	e05c2ee4ed6a	기계	claude-opus	우리는 코칸트의 통치 아래 살고 있는 모든 우즈베크인을 우리 깃발 아래로 데려와야 합니다.
+occupation_of_lake_balkhash_title	ceca253e10d2	기계	claude-opus	발하시호 점령
+occupation_of_lake_balkhash_desc	bf011b4bf214	기계	claude-opus	타르바가타이 조약은 중앙아시아에서 우리 국경 서쪽 범위 대부분을 우리에게 유리하게 확정했습니다. 조약에 따라 발하시호 주변 영토는 $COUNTRY$의 정당한 영토입니다. 그러나 우리에게 할당된 영토는 현재 위구르 반란군이 장악하고 있으므로, 변경 부대를 동원하여 무력으로 영토를 탈취하고 우리의 통제 아래 두어야 합니다.
+abdication_of_ferdinand_i_title	56bd8ad8d29b	기계	claude-opus	페르디난트 1세의 퇴위
+abdication_of_ferdinand_i_desc	7cd7e5bca720	기계	claude-opus	페르디난트 1세는 1835년 3월 아버지 프란츠 1세의 뒤를 이어 오스트리아 황제가 되었습니다. 오스트리아의 통치자로서 그는 독일 연방의 의장이자 헝가리, 크로아티아, 보헤미아의 국왕, 롬바르디아-베네치아의 국왕이었으며 그 밖에도 많은 하위 칭호를 보유했습니다. \n\n그는 정신적 결함으로 인해 통치할 능력이 없었기에, 그의 아버지는 죽기 전에 페르디난트가 모든 내정 문제에 대해 루트비히 대공과 상의해야 한다는 유언을 남겼고, 오스트리아의 외무장관인 메테르니히 공의 영향을 받으라고 당부했습니다.\n\n위기의 시대에 그러한 인물은 통치에 적합하지 않으며, 많은 이들이 그가 조카인 프란츠 요제프에게 양위할 것을 요구하고 있습니다.
+request_russian_intervention_title	baccd34ed8f6	기계	claude-opus	러시아의 개입 요청
+request_russian_intervention_desc	663738a05395	기계	claude-opus	헝가리 혁명가들에 대한 진압이 기대만큼 순조롭게 진행되지 않았습니다. 새 황제 프란츠 요제프 1세는 전쟁을 신속히 끝내기 위해 신성 동맹의 이름으로 혁명가들을 분쇄하는 데 러시아의 지원을 요청하고자 합니다.
+conquest_of_the_kyzylkum_desert_title	461b6648b665	기계	claude-opus	키질쿰 사막 점령
+conquest_of_the_kyzylkum_desert_desc	70e78290c60b	기계	claude-opus	키질쿰 사막은 오랫동안 너무 혹독하고 골치 아픈 곳이었기에 여러 슬라브, 몽골, 페르시아 제국 사이에 확정된 국경이 그어진 적이 없었습니다. 그러나 이제는 외딴 지역까지도 제대로 된 국경을 정하고 확실히 통제하는 것이 필수가 되었습니다. 우리는 키질쿰 사막에 대한 우리의 영유권 범위를 확실히 정해야 합니다.
+regain_omani_coast_title	be06a4514dc5	기계	claude-opus	호르무즈 해협 수복
+regain_omani_coast_desc	31b7d291792f	기계	claude-opus	부사이드 왕조의 유능한 통치 아래 강력한 해양 국가였던 무스카트 오만 술탄국은 1850년대 중반까지 페르시아 만과 북서 인도양 연안의 상당 부분을 점령하여 잔지바르까지 세력을 뻗쳤습니다. 여기에는 발루치스탄, 호르무즈 해협, 그리고 오만 만과 페르시아 만의 페르시아 쪽 연안에 있는 라리스탄의 항구와 섬, 해안 지역이 포함되었습니다. 오만이 이러한 영토를 병합할 수 있었던 것은 잔드 왕조에서 카자르 왕조로 넘어가는 과도기에 페르시아가 혼란에 빠져 있었기 때문이며, 그 직후 페르시아는 북쪽과 동쪽에서 러시아 제국군과 영국군에 맞서 끊임없이 방어전을 치러야 했습니다.\n\n이제 러시아 및 영국과의 관계가 안정되었으니, 우리는 그동안 오만에 빼앗긴 정당한 우리의 항구와 해안 지역, 섬을 다시 점령하기 시작할 수 있는 위치에 서게 되었습니다.
+restore_crimea_title	30de91f90559	기계	claude-opus	크림 복원
+restore_crimea_desc	268040779ca9	기계	claude-opus	이제 크림반도가 우리의 통치 아래 들어왔으니, 그곳에 $COUNTRY$의 본래 지명을 되돌려 주어야 합니다.
+germanize_crimea_title	b2a5f7757e2e	기계	claude-opus	크림의 독일화
+germanize_crimea_desc	022b5e71a32d	기계	claude-opus	크림을 손에 넣었으니, 이제 누가 이 반도를 다스리는지 세상에 보여 주기 위해 지명을 독일식으로 바꾸어야 합니다.
+claim_lorraine_title	1f871653c9d5	기계	claude-opus	로렌 공국과 동부 베네룩스에 대한 영유권 주장
+claim_lorraine_desc	643c51d92f87	기계	claude-opus	§R악명 7 획득§! 로렌 공국과 베네룩스 지역은 원래 독일 민족의 신성 로마 제국의 일부였습니다. 이 영토들을 되찾아 그곳에 $COUNTRY$의 정당한 통치를 회복합시다.
+west_indies_stabilized_title	44f11ed3f598	기계	claude-opus	카리브 제도 안정
+west_indies_stabilized_desc	ac107894cca6	기계	claude-opus	400년이 넘도록 쿠바는 스페인의 일부였으며, 외국과 분리주의 반란군의 바람과는 달리 지금도 그리고 앞으로도 스페인의 일부일 것입니다.
+QUE_revolt_title	e41498cf5b0f	기계	claude-opus	퀘벡의 반란 지원
+QUE_revolt_desc	215956fb2b33	기계	claude-opus	아이티 사람들은 프랑스인을 그다지 좋아하지 않지만, 퀘벡 사람들은 너무나 오랫동안 영국의 억압을 받아 왔으며 우리의 반식민주의 운동에는 그들도 포함됩니다.
+NAF_revolt_title	dce27fa319cc	기계	claude-opus	남부의 노예 반란 지원
+NAF_revolt_desc	23545d7ec1a2	기계	claude-opus	미국의 아프리카계 미국인들은 '자유를 믿는다'는 나라에서 너무나 오랫동안 노예로 살아왔습니다. 그들이 평화적으로 노예들에게 자유를 주지 않겠다면, 우리가 무력으로 그렇게 할 것입니다. 뉴아프리카 만세!
+claim_glp_mtq_title	cf2f6a9caa23	기계	claude-opus	과달루페와 마르티니크에 대한 영유권 주장
+claim_glp_mtq_desc	9886c87aab90	기계	claude-opus	§R악명 5 획득§! 과달루페와 마르티니크는 아이티 사람들과 문화적으로 비슷하므로, 우리가 그들을 프랑스의 지배에서 완전히 해방하는 것은 지극히 마땅한 일입니다.
+claim_ULA_title	f6548403458f	기계	claude-opus	루이지애나 준주에 대한 영유권 행사
+claim_ULA_desc	fa72c1534803	기계	claude-opus	§R악명 25 획득§! 투생 루베르튀르와 샤를 르클레르 사이의 강화 협상에서 양측은 투생이 프랑스에서 나폴레옹의 장군 중 한 명이 되고 아이티가 루이지애나 준주를 병합하기로 합의했습니다. 그러나 그 약속은 끝내 지켜지지 않았으므로, 우리는 무력으로 미국에 우리의 영유권을 관철해야 합니다.
+create_new_poland_title	792946b1a965	기계	claude-opus	누벨 폴로뉴 건설
+create_new_poland_desc	30bd15d97455	기계	claude-opus	이제 도미니카인들을 무찔렀으니, 아이티에 더 충성스러운 민족인 폴란드인을 정착시킬 때입니다.
+form_national_guard_title	49df4ff2ab74	기계	claude-opus	아이티 국민 근위대 창설
+form_national_guard_desc	95d7d795f7e6	기계	claude-opus	외부 침략자로부터 우리나라를 지키고 자유의 민족정신을 북돋우기 위해 국민 근위대가 필요합니다.
+mobilize_guard_title	7551160b53e1	기계	claude-opus	근위대 소집
+mobilize_guard_desc	8f9c2a06124e	기계	claude-opus	전쟁이 닥쳐왔으니, 우리는 국민 근위대를 소집하여 하나로 뭉쳐 이 전쟁에 맞서 싸워야 합니다.
+equal_rule_desc	9dd9b42fc57a	기계	claude-opus	아이티가 건국된 이래 역대 정부는 물라토 아니면 흑인의 편을 들어 왔습니다. 하지만 이제는 그렇지 않을 것입니다. 정부가 양쪽 모두를 동등하게 존중해야 할 때입니다.
+wealth_distribution_title	9e11913a0093	기계	claude-opus	부의 재분배
+wealth_distribution_desc	010df27fcb33	기계	claude-opus	이제 우리에게 자본이 넘쳐나니, 그 일부를 국민에게 재분배해야 합니다.
+found_libreville_title	e55cdf33e37c	기계	claude-opus	리브르빌 건설
+found_libreville_desc	d887e16e1e71	기계	claude-opus	이제 아이티는 유럽 식민주의에 맞서기 위해 아프리카에 우리만의 도시를 건설할 수 있는 역량을 갖추었습니다.
+accept_afros_title	b0c38a5ee249	기계	claude-opus	범아프리카주의
+accept_afros_desc	890ad45f55bd	기계	claude-opus	이제 신대륙의 모든 신아프리카인을 받아들여 그들을 억압자들로부터 해방시킬 때입니다.
+whdestroyed	2be425b5772e	기계	claude-opus	백악관 파괴!
+whdestroyed_desc	191ce3fc73ef	기계	claude-opus	백악관이 파괴되었습니다!
+economic_malaise	d9eabdb5963d	기계	claude-opus	경제 침체
+economic_malaise_desc	43d53865e754	기계	claude-opus	우리는 최근 민간 투자를 거부하였고, 투자자들은 국가 경제를 우려하고 있습니다.
+recently_lost_war	86728d4c09f9	기계	claude-opus	최근 전쟁 패배
+recently_lost_war_desc	4abfe975e6f9	기계	claude-opus	우리는 지난 5년 사이에 전쟁에서 패배했습니다.
+Mongol_claims_title	6d9471f7bd08	기계	claude-opus	몽골의 영유권 주장
+Mongol_claims_desc	dec77b3e3772	기계	claude-opus	§R악명 10 증가§! 새로 얻은 힘으로 우리는 이제 정당하게 우리의 것인 땅에 대한 영유권을 국제적으로 주장할 수 있습니다!
+had_arch_exhibition	e6fcba74ba15	기계	claude-opus	고고학 전시회 개최함
+Chile_join_PBC_title	9b53212e1750	기계	claude-opus	연방에 합류한 칠레
+Chile_join_PBC_desc	9099ab036713	기계	claude-opus	칠레는 우리와 문화적으로 유사하며 안데스산맥을 장악하는 데 핵심이 되는 나라입니다. 그들을 우리 연방에 초대한다면 남아메리카에서 우리의 패권을 공고히 할 수 있을 것입니다!
+gco_afro_latino_rights_title	b62ad3aa5b91	기계	claude-opus	아프리카계 인구에게 평등권 부여
+gco_afro_latino_rights_desc	9d5febfeddc3	기계	claude-opus	식민지 시대부터 우리나라는 여러 민족 집단이 뒤섞여 이루어진 나라였습니다. 그들 중 다수는 원주민에 뿌리를 두고 있거나 노예로서 아프리카에서 끌려왔습니다. 그러나 노예제가 폐지된 후에도 흑인 인구는 불평등과 정부의 부당한 대우에 시달리고 있습니다. 이제 이를 끝내고 흑인 인구에게 그들이 마땅히 누려야 할 평등권을 부여할 때입니다.
