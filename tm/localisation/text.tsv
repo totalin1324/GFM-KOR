@@ -6536,7 +6536,7 @@ ANN_socialist	dbb179bc6491	가져옴	dc20166	사회당
 ANN_communist	e8f1e1f5d128	가져옴	dc20166	공산당
 ANN_fascist	e31cf4aaf03e	가져옴	dc20166	파쇼당
 ARG_liberal	c8ad97617f30	가져옴	dc20166	자유당
-ARG_liberal_2	791bb64f343e	가져옴	dc20166	단일당
+ARG_liberal_2	791bb64f343e	검수	dc20166	통일당
 ARG_conservative	94541f99b6df	가져옴	dc20166	연방당
 ARG_conservative_2	dd74080d0da0	가져옴	dc20166	국민당
 ARG_conservative_3	b48a4c5019c5	가져옴	dc20166	국민자치당
@@ -7641,7 +7641,7 @@ VNZ_conservative	50e1c6631f93	가져옴	dc20166	보수당
 VNZ_liberal	c8ad97617f30	가져옴	dc20166	자유당
 VNZ_conservative_2	da96e379ed48	가져옴	dc20166	중앙당
 VNZ_liberal_2	e8bab9f23ee4	가져옴	dc20166	연방당
-VNZ_reactionary	791bb64f343e	가져옴	dc20166	단일당
+VNZ_reactionary	791bb64f343e	검수	dc20166	통일당
 VNZ_liberal_3	ec4f25045301	가져옴	dc20166	자유복구당
 VNZ_radical	98c39cd77f17	가져옴	dc20166	급진당
 VNZ_socialist	e27a759eba3b	가져옴	dc20166	사회당

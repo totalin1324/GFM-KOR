@@ -79,6 +79,7 @@ GFM 원본 (git pull로 갱신, 직접 수정 안 함)
 13. 번역 저장소 형식: GFM 파일 하나당 UTF-8 TSV(`key/hash/status/source/ko`), 설명은 `tm/README.md`. 상태는 가져옴/기계/검수만 적고 "변경됨"은 저장 해시 ≠ 현재 영어 해시로 판정. GFM 영어가 공백인 줄은 GFM 값 유지 (2026-12-03 사용자 확정)
 14. `§`·`¤`는 저장소에 한 글자로 두고 빌드 때 각각 A7·A4 한 바이트로 쓴다. 디시가 CP949로 쓴 A1 D7(`§`)·A2 B4(`¤`)도 통일 (2026-12-03 사용자 확정). 게임 확인(2026-12-03): A1 D7 `§R`은 색 없이 `R`이 찍히고 A7은 색 정상 / A2 B4 `¤`는 사라지고 A4는 화폐 아이콘(뒤에 A7이 붙어도 정상). `¤` 뒤에 영문자가 바로 오는 2곳(`FlavoursMod_decisions.csv`)은 미확인
 15. 디시 `text.csv`의 바이트가 깨진 6줄(`EVTDESC13055`, `EVTDESC31310`, `EVTDESC32507`, `EVTDESC38503`, `EVTDESC36906`, `EVTOPTA36934`)은 5단계에서 다시 번역 (2026-12-03 사용자 확정)
+16. GFM 영어 원문에 명백한 사실 오류·오타가 있으면 바로잡아 옮긴다(예: 베니젤로스 "president" → 총리, 루블린 연합의 "Polish representatives" → 리투아니아 대표). 원문에 없는 사실을 덧붙이는 것은 이 결정에 들지 않음. 지명은 Ivory Coast→상아 해안(Gold Coast→황금 해안과 같은 직역), Windward Coast→윈드워드 해안, Kananga→카낭가, 아르헨티나 Unitarian(Partido Unitario)→통일당 (2026-12-04 사용자 확정)
 
 ## 미검증 위험
 
