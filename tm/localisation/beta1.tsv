@@ -314,3 +314,6 @@ TOPBAR_AT_WAR_WITH	8d1080f38b8b	가져옴	dc20166	교전국: §Y$COUNTRY$§W
 tut_7a_8a	cc81c47444c7	가져옴	dc20166	아이콘 아래에 구매라고 적힌 아이콘 옆에 슬라이더가 있습니다. 즉, 슬라이더를 특정량만큼 끌어놓으면 게임이 그만큼을 비축할 때까지 무역품 구매를 시도합니다.
 EVTOPTA17000	b333e2f3fa7b	가져옴	dc20166	지금 참정권을 줄 생각은 없다
 EVTOPTB17000	1d814474cef5	가져옴	dc20166	이 생각을 사람들이 지지해주면...
+TOPBAR_LEADERSHIP_GAIN_TOOLTIP	3ab0afb11a65	기계	claude-opus	우리는 매달 장교들로부터 §Y$CURR$§W의 지휘력을 얻습니다.
+BUDGET_EXPORTS	b3e71bcb64f2	기계	claude-opus	국가 비축품 판매: §Y$VAL$§W
+BUDGET_IMPORTS	3f40dbe35c53	기계	claude-opus	국가 비축품 구매: §Y$VAL$§W

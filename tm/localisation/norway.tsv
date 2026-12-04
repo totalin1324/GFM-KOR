@@ -2,3 +2,48 @@ key	hash	status	source	ko
 SWE_309	defe2a718a53	가져옴	dc20166	베스틀란데트
 SWE_308	4becfc8acc08	가져옴	dc20166	노르노르게
 SWE_313	962c03899473	가져옴	dc20166	외스틀란데트
+newly_standardized_norwegian_neutral	c942f4924f3b	기계	claude-opus	이중 변형 노르웨이어
+newly_standardized_norwegian	4b1a002c5b97	기계	claude-opus	단일 변형 노르웨이어
+grytviken_title	6a1253fffd2a	기계	claude-opus	포클랜드와 사우스조지아 매입
+grytviken_desc	b508db293880	기계	claude-opus	수천 명의 용감한 노르웨이 어부들이 포경을 하러 그곳에 내려가기 전까지, 사우스조지아 제도에 제대로 정착해 산 사람은 아무도 없었습니다. 그들은 영화관과 자신들만의 교회까지 지었지만, 영국 제국주의 탓에 안타깝게도 그 섬은 끝내 우리 땅이 되지 못했습니다. 이제 우리에게는 역사를 바꿀 힘이 있습니다. 우리는 사우스조지아와 포클랜드를 30000파운드에 매입하겠다는 요청을 보낼 것입니다.
+norwegian_whaling	f18624ed12c0	기계	claude-opus	노르웨이 포경 열풍!
+bomuldsfabrique_modifier	c9f94fb4f882	기계	claude-opus	수익성 높은 섬유 제조업
+bomuldsfabrique	e19c619bd3ca	기계	claude-opus	노르웨이 최초의 공장!
+bomuldsfabriquedesc	bb5ee33963be	기계	claude-opus	"1813년에 설립된 ""할덴 면방적·직조 공장""은 노르웨이 역사상 최초의 근대식 공장이라고 합니다. 모든 것은 야심 찬 21세 청년 마스 트루엘센 빌에게서 시작되었습니다. 그는 학생 신분으로 당시 덴마크-노르웨이의 코펜하겐에 갔다가 섬유 수입세가 폐지된다는 소식을 듣게 되었습니다. 이에 그는 충동적으로 직조소 하나를 사들여 근대화했습니다. 그렇게 그는 아버지의 사업에서 물려받은 돈으로 16살 때부터 꿈꿔 온 근대식 공장 설립을 이루었습니다. 1814년 스웨덴이 노르웨이와 연합을 맺은 뒤, 그는 1815년 스웨덴 국왕에게 특별 허가를 받아 프레드릭스할(현재의 ""할덴"")시에 정식으로 공장을 세웠습니다. 1835년 마스가 세상을 떠났을 때, 그는 이미 노르웨이 산업에 큰 영향을 남긴 뒤였습니다. 이제 그의 아들 트루엘스 빌이 사업을 물려받아 운영하고 있습니다. 그가 무엇을 하고 있는지 잘 알고 있기를 바랍시다."
+bomuldsfabrique_option	f4f16bc49b57	기계	claude-opus	수익이 넘쳐나기를!
+bomuldsfabrique2	e9b72450efc9	기계	claude-opus	노르웨이 최초의 공장, 쇠퇴에 직면하다
+bomuldsfabriquedesc2	b41d75f4ba68	기계	claude-opus	"""할덴 면방적·직조 공장""은 1971년까지 존속했지만, 이 시기는 수많은 손실과 정체의 시기 중 하나가 될 것입니다. 1845년에 공장을 인수한 새 소유주 보에센과 레에고르는 숙련 노동자를 대거 새로 고용하고 공장을 다시 근대화했습니다. 그러나 불행히도 이것이 그들의 몰락을 불러오게 됩니다. 가진 돈보다 더 많은 돈을 공장에 쏟아부었지만, 수입으로 이를 갚지 못했기 때문입니다. 역사적으로 공장은 이 쇠퇴기를 견뎌 냈습니다. 하지만 당신도 공장을 계속 유지하시겠습니까?"
+bomuldsfabrique_option2	a01bbd15c54e	기계	claude-opus	절대 염색 공장이 아니었던 방직 공장이여, 안녕!
+alesundfire	e38826618bef	기계	claude-opus	올레순 대화재
+alesundfiredesc	a7449a54a28b	기계	claude-opus	화재로 인한 사망자는 단 한 명뿐이지만, 도시의 80%가 파괴되었습니다. 가장 유력한 화재 원인은 한 공장 노동자의 방화입니다. 독일 황제 빌헬름 2세가 도시 전체의 재건 비용을 대어 우리를 돕겠다고 제안했습니다. 이상적으로는 3년 안에 완공할 계획이라고 합니다! 이는 물론 노르웨이와 독일의 우호를 증진하겠지만, 전반적으로는 우리나라에 대한 독일의 영향력을 강화할 것입니다. 이는 대단히 칭송받을 만한 일일 것입니다. 어느 쪽이든, 올레순은 큰 인기를 끄는 유겐트 양식 건축을 바탕으로 세워진 아름다운 도시로 성장할 것입니다!
+alesundfire_option1	1260c1bedb92	기계	claude-opus	우리는 독일의 도움 없이 해내겠다.
+alesundfire_option2	68858852ab26	기계	claude-opus	우리는 독일의 도움에 영원히 감사할 것이다!
+fire_damage	0d0a02f24fcf	기계	claude-opus	화재 피해
+alesundfire_rebuilt	4d9fe5393ad4	기계	claude-opus	아름답게 재건된 올레순
+alesundrebuilt	e38826618bef	기계	claude-opus	올레순 대화재
+alesundrebuiltdesc	202cc561ab39	기계	claude-opus	노르웨이의 도시 올레순의 5분의 4가 화재로 파괴되었습니다. 어부들의 나라인 노르웨이는 옛 시가지를 복구할 자원이 부족하여, 재건을 위한 우리의 재정 지원을 요청해 왔습니다.
+alesundrebuilt_option1	5bf4ebfbe03d	기계	claude-opus	아름답군!
+thranename	b18390150529	기계	claude-opus	마커스 트라네, 사회주의 청원서 발표
+thranedesc	320636e1be6d	기계	claude-opus	"1848년의 혁명적 분위기에 영감을 받은 마커스 트라네가 노르웨이 역사상 가장 큰 정치 운동인 ""트라네 운동""을 일으켰습니다. 그는 12833명의 서명이 담긴 청원서를 모았으며, 30000명의 회원을 자랑하는 노동조합을 결성했습니다. 그의 청원서는 다음을 요구합니다. ""보통 선거권, 재산 소유자에 대한 의무 병역 확대, 법 앞의 평등, 더 나은 학교, 곡물 등 생필품에 대한 국경 관세 인하 또는 폐지, 그리고 합리적인 조건의 경작지 제공을 통한 가난한 농민 특별 지원.""\n\n이에 어떻게 대응해야 하겠습니까?"
+thrane_option1	6402077d46a4	기계	claude-opus	그를 체포하고 그의 노동조합을 해체하라! (역사적)
+thrane_option2	9e038187cd04	기계	claude-opus	그거 알아? 그의 말에도 일리가 좀 있는 것 같은데.
+thrane_angry	c694b36d8eef	기계	claude-opus	투옥된 트라네
+thrane_angry_desc	f81b69c5b97f	기계	claude-opus	우리는 가장 저명한 혁명가 중 한 명이자 노르웨이 최대 운동 중 하나인 트라네 운동의 지도자, 마커스 트라네를 체포했습니다. 그의 추종자들은 이 일에 대한 대가를 우리에게 치르게 할 것입니다.
+thrane_glad	20fc628e47da	기계	claude-opus	트라네의 청원이 성공을 거두다
+gaelic_education_nor	1572d6bb93b5	기계	claude-opus	게일 문제
+gaelic_education_nor_desc	66b6cf901152	기계	claude-opus	우리는 이제 게일 세계의 상당 부분을 차지하고 있습니다. 따라서 우리 지배하에 있는 게일 영토의 언어 정책을 검토할 필요가 있습니다. 우리는 우리 언어와 상호 의사소통이 가능하면서도 주민들의 호감을 살 수 있도록 게일어의 영향을 약간 받은 노르웨이어 변종을 개발하고 장려할 수 있습니다. 또한 더블린을 중심으로 스코틀랜드와 아일랜드에 반자치 기구를 세우고, 노르웨이어의 영향을 약간 받은 스코틀랜드 게일어와 아일랜드어를 가르치는 여러 언어 학교를 설립할 수도 있습니다. 마지막으로 세 번째 선택지로서, 우리 수도에서 중앙 통치를 확립하고 게일어의 영향을 약간 받은 노르웨이어를 가르치는 언어 학교를 세울 수도 있습니다. 어느 쪽을 선택하든, 아일랜드는 특히 그 기후 덕분에 노르웨이 정착민들에게 매우 매력적인 곳이 될 것입니다.
+gaelic_education_nor_option1	7a5b39277011	기계	claude-opus	스코틀랜드와 아일랜드에 반자치 정부를 수립한다
+gaelic_education_nor_option2	0e46308bb626	기계	claude-opus	우리 수도에서 직접 통치한다
+irish_scottish_suzerainty	ef4823f1e5fa	기계	claude-opus	게일 자치 공화국
+irish_scottish_assimilation	74dcb00907b1	기계	claude-opus	노르웨이어 의무 교육
+capital_gaelic_suzerainty	d4c737e3e452	기계	claude-opus	게일 자치 공화국의 수도
+nor_more_military	f4552e6178b3	기계	claude-opus	전면적인 군사 개혁
+RISE_OF_STAVANGER_TITLE	06dcbf468358	기계	claude-opus	스타방에르의 인구 급증
+RISE_OF_STAVANGER_DESC	af482f602f33	기계	claude-opus	19세기 초중반 동안 스타방에르의 인구는 매우 빠른 속도로 증가했습니다. 그 원인으로는 영아 사망률의 급격한 감소, 노르웨이에서 가장 넓은 농경지를 갖춘 지역이었기에 식량이 풍부했다는 점, 그리고 번성하는 어업이 복합적으로 작용했습니다. 이 가운데 뒤의 두 가지 이유로 많은 이주민이 이 도시로 몰려들었습니다. 스타방에르의 인구는 1835년 4,800명에서 1855년 무려 16,100명으로 늘어났습니다.
+rise_of_stavanger	5d0590bf0153	기계	claude-opus	대규모 베이비 붐
+ASSIMILATE_FAROE_TITLE	82e596892fc9	기계	claude-opus	페로인 동화 성공
+ASSIMILATE_FAROE_DESC	4b604c72f194	기계	claude-opus	페로어는 1400년경이 되어서야 노르웨이어에서 갈라지기 시작했습니다. 그런데 우리가 노르웨이를 위해 선택한 언어는 노르웨이가 다른 나라에 편입되기 이전, 즉 1400년 무렵까지 거슬러 올라가는 노르웨이어의 변종이자 흐름을 따르고 있습니다. 란스몰이 옛 노르웨이어를 상당히 현대화한 형태이기는 하지만, 페로어와 란스몰은 페로어와 아이슬란드어만큼이나 서로 의사소통이 가능합니다. 페로 제도가 노르웨이의 통치를 받은 지 수개월이 지나자, 마침내 주민들이 이 사실을 깨닫고 다시금 노르웨이인으로서의 정체성을 받아들이기 시작했습니다!
+conquer_ireland_nor_title	dbd7c5d0a911	기계	claude-opus	아일랜드 재정복
+conquer_ireland_nor_desc	f953146d6715	기계	claude-opus	§R악명 5 획득§! 바이킹 시대에 아일랜드에는 노르웨이인이 많이 살았으며, 당시 아일랜드의 5대 도시였던 리머릭, 코크, 워터퍼드, 웩스퍼드, 더블린은 모두 노르웨이인이 세운 도시였습니다. 이제 우리는 아일랜드를 재정복하고 역사적 영토를 되찾을 수 있는 위치에 섰습니다. (여러 개의 전쟁 명분을 한꺼번에 스크립트로 구현할 수 없으므로, 전쟁이 끝난 뒤 아일랜드 전역을 넘겨주는 이벤트가 발생합니다)
+SCA_CONQUERED_IRELAND_EVENT_TITLE	8e7fb984e66e	기계	claude-opus	아일랜드가 우리의 통치하에 들어왔습니다!
+SCA_CONQUERED_IRELAND_EVENT_DESC	00e6f8fae3af	기계	claude-opus	우리는 세계 역사상 가장 위대한 제국을 무찔렀으며, 이제 아일랜드 사람들은 새로운 지도자를 맞이하게 될 것입니다. 9세기부터 1266년까지, 그리고 그보다는 덜했지만 흑사병 시기까지도 노르웨이인은 아일랜드와 스코틀랜드의 교역에 막대한 영향력을 행사했습니다. 이 때문에 노르웨이 서부는 러시아의 우드무르티야와 영국 제도를 제외하면 유럽에서 빨간 머리를 가진 사람의 비율이 가장 높은 지역이라고 할 수 있습니다.

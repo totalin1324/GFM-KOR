@@ -520,7 +520,7 @@ BE_INDEPENDENT_NATION	2df2d74d2aa2	가져옴	dc20166	독립국
 BE_PRESTIGE	e614640ae04a	가져옴	dc20166	위신
 BE_INDUSTRY	c7cb862937a4	가져옴	dc20166	산업 점수
 BE_MILITARY	e94625c4470c	가져옴	dc20166	군사 점수
-GC_NAME	4056831c14a4	가져옴	dc20166	그랜드 캠페인
+GC_NAME	5eb78331796b	기계	claude-opus	1836: 그랜드 캠페인
 REMOVE_GC_DESC	350caa5475c3	가져옴	dc20166	워털루의 들판에 먼지가 가라앉았습니다. 그곳에서 프랑스 혁명의 이상은 유럽 구체제(Ancien Regime)의 손에 의해 완전히 종말을 고한 것으로 여겨졌습니다. 나폴레옹 전쟁의 고난 이후, 빈 회의에서 확립된 합의는 혼란스러운 대륙에 잠정적인 평온을 되찾아 주었습니다. 혁명의 불길은 일단 꺼진 듯 보이지만, 인간의 자유, 민족주의, 자유주의라는 사상은 그 어느 때보다 더 생생하게 살아있음을 곧 증명할 것입니다. 아메리카 대륙에서는 바로 그 사상들이 젊은 공화국을 내전의 참화 속으로 몰아넣으려 위협하고 있습니다. 빅토리아 공주는 16세가 되었으며, 곧 전 세계에 걸친 가장 위대한 산업 제국인 영국의 왕위에 오를 것입니다. 길고 번영할 그녀의 즉위는 제1차 세계 대전까지 이어질 시대의 시작을 알립니다. 전례 없는 기술 진보의 이 새로운 시대에는 태고적부터 이어져 온 확실성에 의문이 제기될 것이며, 그 자리를 대신해 새로운 교리가 부상할 것입니다. 저 멀리 거친 파도 너머, 아시아와 아프리카의 부와 '어둠의 심연'은 유럽 협조 체제 속에서 자신들의 노래도 들려달라고 손짓합니다. 마에스트로여, 악기를 선택하고 연주를 시작하십시오.
 BUILDING_NO_TECH	95ddb34b54cd	가져옴	dc20166	?$TECH$?이(가) 발명되었습니다
 BUILDING_AT_MAX	5c1c3cab01ef	가져옴	dc20166	$CURR$ 등급(최대 $MAX$)
@@ -664,7 +664,7 @@ IND	d1f5c12ab759	가져옴	dc20166	인도르
 JAI	ae3278311f4e	가져옴	dc20166	자이푸르
 MEW	683728ea7ace	가져옴	dc20166	메와르
 JOD	a2c54f0e3ab7	가져옴	dc20166	조드푸르
-KUT	9e529687ab1c	가져옴	dc20166	쿠치
+KUT	5086f5a1dd41	기계	claude-opus	쿠치
 MAK	f447d5ac1168	가져옴	dc20166	마크란
 JAS	4c3ef50ed34c	가져옴	dc20166	자이살메르
 BIK	396b56bc38e3	가져옴	dc20166	바이카네르
@@ -880,7 +880,7 @@ KAS_ADJ	ce0b90b8a6b6	가져옴	dc20166	카슈미르령
 KHI_ADJ	b5a012538cff	가져옴	dc20166	키바령
 KOK_ADJ	57d011cd8c47	가져옴	dc20166	코칸드령
 KRA_ADJ	ae885f856a04	가져옴	dc20166	크라쿠프령
-KUT_ADJ	b4e0e61501d5	가져옴	dc20166	쿠치령
+KUT_ADJ	4d9e056a0d1f	기계	claude-opus	쿠치
 LAD_ADJ	d70d57878e35	가져옴	dc20166	라다크령
 LIP_ADJ	8918c3a5cb5d	가져옴	dc20166	리페-데트몰트령
 LUA_ADJ	1fd220923c28	가져옴	dc20166	루앙프라방령
@@ -12054,3 +12054,104 @@ LEADERDIED_BTN2	9ce3bd4224c8	가져옴	dc20166	예
 LEADERDIED_BTN3	0a9ffc4a328e	가져옴	dc20166	그곳으로 이동
 EVTNAME45112	bd519237e22b	가져옴	dc20166	실뱅 살나브 장군이 자유당을 축출하고 일부 사유 재산을 즉각 국유화하는 다수의 반부르주아 법안을 공포했습니다. 그는 아이티 노동자와 농민의 포퓰리스트 지도자가 되어 근대화된 자코뱅 경제 체제 도입을 주장하고 있습니다. 대중적 인기를 등에 업은 살나브 장군은 스스로를 사회주의자로 칭하며 쿠데타를 일으켜 하원 의원들을 축출하고 헌법을 정지시켰습니다.
 EVTNAME45111	9bb20a807208	가져옴	dc20166	아이티와 도미니카 공화국이 아이티의 법률을 절대적으로 고수하기보다 불만을 접어두고 평등한 연방을 구성하는 것이 최선일지도 모릅니다. 이는 도미니카의 저항을 해소하고 수십 년간 간헐적으로 지속된 내부 갈등을 종식하는 계기가 될 것입니다. 어쩌면 포르토프랭스와 산토도밍고가 마침내 차이를 극복하고 영원히 반목을 멈출 수 있을지도 모릅니다.
+BUDGET_TAX	05729809ee11	기계	claude-opus	§Y$VAL$§W
+ME_BUY_ITEM_DESC	3b3ea9a58b91	기계	claude-opus	정말로 §Y$NAME$§W 항목을 §Y$CREDITS$§W 코인에 구매하시겠습니까? 이 작업은 되돌릴 수 없습니다.
+CONFIRM_DISBAND_DESC	934c3edb0202	기계	claude-opus	이 부대가 게임에서 완전히 제거되며, 더 이상 이 부대의 유지비를 지불하지 않아도 됩니다. 부대에 남아 있는 인력은 인력 풀로 반환됩니다.
+POLITICS_PARTY_TOOLTIP	e2ad7e6c09f6	기계	claude-opus	$PARTY$ ($IDEOLOGY$)\n
+ALLIANCE_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+ALLIANCE_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+ALLIANCE_OTHER_ACCEPT_2	6c71589bfd41	기계	claude-opus	$MONARCHTITLE$, §Y$RECIPIENT$§W
+ALLIANCE_OTHER_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CANCELALLIANCE_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+CANCELALLIANCE_OTHER_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+ASKMILITARYACCESS_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+ASKMILITARYACCESS_OTHER_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+ASKMILITARYACCESS_THEY_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+ASKMILITARYACCESS_WE_DECLINE_3	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+ASKMILITARYACCESS_OTHER_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CANCELASKMILITARYACCESS_THEY_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+CANCELASKMILITARYACCESS_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+CANCELASKMILITARYACCESS_OTHER_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+REMOVE_CALLALLY_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+REMOVE_CALLALLY_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CALLALLY_THEY_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CALLALLY_OTHER_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CALLALLY_OTHER_DECLINE_5	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+GIVEMILITARYACCESS_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+GIVEMILITARYACCESS_OTHER_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+GIVEMILITARYACCESS_THEY_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+GIVEMILITARYACCESS_OTHER_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+GIVEMILITARYACCESS_OTHER_DECLINE_5	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+DISCREDIT_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+DISCREDIT_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+DISCREDIT_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+EXPELADVISORS_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+EXPELADVISORS_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+EXPELADVISORS_WE_ACCEPT_4	2d505f2fdd2d	기계	claude-opus	§Y$TARGET$§W
+EXPELADVISORS_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+BANEMBASSY_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+BANEMBASSY_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+BANEMBASSY_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+ADDTOSPHERE_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+ADDTOSPHERE_WE_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+ADDTOSPHERE_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+REMOVEFROMSPHERE_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+REMOVEFROMSPHERE_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+REMOVEFROMSPHERE_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CEASECOLONIZATION_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CEASECOLONIZATION_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+CEASECOLONIZATION_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CEASECOLONIZATION_THEY_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CEASECOLONIZATION_WE_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CEASECOLONIZATION_OTHER_DECLINE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+INCREASEOPINION_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+INCREASEOPINION_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+INCREASEOPINION_OTHER_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+DECREASEOPINION_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+DECREASEOPINION_WE_ACCEPT_1	2d505f2fdd2d	기계	claude-opus	§Y$TARGET$§W
+DECREASEOPINION_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+INCREASERELATION_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+INCREASERELATION_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+INCREASERELATION_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+DECREASERELATION_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+DECREASERELATION_WE_ACCEPT_1	90c9fc47a11a	기계	claude-opus	§Y$ACTOR$§W
+DECREASERELATION_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+WARSUBSIDIES_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+WARSUBSIDIES_WE_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+WARSUBSIDIES_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CANCEL_WARSUBSIDIES_THEY_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CANCEL_WARSUBSIDIES_WE_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+CANCEL_WARSUBSIDIES_OTHER_ACCEPT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+WETARGET_DISCREDIT_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+WETARGET_EXPELADVISORS_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+WETARGET_BANEMBASSY_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+WETARGET_DECREASEOPINION_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+WETARGET_REMOVEFROMSPHERE_1	1b34ada77f07	기계	claude-opus	§Y$RECIPIENT$§W
+REMOVE_EVTDESC17530	db03e3a5593d	기계	claude-opus	공장에 붙기에는 끔찍한 별명인 '도살장'에서는 하루 평균 한 명이 목숨을 잃으며, 그 대부분은 움직이는 크레인 때문입니다. 공장의 안전 기준과 삭감된 임금에 대한 억눌린 불만이 파업으로 번졌고, 이 파업으로 스무 명이 넘는 목숨을 잃었습니다. 임금이 삭감된 것을 알게 된 노동자들은 해명을 요구했지만, 경영진은 그들과의 대화를 거부했습니다. 격분한 노동자들은 파업에 돌입하기로 했습니다. 경영진은 대체 인력을 고용하고, 이들을 보호하기 위해 사설 경비원까지 고용하는 것으로 대응했습니다. 대체 인력을 태운 첫 배가 공장에 도착하자 이들을 맞이한 것은 돌팔매와 욕설이었습니다. 경찰이 출동했고, 파업 노동자들은 경찰 및 사설 경비원들과 유혈 충돌을 벌였으며, 그 결과 모두 스무 명이 사망했습니다.
+EVTNAME36905	4d7197c97d8a	기계	claude-opus	기독교청년회(YMCA)
+CODE	4a2b354b77f9	기계	claude-opus	한국어
+CATEGORY	96c631ed1496	기계	claude-opus	($TYPE$)\n
+NOPORTOTHERCONTINENT	ce9ecd566f42	기계	claude-opus	이 프로빈스는 우리 수도와 연결된 어떤 항구를 통해서도 도달할 수 없습니다.
+WITHL	8fcd25a39d20	기계	claude-opus	와(과) 함께
+KPH	5a7715a966e4	기계	claude-opus	킬로미터/시
+EVENTHAPPENOTHEROPTION_6	19aac5c8492a	기계	claude-opus	을(를) 행동으로 선택했습니다.
+MAJOREVENTHAPPENOTHEROPTION_6	19aac5c8492a	기계	claude-opus	을(를) 행동으로 선택했습니다.
+PV_SLICE_DESC	ba0c3342ade1	기계	claude-opus	§Y$TYPE$§W: $VAL$%
+PV_POP_RR	286149664921	기계	claude-opus	반란 위험
+combined_arms_planning_desc	7cc11e89a89e	기계	claude-opus	제1차 세계 대전이 끝난 뒤 열강들은 이른바 합동 작전을 점점 더 중시하게 되었습니다. 합동 작전이란 하나의 전략 목표를 달성하기 위해 육군, 해군, 공군을 함께 운용하는 것을 말합니다. 주로 상륙 작전을 중심으로 이루어지는 합동 작전은 적 해군 전력의 격멸과 해상 교통로 확보 등 더 큰 해군 전략 목표의 일부를 이루는 경우가 많았습니다. 이제 해군은 다른 군종과 따로 떨어져 작전할 수 없게 되었고, 해전을 더 큰 전략적 관점에 통합하기 위해 새로운 전술의 개발이 필요해졌습니다.
+jean_jaurès	05cb870f3a3d	기계	claude-opus	장 조레스
+jean_jaurès_desc	a6b188e706b6	기계	claude-opus	조레스는 1885년 하원 의원으로 당선되었습니다. 1889년 선거에서 낙선한 그는 툴루즈 대학교로 돌아갔습니다. 그의 정치적 견해는 점점 급진적으로 변해 갔고, 칼 마르크스의 저작을 읽은 뒤에는 사회주의를 주창하기 시작했습니다. 그는 혁명가는 아니었으며 독립 사회주의자들을 지지했습니다. 의회를 떠나 있는 동안 조레스는 방대한 저작인 『프랑스 혁명 사회주의사』를 완성했습니다. 또한 1904년에는 아리스티드 브리앙, 르네 비비아니와 함께 좌파 신문 『뤼마니테』를 창간했습니다. 조레스가 이끄는 새로운 사회당은 세기 초에 급속히 성장했지만, 독일 군국주의에 어떻게 대응해야 하는지를 두고 분열했습니다. 조레스는 국제 중재 정책을 주장한 반면, 다른 이들은 삼국 협상을 지지했습니다.
+johann_heinrich_von_thünen	4afe8e30ad7a	기계	claude-opus	요한 하인리히 폰 튀넨
+johann_heinrich_von_thünen_desc	57954a9b8f44	기계	claude-opus	요한 하인리히 폰 튀넨은 메클렌부르크 지방 출신의 북독일 지주였습니다. 괴팅겐에서 교육을 받았지만, 일생의 대부분을 자신의 농촌 영지인 텔로를 경영하며 보냈습니다. 그는 저서 『고립국』의 제1권(1826)에서 공간 경제학을 처음으로 본격적으로 다루었으며, 이를 지대 이론과 연결했습니다. 제2권(1850)에서는 한계 생산력 분배 이론의 핵심을 수학적으로 정밀하게 전개하여, 당대의 가장 중요한 원조 한계주의자 중 한 명이 되었습니다. 죽음을 앞두고 그는 노동의 한계 생산물, 즉 자연 임금에 관한 자신의 유명한 방정식을 묘비에 새겨 달라고 부탁했습니다.
+léon_walras	9705ccf080d8	기계	claude-opus	레옹 왈라스
+léon_walras_desc	a3932e03ad20	기계	claude-opus	프랑스의 경제학자 레옹 왈라스('발라스'로 발음)는 요셉 슘페터에게서 '모든 경제학자 중 가장 위대한 경제학자'라는 찬사를 받았습니다. 왈라스는 한계 혁명을 이끈 세 사람 중 한 명이었는데, 그의 최고 저작인 『순수 경제학 요론』은 윌리엄 스탠리 제번스와 카를 멩거의 저작보다 3년 늦은 1874년에 출간되었습니다. 그럼에도 세 혁명가 가운데 오직 레옹 왈라스만이 새로운 '한계주의' 혹은 '신고전파' 이론을 형식적인 일반 균형의 틀 속에서 제시했습니다. 이로써 그는 이 이론에 제번스가 대체로 피했던 다수 시장에 대한 고찰과 멩거가 멀리했던 수학적 정밀성을 부여했습니다. 레옹 왈라스는 일반 균형 이론의 아버지로 널리, 그리고 마땅히 인정받고 있습니다.
+eugen_von_böhm_bawerk	52809653a482	기계	claude-opus	오이겐 폰 뵘 바베르크
+eugen_von_böhm_bawerk_desc	9d991bd61789	기계	claude-opus	뵘 바베르크의 학자로서의 경력은 간헐적이었습니다. 가장 중요한 학문 활동 시기는 인스브루크 대학교에 재직하던 시절(1881-1889)이었습니다. 그가 대표작 『자본과 이자』 세 권 중 두 권을 처음 출간한 것도 1880년대였습니다. 말년에는 오스트리아 재무장관으로서의 직무가 그의 삶을 지배했습니다. 그는 1890년대 내내, 그리고 그 이후까지 연속적이지는 않았지만 이 직책을 맡았으며, 그 공로로 오스트리아의 100실링 지폐에 그의 초상이 실리는 걸맞은 영예를 누렸습니다. 이 직책과 그 밖의 정부 직무를 수행한 뒤, 그는 1904년에 다시 교단으로 돌아왔습니다. 빈 대학교의 교수직을 맡으면서 그는 은퇴한 멩거의 후임자인 비저의 동료가 되었습니다. 뵘 바베르크의 경력(그리고 생애. 그는 1914년에 세상을 떠났습니다)의 마지막 10년 동안 이 대학을 거쳐 간 학생 중에는 요셉 슘페터와 루트비히 폰 미제스가 있었습니다.
+REMOVE_ammunition_production_desc	b698c11e8446	기계	claude-opus	작성 예정
+REMOVE_small_arms_production_desc	b698c11e8446	기계	claude-opus	작성 예정
+REMOVE_explosives_production_desc	b698c11e8446	기계	claude-opus	작성 예정
+REMOVE_artillery_production_desc	b698c11e8446	기계	claude-opus	작성 예정
+electrical_lighting	18d1379f5a58	기계	claude-opus	전기 조명
+TB_BUDGET_FUNDS	ab00a73fb5e4	기계	claude-opus	§Y$FUNDS$§W($INCOME$)
+NAT_IN	c36551215cb2	기계	claude-opus	에서 
+SIEGEOVER_3	c0ab059008b9	기계	claude-opus	$NAME$!

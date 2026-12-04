@@ -657,3 +657,11 @@ XBI	1e306c59aa20	가져옴	dc20166	서북
 EVTNAME23213	8eade3e1374e	가져옴	dc20166	광기의 산
 EVTDESC23213	7deecf60ea66	가져옴	dc20166	우리 남극 탐사대원들이 어떤 공포를 느꼈습니다. 분간할 수 없는 어마어마한 이색적인 도시의 폐허에서 동식물을 발견했습니다. 고대에는 지구를 지배했던 것들이죠.
 EVTOPTA23213	e3a0bf586046	가져옴	dc20166	음 별로 좋치 않아...
+COLONY_SUCCESS_5	8aa84d4f873b	기계	claude-opus	위신 §Y$PRESTIGE$§! 획득.
+COLONY_SUCCESS_6	02789071f8ff	기계	claude-opus	(기본값 §Y$BASE$§! x 프로빈스 §Y$PROV$§!개)
+NF_OVERWRITE_ENTRY	67c93d8bf3db	기계	claude-opus	§G$STATE$§!의\n§Y$NF$§!
+PARTY_LOYALTY_EFFECT_OPERATOR_ADD	4ea2f5ec7509	기계	claude-opus	증가함
+PARTY_LOYALTY_EFFECT_OPERATOR_REM	f3749e5a2841	기계	claude-opus	감소함
+PARTY_LOYALTY_EFFECT_OPERATOR_SET	569131271065	기계	claude-opus	설정됨
+CB_TOWARDS_US_DETECTED_3	80350baa34f1	기계	claude-opus	§Y$CASUS$§! 개전명분
+OTHERS_CB_DETECTED_3	80350baa34f1	기계	claude-opus	§Y$CASUS$§! 개전명분
