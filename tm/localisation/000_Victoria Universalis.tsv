@@ -449,12 +449,12 @@ EVTDESC90815	481a4a7767a5	가져옴	dc20166	중국 대부분이 한 군벌의 �
 EVTOPTA90815	5e73ceb5b392	가져옴	dc20166	항복한다.
 EVTOPTB90815	9afab48dc7a2	가져옴	dc20166	우리는 찬탈자를 인정하지 않는다!
 EVTNAME91501	2b5fae7ae98a	가져옴	dc20166	식민지 정책 결정
-EVTDESC91501	5695f6dffe52	가져옴	dc20166	$COUNTRY$이(가) 식민 제국이 된 지금, $COUNTRY_ADJ$ 식민지 영토를 어떻게 관리할지 정책을 결정할 때입니다.
+EVTDESC91501	5695f6dffe52	가져옴	dc20166	$COUNTRY$이(가) 식민 제국이 된 지금, $COUNTRY$ 식민지 영토를 어떻게 관리할지 정책을 결정할 때입니다.
 EVT91501OPTA	be9970ac13ab	가져옴	dc20166	우리 국민에게는 정착할 더 많은 땅이 필요하다!
 EVT91501OPTB	7e823fb50dd0	가져옴	dc20166	현지 통치자를 통해 식민지를 다스릴 것이다.
 EVT91501OPTC	886f983ab776	가져옴	dc20166	이 땅에 문명을 가져오는 것은 우리의 의무이다.
 EVTNAME91502	ce1df0e1daa0	가져옴	dc20166	비식민 국가
-EVTDESC91502	5fcd4c547bcf	가져옴	dc20166	$COUNTRY$이(가) 더 이상 식민 제국이 아니게 된 지금, $COUNTRY_ADJ$ 본국을 중심으로 관료제를 개혁할 때입니다.
+EVTDESC91502	5fcd4c547bcf	가져옴	dc20166	$COUNTRY$이(가) 더 이상 식민 제국이 아니게 된 지금, $COUNTRY$ 본국을 중심으로 관료제를 개혁할 때입니다.
 EVT91502OPTA	a438001c9f8b	가져옴	dc20166	어차피 태양 아래의 땅이 무슨 소용인가?
 serbian_balkan_liberation_war_title	830cb39af14e	가져옴	dc20166	대세르비아 해방
 serbian_balkan_liberation_war_desc	77622839a5f3	가져옴	dc20166	우리 민족은 너무나 오랫동안 오스만 제국의 압제에 시달려 왔습니다. 세르비아 혁명에서 시작했던 일을 끝내고, 우리 땅에서 터키인을 완전히 몰아냅시다.

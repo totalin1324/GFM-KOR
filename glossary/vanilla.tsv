@@ -62,7 +62,7 @@ Education	교육 예산	충돌	교육 예산(1: EDUCATION) / 교육비(1: DIST_E
 Empiricism	경험론	충돌	경험론(1: empiricism) / 경험주의(1: i_empiricism)	3	empiricism i_empiricism
 Heavy Armament	중화기	충돌	중화기(1: heavy_armament) / 중화기부대 지원(1: heavy_armament_dunno)	3	heavy_armament heavy_armament_dunno
 Intransigenti	강경파	충돌	강경파(2: TRE_liberal) / 비타협파(1: LOM_liberal)	3	LOM_liberal TRE_liberal VEN_liberal
-Ivory Coast	동 코트디부아르	충돌	동 코트디부아르(1: FRA_1892) / 코트디부아르 해안(1: PROV2920)	3	FRA_1892 PROV2920
+Ivory Coast	상아 해안	검수	동 코트디부아르(1: FRA_1892) / 코트디부아르 해안(1: PROV2920)	3	FRA_1892 PROV2920
 La Guardia Civil	La Guardia Civil(시민 경비대)	충돌	La Guardia Civil(시민 경비대)(1: establish_la_guardia_civil_title) / 시민 경비대(1: la_guardia_civil)	3	establish_la_guardia_civil_title la_guardia_civil
 Liberia	리베리아	충돌	리베리아(1: PROV2202) / 라이베리아(1: ENG_1887)	3	PROV2202 ENG_1887
 Neutral	중립적	충돌	중립적(1: PARTY_LOYALTY_DESC_NEUTRAL) / 중립 관계(1: REL_NEUTRAL)	3	PARTY_LOYALTY_DESC_NEUTRAL REL_NEUTRAL
@@ -860,7 +860,7 @@ Bay of Oljut	올주트 만	바닐라		1	PROV2896
 Bay of Uka	유카 만	바닐라		1	PROV2895
 Bayan Tumen	바얀투멘	바닐라		1	PROV1467
 Bayda	바이다	바닐라		0	PROV1176
-Bayern	오버바이에른	바닐라		1	BAV_599
+Bayern	바이에른	검수		1	BAV_599
 Bayreuth	바이로이트	바닐라		1	PROV598
 Beatton River	비튼 강	바닐라		0	PROV2629
 Beaufort	보포르	바닐라		0	PROV2092
@@ -5145,7 +5145,7 @@ Populism vs. Establishment	인민주의 vs 지성주의	바닐라		1	populism_vs
 Populist	민중당	바닐라		1	CAL_anarcho_liberal_2
 Populists	민중당	바닐라		2	RUS_socialist_2
 Popup and Pause	팝업과 일시 정지	바닐라		1	LOG_SETTING_PAUSE
-Port Arthur	다롄	바닐라		1	PROV1481
+Port Arthur	뤼순(중국 랴오둥) / 포트아서(태즈메이니아)	검수		1	PROV1481
 Port Au Prince	포르토프랭스	바닐라		1	PROV2213
 Port Augusta	포트오거스타	바닐라		1	PROV2494
 Port Elizabeth	포트엘리자베스	바닐라		1	PROV2096
@@ -5647,7 +5647,7 @@ Safety Regulations	안전규제	바닐라		1	safety_regulations
 Safi	사피	바닐라		0	PROV2563
 Saghalian Oula	사할린 오울라	바닐라		1	PROV2617
 Saginaw	새기노	바닐라		1	PROV175
-Sahara	동 중부사하라	바닐라		1	ALD_1718
+Sahara	사하라	검수		1	ALD_1718
 Saigon	사이공	바닐라		0	PROV1380
 Sainshand	사인스한드	바닐라		1	PROV2207
 Saint Helena	세인트헬레나	바닐라		2	PROV2129
@@ -7007,7 +7007,7 @@ West King	서왕	바닐라		1	TPG_conservative
 West Macedonia	서 마케도니아	바닐라		2	TUR_819
 West Magellan Strait	서마젤란 해협	바닐라		1	PROV3248
 West Morocco	서 모로코o	바닐라		0	MOR_1696
-West Sahara	서 중부사하라	바닐라		0	ALD_1714
+West Sahara	서사하라	검수		0	ALD_1714
 West Switzerland	서 스위스	바닐라		0	SWI_605
 West Virginia	웨스트버지니아	바닐라		2	USA_218
 West Yakutsk	서부 야쿠츠크	바닐라		1	RUS_1069
@@ -7052,7 +7052,7 @@ Wiluna	윌루나	바닐라		1	PROV2503
 Winburg	윈버그	바닐라		1	PROV2102
 Windhoek	빈트후크	바닐라		0	PROV2078
 Windsor	윈저	바닐라		1	PROV54
-Windward Coast	서 코트디부아르	바닐라		1	FRA_1893
+Windward Coast	윈드워드 해안	검수		1	FRA_1893
 Windward Islands	윈드워드 제도	바닐라		0	PROV2975
 Wine	와인	바닐라		1	wine
 Winery	양조장	바닐라		1	winery

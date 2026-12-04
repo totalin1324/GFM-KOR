@@ -32,8 +32,6 @@ FlavoursMod_decisions.csv	occupation_of_indonesia_title	용어 Occupation of
 FlavoursMod_decisions.csv	establish_bpm_oil_desc	영어 잔존
 FlavoursMod_decisions.csv	occupation_of_lake_balkhash_title	용어 Occupation of
 FlavoursMod_decisions.csv	conquest_of_the_kyzylkum_desert_title	용어 Occupation of
-FlavoursMod_decisions.csv	russian_army_reforms_desc	검토: 표트르 대제가 도입한 'military recruitment'(신병 징모제)를 '모병제'로 옮겨 징병제 도입 서술과 모순되고 뜻이 어긋남 → '징모제' 또는 '신병 징집제'
-FlavoursMod_decisions.csv	eastern_crisis_dismantle_ottomans_desc	검토: 원문은 '그리스정교 기독교인의 보호자의 보호자(protector of the Protector of Orthodox Christians)'인데 번역에서 한 겹이 누락됨 → '그리스정교 기독교인의 보호자를 보호하는 자로서'
 FlavoursMod_events.csv	EVTDESC60168151	영어 잔존
 FlavoursMod_events.csv	EVTDESC601681512	영어 잔존
 NAF.csv	EVTDESC44132223	용어 less than
@@ -97,3 +95,5 @@ event_news.csv	EVTDESC31505_NEWS_LONG	검토: 원문에 없는 언니 이름 '�
 housedivided.csv	NF_OVERWRITE_ENTRY	색상 코드
 text.csv	EVTNAME36905	영어 잔존
 text.csv	PROV1994	검토: Kananga는 용어집에 '카나가'로 지정되어 있는데 '카낭가'로 표기됨 → '카나가'
+FlavoursMod_decisions.csv	weihaiwei_treaty_port_eng_desc	용어 Port Arthur
+FlavoursMod_decisions.csv	eastern_crisis_dismantle_ottomans_desc	검토: 원문은 'protector of the Protector of Orthodox Christians'(그리스정교 기독교인의 보호자의 보호자)인데 '보호자'가 한 겹 빠져 '그리스정교 기독교인의 보호자로서'로 번역됨 → '그리스정교 기독교인의 보호자를 보호하는 자로서'

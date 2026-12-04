@@ -1181,7 +1181,7 @@ ITA_parliamentary_republic_ADJ	485b57adcc80	가져옴	dc20166	이탈리아령
 ITA_proletarian_dictatorship	059a8f317e3c	가져옴	dc20166	이탈리아 인민 공화국
 ITA_proletarian_dictatorship_ADJ	485b57adcc80	가져옴	dc20166	이탈리아령
 IVC_liberal	ca44a7eddaaa	가져옴	dc20166	공화주의자연합
-IVC_radical	e890fe15df94	가져옴	dc20166	급진 코트디부아르
+IVC_radical	e890fe15df94	검수	dc20166	급진 상아 해안
 IVC_conservative	afe1f5e84e7e	가져옴	dc20166	독립협상
 IVC_reactionary	e9ef116cf614	가져옴	dc20166	민주당
 IVC_socialist	8043e2199cf4	가져옴	dc20166	아프리카 사회운동
@@ -3525,8 +3525,8 @@ MRW_ADJ	51b806d0c3a2	가져옴	dc20166	마라비령
 MRW	51b806d0c3a2	가져옴	dc20166	마라비
 DJK_ADJ	6139532801b4	가져옴	dc20166	카산제령
 DJK	6139532801b4	가져옴	dc20166	카산제
-IVC	ffb0eaf998e6	가져옴	dc20166	코트디부아르
-IVC_ADJ	fbd70b715404	가져옴	dc20166	코트디부아르령
+IVC	ffb0eaf998e6	검수	dc20166	상아 해안
+IVC_ADJ	fbd70b715404	검수	dc20166	상아 해안령
 IVC_absolute_monarchy	cf4dabebd3cd	가져옴	dc20166	바울레
 IVC_absolute_monarchy_ADJ	cf4dabebd3cd	가져옴	dc20166	바울레령
 IVC_prussian_constitutionalism	cf4dabebd3cd	가져옴	dc20166	바울레
