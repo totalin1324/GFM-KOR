@@ -158,9 +158,9 @@ telephone_switchboard	d143ce2befd9	가져옴	dc20166	전화교환대
 telephone_switchboard_desc	6617ad2cb127	가져옴	dc20166	전화 교환기는 전화통화를 연결하는 구성요소입니다. 최초의 전화교환기는 1877년 토마스 에디슨 밑에서 일하던 헝가리인 티바다르 푸스크가 만들었습니다. 1881년까지 교환전화는 미국 동부와 서유럽으로 확대됐습니다. 교환전화는 수백 개의 '교환대'에서 직원이 전화를 수동으로 '교환'해 연결해줬습니다. 1891년 알몬 브라운 스트로거라는 사람이 계전기라는 특허를 내면서 교환전화가 자동화됐습니다.
 BRZ_2446	862e4be872f8	가져옴	dc20166	미나스제라이스
 CLM_2259	857333ca86fe	가져옴	dc20166	카우카
-ANN_1371	bfb808e6f44c	가져옴	dc20166	통킹
-ANN_1374	6c519ef49ecf	가져옴	dc20166	안남
-ANN_1383	be6c303b9364	가져옴	dc20166	코친차이나
+ANN_1371	bfb808e6f44c	기계	claude-opus	당응오아이
+ANN_1374	6c519ef49ecf	기계	claude-opus	쭝끼
+ANN_1383	be6c303b9364	기계	claude-opus	미엔남
 ENG_1343	198755ad9222	가져옴	dc20166	테나세림
 BUR_1339	16102f654b23	가져옴	dc20166	카친
 BUR_1330	43c343b7a474	가져옴	dc20166	페구
@@ -183,7 +183,7 @@ ENG_1317	f920e61ea99e	가져옴	dc20166	트레번코르
 PER_1141	37e4ec608720	가져옴	dc20166	라레스탄-시스탄
 PER_1148	0eca838ad3ff	가져옴	dc20166	호라산
 PER_1138	fceec5d916e2	가져옴	dc20166	후제스탄
-PER_1135	3d6e45670a3c	가져옴	dc20166	파르스케르먼
+PER_1135	3d6e45670a3c	검수	claude-opus	파르스-케르만
 AFG_1217	2ecfc2e493ae	가져옴	dc20166	동아프가니스탄
 BUK_1207	279c771ae60c	가져옴	dc20166	타지키스탄
 RUS_1182	896144741b1d	가져옴	dc20166	우랄스크
@@ -197,10 +197,10 @@ CHI_1476	d0ba3c654026	가져옴	dc20166	강소
 CHI_1539	019adcce91ec	가져옴	dc20166	소주
 CHI_1553	4d57ddf29123	가져옴	dc20166	만주
 CHI_1086	7abd6157cb00	가져옴	dc20166	사할린
-KOR_1635	12f1efc9dca0	가져옴	dc20166	전라-경상
-KOR_1627	9df7433a1542	가져옴	dc20166	황해-강원
-KOR_1619	10df5385dd6e	가져옴	dc20166	평안-함경
-RUS_2685	327a2b8cad2b	가져옴	dc20166	우랄
+KOR_1635	12f1efc9dca0	기계	claude-opus	부산
+KOR_1627	9df7433a1542	기계	claude-opus	함흥
+KOR_1619	10df5385dd6e	기계	claude-opus	평양
+RUS_2685	327a2b8cad2b	기계	claude-opus	페름
 RUS_1064	4c3821a7406d	가져옴	dc20166	토볼스크
 RUS_1469	c01a32b37065	가져옴	dc20166	톰스크
 RUS_1079	f10efa2056b7	가져옴	dc20166	트랜스바이칼
@@ -209,36 +209,36 @@ RUS_1071	0613e23b051c	가져옴	dc20166	야쿠츠크
 RUS_2668	b200d2a61581	가져옴	dc20166	북야쿠츠크
 TUR_885	6ab847007826	가져옴	dc20166	카르스
 TUR_884	6bb93b3d1978	가져옴	dc20166	트라브존
-TUR_881	2efc37d5b5b2	가져옴	dc20166	카스타모누
-TUR_869	ebc091d2a96c	가져옴	dc20166	아이딘
+TUR_881	2efc37d5b5b2	기계	claude-opus	아다나
+TUR_869	ebc091d2a96c	기계	claude-opus	스미르나
 TUR_923	13a5ec8a8217	가져옴	dc20166	모술
 TUR_931	3d5e74238f68	가져옴	dc20166	바그다드
 TUR_935	55e8eb734e2c	가져옴	dc20166	바스라
 EGY_910	42e8998e3c96	가져옴	dc20166	트란스요르단
-EGY_903	fbe0ea650fb9	가져옴	dc20166	시리아
+EGY_903	fbe0ea650fb9	기계	claude-opus	디마슈크
 EGY_1746	f2f22b84eb12	가져옴	dc20166	시나이
-EGY_1750	aa8328239e54	가져옴	dc20166	하이집트
+EGY_1750	aa8328239e54	기계	claude-opus	하부 이집트
 EGY_1834	9ed183eaa1ec	가져옴	dc20166	동골라
 ENG_1843	77bf0912ab8b	가져옴	dc20166	에콰토리아
-ENG_1848	9900165395f6	가져옴	dc20166	에리트레아
+ENG_1848	9900165395f6	기계	claude-opus	하베시
 ETH_1854	ae018de4ce4d	가져옴	dc20166	곤다르-티그레이
 MOR_1686	31c07cbd31d0	가져옴	dc20166	페즈
-FRA_1923	2f245dcbff01	가져옴	dc20166	요루바
+FRA_1923	2f245dcbff01	기계	claude-opus	요루바 국가들
 FRA_1927	51f522d18e3f	가져옴	dc20166	하우사랜드
 FRA_1939	ece7c697e830	가져옴	dc20166	동하우사랜드
-FRA_1930	373616e39fb4	가져옴	dc20166	베냉
+FRA_1930	373616e39fb4	기계	claude-opus	베닌
 FRA_1931	2af84a769756	가져옴	dc20166	니제르 삼각주
 FRA_1937	9742d008c420	가져옴	dc20166	나이지리아
 FRA_1816	1bf22e7a9e53	가져옴	dc20166	보르누
 ENG_1818	1e9c9c7107d1	가져옴	dc20166	와다이
 ENG_2029	8659e5b740a2	가져옴	dc20166	잔지바르
-ENG_2034	b4f87e4bfd07	가져옴	dc20166	탕카니카
+ENG_2034	b4f87e4bfd07	기계	claude-opus	탕가니카
 ENG_2039	6af36adcab9a	가져옴	dc20166	린디
 ENG_2016	19628dd30a17	가져옴	dc20166	카젬베
-POR_2053	5eba86690e70	가져옴	dc20166	잠베지아
-ENG_2078	67f4e27fcaae	가져옴	dc20166	헤레로란트
-ENG_2132	e3d7a6663937	가져옴	dc20166	남부대서양제도
-ENG_2125	f0fd4cb96be4	가져옴	dc20166	인도양지역
+POR_2053	5eba86690e70	검수	claude-opus	테테
+ENG_2078	67f4e27fcaae	기계	claude-opus	헤레로랜드
+ENG_2132	e3d7a6663937	기계	claude-opus	남대서양 제도
+ENG_2125	f0fd4cb96be4	기계	claude-opus	인도양 지역
 MAD_2117	79dbb0719e25	가져옴	dc20166	남마다가스카르
 MAD_2121	11e403208ef6	가져옴	dc20166	북마다가스카르
 sioux_nation_title	1b8be7c0f603	가져옴	dc20166	수족 부족연합

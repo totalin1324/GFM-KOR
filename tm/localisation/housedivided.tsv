@@ -650,7 +650,7 @@ CORRUPTION_LESS_THAN	3661b0333c39	가져옴	dc20166	부패도 <
 CORRUPTION_MORE_THAN	a53bd4c142ef	가져옴	dc20166	부패도 > 
 MOVEMENT_RADICALISM_FROM_SIZE	0085e3a30705	가져옴	dc20166	운동 급진주의 후원자: $VAL$ 
 dar_al_funun_desc	ae51184becd5	가져옴	dc20166	페르시아의 첫 현대대학입니다.
-BOL_2305	c38db4e0ac47	가져옴	dc20166	포토시
+BOL_2305	c38db4e0ac47	기계	claude-opus	아타카마
 BOL_2314	1b62ffc39143	가져옴	dc20166	포토시
 LEADERSHIP	f5427e8f6f25	가져옴	dc20166	지휘력
 XBI	1e306c59aa20	가져옴	dc20166	서북

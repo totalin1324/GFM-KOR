@@ -179,22 +179,22 @@ PROV3528	df4360c94224	가져옴	dc20166	구르
 PROV3538	cef79f74797a	가져옴	dc20166	퀘타
 PROV3390	746ef60dfecd	가져옴	dc20166	그로즈니
 PROV1055	86a615b71ce2	기계	claude-opus	샬리
-RUS_1102	5149adfeb41b	가져옴	dc20166	아제르바이잔
+RUS_1102	5149adfeb41b	기계	claude-opus	시르반
 AZB_1105	a7422a4caa7d	가져옴	dc20166	아란
-PER_1112	0bd3c075fab0	가져옴	dc20166	타브리즈
+PER_1112	0bd3c075fab0	기계	claude-opus	아자르바이자네샤르기
 PER_3353	7d919fdf1f36	가져옴	dc20166	카이나트
-PER_3350	615aa89ef48f	가져옴	dc20166	서아제르바이잔
-PER_1122	c815bdf8f3de	가져옴	dc20166	루리스탄
-PER_1127	7035ee51d403	가져옴	dc20166	이스파한
-PER_1121	99c2d2bf66f8	가져옴	dc20166	이라카제미
-PER_1130	9dee2b90ef4e	가져옴	dc20166	야즈드와 셈난
-EGY_897	9c936390882e	가져옴	dc20166	알레포
-TUR_3300	77caa58f014d	가져옴	dc20166	데이르 에즈조르
-TUR_863	03d7db2bd941	가져옴	dc20166	휘다벤디가르
+PER_3350	615aa89ef48f	기계	claude-opus	아자르바이자네가르비
+PER_1122	c815bdf8f3de	기계	claude-opus	코르데스탄
+PER_1127	7035ee51d403	기계	claude-opus	이라케아자미예자누비
+PER_1121	99c2d2bf66f8	기계	claude-opus	이라케아자미예쇼말리
+PER_1130	9dee2b90ef4e	검수	claude-opus	야즈드 및 셈난
+EGY_897	9c936390882e	기계	claude-opus	할라브
+TUR_3300	77caa58f014d	기계	claude-opus	데이르에즈조르
+TUR_863	03d7db2bd941	기계	claude-opus	부르사
 AFG_1215	4c96a13c989f	가져옴	dc20166	시스탄
 AFG_1213	7dfa0f77ff43	가져옴	dc20166	하자리스탄
-AFG_1218	7fd7a53445c9	가져옴	dc20166	동 파슈투니스탄
-AFG_1209	b78a74302c9e	가져옴	dc20166	파슈투니스탄
+AFG_1218	7fd7a53445c9	기계	claude-opus	동파슈투니스탄
+AFG_1209	b78a74302c9e	기계	claude-opus	서파슈투니스탄
 nuristani	2855eac330ae	가져옴	dc20166	누리스탄인
 azerbaijani	36fe9112d35b	가져옴	dc20166	아제르바이잔
 talysh	52dd13b5816c	가져옴	dc20166	타트

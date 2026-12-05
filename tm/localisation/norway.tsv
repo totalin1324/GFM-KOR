@@ -1,6 +1,6 @@
 key	hash	status	source	ko
-SWE_309	defe2a718a53	가져옴	dc20166	베스틀란데트
-SWE_308	4becfc8acc08	가져옴	dc20166	노르노르게
+SWE_309	defe2a718a53	기계	claude-opus	쇠를란데트
+SWE_308	4becfc8acc08	기계	claude-opus	노르베스트노르게
 SWE_313	962c03899473	가져옴	dc20166	외스틀란데트
 newly_standardized_norwegian_neutral	c942f4924f3b	기계	claude-opus	이중 변형 노르웨이어
 newly_standardized_norwegian	4b1a002c5b97	기계	claude-opus	단일 변형 노르웨이어

@@ -48,18 +48,18 @@ JAP_1959	bd88cc6c2baf	가져옴	dc20166	오사카
 JAP_1677	6c4d38197145	가져옴	dc20166	시즈오카
 CHI_1472	a20c2566b698	가져옴	dc20166	북안휘
 CHI_1473	bdf00c2e56df	가져옴	dc20166	남안휘
-CHI_1487	dd37071bede7	가져옴	dc20166	복건
-CHI_1513	df0e17ae0ab5	가져옴	dc20166	하남
+CHI_1487	dd37071bede7	기계	claude-opus	동광동
+CHI_1513	df0e17ae0ab5	기계	claude-opus	서하남
 CHI_1527	683ef7470589	가져옴	dc20166	남호남
-CHI_1529	49aaf3315a35	가져옴	dc20166	호남
+CHI_1529	49aaf3315a35	기계	claude-opus	북호남
 CHI_1538	6438aadc67ef	가져옴	dc20166	절강
 CHI_1542	6452e81974e2	가져옴	dc20166	북강소
-CHI_1550	037c0fc9ebe8	가져옴	dc20166	강서
-CHI_1565	c668f8c85e0e	가져옴	dc20166	동산동
+CHI_1550	037c0fc9ebe8	기계	claude-opus	남강서
+CHI_1565	c668f8c85e0e	기계	claude-opus	산동
 CHI_1607	a43683ea0201	가져옴	dc20166	푸젠
 CHI_1613	7458f3d73ca5	가져옴	dc20166	북직례
 CHI_1614	f464c45beda4	가져옴	dc20166	남직예
-CHI_1618	7141d151711e	가져옴	dc20166	북직예
+CHI_1618	7141d151711e	기계	claude-opus	베이징
 CHI_1603	4d0fc3aa9331	가져옴	dc20166	구이저우
 AUS_782	94e23346a170	가져옴	dc20166	남달마티아
 BEL_388	2784e378f255	가져옴	dc20166	브뤼셀
@@ -72,11 +72,11 @@ UBP_349	85bf6e648f83	가져옴	dc20166	발트 국가
 RUS_962	4602dca38222	가져옴	dc20166	폴타바
 JAV_1413	68368189e571	가져옴	dc20166	서자바
 JAV_1418	a2eb79bbbd33	가져옴	dc20166	동자바
-FRA_1097	b9967e88983d	가져옴	dc20166	누벨칼레도니
-SIC_754	5fe88c06d90f	가져옴	dc20166	캄파니아
+FRA_1097	b9967e88983d	기계	claude-opus	뉴칼레도니아
+SIC_754	5fe88c06d90f	기계	claude-opus	나폴리
 SIC_756	5acc6a21e45c	가져옴	dc20166	캄파니아
-ENG_1236	cc675d4d1af0	가져옴	dc20166	연합주
-ENG_1243	8a09474b564b	가져옴	dc20166	분델칸드
+ENG_1236	cc675d4d1af0	기계	claude-opus	서연합주
+ENG_1243	8a09474b564b	기계	claude-opus	동연합주
 movement_universal_health_care	abef5683d57a	가져옴	dc20166	보편적 의료 보장 운동
 acquire_all_cores	456409ea7641	가져옴	dc20166	모든 코어 탈환
 acquire_all_cores_desc	1701831746ee	가져옴	dc20166	다른 국가에 속한 §Y코어 지역§W이 위치한 모든 §Y주§W를 획득합니다.

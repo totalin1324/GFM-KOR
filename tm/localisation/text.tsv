@@ -10430,8 +10430,8 @@ USA_232	3dddf7feb16b	가져옴	dc20166	뉴욕
 USA_243	d429907f8fad	가져옴	dc20166	매사추세츠
 USA_247	73973b9cdfa0	가져옴	dc20166	뉴잉글랜드
 USA_2556	8ddbb9fd49d2	가져옴	dc20166	노스캐롤라이나
-ENG_6	03647de1cb71	가져옴	dc20166	유콘
-ENG_9	030782bbdd84	가져옴	dc20166	노스웨스트
+ENG_6	03647de1cb71	기계	claude-opus	유콘 준주
+ENG_9	030782bbdd84	기계	claude-opus	노스웨스트 준주
 ENG_13	fc5ee4758f23	가져옴	dc20166	브리티시컬럼비아
 ENG_22	1dc61b1a0602	가져옴	dc20166	앨버타
 ENG_30	59faf25196a0	가져옴	dc20166	서스캐처원
@@ -10447,39 +10447,39 @@ UCA_2201	1bf429f94068	가져옴	dc20166	코스타리카
 URU_2344	66b98924b384	가져옴	dc20166	우루과이
 ECU_2279	09f199d25132	가져옴	dc20166	에콰도르
 SWE_318	f75493079440	가져옴	dc20166	노를란드
-TUR_853	98eebb025d5b	가져옴	dc20166	알바니아
+TUR_853	98eebb025d5b	기계	claude-opus	아르나부틀루크
 TUR_788	556d6230a8da	가져옴	dc20166	보스니아
-MOL_673	9791bc4d7273	가져옴	dc20166	몰다비아
-WAL_665	8744a0e012ec	가져옴	dc20166	왈라키아
+MOL_673	9791bc4d7273	기계	claude-opus	몰도바
+WAL_665	8744a0e012ec	검수	claude-opus	차라로므네아스커
 SPA_498	3639b790ffd9	가져옴	dc20166	카탈루냐
 ENG_2468	3b79bb875b81	가져옴	dc20166	뉴사우스웨일스
 ENG_2476	df8cd538ba12	가져옴	dc20166	빅토리아
 ENG_2483	95a7a732eda7	가져옴	dc20166	퀸즐랜드
 ENG_2491	daa0cbe0fef5	가져옴	dc20166	사우스오스트레일리아
 ENG_2497	e8af2250055d	가져옴	dc20166	웨스턴오스트레일리아
-ENG_2505	197ba90e3161	가져옴	dc20166	노던
+ENG_2505	197ba90e3161	기계	claude-opus	노던 준주
 ENG_2509	db16888b7926	가져옴	dc20166	북섬
 ENG_2513	9549042a54a8	가져옴	dc20166	남섬
-ENG_1321	f0f5e095c438	가져옴	dc20166	스리랑카
+ENG_1321	f0f5e095c438	기계	claude-opus	실론
 CHI_2608	f54da380bade	가져옴	dc20166	몽골
 OMA_1166	c14c36dffca6	가져옴	dc20166	오만
 HDJ_1151	21992baa7f67	가져옴	dc20166	히자즈
 ENG_1887	1ed5dd9d833f	가져옴	dc20166	라이베리아
-FRA_1907	c3348c5688f7	가져옴	dc20166	가나
+FRA_1907	c3348c5688f7	기계	claude-opus	하부 볼타
 FRA_1914	30949d5f4a69	가져옴	dc20166	토고
 FRA_1972	a06dcd71328f	가져옴	dc20166	가봉
 ENG_2014	dcf25ed56c95	가져옴	dc20166	잠비아
-SIA_1366	c4dcd8097fd9	가져옴	dc20166	캄보디아
-AUS_613	02041874df4f	가져옴	dc20166	케른텐-슈타인마르크
+SIA_1366	c4dcd8097fd9	기계	claude-opus	캄푸치아
+AUS_613	02041874df4f	기계	claude-opus	케른텐-슈타이어마르크
 AUS_612	657006757b6a	가져옴	dc20166	티롤
-AUS_662	520fc8d786c7	가져옴	dc20166	동갈리치아
-AUS_777	7383429aa488	가져옴	dc20166	슬라보니아
-AUS_771	77a41289cf35	가져옴	dc20166	크로아티아
+AUS_662	520fc8d786c7	기계	claude-opus	오스트갈리치엔
+AUS_777	7383429aa488	기계	claude-opus	슬라보니엔
+AUS_771	77a41289cf35	기계	claude-opus	크로아티엔
 AUS_726	8776ebbe644e	가져옴	dc20166	롬바르디아
 AUS_729	7ac90c1b3ba5	가져옴	dc20166	베네치아
 AUS_619	353ecc019c1a	가져옴	dc20166	외스터라이히
 MEX_85	cf386e583151	가져옴	dc20166	캘리포니아
-MEX_103	a0f998d5967d	가져옴	dc20166	뉴멕시코
+MEX_103	a0f998d5967d	기계	claude-opus	누에보메히코
 ENG_260	e7a6ca6dd3b6	가져옴	dc20166	먼스터
 ENG_254	566382016e8e	가져옴	dc20166	얼스터
 ENG_273	ff95dc990b94	가져옴	dc20166	웨일스
@@ -10500,14 +10500,14 @@ SPA_487	9a466b2bd447	가져옴	dc20166	카스티야라누에바
 TUR_803	38c7cc5d5950	가져옴	dc20166	남세르비아
 SER_794	2fafd14b8f8b	가져옴	dc20166	북세르비아
 REMOVE_TUR_806	ea3f2d9d8db8	가져옴	dc20166	서마케도니아
-TUR_810	ccb26caf3d3d	가져옴	dc20166	불가리아
+TUR_810	ccb26caf3d3d	기계	claude-opus	쿠제이불가리스탄
 TUR_674	e7050e152c83	가져옴	dc20166	도브루자
 MON_2582	479fb34bdbf4	가져옴	dc20166	몬테네그로
 FRA_458	8dd0fa8e408f	가져옴	dc20166	아키텐
 FRA_442	d751d83dcae2	가져옴	dc20166	푸아투
 FRA_461	bf2ef235eae8	가져옴	dc20166	랑그도크
 FRA_467	41723d215368	가져옴	dc20166	프로방스
-FRA_445	788ad447136f	가져옴	dc20166	리무젱
+FRA_445	788ad447136f	기계	claude-opus	리무쟁
 FRA_420	6cb96445b098	가져옴	dc20166	브르타뉴
 FRA_435	9faa197393ce	가져옴	dc20166	루아르
 FRA_428	059747fd3d99	가져옴	dc20166	부르고뉴
@@ -10542,7 +10542,7 @@ DEN_367	07b5914a8b40	가져옴	dc20166	윌란
 DEN_372	95f863558601	가져옴	dc20166	셸란
 RUS_366	6561cababe4e	가져옴	dc20166	라피
 RUS_340	667c73c195d3	가져옴	dc20166	남핀란드
-RUS_349	db4aa3ac5922	가져옴	dc20166	에스토니아
+RUS_349	db4aa3ac5922	기계	claude-opus	에스틀란트
 RUS_710	62ea17e194d4	가져옴	dc20166	비엘코폴스키에
 RUS_718	33b70b3446ec	가져옴	dc20166	민스크
 RUS_676	29029c2fbd92	가져옴	dc20166	부자크
@@ -10554,33 +10554,33 @@ RUS_1003	0b684cb60937	가져옴	dc20166	노브고로드
 RUS_1006	d398b5e8915b	가져옴	dc20166	프스코프
 RUS_943	5a7439bf8e2f	가져옴	dc20166	스몰렌스크
 RUS_998	fc98027e16e5	가져옴	dc20166	트베리
-RUS_1009	b6dd8ac408f5	가져옴	dc20166	브랸스크
+RUS_1009	b6dd8ac408f5	기계	claude-opus	체르니고프
 RUS_2589	be70836b6a17	가져옴	dc20166	네네치야
-RUS_1026	9b39352a25bb	가져옴	dc20166	페름
+RUS_1026	9b39352a25bb	기계	claude-opus	뱌트카
 RUS_1013	16a20b3d6e4f	가져옴	dc20166	블라디미르
-RUS_1037	0af36d84a8c7	가져옴	dc20166	타타리야
+RUS_1037	0af36d84a8c7	기계	claude-opus	사라토프
 RUS_1041	6c28ac27573f	가져옴	dc20166	아스트라한
 RUS_336	e73bf2a68c07	가져옴	dc20166	북핀란드
 AST_2527	3f57adf2c06c	가져옴	dc20166	키리바티
 AST_801	4bd06ba4fae5	가져옴	dc20166	폴리네시아
-AST_2244	44fcf332e002	가져옴	dc20166	크리스마스 & 코코스제도
+AST_2244	44fcf332e002	검수	claude-opus	크리스마스 및 코코스 제도
 RUS_1104	2ae7a2e8077f	가져옴	dc20166	바쿠
-ENG_2224	8a5e4101cdbd	가져옴	dc20166	대앤틸리스제도
+ENG_2224	8a5e4101cdbd	기계	claude-opus	서인도 제도
 REMOVE_ENG_203	1000f9d1418a	가져옴	dc20166	북카리브제도
-ENG_2228	f20258150ba8	가져옴	dc20166	소앤틸리스제도
+ENG_2228	f20258150ba8	기계	claude-opus	소앤틸리스 제도
 MEX_2138	6bf7497cd3c4	가져옴	dc20166	소노라
 MEX_2146	7e1987008e44	가져옴	dc20166	누에보레온
 MEX_2173	c41869a79c9e	가져옴	dc20166	사카테카스
-MEX_2162	1d5f01bfdf67	가져옴	dc20166	멕시코
+MEX_2162	1d5f01bfdf67	기계	claude-opus	메히코
 MEX_2183	fbbaa8969ff4	가져옴	dc20166	유카탄
 CLM_2251	4c701ccd5009	가져옴	dc20166	안티오키아
-CLM_2247	39c453eabd1e	가져옴	dc20166	쿠디나마르카
+CLM_2247	39c453eabd1e	기계	claude-opus	쿤디나마르카
 CLM_2262	18bebea25f54	가져옴	dc20166	과비아레
 CLM_2256	030eeec07742	가져옴	dc20166	바예델카우카
 VNZ_2234	b64f81da9fb5	가져옴	dc20166	술리아
 VNZ_2265	b5e016461e68	가져옴	dc20166	미란다
 VNZ_2278	8d03845d7d61	가져옴	dc20166	볼리바르
-ENG_1979	fd7ccb17f895	가져옴	dc20166	기아나
+ENG_1979	fd7ccb17f895	기계	claude-opus	과야나
 BRZ_2410	063b2f152fcd	가져옴	dc20166	마라냥
 BRZ_2439	2db8e67bf5a8	가져옴	dc20166	바이아
 BRZ_2246	862e4be872f8	가져옴	dc20166	미나스제라이스
@@ -10588,19 +10588,19 @@ BRZ_2447	03808d90fc91	가져옴	dc20166	히우지자네이루
 BRZ_2306	54e98b12762e	가져옴	dc20166	상파울루
 BRZ_2462	abafc8397549	가져옴	dc20166	파라나
 BRZ_2467	e593b17868eb	가져옴	dc20166	히우그란지두술
-PEU_2291	817408a06265	가져옴	dc20166	카하마르카
+PEU_2291	817408a06265	기계	claude-opus	트루히요
 PEU_2300	e263b90fdf4b	가져옴	dc20166	리마
 PEU_2303	4db416d392c1	가져옴	dc20166	아레키파
 PRG_2343	07adab398d03	가져옴	dc20166	바호파라과이
 BOL_2321	71e1c0010e20	가져옴	dc20166	라파스
-BOL_2317	fbf748090023	가져옴	dc20166	산타크루스
-ARG_2368	42805b15cc57	가져옴	dc20166	후후이
+BOL_2317	fbf748090023	검수	claude-opus	모호스 및 치키토스
+ARG_2368	42805b15cc57	기계	claude-opus	살타
 ARG_2387	8fce1ac4b9d4	가져옴	dc20166	투쿠만
 ARG_2357	92a91029caa3	가져옴	dc20166	코리엔테스
 ARG_2363	eb982466958c	가져옴	dc20166	산타페
 ARG_2355	713a62692f70	가져옴	dc20166	부에노스아이레스
-ARG_2391	7fd99fb8e3f2	가져옴	dc20166	파타고니아셉텐트리오날
-ARG_2398	738701f8814a	가져옴	dc20166	파나고니아메리디오날
+ARG_2391	7fd99fb8e3f2	기계	claude-opus	파타고니아
+ARG_2398	738701f8814a	기계	claude-opus	파타고니아메리디오날
 ENG_43	1ecc65841c0d	가져옴	dc20166	누나부트
 SPA_1463	254f0f6dedbd	가져옴	dc20166	민다나오
 SPA_1455	2243cc65d7a6	가져옴	dc20166	루손

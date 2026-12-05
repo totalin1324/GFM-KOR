@@ -78,7 +78,7 @@ trinket_wage	d5b03b626a66	가져옴	dc20166	최소한의 최저임금
 tut_2b_15	e0700ad21165	가져옴	dc20166	국가의 경제정책에 따라 공장 건설 여부가 달라집니다. 예를 들어 '방임주의' 경제정책을 시행한다면 자본가만이 공장을 지울 수 있습니다. 하지만 현재의 벨기에가 시행하는 경제정책 하에서는 정부와 자본가 모두 공장을 지을 수 있습니다. 공장을 더 짓는 것은 국가 경제를 활성화하는 좋은 방법입니다. 벨기에 왈롱에서 '공장 건설' 버튼을 클릭하세요.
 webster_ashburton_treaty_title	bed198269e17	가져옴	dc20166	웹스터-아슈버튼 조약
 webster_ashburton_treaty_desc	59163cbf3613	가져옴	dc20166	아루스투크 전쟁 이후, 1842년 미국과 영국 사이의 웹스터-아슈버튼 조약은 메인과 뉴브런즈윅 사이를 국경으로 구분하고 오대호 공유 사용을 규제하고, 49번째 경계선을 재확인하고, 대서양의 노예 무역 금지에 대한 상호간의 약속을 요구했습니다.
-SPA_2209	c484b137e2d1	가져옴	dc20166	대앤틸리스제도
+SPA_2209	c484b137e2d1	기계	claude-opus	쿠바
 ENG_203	bad0cbbf6151	가져옴	dc20166	카리브 제도
 PV_CLERGY_SETTING	371817445444	가져옴	dc20166	$SETTING$의 교육비: $VAL$
 PV_CLERGY_TECH	b760a8904377	가져옴	dc20166	기술: $VAL$
@@ -98,8 +98,8 @@ the_vega_expedition_title	73c228654421	가져옴	dc20166	베가 탐험
 the_vega_expedition_desc	4860b3c1f7e7	가져옴	dc20166	1878-80년, 아돌프 에릭 노르덴스키는 오스카 2세의 재정지원을 받아 베가 탐험을 통해 최초로 유라시아 대륙 전체를 성공적으로 일주했습니다. 동북항로의 존재는 적어도 세기 중반부터 확인됐지만 실제로 이 항로를 항해한 사람은 그가 최초였습니다. 1880년 그가 스톡홀름으로 돌아오자 모두가 그를 축하했습니다.
 rhodesia_charter_title	7b6c0fb32dca	가져옴	dc20166	영국 남아프리카회사
 rhodesia_charter_desc	3a5b73eb2b26	가져옴	dc20166	광산의 거장 세실 로즈가 설립한 영국 남아프리카회사는 1889년에 왕실 헌장을 받았습니다. 이 회사는 영국 동인도회사를 본떠서 남아프리카를 추가적으로 착취하려는 목적으로 설립됐습니다. 이전에는 동명의 강을 따라 잠베지라고 알려졌던 이 지방은 나중에 식민지시대 동안 이 지역을 영국의 이익에 맞게 개발한 로즈의 이름을 따 '로디지아'로 개칭됩니다.
-GER_2530	a88a59b36e18	가져옴	dc20166	북 뉴기니a
-AST_2528	3c452b34f7c2	가져옴	dc20166	남 뉴기니
+GER_2530	a88a59b36e18	기계	claude-opus	북뉴기니
+AST_2528	3c452b34f7c2	기계	claude-opus	남뉴기니
 kaiser_wilhelms_land_title	9dd5264b511c	가져옴	dc20166	카이저빌헬름란트
 kaiser_wilhelms_land_desc	23eb893cc860	가져옴	dc20166	독일 황제의 이름을 따서 명명된 '카이저빌헬름란트'는 비스마르크군도 및 기타 태평양군도와 함께 독일의 니우기니 식민지를 구성하는 니우기니(뉴기니)섬 북동부의 독일식 이름입니다. 이 영토는 제1차 세계대전 당시 호주군에게 점령됐고 1975년까지 국제연맹의 위임통치령 지위를 유지했습니다.
 megali_idea_title	4891cb124c2e	가져옴	dc20166	위대한 이상
@@ -150,31 +150,31 @@ REVOLTALLIANCE_5	89dc86c2123d	가져옴	dc20166	그들과의 동맹은 물론, �
 REVOLTALLIANCE_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
 REVOLTALLIANCE_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
 REVOLTALLIANCE_BTN3	8a68d90802fa	가져옴	dc20166	참조
-EGY_1842	8abc95dac475	가져옴	dc20166	다르푸르
+EGY_1842	8abc95dac475	기계	claude-opus	포라
 EGY_1838	01f2a7728897	가져옴	dc20166	코르도판
-EGY_915	8487ecfa8b7c	가져옴	dc20166	레바논
-CHI_2562	f2a7c3e62280	가져옴	dc20166	타이완
+EGY_915	8487ecfa8b7c	기계	claude-opus	루브난
+CHI_2562	f2a7c3e62280	기계	claude-opus	포르모사
 BEL_1977	4b397c7185ae	가져옴	dc20166	바스콩고
 BEL_1987	52eb64e74cef	가져옴	dc20166	카탕가
 BEL_1984	60af63cac422	가져옴	dc20166	카사이
 POR_1999	5d6e09798330	가져옴	dc20166	북앙골라
 ENG_1960	803ea2886007	가져옴	dc20166	북카메룬
 ENG_1868	755bcca5ca33	가져옴	dc20166	소말릴란드
-ENG_2026	b305a8410ebc	가져옴	dc20166	리프트밸리
-ENG_2024	f51a768a7a21	가져옴	dc20166	케냐
+ENG_2026	b305a8410ebc	기계	claude-opus	아이키피아니쿠루마
+ENG_2024	f51a768a7a21	기계	claude-opus	알사힐알샤말리우
 ENG_2019	e92904bce802	가져옴	dc20166	우간다
 FRA_1884	50df2d658581	가져옴	dc20166	시에라리온
 FRA_1893	38fe314107c0	검수	dc20166	윈드워드 해안
 FRA_1788	7c39974f44b2	가져옴	dc20166	감비아
 POR_2006	e3185ca67ab5	가져옴	dc20166	동앙골라
-ALD_1718	d941f13eab64	가져옴	dc20166	동중부사하라
-TRI_1739	0d3171bd2b90	가져옴	dc20166	리비아사막
+ALD_1718	d941f13eab64	기계	claude-opus	사하라
+TRI_1739	0d3171bd2b90	기계	claude-opus	리비아 사막
 EGY_1754	55949d4c1663	가져옴	dc20166	리비아
 FRA_1780	332b9887b81c	가져옴	dc20166	내륙 모리타니
 ENG_2092	a359345b6584	가져옴	dc20166	노던케이프
 ENG_2083	b3a309ade0b5	가져옴	dc20166	나마콸랜드
 ENG_2096	fd6d8bdf584a	가져옴	dc20166	이스턴케이프
-ENG_2087	e4c6cf2e00cf	가져옴	dc20166	케이프
+ENG_2087	e4c6cf2e00cf	기계	claude-opus	케이프 식민지
 BEL_1992	9053fff81506	가져옴	dc20166	에콰퇴르
 FRA_1978	77f256b43643	가져옴	dc20166	콩고
 the_congo_conference_title	9d0a336f4ac7	가져옴	dc20166	콩고 회의 주최

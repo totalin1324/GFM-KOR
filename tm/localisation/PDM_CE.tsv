@@ -82,27 +82,27 @@ NOR_social_liberal	c6956106d9ed	가져옴	dc20166	자유인민당
 POL_social_liberal	877aa7ffba93	가져옴	dc20166	민주당
 ROM_social_liberal	599b6c1c6012	가져옴	dc20166	자유민주당
 SWI_social_liberal	127c49835b7a	가져옴	dc20166	독립자연맹
-RUS_354	6f086beef668	가져옴	dc20166	라트비아
+RUS_354	6f086beef668	기계	claude-opus	리플란트
 RUS_357	8b001cf46dd4	가져옴	dc20166	쿠를란트
 RUS_361	374abf5660dc	가져옴	dc20166	빌나
-FRA_400	0ab2d0d78d76	가져옴	dc20166	샴페인
-FRA_412	583510e94054	가져옴	dc20166	알자스-로렌
+FRA_400	0ab2d0d78d76	기계	claude-opus	파드칼레
+FRA_412	583510e94054	기계	claude-opus	알자스
 FRA_425	e9a67d81936d	가져옴	dc20166	일드프랑스
-FRA_448	6aa1ca0f15b0	가져옴	dc20166	오베르뉴
-FRA_455	abb249f19e67	가져옴	dc20166	르미디
+FRA_448	6aa1ca0f15b0	기계	claude-opus	오베르뉴-리무쟁
+FRA_455	abb249f19e67	기계	claude-opus	미디피레네
 SPA_474	2a227e3587a2	가져옴	dc20166	갈리시아
 SPA_477	64dc5880fcea	가져옴	dc20166	카스티야-레온
-SWI_605	0f9d619ddd95	가져옴	dc20166	서스위스
-AUS_641	5f8188ec3354	가져옴	dc20166	중부 헝가리
-AUS_623	6732764f90e1	가져옴	dc20166	트란스다누비아
-AUS_703	98d5f1b7efc9	가져옴	dc20166	갈리시아-로도메리아
-RUS_707	7a41ab43d25b	가져옴	dc20166	브레스트
+SWI_605	0f9d619ddd95	기계	claude-opus	독일어권 스위스
+AUS_641	5f8188ec3354	기계	claude-opus	미텔웅가른
+AUS_623	6732764f90e1	기계	claude-opus	트란스다누비엔
+AUS_703	98d5f1b7efc9	기계	claude-opus	갈리치엔-로도메리엔
+RUS_707	7a41ab43d25b	기계	claude-opus	수발키
 RUS_936	70922fa51402	가져옴	dc20166	그로드노
 SIC_760	663de5956301	가져옴	dc20166	칼라브리아
-AUS_768	61875a596c09	가져옴	dc20166	슬로베니아
+AUS_768	61875a596c09	기계	claude-opus	크라인
 TUR_824	74687e83344f	가져옴	dc20166	에페이로스
-TUR_828	5a8a92df5dc0	가져옴	dc20166	동 트라키아
-TUR_860	6de1fb5ba7bb	가져옴	dc20166	트라키아
+TUR_828	5a8a92df5dc0	기계	claude-opus	동트라키아
+TUR_860	6de1fb5ba7bb	기계	claude-opus	도우트라키아
 RUS_956	d7660589d90d	가져옴	dc20166	볼히니아
 ENG_1320	3bc7870e432e	가져옴	dc20166	안다만 니코바르 제도
 PROV251	2ca5badcf426	가져옴	dc20166	누크
@@ -147,7 +147,7 @@ PROV628	309b7a70fb7a	가져옴	dc20166	아우시히
 PROV633	d6dea34798ab	기계	claude-opus	프레스부르크
 PROV634	f713db4e623b	가져옴	dc20166	트렌친
 PROV635	12b46ef9a77a	기계	claude-opus	코모른
-AUS_633	e433febb250c	가져옴	dc20166	슬로바키아
+AUS_633	e433febb250c	기계	claude-opus	슬로바카이
 PROV636	4706518d23c3	기계	claude-opus	노이졸
 PROV647	9f0785f217ee	기계	claude-opus	그로스바르다인
 PROV651	a65d248a450a	가져옴	dc20166	서트마르

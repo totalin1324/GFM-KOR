@@ -19,14 +19,14 @@ PROV2407	256db9217963	기계	claude-opus	일랴드브라간사
 PROV2415	ddc4b72e49f6	기계	claude-opus	포르트드타우레그
 PROV2986	e6c0124aab38	가져옴	dc20166	토두스산투스만
 PROV2988	28b9af829109	기계	claude-opus	리오그란덴세 해안
-RUS_968	a7346a2a7c53	가져옴	dc20166	트란스니스트리아
+RUS_968	a7346a2a7c53	기계	claude-opus	포돌리예
 PROV969	fa6fb9d67b96	기계	claude-opus	비르줄라
 RUS_958	520a0976b5ef	가져옴	dc20166	키예프
 PROV958	520a0976b5ef	가져옴	dc20166	키예프
 PROV971	89183cc7bbd1	기계	claude-opus	엘리사베트그라드
 PROV978	12a3dd37437b	가져옴	dc20166	하르코프
 PROV917	224a5dfc6d5a	기계	claude-opus	알쿠드스
-EGY_921	3e97cc45ed05	가져옴	dc20166	팔레스타인
+EGY_921	3e97cc45ed05	기계	claude-opus	필라스틴
 PROV916	f3f9dca88c2b	기계	claude-opus	아카
 PROV918	39daf417da20	가져옴	dc20166	나블루스
 PROV919	6d47d4507e3c	기계	claude-opus	알마즈달
@@ -41,7 +41,7 @@ PROV3643	16eda6d19a71	가져옴	dc20166	라고아 두스 파투스
 PROV3644	6e18256f964e	가져옴	dc20166	콜로니아
 PROV2418	2ad4d4ab0820	가져옴	dc20166	쿠이아바
 BRZ_2416	6620fe3b6e30	가져옴	dc20166	마투그로수
-BRZ_2421	2e292a6e3100	가져옴	dc20166	고이아니아
+BRZ_2421	2e292a6e3100	기계	claude-opus	고이아스
 BRZ_2446_1	e3c6ffeb9ed3	가져옴	dc20166	미나스제라이스
 PROV2428	23cdc13878cb	가져옴	dc20166	파라이바
 PROV3328	6a4a0e9aea27	가져옴	dc20166	창춘
@@ -70,7 +70,7 @@ PROV3657	e3a4be9823d3	가져옴	dc20166	애빙던
 PROV3658	c40a6b147add	가져옴	dc20166	솔리캄스크
 PROV3666	b51b9348373c	가져옴	dc20166	트린다지 에 마르팅 바스
 PROV2401	1002cb971acd	기계	claude-opus	이사나
-AUS_702	3d31631a0522	가져옴	dc20166	서갈리치아
+AUS_702	3d31631a0522	기계	claude-opus	베스트갈리치엔
 RGS	168f2bb7a9cf	가져옴	dc20166	리오그란데 공화국
 DES_theocracy	0b97935522e0	가져옴	dc20166	시온 신정민주국
 RGS_absolute_monarchy	e1d976c37425	가져옴	dc20166	히우그란지 왕국

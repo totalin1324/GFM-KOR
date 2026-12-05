@@ -2,37 +2,37 @@ key	hash	status	source	ko
 east_indies	449b8c736423	가져옴	dc20166	동인도
 AUS_628	bc2b3516bbad	가져옴	dc20166	주데텐란트
 RUS_945	6b3cd6f4d765	가져옴	dc20166	비텝스크
-RUS_947	7d2d5a34bc45	가져옴	dc20166	오르샤
-RUS_964	d0583b3fad39	가져옴	dc20166	크림
-RUS_977	3b401a6525d7	가져옴	dc20166	쿠르스크
-RUS_978	12a3dd37437b	가져옴	dc20166	하르키우
-RUS_979	6440144ebe14	가져옴	dc20166	로스토프
-RUS_981	5b9f921e868a	가져옴	dc20166	아르항겔스크
-RUS_990	8c8468030b02	가져옴	dc20166	갈리치
+RUS_947	7d2d5a34bc45	기계	claude-opus	고멜
+RUS_964	d0583b3fad39	기계	claude-opus	타우리다
+RUS_977	3b401a6525d7	기계	claude-opus	보로네시
+RUS_978	12a3dd37437b	기계	claude-opus	하리코프
+RUS_979	6440144ebe14	기계	claude-opus	돈
+RUS_981	5b9f921e868a	기계	claude-opus	포모리예
+RUS_990	8c8468030b02	기계	claude-opus	코스트로마
 RUS_1016	8d87b89da4d3	가져옴	dc20166	세베리아
-RUS_1020	e85e535bc19b	가져옴	dc20166	카잔
+RUS_1020	e85e535bc19b	기계	claude-opus	니즈고로드
 RUS_1044	3bb55a40ff8a	가져옴	dc20166	오렌부르크
 RUS_1034	f6b8e61f50f8	가져옴	dc20166	사마라
 RUS_1039	0af36d84a8c7	가져옴	dc20166	사라토프
 RUS_1060	f6b8e61f50f8	가져옴	dc20166	사마라
-ABU_1162	763cf41364ce	가져옴	dc20166	아부다비
-YEM_1178	ac33d641f4c9	가져옴	dc20166	사나
+ABU_1162	763cf41364ce	기계	claude-opus	알헤제르
+YEM_1178	ac33d641f4c9	기계	claude-opus	예멘
 ENG_1304	4d014ece65b2	가져옴	dc20166	마드라스
-NET_1398	b3eda8d527c9	가져옴	dc20166	수마트라
-NET_1401	c2b03dd0fa30	가져옴	dc20166	시악
+NET_1398	b3eda8d527c9	기계	claude-opus	남수마트라
+NET_1401	c2b03dd0fa30	기계	claude-opus	동수마트라
 ATJ_1405	625480ada07f	가져옴	dc20166	아체
-SAK_1406	f07d9833d40f	가져옴	dc20166	북부 수마트라
-PAG_1408	7ca4850f4e55	가져옴	dc20166	서부 수마트라
+SAK_1406	f07d9833d40f	기계	claude-opus	북수마트라
+PAG_1408	7ca4850f4e55	기계	claude-opus	서수마트라
 YEM_1412	4585e3ff38b4	가져옴	dc20166	아덴
 NET_1415	96edc22f21a3	가져옴	dc20166	중부 자바
 NET_1416	74c93ed837d0	가져옴	dc20166	토후국령
-NET_1422	af5e608dda60	가져옴	dc20166	남부 보르네오
-BAL_1438	6b0256fb922c	가져옴	dc20166	순다
+NET_1422	af5e608dda60	기계	claude-opus	남보르네오
+BAL_1438	6b0256fb922c	기계	claude-opus	순다 제도
 NET_1451	4a3bdc9375ef	가져옴	dc20166	서뉴기니
-MOR_1694	024679ff31dd	가져옴	dc20166	아가디르
+MOR_1694	024679ff31dd	기계	claude-opus	타필랄트
 ENG_1721	c926cf5fbc25	가져옴	dc20166	코로만델 해안
 ENG_1819	6c6b1b2b3ecc	가져옴	dc20166	차드
-ENG_1825	5d3d038a8949	가져옴	dc20166	차드
+ENG_1825	5d3d038a8949	기계	claude-opus	카넴
 FRA_2406	1c1ec4b9c516	가져옴	dc20166	데솔레이션 제도
 PROV629	15ecbe702603	기계	claude-opus	타하우
 PROV630	faccfa86128a	기계	claude-opus	크루마우
@@ -153,7 +153,7 @@ PROV1972	0b7eaa58f603	기계	claude-opus	음퐁웨
 PROV2244	06dc26b59788	기계	claude-opus	코코스 제도
 PROV2564	726dd8f94ce3	기계	claude-opus	라키야아르바인
 PROV2586	b1327ec16a77	기계	claude-opus	라이다
-NEJ_1157	f960eb54db56	가져옴	dc20166	네지드
+NEJ_1157	f960eb54db56	기계	claude-opus	루브알할리
 PROV2609	1adfa4d20ded	가져옴	dc20166	아라완
 PROV2619	1c2685ac147d	기계	claude-opus	사시르
 PROV2622	b4d44e6cde27	기계	claude-opus	바르르뒤크
