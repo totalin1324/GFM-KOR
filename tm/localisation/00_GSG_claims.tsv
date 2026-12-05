@@ -1,7 +1,7 @@
 key	hash	status	source	ko
-greater_banat_title	7d44f12146fb	가져옴	dc20166	대(大) 바나트
+greater_banat_title	7d44f12146fb	검수	dc20166	대바나트
 greater_banat_desc	6b8f9c776b38	가져옴	dc20166	이 지역의 독일 마을과 도시들이 이제 독일의 통제를 벗어났으니 모두의 이익을 위해 바나트와 통합하는 것이 최선일 것이다.
-greater_yugo_title	b0e89f1c0877	가져옴	dc20166	대(大) 유고슬라비아
+greater_yugo_title	b0e89f1c0877	검수	dc20166	대유고슬라비아
 greater_yugo_desc	959c3d02292a	가져옴	dc20166	유고슬라비아는 아직 남슬라브족의 모든 땅을 포괄하지 못했다. 국민의 복리를 위해 이 땅들을 찾아 되찾아야 한다.
 persian_border_dispute_title	0519ae9ae745	가져옴	dc20166	페르시아 국경 분쟁
 persian_border_dispute_desc	24c7e18a9c77	가져옴	dc20166	후제스탄 땅은 너무 오랫동안 페르시아의 지배를 받아왔다! 이제 우리의 권리를 주장하고 우리 땅을 되찾을 때다!
@@ -9,7 +9,7 @@ kurdish_diaspora_title	df8754e4f792	가져옴	dc20166	쿠르드 디아스포라
 kurdish_diaspora_desc	7d99248310d2	가져옴	dc20166	우리 쿠르드 형제들이 자유를 외치고 있다. 그들을 우리 국가로 받아들여 우리 곁으로 돌아오게 해야 한다.
 claim_bulgarian_lands_title	dca39b2ada24	가져옴	dc20166	불가리아 영토 회복
 claim_bulgarian_lands_desc	019e9dc397f8	가져옴	dc20166	열강들은 불가리아가 모든 불가리아 민족을 통치할 운명을 부정했다. 그들에게 도전하여 우리가 마땅히 누려야 할 대불가리아를 건설하자!
-claim_greater_bosnia_title	919130b3617c	가져옴	dc20166	대(大) 보스니아 요구
+claim_greater_bosnia_title	919130b3617c	검수	dc20166	대보스니아 요구
 claim_greater_bosnia_desc	5f97088bbe7f	가져옴	dc20166	열강들은 보스니아가 모든 보스니아크 민족을 통치할 운명을 부정했다. 그들에게 도전하여 세르비아인을 몰아내고 대보스니아를 건설하자!
 claim_slovene_lands_title	4795873b68ec	가져옴	dc20166	슬로베니아 영토 회복
 claim_slovene_lands_desc	5d4154efd277	가져옴	dc20166	트리에스테와 클라겐푸르트의 슬로베니아 지방은 너무 오랫동안 외세의 지배를 받아왔다. 우리 땅을 되찾자!
@@ -19,7 +19,7 @@ restore_khmer_empire_title	cad1a30608ba	가져옴	dc20166	크메르 제국 복�
 restore_khmer_empire_desc	a184b092d917	가져옴	dc20166	크메르 제국은 한때 남아시아에서 가장 위대했다. 옛 땅을 되찾아 서방 열강에 맞설 제국을 건설하자.
 claim_greater_armenia_title	27f251fec832	가져옴	dc20166	아르메니아 고원 재통합
 claim_greater_armenia_desc	b18eaee80011	가져옴	dc20166	아르메니아는 서쪽 땅에 정당한 권리를 가지고 있다. 이 권리를 주장하고 터키인과 싸워 아다나의 형제들과 단결해야 한다.
-tibetan_empire_title	6edf84499436	가져옴	dc20166	대(大) 티베트 요구
+tibetan_empire_title	6edf84499436	검수	dc20166	대티베트 요구
 tibetan_empire_desc	6f6febf92399	가져옴	dc20166	티베트 제국은 한때 광대한 땅을 다스렸으나 야만인들에게 빼앗겼다. 티베트 민족은 여전히 이 땅에 살고 있으며, 이제 역사의 땅을 되찾을 때가 왔다.
 claim_greater_pontus_title	1f2a3ceb7c10	가져옴	dc20166	세바스토폴 요구
 claim_greater_pontus_desc	ca173480360b	가져옴	dc20166	세바스토폴은 정당한 폰티아 땅이다. 수세기 전 점령한 자들로부터 되찾아야 한다.
@@ -37,7 +37,7 @@ claim_republican_borders_title	f149554b5bb6	가져옴	dc20166	역사적 영토 �
 claim_republican_borders_desc	b2eb477b07a1	가져옴	dc20166	오스트리아로부터 자유를 되찾은 이후 우리 국민은 점점 군사화되었고, 캄포포르미오 조약으로 잃은 지방을 되찾으려는 요구가 무시할 수 없을 정도로 커졌다. 지중해에서 우리의 위상을 되찾을 때다.
 claim_kingdom_of_leon_title	b8e2f9c720ee	가져옴	dc20166	레온 왕국
 claim_kingdom_of_leon_desc	93102a77cfdf	가져옴	dc20166	수세기 만에 레온 민족이 카스티야의 지배에서 벗어났다. 이를 기념하는 가장 좋은 방법은 이베리아 반도의 옛 영토를 되찾는 것이다.
-claim_the_highlands_title	ca5cd4d38ca0	가져옴	dc20166	대(大) 아시리아
+claim_the_highlands_title	ca5cd4d38ca0	검수	dc20166	대아시리아
 claim_the_highlands_desc	848d5fde7c69	가져옴	dc20166	수천 년 만에 아시리아 민족이 자신들의 국가를 갖게 되었다. 신의 영광을 위해 모든 민족을 아우르는 국가로 확장하자!
 alaskan_nationalism_title	987464a51f5b	가져옴	dc20166	알래스카 확장
 alaskan_nationalism_desc	7f3acbaf05dc	가져옴	dc20166	자유 알래스카의 국경을 확장해야 합니다. 우리 국민은 작은 식민지에서 얼어 죽고 굶주리고 있으니, 유일한 합리적 선택은 남쪽으로 이동하는 것입니다.

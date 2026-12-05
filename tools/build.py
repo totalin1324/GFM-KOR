@@ -24,6 +24,12 @@ folded = collections.Counter()   # (원래, 바뀐) → 개수
 leftover = collections.Counter()  # 영어 쪽에 남은 비 ASCII 글자
 bad = collections.Counter()       # CP949·cp1252 둘 다 안 되는 글자 → '?'
 report = []
+# 결정 6: 로딩 화면 문구는 exe가 시스템 글꼴로 그려 한글이 깨지므로 tm에 있어도 영어로 둔다
+LOADING_EN = {('text.csv', k) for k in (
+    'ADAPTING_HISTORY CREATE_WAVES CREATING_BORDERS CREATING_CHKSUM CREATING_PROVINCE CREATING_RIVERS '
+    'CREATING_TEXTS CREATING_THE_WORLD INIT_MAP_LOGIC LOADING_DATABASES LOADING_DATABASES2 LOADING_GUI_DEF '
+    'LOADING_HISTORY LOADING_MAP_SPRITES LOADING_SOUNDS LOAD_EVENTS LOAD_FLAGS LOAD_GFX MAP_PROPERLY_INIT').split()}
+LOADING_EN.add(('darkness.csv', 'EXECUTING_HISTORY'))
 
 
 def enc(s):
@@ -71,6 +77,8 @@ tm, hashes = {}, {}
 for p in glob.glob(os.path.join(TM, 'localisation', '*.tsv')):
     name = os.path.basename(p)[:-4] + '.csv'
     for r in read_tm(p):
+        if (name, r['key']) in LOADING_EN:
+            continue
         tm[(name, r['key'])] = r['ko']
         hashes[(name, r['key'])] = r['hash']
 missing = [k for k in tm if k not in targets]

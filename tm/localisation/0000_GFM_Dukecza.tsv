@@ -91,8 +91,6 @@ RGS_reactionary	c8a8d3107e8e	가져옴	dc20166	리오그란데 공화당
 RGS_radical	18621bfb5a3d	가져옴	dc20166	해방당
 RGS_fascist	9a30a63d6207	가져옴	dc20166	팜파스당
 SAC	292212b3c3ed	가져옴	dc20166	산타카타리나
-SAC_democracy	cfd7e31f1cd3	가져옴	dc20166	?궓?븘硫붾━移? ?뿰諛⑷뎅
-SAC_ADJ	9b6c730cf39a	가져옴	dc20166	?궓?븘硫붾━移대졊
 MAR	9cd528ae09e5	가져옴	dc20166	마라냥
 MAR_ADJ	4b25d105f2aa	가져옴	dc20166	마라냥령
 AMZ	760b771227c2	가져옴	dc20166	아마조나스
@@ -349,3 +347,5 @@ EVTDESC1500002	624d2b7480b2	가져옴	dc20166	오늘 외무부로부터 불행�
 EVT1500002OPTA	1cd42f0be1e0	가져옴	dc20166	우리는 문화적으로 유럽의 국가이며, 어떤 방식으로든 우리만의 식민지를 가질 것이다.
 UK_reclaim_ireland_title	d31592a8f96c	가져옴	dc20166	아일랜드 수복
 UK_reclaim_ireland_desc	de77a73e79eb	가져옴	dc20166	왕관 연합 이후, 우리 영국인들은 이 섬들에 평화와 질서, 정의를 가져오는 것이 신성한 명령임을 인지해 왔습니다. 아일랜드가 부당하게 우리 국가로부터 분리되고 이 거짓된 분단이 우리에게 굴욕을 안겨주었음에도, 우리는 아일랜드인들에 대한 의무를 잊지 않았습니다. 이제 힘을 회복했으니 1800년의 연합을 복원합시다. 대영제국과 아일랜드가 영원히 하나가 되는 것은 우리의 운명입니다.
+SAC_democracy	cfd7e31f1cd3	기계	claude-opus	카타리넨시 공화국
+SAC_ADJ	9b6c730cf39a	기계	claude-opus	카타리넨시
