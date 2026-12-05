@@ -14,7 +14,7 @@
   - 바뀐 줄 전부 읽고 손 수정 약 40줄(NEPU "원소" 오역, Ming→"명령"→명나라령, 급진주의파→급진파 등)
   - **최종 제안 `sources/countries_final.tsv`**(5,623행 중 2,200 변경). `sources/`는 git 제외지만 지워지지 않음. 중간 결과 `countries_prev/countries/countries2/countries3_nf.tsv`
 - 외교 창 제목 3개: 문장 조각 아님. 대신 같은 버튼 이름이 창마다 다름(통일 제안, 답 대기)
-- 이 마무리 커밋: `country_names.py`(키 고르기·규칙), status 갱신
+- `fab6053`: `country_names.py`(키 고르기·규칙), status·HANDOFF 갱신
 
 ## 막힌 곳
 - 디시 키 대소문자 구분(43개 그룹), 세션 3 튕김 원인, 로비 `?플레이어?` 원인 미확인
