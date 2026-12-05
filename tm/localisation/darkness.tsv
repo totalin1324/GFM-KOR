@@ -197,9 +197,9 @@ CHI_1476	d0ba3c654026	가져옴	dc20166	강소
 CHI_1539	019adcce91ec	가져옴	dc20166	소주
 CHI_1553	4d57ddf29123	가져옴	dc20166	만주
 CHI_1086	7abd6157cb00	가져옴	dc20166	사할린
-KOR_1635	12f1efc9dca0	기계	claude-opus	부산
-KOR_1627	9df7433a1542	기계	claude-opus	함흥
-KOR_1619	10df5385dd6e	기계	claude-opus	평양
+KOR_1635	12f1efc9dca0	검수	claude-opus	경상-강원
+KOR_1627	9df7433a1542	검수	claude-opus	함경
+KOR_1619	10df5385dd6e	검수	claude-opus	평안-황해
 RUS_2685	327a2b8cad2b	기계	claude-opus	페름
 RUS_1064	4c3821a7406d	가져옴	dc20166	토볼스크
 RUS_1469	c01a32b37065	가져옴	dc20166	톰스크
