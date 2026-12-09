@@ -25,3 +25,5 @@
 - 이름 판정 대상은 키 모양이 아니라 게임 정의 파일(`common/countries.txt` 태그, `governments.txt` 정부 형태, `common/countries/*.txt` 정당 name)로 고른다(세션 12: 키 모양만 보다 디시전 제목 약 900개가 섞이고 정당 `_2` 키를 놓침)
 - 게임 폴더 덮어쓰기 뒤 확인은 `rsync --dry-run`이 아니라 `cmp`로 내용 비교한다(`/mnt/c`는 권한 차이 `.f...p` 때문에 전 파일이 다르게 나옴. 세션 13)
 - 이름 판정 `--apply` 뒤, 사용자가 직접 정한 줄은 status `검수`로 바꾼다(`--apply`는 전부 `기계`로 써서 2차 검토가 다시 고칠 수 있음)
+- GFM 갱신(pull) 뒤 원본에서 지워지거나 다른 파일로 옮겨 간 키는 옛 파일의 저장소 줄을 지운다. 남아 있으면 `build.py` 검사에서 멈춘다(세션 14: `SCA_colonial_company_4`가 `00000_Naimakka`→`Colonial_country_names`)
+- 갱신분만 2차 검토할 때는 새 줄만 담은 임시 TSV로 `review.py --tm <임시> --out <임시>`를 돌린다. 그냥 돌리면 파일의 `기계` 줄 전부를 검토하고 `tm/flags.tsv`의 그 파일 검토 줄을 갈아 쓴다
