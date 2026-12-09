@@ -299,3 +299,10 @@ NORMAL_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_PER_RUS	9f036cf33d86	기계	claude-op
 AGRESSION_CUT_DOWN_TO_SIZE_NO_INFAMY_WAR_NAME_PER_RUS	9f036cf33d86	기계	claude-opus	$ORDER$러시아-페르시아 전쟁
 NORMAL_WAR_CONQUEST_ANY_NAME_PER_QAS	8d5b0383f18d	기계	claude-opus	$ORDER$아가 칸 반란
 AGRESSION_WAR_CONQUEST_ANY_NAME_PER_QAS	8d5b0383f18d	기계	claude-opus	$ORDER$아가 칸 반란
+crimean_war_cb_	18049d69f606	기계	claude-opus	크림 전쟁
+crimean_war_cb_setup	61d99550df5a	기계	claude-opus	동방 문제의 전개
+crimean_war_cb_short	61d99550df5a	기계	claude-opus	동방 문제의 전개
+NORMAL_CRIMEAN_WAR_NAME	2eab6abf6cc4	기계	claude-opus	$ORDER$크림 전쟁
+AGRESSION_CRIMEAN_WAR_NAME	2eab6abf6cc4	기계	claude-opus	$ORDER$크림 전쟁
+NORMAL_CRIMEAN_WAR_NAME_RUS_TUR	18049d69f606	기계	claude-opus	크림 전쟁
+AGRESSION_CRIMEAN_WAR_NAME_RUS_TUR	18049d69f606	기계	claude-opus	크림 전쟁

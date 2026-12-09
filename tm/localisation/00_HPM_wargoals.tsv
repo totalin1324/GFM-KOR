@@ -442,3 +442,5 @@ steal_puppet_no_infamy	bbb7647c4a4c	기계	claude-opus	괴뢰국 탈취
 steal_puppet_no_infamy_short	cc0870ee9317	기계	claude-opus	$THIRD$ 괴뢰국화
 steal_puppet_no_infamy_desc	2e5637234a98	기계	claude-opus	제3국의 §Y괴뢰국§W을 빼앗아 우리의 괴뢰국으로 만듭니다.
 steal_puppet_no_infamy_setup	334d3fec0447	기계	claude-opus	$THIRD$이(가) $ACTOR$의 괴뢰국이 됩니다.
+NORMAL_WAR_RELEASE_PUPPET_NAME_RUS_TUR	169abaf0f757	기계	claude-opus	왈라키아 전쟁
+AGRESSION_WAR_RELEASE_PUPPET_NAME_RUS_TUR	169abaf0f757	기계	claude-opus	왈라키아 전쟁
