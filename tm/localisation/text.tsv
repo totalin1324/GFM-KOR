@@ -586,7 +586,7 @@ MON	479fb34bdbf4	가져옴	dc20166	몬테네그로
 ROM	d6b897fd145a	가져옴	dc20166	루마니아
 SER	6d31bf00d7ed	가져옴	dc20166	세르비아
 WAL	305dfb665a6c	가져옴	dc20166	왈라키아
-SWI	77dcd849e550	가져옴	dc20166	헬베티아
+SWI	77dcd849e550	기계	claude-opus	스위스
 SLO	d1aa0503612a	가져옴	dc20166	슬로베니아
 AUS	593905b31972	가져옴	dc20166	오스트리아
 DZG	063338950cea	가져옴	dc20166	단치히
@@ -623,7 +623,7 @@ ITA	ad79ef0f076d	가져옴	dc20166	이탈리아
 LOM	8776ebbe644e	가져옴	dc20166	롬바르디아
 PAR	a0db215a25d9	가져옴	dc20166	파르마
 MOD	d2ead2bd52fe	가져옴	dc20166	모데나
-SAR	db9725c2f0ab	가져옴	dc20166	샤르데냐-피에몬테
+SAR	db9725c2f0ab	기계	claude-opus	사르데냐-피에몬테
 SIC	859cc068a6dc	가져옴	dc20166	양시칠리아
 TUS	2685d20a0e6a	가져옴	dc20166	토스카나
 VEN	ecc96904d5dc	가져옴	dc20166	베네치아
@@ -634,20 +634,20 @@ SCA	a100b8f9a462	가져옴	dc20166	스칸디나비아
 SWE	72ddd2b619af	가져옴	dc20166	스웨덴
 BEL	5cb4c9d82817	가져옴	dc20166	벨기에
 CAT	3639b790ffd9	가져옴	dc20166	카탈루냐
-ENG	3a81089e781b	가져옴	dc20166	대브리튼 연합왕국
+ENG	3a81089e781b	기계	claude-opus	영국
 FLA	daac9c50ff7f	가져옴	dc20166	플란데런
-WLL	6622f958621c	가져옴	dc20166	왈롱
+WLL	6622f958621c	기계	claude-opus	왈로니아
 FRA	e3772ac4b4db	가져옴	dc20166	프랑스
 IRE	eb2131ece0ef	가져옴	dc20166	아일랜드
 POR	a495190bcc2e	가져옴	dc20166	포르투갈
 SCO	e2ff49d5209a	가져옴	dc20166	스코틀랜드
-SPA	20a8df9b7603	가져옴	dc20166	에스파냐
+SPA	20a8df9b7603	기계	claude-opus	스페인
 NEJ	94930a6aad78	가져옴	dc20166	네지드
 AFG	c69153687791	가져옴	dc20166	아프가니스탄
 EGY	1c39abf68e93	가져옴	dc20166	이집트
-KHI	b487360f3433	가져옴	dc20166	키바
+KHI	b487360f3433	기계	claude-opus	히바
 BUK	bbfc40049feb	가져옴	dc20166	부하라
-KOK	976a9b0951db	가져옴	dc20166	코칸드
+KOK	976a9b0951db	기계	claude-opus	코칸트
 OMA	c14c36dffca6	가져옴	dc20166	오만
 YEM	ac33d641f4c9	가져옴	dc20166	예멘
 TRA	f920e61ea99e	가져옴	dc20166	트라방코르
@@ -667,7 +667,7 @@ JOD	a2c54f0e3ab7	가져옴	dc20166	조드푸르
 KUT	5086f5a1dd41	기계	claude-opus	쿠치
 MAK	f447d5ac1168	가져옴	dc20166	마크란
 JAS	4c3ef50ed34c	가져옴	dc20166	자이살메르
-BIK	396b56bc38e3	가져옴	dc20166	바이카네르
+BIK	396b56bc38e3	기계	claude-opus	비카네르
 PAN	1c382a94c515	가져옴	dc20166	번자브
 SHI	db3f3b8e94b9	가져옴	dc20166	심라
 LAD	fb719f9afccd	가져옴	dc20166	라다크
@@ -679,7 +679,7 @@ ETH	3d91f7631ba8	가져옴	dc20166	에티오피아
 LIB	1ed5dd9d833f	가져옴	dc20166	라이베리아
 REMOVE_ALD	8b3b1fb5cd7e	가져옴	dc20166	알제리
 MOR	32e087f099be	가져옴	dc20166	모로코
-TRI	55949d4c1663	가져옴	dc20166	트리폴리
+TRI	55949d4c1663	기계	claude-opus	리비아
 SOK	d2458f0d740f	가져옴	dc20166	소코토
 ZUL	ea200453e7bf	가져옴	dc20166	줄루
 MAD	f92bcb6a06d2	가져옴	dc20166	마다가스카르
@@ -699,16 +699,16 @@ COL	2a96c45109d0	가져옴	dc20166	컬럼비아
 NEN	73973b9cdfa0	가져옴	dc20166	뉴잉글랜드
 MEX	41937b20fbe8	가져옴	dc20166	멕시코
 CUB	c484b137e2d1	가져옴	dc20166	쿠바
-DOM	8a4bf12e17b2	가져옴	dc20166	도미니카
+DOM	8a4bf12e17b2	기계	claude-opus	도미니카 공화국
 PNM	1e36b31e7882	가져옴	dc20166	파나마
 HON	5aa588714ab4	가져옴	dc20166	온두라스
 ELS	259a6e935b84	가져옴	dc20166	엘살바도르
 GUA	11760e1aac43	가져옴	dc20166	과테말라
-NIC	4812648c8a89	가져옴	dc20166	니카과라
+NIC	4812648c8a89	기계	claude-opus	니카라과
 COS	1bf429f94068	가져옴	dc20166	코스타리카
-DES	04f0f87cdf30	가져옴	dc20166	데저트
+DES	04f0f87cdf30	기계	claude-opus	디저렛
 QUE	51603eda8781	가져옴	dc20166	퀘벡
-MTC	8d9c33a8d87f	가져옴	dc20166	메티스
+MTC	8d9c33a8d87f	기계	claude-opus	메티스 연합
 VNZ	9d4ac43d5e24	가져옴	dc20166	베네수엘라
 BRZ	37497aa5a227	가져옴	dc20166	브라질
 URU	66b98924b384	가져옴	dc20166	우루과이
@@ -733,8 +733,8 @@ MEI	915b87aaa4ba	가져옴	dc20166	작센-마이닝겐
 CRE	a667bb9f4c9c	가져옴	dc20166	크레타
 TRE	c9192d1a59fd	가져옴	dc20166	트리에스테
 ARM	5f4599daa341	가져옴	dc20166	아르메니아
-GEO	9113c6c0c1f9	가져옴	dc20166	그루지야
-MUG	2ff0fb1892a2	가져옴	dc20166	무굴
+GEO	9113c6c0c1f9	기계	claude-opus	조지아
+MUG	2ff0fb1892a2	기계	claude-opus	무굴리스탄
 LUC	ebeb116aafc0	가져옴	dc20166	루카
 KUK	deaf401d123e	가져옴	dc20166	오스트리아-헝가리
 KUK_ADJ	92e0e6d15654	가져옴	dc20166	오스트리아-헝가리령
@@ -768,8 +768,8 @@ ROM_ADJ	cfd5233f6c25	가져옴	dc20166	루마니아령
 SLV_ADJ	d6a8b06eb489	가져옴	dc20166	슬로바키아령
 SLO_ADJ	0cd368bf67c2	가져옴	dc20166	슬로베니아령
 SWI_ADJ	a70b4a6ed7a0	가져옴	dc20166	스위스령
-POR_ADJ	23882c575954	가져옴	dc20166	포르투갈
-SPA_ADJ	8df7f1b361b2	가져옴	dc20166	에스파냐령
+POR_ADJ	23882c575954	기계	claude-opus	포르투갈령
+SPA_ADJ	8df7f1b361b2	기계	claude-opus	스페인령
 ALB_ADJ	d71c45b3d8a8	가져옴	dc20166	알바니아령
 BOS_ADJ	71d67418f341	가져옴	dc20166	보스니아령
 BUL_ADJ	cebed7688a5b	가져옴	dc20166	불가리아령
@@ -779,7 +779,7 @@ SER_ADJ	f0a26eae9171	가져옴	dc20166	세르비아령
 UKR_ADJ	515451058797	가져옴	dc20166	우크라이나령
 AFG_ADJ	ece937a7c81a	가져옴	dc20166	아프가니스탄령
 ARM_ADJ	1a0d21145500	가져옴	dc20166	아르메니아령
-GEO_ADJ	aca441ddd2e8	가져옴	dc20166	그루지야령
+GEO_ADJ	aca441ddd2e8	기계	claude-opus	조지아령
 OMA_ADJ	d7cf9149936e	가져옴	dc20166	오만령
 YEM_ADJ	4c70ea1b1ad9	가져옴	dc20166	예멘령
 CHI_ADJ	15dc18865567	가져옴	dc20166	중국령
@@ -801,10 +801,10 @@ CAN_ADJ	5672ecfe65e7	가져옴	dc20166	캐나다령
 CSA_ADJ	51c4d9e2e8c2	가져옴	dc20166	남부맹방령
 CUB_ADJ	a3982f479c49	가져옴	dc20166	쿠바령
 COS_ADJ	e8b7ac69555b	가져옴	dc20166	코스타리카령
-DOM_ADJ	6879492c5128	가져옴	dc20166	도미니카려령
+DOM_ADJ	6879492c5128	기계	claude-opus	도미니카령
 GUA_ADJ	e56de6bb78bd	가져옴	dc20166	과테말라령
 HON_ADJ	194a07338469	가져옴	dc20166	온두라스령
-NIC_ADJ	41fde755b935	가져옴	dc20166	니카과라령
+NIC_ADJ	41fde755b935	기계	claude-opus	니카라과령
 PNM_ADJ	b454867788f9	가져옴	dc20166	파나마령
 ELS_ADJ	70d81f40eded	가져옴	dc20166	엘살바도르령
 ARG_ADJ	837b89b8ac39	가져옴	dc20166	아르헨티나령
@@ -813,7 +813,7 @@ BRZ_ADJ	4de2a3b8f628	가져옴	dc20166	브라질령
 CHL_ADJ	d8337df1b892	가져옴	dc20166	칠레령
 CLM_ADJ	6d3a6b0736ab	가져옴	dc20166	콜롬비아령
 ECU_ADJ	85fa87cde847	가져옴	dc20166	에콰도르령
-MEX_ADJ	a6fa784420a4	가져옴	dc20166	켁시코령
+MEX_ADJ	a6fa784420a4	기계	claude-opus	멕시코령
 PRG_ADJ	310076ac00f6	가져옴	dc20166	파라과이령
 PEU_ADJ	2e5358e5a163	가져옴	dc20166	페루령
 TEX_ADJ	5921ebf56a4a	가져옴	dc20166	텍사스령
@@ -837,39 +837,39 @@ MOL_ADJ	981fb1a731db	가져옴	dc20166	몰다비아령
 WAL_ADJ	d3e5908fc271	가져옴	dc20166	왈라키아령
 DAI_ADJ	1d6b8a691f0d	가져옴	dc20166	베트남령
 COL_ADJ	cca961192cdf	가져옴	dc20166	컬럼비아령
-WIA_ADJ	511fa8740288	가져옴	dc20166	위앙짱령
-ZUL_ADJ	ea200453e7bf	가져옴	dc20166	툴루령
+WIA_ADJ	511fa8740288	기계	claude-opus	비엔티안령
+ZUL_ADJ	ea200453e7bf	기계	claude-opus	줄루령
 HAN_ADJ	626c1deec398	가져옴	dc20166	하노버령
-HES_ADJ	ad083f635c14	가져옴	dc20166	헤센-다름슈타트령
+HES_ADJ	ad083f635c14	기계	claude-opus	헤센령
 OLD_ADJ	91a120eb212b	가져옴	dc20166	올덴부르크령
 MOD_ADJ	fe61f30c88be	가져옴	dc20166	모데나령
-COB_ADJ	2beb7c4af9be	가져옴	dc20166	작센-코부르크-고타령
-MEI_ADJ	2beb7c4af9be	가져옴	dc20166	작센-마이닝겐
-WEI_ADJ	2beb7c4af9be	가져옴	dc20166	작센-바이마르령
+COB_ADJ	2beb7c4af9be	기계	claude-opus	작센령
+MEI_ADJ	2beb7c4af9be	기계	claude-opus	작센령
+WEI_ADJ	2beb7c4af9be	기계	claude-opus	작센령
 SAX_ADJ	2beb7c4af9be	가져옴	dc20166	작센령
-BOH_ADJ	f62650eeabb9	가져옴	dc20166	보헤미아-모라비아령
+BOH_ADJ	f62650eeabb9	기계	claude-opus	보헤미아령
 VEN_ADJ	6bf072581118	가져옴	dc20166	베네치아령
-LOM_ADJ	97e64812c7fc	가져옴	dc20166	롬바르디아려령
+LOM_ADJ	97e64812c7fc	기계	claude-opus	롬바르디아령
 HEK_ADJ	ad083f635c14	가져옴	dc20166	헤센령
 MEC_ADJ	50b36fb33428	가져옴	dc20166	메클렌부르크령
-NGF_ADJ	003460182e8d	가져옴	dc20166	남독일령
-WUR_ADJ	2a70ef66d1d9	가져옴	dc20166	뷔르템부르크령
+NGF_ADJ	003460182e8d	기계	claude-opus	북독일령
+WUR_ADJ	2a70ef66d1d9	기계	claude-opus	뷔르템베르크령
 ANH_ADJ	5372780c1eab	가져옴	dc20166	안할트령
 AWA_ADJ	d4f53661ed6e	가져옴	dc20166	아와드령
 BAS_ADJ	d7011d968923	가져옴	dc20166	바스타르령
 BHO_ADJ	5bdfda5cff37	가져옴	dc20166	보팔령
-BIK_ADJ	3732b84d062c	가져옴	dc20166	바이카네르령
+BIK_ADJ	3732b84d062c	기계	claude-opus	비카네르령
 BRE_ADJ	8e699fcc8f8c	가져옴	dc20166	브레멘령
 BUK_ADJ	1036ce1fd5fa	가져옴	dc20166	부하라령
 BUN_ADJ	082188c08c6f	가져옴	dc20166	분델칸드령
-DES_ADJ	58dcd30eece0	가져옴	dc20166	데저트령
-FRM_ADJ	6cb68f819ac3	가져옴	dc20166	프랑크푸르트암마인령
+DES_ADJ	58dcd30eece0	기계	claude-opus	모르몬령
+FRM_ADJ	6cb68f819ac3	기계	claude-opus	프랑크푸르트령
 GWA_ADJ	2c8200343c39	가져옴	dc20166	괄리오르령
 HAM_ADJ	65a353930ef8	가져옴	dc20166	함부르크령
 HDJ_ADJ	53f21a31c5a9	가져옴	dc20166	헤자즈령
-ASI_ADJ	d480548b0e5d	가져옴	dc20166	아시르
+ASI_ADJ	d480548b0e5d	기계	claude-opus	아시르령
 HOL_ADJ	be06cec721a1	가져옴	dc20166	홀슈타인령
-HYD_ADJ	9827224dbdbc	가져옴	dc20166	하이데라바드
+HYD_ADJ	9827224dbdbc	기계	claude-opus	하이데라바드령
 IND_ADJ	e719a5d1e79c	가져옴	dc20166	인도르령
 ION_ADJ	4af4ab5a56c3	가져옴	dc20166	이오니아령
 JAI_ADJ	b59a3734e8e8	가져옴	dc20166	자이푸르령
@@ -877,17 +877,17 @@ JAS_ADJ	abf04d16f98b	가져옴	dc20166	자이살메르령
 JOD_ADJ	822c1593b358	가져옴	dc20166	조드푸르령
 JOH_ADJ	5d2b87995c8b	가져옴	dc20166	조호르령
 KAS_ADJ	ce0b90b8a6b6	가져옴	dc20166	카슈미르령
-KHI_ADJ	b5a012538cff	가져옴	dc20166	키바령
+KHI_ADJ	b5a012538cff	기계	claude-opus	히바령
 KOK_ADJ	57d011cd8c47	가져옴	dc20166	코칸드령
 KRA_ADJ	ae885f856a04	가져옴	dc20166	크라쿠프령
-KUT_ADJ	4d9e056a0d1f	기계	claude-opus	쿠치
+KUT_ADJ	4d9e056a0d1f	기계	claude-opus	쿠치령
 LAD_ADJ	d70d57878e35	가져옴	dc20166	라다크령
-LIP_ADJ	8918c3a5cb5d	가져옴	dc20166	리페-데트몰트령
+LIP_ADJ	8918c3a5cb5d	기계	claude-opus	리페령
 LUA_ADJ	1fd220923c28	가져옴	dc20166	루앙프라방령
 LUB_ADJ	1a8de520330b	가져옴	dc20166	뤼베크령
 LUC_ADJ	1f8d20689c73	가져옴	dc20166	루카령
 MAK_ADJ	f447d5ac1168	가져옴	dc20166	마크란령
-MEW_ADJ	954b1ad90011	가져옴	dc20166	메와령
+MEW_ADJ	954b1ad90011	기계	claude-opus	메와르령
 MTC_ADJ	23812d15edee	가져옴	dc20166	메티스령
 MYS_ADJ	742cc6a6d2ae	가져옴	dc20166	마이소르령
 NAG_ADJ	00ea80a3cb32	가져옴	dc20166	나그푸르령
@@ -900,15 +900,15 @@ ORA_ADJ	74889598b428	가져옴	dc20166	오라녜령
 ORI_ADJ	77856b0d0eac	가져옴	dc20166	오리사령
 PAN_ADJ	bde2c1ebbc4f	가져옴	dc20166	펀자브령
 PAR_ADJ	0f8f144275bd	가져옴	dc20166	파르마령
-SAR_ADJ	165b12004a76	가져옴	dc20166	샤르데냐-피에몬테령
+SAR_ADJ	165b12004a76	기계	claude-opus	피에몬테령
 SCH_ADJ	f91bac531755	가져옴	dc20166	슐레스비히령
 SHI_ADJ	fd434e42cce7	가져옴	dc20166	심라령
 SIK_ADJ	3de0fe54013c	가져옴	dc20166	시킴령
-SOK_ADJ	5906168112e1	가져옴	dc20166	소코토령
-TRA_ADJ	711b728a6311	가져옴	dc20166	트라방코르령
+SOK_ADJ	5906168112e1	기계	claude-opus	소코트령
+TRA_ADJ	711b728a6311	기계	claude-opus	트라반코르령
 TRE_ADJ	84d9aad08a43	가져옴	dc20166	트리에스테령
-TRI_ADJ	20b7e1ac5916	가져옴	dc20166	트리폴리령
-TRN_ADJ	5a8df3111af2	가져옴	dc20166	트란스발령
+TRI_ADJ	20b7e1ac5916	기계	claude-opus	리비아령
+TRN_ADJ	5a8df3111af2	기계	claude-opus	보어령
 TUS_ADJ	879333bbf2fa	가져옴	dc20166	토스카나령
 dutch	334a85f1b16e	가져옴	dc20166	네덜란드
 flemish	f793f0d90af6	가져옴	dc20166	플란데런
@@ -1176,7 +1176,7 @@ venetian	6bf072581118	가져옴	dc20166	베네치아
 highlander	15cdb78a2bdd	가져옴	dc20166	하이랜더
 celtic	8318a7f7457f	가져옴	dc20166	켈트
 finnougric	3cac8ce894d3	가져옴	dc20166	핀우그리아
-ENG_fascist_dictatorship_ADJ	e0f542c9d0e7	가져옴	dc20166	영국
+ENG_fascist_dictatorship_ADJ	e0f542c9d0e7	기계	claude-opus	영국령
 communist_rebels_title	c7c41d41700a	가져옴	dc20166	공산주의 반군
 communist_rebels_name	66898ebb809a	가져옴	dc20166	$COUNTRY$ 공산군
 communist_rebels_desc	3cb4f6f80dfb	가져옴	dc20166	적위대는 여겨지는 모든 것에 대항하는 공산주의자들로 구성됩니다. 종교, 전통, 사유 재산, 가족 같은 전통 제도에 이의를 제기한 이 혁명가들은 '프롤레타리아 독재' 체제를 수립하려 합니다.
@@ -6480,49 +6480,49 @@ OL_VIEW_ARMY_CONSTRUCTION	a5c2abebbb65	가져옴	dc20166	?육군 편제? 표시�
 OL_VIEW_NAVY_CONSTRUCTION	a4278d62ec1c	가져옴	dc20166	?해군 편제? 표시를 전환합니다.
 REMOVE_OL_VIEW_SIEGES	11f7a939c79f	가져옴	dc20166	?공성? 표시를 전환합니다.
 REMOVE_OL_VIEW_HOSTILE_SIEGES	77732013198b	가져옴	dc20166	?포위 작전? 표시를 전환합니다.
-ABU_conservative	4edf3da00d84	가져옴	dc20166	장로평의회
-ABU_conservative_2	462e7c9a67c7	가져옴	dc20166	휴전파
-ABU_liberal	e34c663a429a	가져옴	dc20166	자유당
-ABU_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-ABU_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-ABU_socialist	f122827f9f6c	가져옴	dc20166	사회당
-ABU_communist	c839c54a1cb9	가져옴	dc20166	공산당
-ABU_fascist	cee531114d99	가져옴	dc20166	파쇼당
-YEM_liberal	e34c663a429a	가져옴	dc20166	자유당
-YEM_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-YEM_socialist	f122827f9f6c	가져옴	dc20166	사회당
-YEM_communist	c839c54a1cb9	가져옴	dc20166	공산당
-YEM_fascist	cee531114d99	가져옴	dc20166	파쇼당
+ABU_conservative	4edf3da00d84	기계	claude-opus	셰이크 평의회
+ABU_conservative_2	462e7c9a67c7	기계	claude-opus	휴전 셰이크파
+ABU_liberal	e34c663a429a	기계	claude-opus	자유주의파
+ABU_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+ABU_radical	b94e0fd3e17b	기계	claude-opus	급진파
+ABU_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+ABU_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+ABU_fascist	cee531114d99	기계	claude-opus	파시스트파
+YEM_liberal	e34c663a429a	기계	claude-opus	자유주의파
+YEM_radical	b94e0fd3e17b	기계	claude-opus	급진파
+YEM_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+YEM_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+YEM_fascist	cee531114d99	기계	claude-opus	파시스트파
 ALB_reactionary	fe36b97393b4	가져옴	dc20166	프리즈렌 연맹
 ALB_liberal	eb7a62221873	가져옴	dc20166	국민의회
 ALB_conservative_2	d2d4d503eb4e	가져옴	dc20166	왕당파
-ALB_liberal_2	e34c663a429a	가져옴	dc20166	자유당
-ALB_reactionary_2	d27ad87651c6	가져옴	dc20166	국민당
+ALB_liberal_2	e34c663a429a	기계	claude-opus	자유주의파
+ALB_reactionary_2	d27ad87651c6	기계	claude-opus	민족주의파
 ALB_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-ALB_socialist	f122827f9f6c	가져옴	dc20166	사회당
+ALB_socialist	f122827f9f6c	기계	claude-opus	사회주의파
 ALD_conservative	791c39586989	가져옴	dc20166	베이파
 ALD_reactionary	61d4e77c4b02	가져옴	dc20166	아미르파
 ALD_liberal	b912c4a9cfcf	가져옴	dc20166	도의회
-ALD_liberal_2	8d2521432985	가져옴	dc20166	청년알제리당
-ALD_liberal_3	e34c663a429a	가져옴	dc20166	자유당
-ALD_reactionary_2	d27ad87651c6	가져옴	dc20166	국민당
+ALD_liberal_2	8d2521432985	기계	claude-opus	청년알제리
+ALD_liberal_3	e34c663a429a	기계	claude-opus	자유주의파
+ALD_reactionary_2	d27ad87651c6	기계	claude-opus	민족주의파
 ALD_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-ALD_socialist	f122827f9f6c	가져옴	dc20166	사회당
-ALD_communist	c839c54a1cb9	가져옴	dc20166	공산당
-ALD_fascist	cee531114d99	가져옴	dc20166	파쇼당
+ALD_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+ALD_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+ALD_fascist	cee531114d99	기계	claude-opus	파시스트파
 ANH_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 ANH_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-ANH_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+ANH_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 ANH_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-ANH_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+ANH_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 ANH_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 ANH_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 ANH_reactionary	3cce80e52221	가져옴	dc20166	국민당
 ANH_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 ANH_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 ANH_radical	d2a8137cc333	가져옴	dc20166	급진 노동당
-ANH_communist	f777275dcffd	가져옴	dc20166	공산노동당
-ANH_fascist	2e0c3d944695	가져옴	dc20166	나치당
+ANH_communist	f777275dcffd	기계	claude-opus	공산 노동당
+ANH_fascist	2e0c3d944695	기계	claude-opus	NSDP
 ANN_conservative	8302e8a3b028	가져옴	dc20166	다이남 황실
 ANN_liberal	8471af07a72f	가져옴	dc20166	근왕파
 ANN_liberal_2	30b8ccbda029	가져옴	dc20166	유신회
@@ -6542,246 +6542,246 @@ ARG_conservative_3	b48a4c5019c5	가져옴	dc20166	국민자치당
 ARG_conservative_4	daa7186ddf55	가져옴	dc20166	자치당
 ARG_liberal_3	ed41ad349653	가져옴	dc20166	시민연맹
 ARG_socialist	e27a759eba3b	가져옴	dc20166	사회당
-ARG_conservative_5	3e294d0a066d	가져옴	dc20166	국민연맹
+ARG_conservative_5	3e294d0a066d	기계	claude-opus	국민 시민 연맹
 ARG_liberal_4	b402e2343696	가져옴	dc20166	급진시민연맹
 ARG_reactionary	e0bf573a94d1	가져옴	dc20166	반동당
 ARG_radical	98c39cd77f17	가져옴	dc20166	급진당
 ARG_communist	a957dfcd3461	가져옴	dc20166	공산당
 ARM_conservative	791c39586989	가져옴	dc20166	베이파
-ARM_conservative_2	93151b7286f6	가져옴	dc20166	아르메니아 민주자유당
+ARM_conservative_2	93151b7286f6	기계	claude-opus	아르메나칸파
 ARM_liberal	8af32b7009a7	가져옴	dc20166	투그테 셰레파
-ARM_socialist	5357404594a3	가져옴	dc20166	사회민주 훈착당
-ARM_socialist_2	9d5c6dde54ff	가져옴	dc20166	아르메니아 혁명연맹
-ARM_liberal_2	e34c663a429a	가져옴	dc20166	자유당
-ARM_liberal_3	e34c663a429a	가져옴	dc20166	자유당
-ARM_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-ARM_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-ARM_communist	c839c54a1cb9	가져옴	dc20166	공산당
-ARM_fascist	cee531114d99	가져옴	dc20166	파쇼당
+ARM_socialist	5357404594a3	기계	claude-opus	훈차크파
+ARM_socialist_2	9d5c6dde54ff	검수	claude-opus	아르메니아 혁명 연맹
+ARM_liberal_2	e34c663a429a	기계	claude-opus	자유주의파
+ARM_liberal_3	e34c663a429a	기계	claude-opus	자유주의파
+ARM_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+ARM_radical	b94e0fd3e17b	기계	claude-opus	급진파
+ARM_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+ARM_fascist	cee531114d99	기계	claude-opus	파시스트파
 AST_liberal	68fab632e744	가져옴	dc20166	자유무역당
 AST_conservative	5e2e02634b85	가져옴	dc20166	보호무역당
 AST_socialist	7dc0245ab0ac	가져옴	dc20166	호주 노동당
 AST_liberal_2	7efc75de6d63	가져옴	dc20166	자유당
-AST_conservative_2	81e4c28959a9	가져옴	dc20166	지역당
+AST_conservative_2	81e4c28959a9	기계	claude-opus	지방당
 AST_communist	b2050a8f14df	가져옴	dc20166	호주 공산당
-AST_reactionary	907f093abb52	가져옴	dc20166	국민당
+AST_reactionary	907f093abb52	기계	claude-opus	민족주의당
 AST_radical	d4990125beb9	가져옴	dc20166	급진당
 AUS_socialist_3	0877f9bcfa16	가져옴	dc20166	사회민주당
 AUS_radical	d4990125beb9	가져옴	dc20166	급진당
-AWA_liberal	e34c663a429a	가져옴	dc20166	자유당
-AWA_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-AWA_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-AWA_socialist	f122827f9f6c	가져옴	dc20166	사회당
-AWA_communist	c839c54a1cb9	가져옴	dc20166	공산당
-AWA_fascist	cee531114d99	가져옴	dc20166	파쇼당
+AWA_liberal	e34c663a429a	기계	claude-opus	자유주의파
+AWA_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+AWA_radical	b94e0fd3e17b	기계	claude-opus	급진파
+AWA_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+AWA_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+AWA_fascist	cee531114d99	기계	claude-opus	파시스트파
 BAD_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 BAD_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-BAD_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+BAD_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 BAD_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-BAD_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+BAD_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 BAD_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 BAD_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 BAD_reactionary	3cce80e52221	가져옴	dc20166	국민당
 BAD_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-BAD_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
-BAD_radical	2b47ba3c874e	가져옴	dc20166	급진 노동당
-BAD_communist	788bab8113bc	가져옴	dc20166	공산노동당
-BAL_liberal	e34c663a429a	가져옴	dc20166	자유당
-BAL_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BAL_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BAL_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BAL_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BAL_fascist	cee531114d99	가져옴	dc20166	파쇼당
-BAS_liberal	e34c663a429a	가져옴	dc20166	자유당
-BAS_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BAS_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BAS_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BAS_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BAS_fascist	cee531114d99	가져옴	dc20166	파쇼당
+BAD_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
+BAD_radical	2b47ba3c874e	기계	claude-opus	급진 노동자당
+BAD_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+BAL_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BAL_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BAL_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BAL_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BAL_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BAL_fascist	cee531114d99	기계	claude-opus	파시스트파
+BAS_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BAS_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BAS_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BAS_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BAS_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BAS_fascist	cee531114d99	기계	claude-opus	파시스트파
 BAY_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 BAY_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-BAY_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+BAY_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 BAY_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-BAY_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+BAY_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 BAY_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 BAY_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 BAY_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 BAY_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 BAY_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-BAY_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BEL_conservative_2	6fee46ad3a48	가져옴	dc20166	기독교민주당
+BAY_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BEL_conservative_2	6fee46ad3a48	기계	claude-opus	기독교 인민당
 BEL_conservative_3	f2969ee5c050	가져옴	dc20166	회합당
-BEL_reactionary	aaaba4492d93	가져옴	dc20166	국민당
+BEL_reactionary	aaaba4492d93	기계	claude-opus	교황권지상주의파
 BEL_radical	41127a9e1c10	가져옴	dc20166	급진파
-BER_liberal	e34c663a429a	가져옴	dc20166	자유당
-BER_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BER_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BER_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BER_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BER_fascist	cee531114d99	가져옴	dc20166	파쇼당
-BHO_liberal	e34c663a429a	가져옴	dc20166	자유당
-BHO_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BHO_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BHO_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BHO_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BHO_fascist	cee531114d99	가져옴	dc20166	파쇼당
-BHU_liberal	e34c663a429a	가져옴	dc20166	자유당
-BHU_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BHU_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BHU_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BHU_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BHU_fascist	cee531114d99	가져옴	dc20166	파쇼당
-BIK_liberal	e34c663a429a	가져옴	dc20166	자유당
-BIK_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BIK_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BIK_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BIK_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BIK_fascist	cee531114d99	가져옴	dc20166	파쇼당
+BER_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BER_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BER_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BER_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BER_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BER_fascist	cee531114d99	기계	claude-opus	파시스트파
+BHO_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BHO_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BHO_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BHO_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BHO_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BHO_fascist	cee531114d99	기계	claude-opus	파시스트파
+BHU_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BHU_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BHU_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BHU_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BHU_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BHU_fascist	cee531114d99	기계	claude-opus	파시스트파
+BIK_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BIK_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BIK_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BIK_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BIK_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BIK_fascist	cee531114d99	기계	claude-opus	파시스트파
 BOL_conservative	50e1c6631f93	가져옴	dc20166	보수당
 BOL_liberal	c8ad97617f30	가져옴	dc20166	자유당
 BOL_liberal_2	f4a94e1029e9	가져옴	dc20166	민중당
-BOL_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+BOL_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 BOL_radical	98c39cd77f17	가져옴	dc20166	급진당
 BOL_socialist	e27a759eba3b	가져옴	dc20166	사회당
 BOL_communist	a957dfcd3461	가져옴	dc20166	공산당
-BOL_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+BOL_fascist	11476bcebe08	기계	claude-opus	파시스트당
 BOS_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-BOS_liberal	e34c663a429a	가져옴	dc20166	자유당
-BOS_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BOS_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BOS_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BOS_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BOS_fascist	cee531114d99	가져옴	dc20166	파쇼당
+BOS_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BOS_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BOS_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BOS_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BOS_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BOS_fascist	cee531114d99	기계	claude-opus	파시스트파
 BRA_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 BRA_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-BRA_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+BRA_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 BRA_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-BRA_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+BRA_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 BRA_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 BRA_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 BRA_reactionary	3cce80e52221	가져옴	dc20166	국민당
 BRA_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-BRA_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
+BRA_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
 BRA_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-BRA_communist	788bab8113bc	가져옴	dc20166	공산노동당
-BRA_fascist	2e0c3d944695	가져옴	dc20166	나치당
+BRA_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+BRA_fascist	2e0c3d944695	기계	claude-opus	NSDP
 BRE_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 BRE_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-BRE_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+BRE_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 BRE_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-BRE_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+BRE_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 BRE_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 BRE_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 BRE_reactionary	3cce80e52221	가져옴	dc20166	국민당
 BRE_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 BRE_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 BRE_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-BRE_communist	788bab8113bc	가져옴	dc20166	공산노동당
-BRE_fascist	2e0c3d944695	가져옴	dc20166	나치당
-BRU_liberal	e34c663a429a	가져옴	dc20166	자유당
-BRU_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BRU_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BRU_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BRU_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BRU_fascist	cee531114d99	가져옴	dc20166	파쇼당
-BUK_fascist	cee531114d99	가져옴	dc20166	파쇼당
-BUN_liberal	e34c663a429a	가져옴	dc20166	자유당
-BUN_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BUN_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BUN_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BUN_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BUN_fascist	cee531114d99	가져옴	dc20166	파쇼당
-BUR_liberal	e34c663a429a	가져옴	dc20166	자유당
-BUR_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BUR_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-BUR_socialist	f122827f9f6c	가져옴	dc20166	사회당
-BUR_communist	c839c54a1cb9	가져옴	dc20166	공산당
-BUR_fascist	cee531114d99	가져옴	dc20166	파쇼
+BRE_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+BRE_fascist	2e0c3d944695	기계	claude-opus	NSDP
+BRU_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BRU_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BRU_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BRU_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BRU_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BRU_fascist	cee531114d99	기계	claude-opus	파시스트파
+BUK_fascist	cee531114d99	기계	claude-opus	파시스트파
+BUN_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BUN_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BUN_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BUN_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BUN_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BUN_fascist	cee531114d99	기계	claude-opus	파시스트파
+BUR_liberal	e34c663a429a	기계	claude-opus	자유주의파
+BUR_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BUR_radical	b94e0fd3e17b	기계	claude-opus	급진파
+BUR_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+BUR_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+BUR_fascist	cee531114d99	기계	claude-opus	파시스트파
 CAL_liberal	a2b1f2a38b23	가져옴	dc20166	자유당
-CAL_radical	a3052f1b3772	가져옴	dc20166	민주주의
-CAL_liberal_2	04523eb4b578	가져옴	dc20166	자유지역당
-CAL_radical_2	a0da610a4042	가져옴	dc20166	포퓰리스트
-CAL_reactionary	325c0f3e2820	가져옴	dc20166	어사인 보황파
+CAL_radical	a3052f1b3772	기계	claude-opus	민주당
+CAL_liberal_2	04523eb4b578	기계	claude-opus	자유토지당
+CAL_radical_2	a0da610a4042	기계	claude-opus	인민당
+CAL_reactionary	325c0f3e2820	기계	claude-opus	곰 제국주의파
 CAL_socialist	371bf1c52e81	가져옴	dc20166	급진당
 CAL_liberal_3	b1e2b1e5eb80	가져옴	dc20166	진보당
 CAL_communist	c7c41d41700a	가져옴	dc20166	공산당
-CAL_fascist	1ef7f382c002	가져옴	dc20166	파쇼당
-CAM_liberal	e34c663a429a	가져옴	dc20166	자유당
-CAM_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-CAM_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-CAM_socialist	f122827f9f6c	가져옴	dc20166	사회당
-CAM_communist	c839c54a1cb9	가져옴	dc20166	공산당
-CAM_fascist	cee531114d99	가져옴	dc20166	파쇼당
-CAT_conservative	332805b69939	가져옴	dc20166	레나센샤 카탈루냐
+CAL_fascist	1ef7f382c002	기계	claude-opus	파시스트당
+CAM_liberal	e34c663a429a	기계	claude-opus	자유주의파
+CAM_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+CAM_radical	b94e0fd3e17b	기계	claude-opus	급진파
+CAM_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+CAM_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+CAM_fascist	cee531114d99	기계	claude-opus	파시스트파
+CAT_conservative	332805b69939	기계	claude-opus	카탈루냐 레나셴사
 CAT_liberal	52900cfc620b	가져옴	dc20166	카탈루냐 중앙당
-CAT_radical	7f1b68b0f929	가져옴	dc20166	카탈루냐 연합
-CAT_conservative_2	8c0e335bdc37	가져옴	dc20166	카탈루냐 향토당
+CAT_radical	7f1b68b0f929	기계	claude-opus	카탈루냐주의 연합
+CAT_conservative_2	8c0e335bdc37	기계	claude-opus	카탈루냐 연방당
 CAT_liberal_2	9d7ceada0496	가져옴	dc20166	카탈루냐 연대
 CAT_socialist	0d208ffe8306	가져옴	dc20166	카탈루냐 사회당
-CAT_liberal_3	44388c1f9c88	가져옴	dc20166	카탈루냐 급진공화당
-CAT_reactionary	930fc3139e7b	가져옴	dc20166	카탈루냐 국민당
+CAT_liberal_3	44388c1f9c88	기계	claude-opus	급진공화당
+CAT_reactionary	930fc3139e7b	기계	claude-opus	카탈루냐 민족주의당
 CAT_communist	e9c2e6d00f8b	가져옴	dc20166	카탈루냐 공산당
-CAT_fascist	34258c42c4d5	가져옴	dc20166	카탈루냐 파쇼당
-CHE_conservative_2	8b0ad88ab92f	가져옴	dc20166	민족당
+CAT_fascist	34258c42c4d5	기계	claude-opus	카탈루냐 팔랑헤당
+CHE_conservative_2	8b0ad88ab92f	기계	claude-opus	국민당
 CHL_conservative_2	50e1c6631f93	가져옴	dc20166	보수당
 CHL_conservative_3	dd74080d0da0	가져옴	dc20166	국민당
-CHL_fascist	11476bcebe08	가져옴	dc20166	파쇼당
-CLM_radical	22cf65c73d87	가져옴	dc20166	연방주의자
+CHL_fascist	11476bcebe08	기계	claude-opus	파시스트당
+CLM_radical	22cf65c73d87	기계	claude-opus	연방주의파
 CLM_conservative	50e1c6631f93	가져옴	dc20166	보수당
 CLM_liberal	c8ad97617f30	가져옴	dc20166	자유당
 CLM_liberal_2	dd74080d0da0	가져옴	dc20166	국민당
 CLM_reactionary	5c99f4c05c5c	가져옴	dc20166	민족주의당
 CLM_socialist	e27a759eba3b	가져옴	dc20166	사회당
 CLM_communist	a957dfcd3461	가져옴	dc20166	공산당
-CLM_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+CLM_fascist	11476bcebe08	기계	claude-opus	파시스트당
 COB_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 COB_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-COB_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+COB_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 COB_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-COB_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+COB_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 COB_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 COB_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 COB_reactionary	3cce80e52221	가져옴	dc20166	국민당
 COB_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-COB_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
+COB_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
 COB_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-COB_communist	788bab8113bc	가져옴	dc20166	공산노동당
-COB_fascist	2e0c3d944695	가져옴	dc20166	나치당
+COB_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+COB_fascist	2e0c3d944695	기계	claude-opus	NSDP
 COL_liberal	7efc75de6d63	가져옴	dc20166	자유당
 COL_conservative	1b8cad7ba605	가져옴	dc20166	보수당
 COL_socialist	86c45cd4b342	가져옴	dc20166	사회당
-COL_reactionary	907f093abb52	가져옴	dc20166	국민당
+COL_reactionary	907f093abb52	기계	claude-opus	민족주의당
 COL_radical	d4990125beb9	가져옴	dc20166	급진당
 COL_communist	e49e27ed322d	가져옴	dc20166	공산당
-COL_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+COL_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 COS_conservative	50e1c6631f93	가져옴	dc20166	보수당
 COS_liberal	c8ad97617f30	가져옴	dc20166	자유당
-COS_conservative_2	8581f3b17bbf	가져옴	dc20166	통합국민당
-COS_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+COS_conservative_2	8581f3b17bbf	기계	claude-opus	국민통합당
+COS_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 COS_radical	98c39cd77f17	가져옴	dc20166	급진당
 COS_socialist	e27a759eba3b	가져옴	dc20166	사회당
 COS_communist	a957dfcd3461	가져옴	dc20166	공산당
-COS_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+COS_fascist	11476bcebe08	기계	claude-opus	파시스트당
 CRE_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-CRE_liberal	e34c663a429a	가져옴	dc20166	자유당
-CRE_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+CRE_liberal	e34c663a429a	기계	claude-opus	자유주의파
+CRE_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
 CRE_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-CRE_socialist	f122827f9f6c	가져옴	dc20166	사회당
-CRE_communist	c839c54a1cb9	가져옴	dc20166	공산당
-CRE_fascist	cee531114d99	가져옴	dc20166	파쇼당
-CSA_radical	c2a1d42ac5dc	가져옴	dc20166	민주당
+CRE_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+CRE_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+CRE_fascist	cee531114d99	기계	claude-opus	파시스트파
+CSA_radical	c2a1d42ac5dc	기계	claude-opus	민주파
 CSA_conservative	307e946b0be5	가져옴	dc20166	휘그당
 CSA_liberal	e9ef116cf614	가져옴	dc20166	민주당
 CSA_liberal_2	7926dde78b69	가져옴	dc20166	휘그당
-CSA_liberal_3	dc4de8b2bfa4	가져옴	dc20166	민중당
-CSA_socialist	36caa4675e30	가져옴	dc20166	혁명동지당
+CSA_liberal_3	dc4de8b2bfa4	기계	claude-opus	인민당
+CSA_socialist	36caa4675e30	기계	claude-opus	혁명 형제단
 CSA_reactionary	7e01aef93cff	가져옴	dc20166	신아메리카당
-CSA_communist	6b12ee4e1108	가져옴	dc20166	공산당
-CSA_fascist	5d62a24183b9	가져옴	dc20166	파쇼당
-CUB_reactionary	c2c6a7bd58dd	가져옴	dc20166	현실주의당
-CUB_liberal	e58467009081	가져옴	dc20166	자유당
+CSA_communist	6b12ee4e1108	기계	claude-opus	공산주의파
+CSA_fascist	5d62a24183b9	기계	claude-opus	파시스트파
+CUB_reactionary	c2c6a7bd58dd	기계	claude-opus	왕당파
+CUB_liberal	e58467009081	기계	claude-opus	자유주의파
 CUB_conservative	e013ad3490fe	가져옴	dc20166	보수당
-CUB_liberal_2	82f8274215b8	가져옴	dc20166	쿠바정규혁명당
+CUB_liberal_2	82f8274215b8	기계	claude-opus	쿠바 혁명당
 CUB_conservative_2	c3e6683ccdc5	가져옴	dc20166	온건당
 CUB_conservative_3	50e1c6631f93	가져옴	dc20166	보수당
 CUB_liberal_3	c8ad97617f30	가져옴	dc20166	자유당
@@ -6790,326 +6790,326 @@ CUB_socialist	e27a759eba3b	가져옴	dc20166	사회당
 CUB_communist	a957dfcd3461	가져옴	dc20166	공산당
 CUB_fascist	11476bcebe08	가져옴	dc20166	파시스트당
 CYP_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-CYP_liberal	e34c663a429a	가져옴	dc20166	자유당
-CYP_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-CYP_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-CYP_socialist	f122827f9f6c	가져옴	dc20166	사회당
-CYP_communist	c839c54a1cb9	가져옴	dc20166	공산당
-CYP_fascist	cee531114d99	가져옴	dc20166	파쇼당
-DAI_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-DAI_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-DAI_socialist	f122827f9f6c	가져옴	dc20166	사회당
-DAI_fascist	cee531114d99	가져옴	dc20166	파쇼당
+CYP_liberal	e34c663a429a	기계	claude-opus	자유주의파
+CYP_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+CYP_radical	b94e0fd3e17b	기계	claude-opus	급진파
+CYP_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+CYP_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+CYP_fascist	cee531114d99	기계	claude-opus	파시스트파
+DAI_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+DAI_radical	b94e0fd3e17b	기계	claude-opus	급진파
+DAI_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+DAI_fascist	cee531114d99	기계	claude-opus	파시스트파
 DAN_liberal	eb387b9004b3	가져옴	dc20166	자유당
-DAN_conservative	c1c4b1d65700	가져옴	dc20166	보수당
+DAN_conservative	c1c4b1d65700	기계	claude-opus	우파당
 DAN_liberal_2	e0da46a95453	가져옴	dc20166	국민자유당
 DAN_socialist	910cbe65b27a	가져옴	dc20166	사회민주당
-DAN_reactionary	892c438d6f3f	가져옴	dc20166	왕당파
+DAN_reactionary	892c438d6f3f	기계	claude-opus	근왕당
 DAN_radical	a28ab8f05cb6	가져옴	dc20166	급진좌파당
 DAN_communist	f6838844cfb3	가져옴	dc20166	공산당
-DAN_fascist	76dbca38d013	가져옴	dc20166	파쇼당
-DES_reactionary	8db9580d414c	가져옴	dc20166	몰몬교도당
+DAN_fascist	76dbca38d013	기계	claude-opus	파시스트당
+DES_reactionary	8db9580d414c	기계	claude-opus	모르몬 인민당
 DES_liberal	7efc75de6d63	가져옴	dc20166	자유당
 DES_conservative	0b703e5bda6c	가져옴	dc20166	통합당
 DES_radical	d4990125beb9	가져옴	dc20166	급진당
 DES_socialist	86c45cd4b342	가져옴	dc20166	사회당
 DES_communist	e49e27ed322d	가져옴	dc20166	공산당
-DES_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+DES_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 DOM_conservative	e013ad3490fe	가져옴	dc20166	보수당
-DOM_conservative_2	def301eb738f	가져옴	dc20166	삼위일체당
+DOM_conservative_2	def301eb738f	기계	claude-opus	삼위일체파
 DOM_liberal_2	59df9b317c6f	가져옴	dc20166	청색당
 DOM_conservative_3	127ffddf707f	가져옴	dc20166	적색당
 DOM_liberal_3	736cfc34b627	가져옴	dc20166	복구당
 DOM_liberal_4	ff4225d063f9	가져옴	dc20166	녹색당
 DOM_liberal_5	394ec1b32d74	가져옴	dc20166	히메네스파
 DOM_conservative_4	eed9f0a8a4fe	가져옴	dc20166	오라시오파
-DOM_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+DOM_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 DOM_radical	98c39cd77f17	가져옴	dc20166	급진당
 DOM_socialist	e27a759eba3b	가져옴	dc20166	사회당
 DOM_communist	a957dfcd3461	가져옴	dc20166	공산당
-DOM_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+DOM_fascist	11476bcebe08	기계	claude-opus	파시스트당
 DZG_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 DZG_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-DZG_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+DZG_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 DZG_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-DZG_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
-DZG_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당Sozialdem. Arbeiterpartei 
+DZG_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
+DZG_socialist_2	71cf6821e06c	기계	claude-opus	사회민주노동당
 DZG_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 DZG_reactionary	3cce80e52221	가져옴	dc20166	국민당
 DZG_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-DZG_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
+DZG_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
 DZG_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-DZG_communist	28194ebfffb9	가져옴	dc20166	공산노동당
-DZG_fascist	2e0c3d944695	가져옴	dc20166	나치당
+DZG_communist	28194ebfffb9	기계	claude-opus	공산주의 노동자당
+DZG_fascist	2e0c3d944695	기계	claude-opus	NSDP
 ECU_conservative	50e1c6631f93	가져옴	dc20166	보수당
 ECU_liberal	c8ad97617f30	가져옴	dc20166	자유당
-ECU_liberal_2	e3c705a83fdb	가져옴	dc20166	급진당
+ECU_liberal_2	e3c705a83fdb	기계	claude-opus	급진자유당
 ECU_liberal_3	9cc1f163c80c	가져옴	dc20166	진보당
-ECU_liberal_4	c00b3af4c459	가져옴	dc20166	통합공화당
+ECU_liberal_4	c00b3af4c459	기계	claude-opus	공화연합
 ECU_reactionary	fd8dda451524	가져옴	dc20166	예수회당
 ECU_radical	98c39cd77f17	가져옴	dc20166	급진당
 ECU_socialist	e27a759eba3b	가져옴	dc20166	사회당
 ECU_communist	a957dfcd3461	가져옴	dc20166	공산당
-ECU_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+ECU_fascist	11476bcebe08	기계	claude-opus	파시스트당
 EGY_conservative	bb0c519af40d	가져옴	dc20166	자문평의회
-EGY_liberal	7587fed1bbba	가져옴	dc20166	국민의회
-EGY_reactionary	6ac157c11794	가져옴	dc20166	아랍당
-EGY_conservative_2	9fea73f0e54c	가져옴	dc20166	애국당
-EGY_liberal_2	be881ffe3afc	가져옴	dc20166	공동당
-EGY_radical	38810439f65f	가져옴	dc20166	급진 파벌
-EGY_socialist	3c85981cceb7	가져옴	dc20166	사회당
-EGY_communist	ee775ac4e976	가져옴	dc20166	공산당
-EGY_fascist	6122af71b9af	가져옴	dc20166	파쇼당
+EGY_liberal	7587fed1bbba	기계	claude-opus	대의원 자문회의
+EGY_reactionary	6ac157c11794	기계	claude-opus	우라비파
+EGY_conservative_2	9fea73f0e54c	기계	claude-opus	국민당
+EGY_liberal_2	be881ffe3afc	기계	claude-opus	와프드당
+EGY_radical	38810439f65f	기계	claude-opus	급진파
+EGY_socialist	3c85981cceb7	기계	claude-opus	사회주의파
+EGY_communist	ee775ac4e976	기계	claude-opus	공산주의파
+EGY_fascist	6122af71b9af	기계	claude-opus	청년 이집트
 ELS_conservative	50e1c6631f93	가져옴	dc20166	보수당
 ELS_liberal	c8ad97617f30	가져옴	dc20166	자유당
-ELS_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+ELS_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 ELS_radical	98c39cd77f17	가져옴	dc20166	급진당
 ELS_socialist	e27a759eba3b	가져옴	dc20166	사회당
 ELS_communist	a957dfcd3461	가져옴	dc20166	공산당
-ELS_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+ELS_fascist	11476bcebe08	기계	claude-opus	파시스트당
 ENG_liberal	7926dde78b69	가져옴	dc20166	휘그당
 ENG_liberal_2	7efc75de6d63	가져옴	dc20166	자유당
 ENG_socialist	1fae044a4750	가져옴	dc20166	노동당
 ENG_radical	d4990125beb9	가져옴	dc20166	급진당
-ENG_fascist	c8be772ddbef	가져옴	dc20166	영국 파쇼 연합
+ENG_fascist	c8be772ddbef	기계	claude-opus	영국 파시스트 연합
 FIN_conservative	882cc25fa760	가져옴	dc20166	핀란드당
 FIN_conservative_2	079b4fa4b226	가져옴	dc20166	스웨덴당
 FIN_liberal	374af51e61a8	가져옴	dc20166	청년핀란드당
-FIN_liberal_2	580078a62544	가져옴	dc20166	국민진보당
+FIN_liberal_2	580078a62544	기계	claude-opus	진보당
 FIN_reactionary	b40f22a08ed9	가져옴	dc20166	국민연합당
 FIN_socialist	4b046ab87448	가져옴	dc20166	사회민주당
-FIN_conservative_3	98f9a4db38fa	가져옴	dc20166	중앙당
+FIN_conservative_3	98f9a4db38fa	기계	claude-opus	농민연맹
 FIN_conservative_4	0e1ecd3f62b9	가져옴	dc20166	스웨덴 국민당
 FIN_radical	663be947079f	가져옴	dc20166	행동주의 저항당
-FIN_liberal_3	c4ed188ea580	가져옴	dc20166	자유당
-FIN_reactionary_2	0f0f9c843adb	가져옴	dc20166	바이킹당
+FIN_liberal_3	c4ed188ea580	기계	claude-opus	자유주의파
+FIN_reactionary_2	0f0f9c843adb	기계	claude-opus	바이킹파
 FIN_communist	f36f94d06281	가져옴	dc20166	적위대
 FLA_liberal	28c2933c2496	가져옴	dc20166	자유당
-FLA_conservative	d0e941273221	가져옴	dc20166	천주교당
-FLA_conservative_2	6fee46ad3a48	가져옴	dc20166	기독교민주당
-FLA_reactionary	5b552e5d8f28	가져옴	dc20166	국민당
+FLA_conservative	d0e941273221	기계	claude-opus	가톨릭당
+FLA_conservative_2	6fee46ad3a48	기계	claude-opus	기독교 인민당
+FLA_reactionary	5b552e5d8f28	기계	claude-opus	민족주의당
 FLA_radical	28d47ba3c8d6	가져옴	dc20166	급진당
 FRA_reactionary	a0f4d46db931	가져옴	dc20166	정통왕조파
 FRA_socialist	e9b95c19ab73	가져옴	dc20166	민주공화당
 FRA_socialist_2	23b5d1eaadb3	가져옴	dc20166	가능주의파
 FRA_communist	430f475938fc	가져옴	dc20166	프랑스 노동당
-FRA_socialist_3	729b70c06971	가져옴	dc20166	국제노동자연맹 프랑스지부
+FRA_socialist_3	729b70c06971	기계	claude-opus	SFIO (노동자 인터내셔널 프랑스 지부)
 FRI_reactionary	3c766a1bd683	가져옴	dc20166	전통주의 프리슬란트 연맹
 FRI_conservative	2ac022b1bfdf	가져옴	dc20166	프리슬란트 연맹
 FRI_liberal	9f42eebbec33	가져옴	dc20166	자유당
-FRI_liberal_2	799367f7c39e	가져옴	dc20166	자유 연합
+FRI_liberal_2	799367f7c39e	기계	claude-opus	자유주의 연합
 FRI_liberal_3	d9e7c0ed4edb	가져옴	dc20166	로마 가톨릭
-FRI_liberal_4	6c3a4a1afaed	가져옴	dc20166	자유주의자
+FRI_liberal_4	6c3a4a1afaed	기계	claude-opus	자유 자유주의파
 FRI_radical	459efa373aaa	가져옴	dc20166	급진당
 FRI_socialist	5ece181fa911	가져옴	dc20166	사회민주주의 연맹
 FRI_communist	cd254f50f04b	가져옴	dc20166	공산당
 FRI_fascist	45cc63313c13	가져옴	dc20166	프리슬란트 파시스트당
 FRM_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 FRM_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-FRM_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+FRM_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 FRM_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-FRM_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+FRM_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 FRM_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 FRM_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 FRM_reactionary	3cce80e52221	가져옴	dc20166	국민당
 FRM_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-FRM_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
+FRM_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
 FRM_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-FRM_communist	788bab8113bc	가져옴	dc20166	공산노동당
-FRM_fascist	2e0c3d944695	가져옴	dc20166	나치당
+FRM_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+FRM_fascist	2e0c3d944695	기계	claude-opus	NSDP
 GER_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 GER_conservative	ee6b488c7124	가져옴	dc20166	중앙당
 GER_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-GER_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+GER_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 GER_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 GER_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 GER_socialist_4	d30e71bae343	가져옴	dc20166	독일 사회민주당
 GER_reactionary	3cce80e52221	가져옴	dc20166	국민당
 GER_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-GER_radical	b8413d757660	가져옴	dc20166	급진민주당
-GER_communist	788bab8113bc	가져옴	dc20166	공산노동당
+GER_radical	b8413d757660	기계	claude-opus	급진민주주의파
+GER_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
 GUA_conservative	50e1c6631f93	가져옴	dc20166	보수당
 GUA_liberal	c8ad97617f30	가져옴	dc20166	자유당
-GUA_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+GUA_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 GUA_radical	98c39cd77f17	가져옴	dc20166	급진당
 GUA_socialist	e27a759eba3b	가져옴	dc20166	사회당
 GUA_communist	a957dfcd3461	가져옴	dc20166	공산당
-GUA_fascist	11476bcebe08	가져옴	dc20166	파쇼당
-GWA_liberal	e34c663a429a	가져옴	dc20166	자유당
-GWA_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-GWA_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-GWA_socialist	f122827f9f6c	가져옴	dc20166	사회당
-GWA_communist	c839c54a1cb9	가져옴	dc20166	공산당
-GWA_fascist	cee531114d99	가져옴	dc20166	파쇼당
+GUA_fascist	11476bcebe08	기계	claude-opus	파시스트당
+GWA_liberal	e34c663a429a	기계	claude-opus	자유주의파
+GWA_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+GWA_radical	b94e0fd3e17b	기계	claude-opus	급진파
+GWA_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+GWA_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+GWA_fascist	cee531114d99	기계	claude-opus	파시스트파
 HAM_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 HAM_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-HAM_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+HAM_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 HAM_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-HAM_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+HAM_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 HAM_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 HAM_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 HAM_reactionary	3cce80e52221	가져옴	dc20166	국민당
 HAM_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 HAM_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 HAM_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-HAM_communist	788bab8113bc	가져옴	dc20166	공산노동당
-HAM_fascist	2e0c3d944695	가져옴	dc20166	나치당
+HAM_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+HAM_fascist	2e0c3d944695	기계	claude-opus	NSDP
 HAN_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 HAN_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-HAN_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+HAN_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 HAN_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-HAN_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+HAN_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 HAN_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 HAN_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 HAN_reactionary	3cce80e52221	가져옴	dc20166	국민당
 HAN_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 HAN_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 HAN_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-HAN_communist	788bab8113bc	가져옴	dc20166	공산노동당
-HAN_fascist	2e0c3d944695	가져옴	dc20166	나치당
+HAN_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+HAN_fascist	2e0c3d944695	기계	claude-opus	NSDP
 HAW_conservative	bc4f9a442e53	가져옴	dc20166	왕당파
-HAW_liberal	dbd48eaba7bf	가져옴	dc20166	군주정파
-HAW_liberal_2	cf5bf83eda41	가져옴	dc20166	입헌군주정파
-HAW_reactionary	cd45832b04eb	가져옴	dc20166	국민당
-HAW_radical	045cd5ae5747	가져옴	dc20166	급진주의자
-HAW_socialist	49248ec7b821	가져옴	dc20166	사회당
+HAW_liberal	dbd48eaba7bf	기계	claude-opus	군주주의파
+HAW_liberal_2	cf5bf83eda41	기계	claude-opus	입헌주의파
+HAW_reactionary	cd45832b04eb	기계	claude-opus	민족주의파
+HAW_radical	045cd5ae5747	기계	claude-opus	급진파
+HAW_socialist	49248ec7b821	기계	claude-opus	사회주의파
 HED_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 HED_conservative	ee6b488c7124	가져옴	dc20166	중앙당
 HED_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
 HED_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-HED_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+HED_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 HED_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 HED_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 HED_reactionary	3cce80e52221	가져옴	dc20166	국민당
 HED_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 HED_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
-HED_radical	2b47ba3c874e	가져옴	dc20166	급진 노동당
-HED_communist	788bab8113bc	가져옴	dc20166	공산노동당
-HED_fascist	2e0c3d944695	가져옴	dc20166	나치당
-HEJ_liberal	e34c663a429a	가져옴	dc20166	자유당
-HEJ_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-HEJ_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-HEJ_socialist	f122827f9f6c	가져옴	dc20166	사회당
-HEJ_communist	c839c54a1cb9	가져옴	dc20166	공산당
-HEJ_fascist	cee531114d99	가져옴	dc20166	파쇼당
+HED_radical	2b47ba3c874e	기계	claude-opus	급진 노동자당
+HED_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+HED_fascist	2e0c3d944695	기계	claude-opus	NSDP
+HEJ_liberal	e34c663a429a	기계	claude-opus	자유주의파
+HEJ_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+HEJ_radical	b94e0fd3e17b	기계	claude-opus	급진파
+HEJ_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+HEJ_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+HEJ_fascist	cee531114d99	기계	claude-opus	파시스트파
 HEK_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 HEK_conservative	ee6b488c7124	가져옴	dc20166	중앙당
 HEK_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
 HEK_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-HEK_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+HEK_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 HEK_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 HEK_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 HEK_reactionary	3cce80e52221	가져옴	dc20166	국민당
 HEK_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 HEK_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 HEK_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-HEK_communist	788bab8113bc	가져옴	dc20166	공산노동당
-HEK_fascist	2e0c3d944695	가져옴	dc20166	나치당
+HEK_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+HEK_fascist	2e0c3d944695	기계	claude-opus	NSDP
 HLS_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 HLS_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-HLS_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+HLS_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 HLS_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-HLS_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+HLS_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 HLS_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 HLS_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 HLS_reactionary	3cce80e52221	가져옴	dc20166	국민당
 HLS_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 HLS_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 HLS_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-HLS_communist	c839c54a1cb9	가져옴	dc20166	공산당
-HLS_fascist	2e0c3d944695	가져옴	dc20166	나치당
-HOL_conservative	82495dee41c5	가져옴	dc20166	보수당
+HLS_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+HLS_fascist	2e0c3d944695	기계	claude-opus	NSDP
+HOL_conservative	82495dee41c5	기계	claude-opus	보수파
 HOL_conservative_3	aae5fd8f2190	가져옴	dc20166	기독교 역사당
 HOL_liberal	9f42eebbec33	가져옴	dc20166	자유당
-HOL_liberal_2	2307ae0b0dce	가져옴	dc20166	자?¯연합
-HOL_liberal_3	df0817d55bb1	가져옴	dc20166	로마가톨릭당
-HOL_liberal_4	c98e6f459bf3	가져옴	dc20166	기독교역사연합
+HOL_liberal_2	2307ae0b0dce	기계	claude-opus	자유주의 연합
+HOL_liberal_3	df0817d55bb1	기계	claude-opus	로마 가톨릭
+HOL_liberal_4	c98e6f459bf3	기계	claude-opus	자유 자유주의파
 HOL_socialist	7d849dfbcbc8	가져옴	dc20166	사회민주당
-HOL_communist	40776c24fae9	가져옴	dc20166	사회민주연맹
+HOL_communist	40776c24fae9	기계	claude-opus	홀란트 공산당
 HON_conservative	50e1c6631f93	가져옴	dc20166	보수당
 HON_liberal	c8ad97617f30	가져옴	dc20166	자유당
-HON_conservative_2	dd74080d0da0	가져옴	dc20166	민족당
-HON_liberal_2	e3c705a83fdb	가져옴	dc20166	온두라스 자유당
-HON_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+HON_conservative_2	dd74080d0da0	기계	claude-opus	국민당
+HON_liberal_2	e3c705a83fdb	기계	claude-opus	급진자유당
+HON_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 HON_radical	98c39cd77f17	가져옴	dc20166	급진당
 HON_socialist	e27a759eba3b	가져옴	dc20166	사회당
 HON_communist	a957dfcd3461	가져옴	dc20166	공산당
-HON_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+HON_fascist	11476bcebe08	기계	claude-opus	파시스트당
 HUN_liberal	4d2f26d9e73b	가져옴	dc20166	데아크당
 HUN_radical	4602383a3a0e	가져옴	dc20166	중도좌파당
 HUN_liberal_2	e795f2a52167	가져옴	dc20166	자유당
 HUN_conservative	4fcb30891cef	가져옴	dc20166	독립당
-HYD_liberal	e34c663a429a	가져옴	dc20166	자유당
-HYD_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-HYD_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-HYD_socialist	f122827f9f6c	가져옴	dc20166	사회당
-HYD_communist	c839c54a1cb9	가져옴	dc20166	공산당
-HYD_fascist	cee531114d99	가져옴	dc20166	파쇼당
-IND_liberal	e34c663a429a	가져옴	dc20166	자유당
-IND_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-IND_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-IND_socialist	f122827f9f6c	가져옴	dc20166	사회당
-IND_communist	c839c54a1cb9	가져옴	dc20166	공산당
-IND_fascist	cee531114d99	가져옴	dc20166	파쇼당
-ION_conservative_2	4691b2e3d2f7	가져옴	dc20166	친그리스파
+HYD_liberal	e34c663a429a	기계	claude-opus	자유주의파
+HYD_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+HYD_radical	b94e0fd3e17b	기계	claude-opus	급진파
+HYD_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+HYD_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+HYD_fascist	cee531114d99	기계	claude-opus	파시스트파
+IND_liberal	e34c663a429a	기계	claude-opus	자유주의파
+IND_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+IND_radical	b94e0fd3e17b	기계	claude-opus	급진파
+IND_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+IND_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+IND_fascist	cee531114d99	기계	claude-opus	파시스트파
+ION_conservative_2	4691b2e3d2f7	기계	claude-opus	그리스파
 IRE_liberal	7926dde78b69	가져옴	dc20166	휘그당
-IRE_liberal_3	651e495a9b65	가져옴	dc20166	독립반대당
+IRE_liberal_3	651e495a9b65	기계	claude-opus	독립 야당
 IRE_liberal_4	7efc75de6d63	가져옴	dc20166	자유당
 IRE_liberal_5	7efc75de6d63	가져옴	dc20166	자유당
-IRE_liberal_6	ceec721af367	가져옴	dc20166	아일랜드 국민당
+IRE_liberal_6	ceec721af367	기계	claude-opus	아일랜드 민족주의당
 IRE_socialist	1fae044a4750	가져옴	dc20166	노동당
-JAI_liberal	e34c663a429a	가져옴	dc20166	자유당
-JAI_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-JAI_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-JAI_socialist	f122827f9f6c	가져옴	dc20166	사회당
-JAI_communist	c839c54a1cb9	가져옴	dc20166	공산당
-JAI_fascist	cee531114d99	가져옴	dc20166	파쇼당
-JAS_liberal	e34c663a429a	가져옴	dc20166	자유당
-JAS_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-JAS_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-JAS_socialist	f122827f9f6c	가져옴	dc20166	사회당
-JAS_communist	c839c54a1cb9	가져옴	dc20166	공산당
-JAS_fascist	cee531114d99	가져옴	dc20166	파쇼당
-JAV_liberal	e34c663a429a	가져옴	dc20166	자유당
-JAV_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-JAV_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-JAV_socialist	f122827f9f6c	가져옴	dc20166	사회당
-JAV_communist	c839c54a1cb9	가져옴	dc20166	공산당
-JAV_fascist	cee531114d99	가져옴	dc20166	파쇼당
-JOD_liberal	e34c663a429a	가져옴	dc20166	자유당
-JOD_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-JOD_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-JOD_socialist	f122827f9f6c	가져옴	dc20166	사회당
-JOD_communist	c839c54a1cb9	가져옴	dc20166	공산당
-JOD_fascist	cee531114d99	가져옴	dc20166	파쇼당
-KAL_liberal	e34c663a429a	가져옴	dc20166	자유당
-KAL_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-KAL_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-KAL_socialist	f122827f9f6c	가져옴	dc20166	사회당
-KAL_communist	c839c54a1cb9	가져옴	dc20166	공산당
-KAL_fascist	cee531114d99	가져옴	dc20166	파쇼당
-KAS_liberal	e34c663a429a	가져옴	dc20166	자유당
-KAS_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-KAS_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-KAS_socialist	f122827f9f6c	가져옴	dc20166	사회당
-KAS_communist	c839c54a1cb9	가져옴	dc20166	공산당
-KAS_fascist	cee531114d99	가져옴	dc20166	파쇼당
-KOK_fascist	cee531114d99	가져옴	dc20166	파쇼당
-KRA_conservative	fe4e33520311	가져옴	dc20166	천주교당
+JAI_liberal	e34c663a429a	기계	claude-opus	자유주의파
+JAI_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+JAI_radical	b94e0fd3e17b	기계	claude-opus	급진파
+JAI_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+JAI_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+JAI_fascist	cee531114d99	기계	claude-opus	파시스트파
+JAS_liberal	e34c663a429a	기계	claude-opus	자유주의파
+JAS_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+JAS_radical	b94e0fd3e17b	기계	claude-opus	급진파
+JAS_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+JAS_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+JAS_fascist	cee531114d99	기계	claude-opus	파시스트파
+JAV_liberal	e34c663a429a	기계	claude-opus	자유주의파
+JAV_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+JAV_radical	b94e0fd3e17b	기계	claude-opus	급진파
+JAV_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+JAV_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+JAV_fascist	cee531114d99	기계	claude-opus	파시스트파
+JOD_liberal	e34c663a429a	기계	claude-opus	자유주의파
+JOD_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+JOD_radical	b94e0fd3e17b	기계	claude-opus	급진파
+JOD_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+JOD_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+JOD_fascist	cee531114d99	기계	claude-opus	파시스트파
+KAL_liberal	e34c663a429a	기계	claude-opus	자유주의파
+KAL_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+KAL_radical	b94e0fd3e17b	기계	claude-opus	급진파
+KAL_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+KAL_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+KAL_fascist	cee531114d99	기계	claude-opus	파시스트파
+KAS_liberal	e34c663a429a	기계	claude-opus	자유주의파
+KAS_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+KAS_radical	b94e0fd3e17b	기계	claude-opus	급진파
+KAS_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+KAS_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+KAS_fascist	cee531114d99	기계	claude-opus	파시스트파
+KOK_fascist	cee531114d99	기계	claude-opus	파시스트파
+KRA_conservative	fe4e33520311	기계	claude-opus	가톨릭당
 KRA_liberal	7efc75de6d63	가져옴	dc20166	자유당
-KRA_socialist	c8fec1465ad2	가져옴	dc20166	노동연대
+KRA_socialist	c8fec1465ad2	기계	claude-opus	노동자 동맹
 KRA_conservative_2	8b5de3886c3c	가져옴	dc20166	농민당
-KRA_conservative_3	907f093abb52	가져옴	dc20166	국민당
+KRA_conservative_3	907f093abb52	기계	claude-opus	민족주의당
 KRA_reactionary	2cd62a735834	가져옴	dc20166	반동당
 KRA_radical	d4990125beb9	가져옴	dc20166	급진당
 KRA_communist	e49e27ed322d	가져옴	dc20166	공산당
-KRA_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
-KUT_liberal	e34c663a429a	가져옴	dc20166	자유당
-KUT_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-KUT_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-KUT_socialist	f122827f9f6c	가져옴	dc20166	사회당
-KUT_communist	c839c54a1cb9	가져옴	dc20166	공산당
-KUT_fascist	cee531114d99	가져옴	dc20166	파쇼당
+KRA_fascist	28a7aae505e1	기계	claude-opus	파시스트당
+KUT_liberal	e34c663a429a	기계	claude-opus	자유주의파
+KUT_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+KUT_radical	b94e0fd3e17b	기계	claude-opus	급진파
+KUT_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+KUT_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+KUT_fascist	cee531114d99	기계	claude-opus	파시스트파
 LAD_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 LAD_liberal	e34c663a429a	가져옴	dc20166	자유당
 LAD_reactionary	d27ad87651c6	가져옴	dc20166	국민당
@@ -7119,65 +7119,65 @@ LAD_communist	c839c54a1cb9	가져옴	dc20166	공산당
 LAD_fascist	cee531114d99	가져옴	dc20166	파쇼당
 LIP_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 LIP_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-LIP_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+LIP_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 LIP_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-LIP_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+LIP_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 LIP_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 LIP_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 LIP_reactionary	3cce80e52221	가져옴	dc20166	국민당
 LIP_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 LIP_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 LIP_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-LIP_communist	788bab8113bc	가져옴	dc20166	공산노동당
-LIP_fascist	2e0c3d944695	가져옴	dc20166	나치당
+LIP_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+LIP_fascist	2e0c3d944695	기계	claude-opus	NSDP
 LUA_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-LUA_liberal	e34c663a429a	가져옴	dc20166	자유당
-LUA_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-LUA_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-LUA_socialist	f122827f9f6c	가져옴	dc20166	사회당
-LUA_communist	c839c54a1cb9	가져옴	dc20166	공산당
-LUA_fascist	cee531114d99	가져옴	dc20166	파쇼당
+LUA_liberal	e34c663a429a	기계	claude-opus	자유주의파
+LUA_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+LUA_radical	b94e0fd3e17b	기계	claude-opus	급진파
+LUA_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+LUA_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+LUA_fascist	cee531114d99	기계	claude-opus	파시스트파
 LUB_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 LUB_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-LUB_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+LUB_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 LUB_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-LUB_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+LUB_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 LUB_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 LUB_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 LUB_reactionary	3cce80e52221	가져옴	dc20166	국민당
 LUB_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 LUB_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 LUB_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-LUB_communist	f777275dcffd	가져옴	dc20166	공산노동당
-LUB_fascist	2e0c3d944695	가져옴	dc20166	나치당
+LUB_communist	f777275dcffd	기계	claude-opus	공산 노동당
+LUB_fascist	2e0c3d944695	기계	claude-opus	NSDP
 LUC_reactionary	3267f4e91c62	가져옴	dc20166	복고당
 LUC_conservative	811e7c4c06d4	가져옴	dc20166	온건당
 LUC_liberal	57984eaf2c93	가져옴	dc20166	개혁당
 LUC_liberal_2	c3c2f5740619	가져옴	dc20166	자유당
 LUC_socialist	f5f5c1fc4739	가져옴	dc20166	사회당
 LUC_conservative_2	a6c5dab369eb	가져옴	dc20166	민중당
-LUC_radical	3eab2324d5cf	가져옴	dc20166	급진주의자
+LUC_radical	3eab2324d5cf	기계	claude-opus	급진당
 LUC_communist	e92a1528fee1	가져옴	dc20166	공산당
-LUC_fascist	8391623ec03c	가져옴	dc20166	파쇼당
-LUX_liberal	6acfab6633c1	가져옴	dc20166	자유당
-LUX_conservative	bdd400abac57	가져옴	dc20166	보수당
-LUX_socialist	12ffa73ef0e2	가져옴	dc20166	사회당
-LUX_reactionary	0604de2d07f8	가져옴	dc20166	국민당
-LUX_radical	d15a668823d4	가져옴	dc20166	급진당 파벌
-LUX_communist	bd29f8f5e650	가져옴	dc20166	공산당
-LUX_fascist	44e339d2cb4b	가져옴	dc20166	파쇼당
-MAK_liberal	e34c663a429a	가져옴	dc20166	자유당
-MAK_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-MAK_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-MAK_socialist	f122827f9f6c	가져옴	dc20166	사회당
-MAK_communist	c839c54a1cb9	가져옴	dc20166	공산당
-MAK_fascist	cee531114d99	가져옴	dc20166	파쇼당
-JOH_liberal	e34c663a429a	가져옴	dc20166	자유당
-JOH_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-JOH_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-JOH_socialist	f122827f9f6c	가져옴	dc20166	사회당
-JOH_communist	c839c54a1cb9	가져옴	dc20166	공산당
-JOH_fascist	cee531114d99	가져옴	dc20166	파쇼당
+LUC_fascist	8391623ec03c	기계	claude-opus	파시스트파
+LUX_liberal	6acfab6633c1	기계	claude-opus	민주파
+LUX_conservative	bdd400abac57	기계	claude-opus	보수파
+LUX_socialist	12ffa73ef0e2	기계	claude-opus	사회주의파
+LUX_reactionary	0604de2d07f8	기계	claude-opus	민족주의파
+LUX_radical	d15a668823d4	기계	claude-opus	급진파
+LUX_communist	bd29f8f5e650	기계	claude-opus	공산주의파
+LUX_fascist	44e339d2cb4b	기계	claude-opus	파시스트파
+MAK_liberal	e34c663a429a	기계	claude-opus	자유주의파
+MAK_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+MAK_radical	b94e0fd3e17b	기계	claude-opus	급진파
+MAK_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+MAK_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+MAK_fascist	cee531114d99	기계	claude-opus	파시스트파
+JOH_liberal	e34c663a429a	기계	claude-opus	자유주의파
+JOH_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+JOH_radical	b94e0fd3e17b	기계	claude-opus	급진파
+JOH_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+JOH_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+JOH_fascist	cee531114d99	기계	claude-opus	파시스트파
 MAN_communist	c7c41d41700a	가져옴	dc20166	공산당
 MAN_liberal	646a6a6a80eb	가져옴	dc20166	태머니홀
 MAN_conservative	ba0da8c13999	가져옴	dc20166	재결합론자
@@ -7187,46 +7187,46 @@ MAN_radical	371bf1c52e81	가져옴	dc20166	급진주의자
 MAN_fascist	1ef7f382c002	가져옴	dc20166	파쇼당
 MEC_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 MEC_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-MEC_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+MEC_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 MEC_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-MEC_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+MEC_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 MEC_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 MEC_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 MEC_reactionary	3cce80e52221	가져옴	dc20166	국민당
 MEC_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 MEC_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
-MEC_radical	2b47ba3c874e	가져옴	dc20166	급진 노동당
-MEC_communist	788bab8113bc	가져옴	dc20166	공산노동당
-MEC_fascist	2e0c3d944695	가져옴	dc20166	나치당
+MEC_radical	2b47ba3c874e	기계	claude-opus	급진 노동자당
+MEC_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+MEC_fascist	2e0c3d944695	기계	claude-opus	NSDP
 MEI_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 MEI_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-MEI_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+MEI_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 MEI_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-MEI_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+MEI_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 MEI_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 MEI_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 MEI_reactionary	3cce80e52221	가져옴	dc20166	국민당
 MEI_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 MEI_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
-MEI_radical	2b47ba3c874e	가져옴	dc20166	급진 노동당
-MEI_communist	788bab8113bc	가져옴	dc20166	공산노동당
-MEI_fascist	2e0c3d944695	가져옴	dc20166	나치
-MEW_liberal	e34c663a429a	가져옴	dc20166	자유당
-MEW_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-MEW_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-MEW_socialist	f122827f9f6c	가져옴	dc20166	사회당
-MEW_communist	c839c54a1cb9	가져옴	dc20166	공산당
-MEW_fascist	cee531114d99	가져옴	dc20166	파쇼당
+MEI_radical	2b47ba3c874e	기계	claude-opus	급진 노동자당
+MEI_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+MEI_fascist	2e0c3d944695	기계	claude-opus	NSDP
+MEW_liberal	e34c663a429a	기계	claude-opus	자유주의파
+MEW_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+MEW_radical	b94e0fd3e17b	기계	claude-opus	급진파
+MEW_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+MEW_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+MEW_fascist	cee531114d99	기계	claude-opus	파시스트파
 MEX_conservative	50e1c6631f93	가져옴	dc20166	보수당
 MEX_liberal	c8ad97617f30	가져옴	dc20166	자유당
 MEX_radical	e8bab9f23ee4	가져옴	dc20166	연방당
 MEX_conservative_2	38e6f3ad0efb	가져옴	dc20166	온건자유당
 MEX_liberal_2	d703d54152b4	가져옴	dc20166	급진자유당
 MEX_liberal_3	9cc1f163c80c	가져옴	dc20166	진보당
-MEX_conservative_3	db6c5eb6171a	가져옴	dc20166	헌정당
+MEX_conservative_3	db6c5eb6171a	기계	claude-opus	입헌당
 MEX_liberal_4	5c245faeef2c	가져옴	dc20166	반재선당
-MEX_reactionary	a2b89c54f4b8	가져옴	dc20166	보황파
-MOL_reactionary	1d80b6318eeb	가져옴	dc20166	귀족당
+MEX_reactionary	a2b89c54f4b8	기계	claude-opus	제국주의당
+MOL_reactionary	1d80b6318eeb	기계	claude-opus	보야르당
 MOL_liberal	4b2db3fdace2	가져옴	dc20166	국민당
 MOL_liberal_2	209b31e45230	가져옴	dc20166	자유당
 MOL_conservative	c26ea6d5562f	가져옴	dc20166	보수당
@@ -7234,15 +7234,15 @@ MOL_conservative_2	3933dda0c86a	가져옴	dc20166	농민당
 MOL_radical	6531121c3968	가져옴	dc20166	급진당
 MOL_socialist	4e6fc209850e	가져옴	dc20166	사회민주당
 MOL_conservative_3	aaf1043db6be	가져옴	dc20166	보수민주당
-MOL_reactionary_2	a562f132e9c8	가져옴	dc20166	국민민주당
+MOL_reactionary_2	a562f132e9c8	기계	claude-opus	민족민주당
 MOL_communist	b71d0b9ecefa	가져옴	dc20166	공산당
 MOL_fascist	79d4a1a41a34	가져옴	dc20166	철위단
 MON_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-MOR_liberal	e34c663a429a	가져옴	dc20166	자유당
+MOR_liberal	e34c663a429a	기계	claude-opus	자유주의파
 MOR_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-MOR_socialist	f122827f9f6c	가져옴	dc20166	사회당
-MOR_communist	c839c54a1cb9	가져옴	dc20166	공산당
-MOR_fascist	cee531114d99	가져옴	dc20166	파쇼당
+MOR_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+MOR_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+MOR_fascist	cee531114d99	기계	claude-opus	파시스트파
 MTC_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 MTC_liberal	e34c663a429a	가져옴	dc20166	자유당
 MTC_reactionary	d27ad87651c6	가져옴	dc20166	국민당
@@ -7250,109 +7250,109 @@ MTC_radical	b94e0fd3e17b	가져옴	dc20166	급진파
 MTC_socialist	f122827f9f6c	가져옴	dc20166	사회당
 MTC_communist	c839c54a1cb9	가져옴	dc20166	공산당
 MTC_fascist	cee531114d99	가져옴	dc20166	파쇼당
-MYS_liberal	e34c663a429a	가져옴	dc20166	자유당
-MYS_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+MYS_liberal	e34c663a429a	기계	claude-opus	자유주의파
+MYS_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
 MYS_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-MYS_socialist	f122827f9f6c	가져옴	dc20166	사회당
-MYS_communist	c839c54a1cb9	가져옴	dc20166	공산당
-MYS_fascist	cee531114d99	가져옴	dc20166	파쇼당
-NAG_liberal	e34c663a429a	가져옴	dc20166	자유당
-NAG_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+MYS_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+MYS_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+MYS_fascist	cee531114d99	기계	claude-opus	파시스트파
+NAG_liberal	e34c663a429a	기계	claude-opus	자유주의파
+NAG_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
 NAG_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-NAG_socialist	f122827f9f6c	가져옴	dc20166	사회당
-NAG_communist	c839c54a1cb9	가져옴	dc20166	공산당
-NAG_fascist	cee531114d99	가져옴	dc20166	파쇼당
+NAG_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+NAG_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+NAG_fascist	cee531114d99	기계	claude-opus	파시스트파
 NAS_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 NAS_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-NAS_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+NAS_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 NAS_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-NAS_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+NAS_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 NAS_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 NAS_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 NAS_reactionary	3cce80e52221	가져옴	dc20166	국민당
 NAS_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 NAS_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
-NAS_radical	2b47ba3c874e	가져옴	dc20166	급진 노동당
-NAS_communist	788bab8113bc	가져옴	dc20166	공산노동당
-NAS_fascist	2e0c3d944695	가져옴	dc20166	나치당
+NAS_radical	2b47ba3c874e	기계	claude-opus	급진 노동자당
+NAS_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+NAS_fascist	2e0c3d944695	기계	claude-opus	NSDP
 NEN_liberal	1da4fea2c839	가져옴	dc20166	연방당
 NEN_conservative	a3052f1b3772	가져옴	dc20166	민주당
 NEN_liberal_2	b1e2b1e5eb80	가져옴	dc20166	진보당
 NEN_socialist	7f450c245107	가져옴	dc20166	통합사회당
 NEN_reactionary	611ad1aed96b	가져옴	dc20166	국민당
-NEN_radical	371bf1c52e81	가져옴	dc20166	급진주의자
+NEN_radical	371bf1c52e81	기계	claude-opus	급진당
 NEN_communist	c7c41d41700a	가져옴	dc20166	공산당
-NEN_fascist	1ef7f382c002	가져옴	dc20166	파쇼당
-NEP_liberal	e34c663a429a	가져옴	dc20166	자유당
-NEP_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-NEP_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-NEP_socialist	f122827f9f6c	가져옴	dc20166	사회당
-NEP_communist	c839c54a1cb9	가져옴	dc20166	공산당
-NEP_fascist	cee531114d99	가져옴	dc20166	파쇼당
+NEN_fascist	1ef7f382c002	기계	claude-opus	파시스트당
+NEP_liberal	e34c663a429a	기계	claude-opus	자유주의파
+NEP_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+NEP_radical	b94e0fd3e17b	기계	claude-opus	급진파
+NEP_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+NEP_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+NEP_fascist	cee531114d99	기계	claude-opus	파시스트파
 NEW_liberal	7efc75de6d63	가져옴	dc20166	자유당
 NEW_conservative	1b8cad7ba605	가져옴	dc20166	보수당
 NEW_socialist	8bd6bda49c32	가져옴	dc20166	어민보호연합
-NEW_reactionary	907f093abb52	가져옴	dc20166	국민당
+NEW_reactionary	907f093abb52	기계	claude-opus	민족주의당
 NEW_radical	d4990125beb9	가져옴	dc20166	급진당
-NEW_communist	c839c54a1cb9	가져옴	dc20166	공산당
+NEW_communist	c839c54a1cb9	기계	claude-opus	공산주의파
 NGF_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 NGF_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-NGF_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+NGF_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 NGF_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-NGF_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+NGF_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 NGF_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 NGF_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 NGF_reactionary	3cce80e52221	가져옴	dc20166	국민당
 NGF_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 NGF_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 NGF_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-NGF_communist	788bab8113bc	가져옴	dc20166	공산노동당
-NGF_fascist	2e0c3d944695	가져옴	dc20166	나치당
+NGF_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+NGF_fascist	2e0c3d944695	기계	claude-opus	NSDP
 NIC_conservative	50e1c6631f93	가져옴	dc20166	보수당
 NIC_liberal	c8ad97617f30	가져옴	dc20166	자유당
-NIC_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+NIC_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 NIC_radical	98c39cd77f17	가져옴	dc20166	급진당
 NIC_socialist	e27a759eba3b	가져옴	dc20166	사회당
 NIC_communist	a957dfcd3461	가져옴	dc20166	공산당
-NIC_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+NIC_fascist	11476bcebe08	기계	claude-opus	파시스트당
 NOR_liberal_3	e763c92db45a	가져옴	dc20166	온건자유당
 NOR_liberal_4	34a03df6125b	가져옴	dc20166	연합당
 NOR_liberal_5	0882297603ce	가져옴	dc20166	온건자유당
 NOR_liberal_6	2fc3c9e29985	가져옴	dc20166	보네벤네네
 NOR_radical	045cd5ae5747	가져옴	dc20166	급진파
-NOR_communist	6b12ee4e1108	가져옴	dc20166	공산당
+NOR_communist	6b12ee4e1108	기계	claude-opus	공산주의파
 NWZ_liberal	98d0d25ba9d1	가져옴	dc20166	자유당
 NWZ_conservative	4d8c9c62195b	가져옴	dc20166	보수당
 NWZ_socialist	1a3d22e6efd1	가져옴	dc20166	노동당
 NWZ_communist	7504280967c1	가져옴	dc20166	사회민주당
 NWZ_reactionary	611ad1aed96b	가져옴	dc20166	국민당
-NWZ_radical	371bf1c52e81	가져옴	dc20166	급진주의자
-NWZ_fascist	1ef7f382c002	가져옴	dc20166	파쇼당
+NWZ_radical	371bf1c52e81	기계	claude-opus	급진당
+NWZ_fascist	1ef7f382c002	기계	claude-opus	파시스트당
 OLD_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 OLD_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-OLD_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+OLD_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 OLD_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-OLD_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자연맹
+OLD_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 OLD_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 OLD_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 OLD_reactionary	3cce80e52221	가져옴	dc20166	국민당
 OLD_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 OLD_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
 OLD_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-OLD_communist	788bab8113bc	가져옴	dc20166	공산노동당
-OLD_fascist	2e0c3d944695	가져옴	dc20166	나치당
-OMA_liberal	e34c663a429a	가져옴	dc20166	자유당
-OMA_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-OMA_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-OMA_socialist	f122827f9f6c	가져옴	dc20166	사회당
-OMA_communist	c839c54a1cb9	가져옴	dc20166	공산당
-OMA_fascist	cee531114d99	가져옴	dc20166	파쇼당
-ORI_liberal	e34c663a429a	가져옴	dc20166	자유당
-ORI_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-ORI_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-ORI_socialist	f122827f9f6c	가져옴	dc20166	사회당
-ORI_communist	c839c54a1cb9	가져옴	dc20166	공산당
-ORI_fascist	cee531114d99	가져옴	dc20166	파쇼당
+OLD_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+OLD_fascist	2e0c3d944695	기계	claude-opus	NSDP
+OMA_liberal	e34c663a429a	기계	claude-opus	자유주의파
+OMA_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+OMA_radical	b94e0fd3e17b	기계	claude-opus	급진파
+OMA_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+OMA_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+OMA_fascist	cee531114d99	기계	claude-opus	파시스트파
+ORI_liberal	e34c663a429a	기계	claude-opus	자유주의파
+ORI_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+ORI_radical	b94e0fd3e17b	기계	claude-opus	급진파
+ORI_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+ORI_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+ORI_fascist	cee531114d99	기계	claude-opus	파시스트파
 PAN_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 PAN_liberal	e34c663a429a	가져옴	dc20166	자유당
 PAN_reactionary	d27ad87651c6	가져옴	dc20166	국민당
@@ -7361,34 +7361,34 @@ PAN_socialist	f122827f9f6c	가져옴	dc20166	사회당
 PAN_communist	c839c54a1cb9	가져옴	dc20166	공산당
 PAN_fascist	cee531114d99	가져옴	dc20166	파쇼당
 PAP_conservative	811e7c4c06d4	가져옴	dc20166	온건당
-PAP_radical	b02a026b1df6	가져옴	dc20166	공화파
-PAP_socialist	40e695023430	가져옴	dc20166	천주교사회당
+PAP_radical	b02a026b1df6	기계	claude-opus	공화당
+PAP_socialist	40e695023430	기계	claude-opus	기독교사회당
 PAP_liberal	c3c2f5740619	가져옴	dc20166	자유당
 PAP_communist	ed9d92b66cd1	가져옴	dc20166	급진사회당
 PBC_communist	3adb8f11a5d4	가져옴	dc20166	안데스 공산당
-PAP_fascist	8391623ec03c	가져옴	dc20166	파쇼당
-PEU_conservative	e013ad3490fe	가져옴	dc20166	민중당
+PAP_fascist	8391623ec03c	기계	claude-opus	파시스트파
+PEU_conservative	e013ad3490fe	기계	claude-opus	보수당
 PEU_conservative_2	b5e6f6535c6a	가져옴	dc20166	헌법당
-PEU_liberal	e58467009081	가져옴	dc20166	자유당
+PEU_liberal	e58467009081	기계	claude-opus	자유주의파
 PEU_liberal_2	185a7fc69505	가져옴	dc20166	시민당
 PEU_liberal_3	af96c3bb51ae	가져옴	dc20166	민주개혁당
-PEU_reactionary	3156384da3b0	가져옴	dc20166	국민당
+PEU_reactionary	3156384da3b0	기계	claude-opus	리바아궤로파
 PEU_radical	b182468e991a	가져옴	dc20166	급진당
 PEU_radical_2	beb3214665b3	가져옴	dc20166	국민연합
 PEU_socialist	91a8db498214	가져옴	dc20166	사회당
 PEU_socialist_2	cbcd73fe4025	가져옴	dc20166	아메리카 혁명 인민 동맹
-PEU_communist	efb7e95e5d67	가져옴	dc20166	공산당
-PEU_fascist	9ee7d023fecb	가져옴	dc20166	파쇼당
+PEU_communist	efb7e95e5d67	기계	claude-opus	페루 공산당
+PEU_fascist	9ee7d023fecb	기계	claude-opus	혁명연합
 PNM_conservative	50e1c6631f93	가져옴	dc20166	보수당
 PNM_liberal	c8ad97617f30	가져옴	dc20166	자유당
-PNM_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+PNM_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 PNM_radical	98c39cd77f17	가져옴	dc20166	급진당
 PNM_socialist	e27a759eba3b	가져옴	dc20166	사회당
 PNM_communist	a957dfcd3461	가져옴	dc20166	공산당
-PNM_fascist	11476bcebe08	가져옴	dc20166	파쇼당
-POL_conservative	856a38a5600a	가져옴	dc20166	왕당파
-POL_liberal	c2cf67c87420	가져옴	dc20166	자유당
-POL_reactionary	9e3a9af76ea9	가져옴	dc20166	국민당
+PNM_fascist	11476bcebe08	기계	claude-opus	파시스트당
+POL_conservative	856a38a5600a	기계	claude-opus	국민민주당
+POL_liberal	c2cf67c87420	기계	claude-opus	애국당
+POL_reactionary	9e3a9af76ea9	기계	claude-opus	총연맹
 POL_radical	0abfaf094d38	가져옴	dc20166	급진당
 POL_socialist	233bf376a05d	가져옴	dc20166	사회당
 POL_communist	3e8dc414fa99	가져옴	dc20166	공산당
@@ -7396,33 +7396,33 @@ POR_liberal	f4324f421c8b	가져옴	dc20166	세템브리스무
 POR_liberal_2	74a856fd4429	가져옴	dc20166	역사당
 POR_liberal_3	bf54321fb998	가져옴	dc20166	진보당
 POR_liberal_4	ed046e34a782	가져옴	dc20166	개혁당
-POR_conservative_2	ed6d51d4b9a9	가져옴	dc20166	혁신당
-POR_liberal_6	8dba01bbccf3	가져옴	dc20166	혁신자유당
+POR_conservative_2	ed6d51d4b9a9	기계	claude-opus	재생당
+POR_liberal_6	8dba01bbccf3	기계	claude-opus	자유재생당
 POR_liberal_7	4dc4fc3f18d9	가져옴	dc20166	민주당
 POR_reactionary	bf648999ac89	가져옴	dc20166	군주정파
 POR_radical	e58452edd617	가져옴	dc20166	공화당
-PRG_reactionary	e291e7cefd84	가져옴	dc20166	권위당
+PRG_reactionary	e291e7cefd84	기계	claude-opus	권위주의당
 PRG_conservative	e013ad3490fe	가져옴	dc20166	보수당
-PRG_liberal	e58467009081	가져옴	dc20166	자유당
+PRG_liberal	e58467009081	기계	claude-opus	자유주의파
 PRG_conservative_2	b68aba361f56	가져옴	dc20166	콜로라도당
 PRG_liberal_2	c8ad97617f30	가져옴	dc20166	자유당
 PRG_radical	98c39cd77f17	가져옴	dc20166	급진당
 PRG_socialist	e27a759eba3b	가져옴	dc20166	사회당
 PRG_communist	a957dfcd3461	가져옴	dc20166	공산당
-PRG_fascist	11476bcebe08	가져옴	dc20166	파쇼
+PRG_fascist	11476bcebe08	기계	claude-opus	파시스트당
 PRU_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 PRU_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-PRU_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+PRU_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 PRU_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-PRU_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+PRU_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 PRU_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 PRU_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 PRU_reactionary	3cce80e52221	가져옴	dc20166	국민당
 PRU_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-PRU_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
+PRU_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
 PRU_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-PRU_communist	788bab8113bc	가져옴	dc20166	공산노동당
-PRU_fascist	2e0c3d944695	가져옴	dc20166	나치당
+PRU_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+PRU_fascist	2e0c3d944695	기계	claude-opus	NSDP
 QUE_liberal	586cd60613a4	가져옴	dc20166	애국당
 QUE_liberal_2	6814d0628a59	가져옴	dc20166	자유당
 QUE_conservative	8becca33457a	가져옴	dc20166	보수당
@@ -7431,7 +7431,7 @@ QUE_liberal_3	4a19e0e542e9	가져옴	dc20166	민족당
 QUE_reactionary	9720c1d98f26	가져옴	dc20166	국민당
 QUE_radical	199bb512b0e9	가져옴	dc20166	급진당
 QUE_communist	28d342929d6a	가져옴	dc20166	공산당
-QUE_fascist	abb00c5159dd	가져옴	dc20166	파쇼당
+QUE_fascist	abb00c5159dd	기계	claude-opus	파시스트당
 RUS_conservative	6d4e4a5854ab	가져옴	dc20166	슬라브파
 RUS_liberal	823625b3b888	가져옴	dc20166	서구파
 RUS_communist	7504280967c1	가져옴	dc20166	사회민주당
@@ -7440,63 +7440,63 @@ RUS_socialist	25b574fb162a	가져옴	dc20166	멘셰비키
 RUS_reactionary	d5b4b8cb6382	가져옴	dc20166	범슬라브주의파
 RUS_liberal_2	b977295ac7eb	가져옴	dc20166	입헌민주당
 RUS_conservative_2	eab9df7dbc11	가져옴	dc20166	10월당
-RUS_socialist_2	6224236eb6fc	가져옴	dc20166	민중당
+RUS_socialist_2	6224236eb6fc	기계	claude-opus	인민주의파
 RUS_socialist_3	e54366a62d14	가져옴	dc20166	사회혁명당
-RUS_radical	045cd5ae5747	가져옴	dc20166	급진주의자
+RUS_radical	045cd5ae5747	기계	claude-opus	급진파
 RUT_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-RUT_liberal	e34c663a429a	가져옴	dc20166	자유당
-RUT_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+RUT_liberal	e34c663a429a	기계	claude-opus	자유주의파
+RUT_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
 RUT_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-RUT_socialist	f122827f9f6c	가져옴	dc20166	사회당
-RUT_communist	c839c54a1cb9	가져옴	dc20166	공산당
-RUT_fascist	cee531114d99	가져옴	dc20166	파쇼당
+RUT_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+RUT_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+RUT_fascist	cee531114d99	기계	claude-opus	파시스트파
 SAX_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 SAX_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-SAX_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+SAX_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 SAX_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-SAX_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+SAX_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 SAX_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 SAX_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 SAX_reactionary	3cce80e52221	가져옴	dc20166	국민당
 SAX_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 SAX_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
-SAX_radical	2b47ba3c874e	가져옴	dc20166	급진 노동당
-SAX_communist	788bab8113bc	가져옴	dc20166	공산노동당
-SAX_fascist	cee531114d99	가져옴	dc20166	파쇼당
+SAX_radical	2b47ba3c874e	기계	claude-opus	급진 노동자당
+SAX_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+SAX_fascist	cee531114d99	기계	claude-opus	파시스트파
 SCA_liberal	82fde826ed29	가져옴	dc20166	자유통합당
 SCA_radical	07df9b1ab161	가져옴	dc20166	혁명당
-SCA_conservative	ccc7dd5e4a73	가져옴	dc20166	온건당
+SCA_conservative	ccc7dd5e4a73	기계	claude-opus	우익당
 SCA_reactionary	70f692ba95ae	가져옴	dc20166	군주정파
 SCA_socialist	d2d7fb931abc	가져옴	dc20166	통합사회당
-SCA_communist	92ba527cc571	가져옴	dc20166	프롤레타리아 공산당
-SCA_liberal_2	82fde826ed29	가져옴	dc20166	핀란드당
+SCA_communist	92ba527cc571	기계	claude-opus	프롤레타리아 투쟁연맹
+SCA_liberal_2	82fde826ed29	기계	claude-opus	자유통합당
 SCA_liberal_3	fda291fb74f2	가져옴	dc20166	농민연맹
 SCA_conservative_2	15c63d2d9099	가져옴	dc20166	노르웨이 권익당
-SCA_liberal_4	82fde826ed29	가져옴	dc20166	덴마크 통합당
-SCA_fascist	2eef4dd04586	가져옴	dc20166	국민사회연합
+SCA_liberal_4	82fde826ed29	기계	claude-opus	자유통합당
+SCA_fascist	2eef4dd04586	기계	claude-opus	국가사회주의 블록
 SCH_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 SCH_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-SCH_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+SCH_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 SCH_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-SCH_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+SCH_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 SCH_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 SCH_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 SCH_reactionary	3cce80e52221	가져옴	dc20166	국민당
 SCH_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-SCH_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
+SCH_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
 SCH_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-SCH_communist	788bab8113bc	가져옴	dc20166	공산노동당
-SCH_fascist	2e0c3d944695	가져옴	dc20166	나치당
+SCH_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+SCH_fascist	2e0c3d944695	기계	claude-opus	NSDP
 SCO_conservative	7926dde78b69	가져옴	dc20166	휘그당
 SCO_conservative_2	1b8cad7ba605	가져옴	dc20166	보수당
 SCO_liberal	7efc75de6d63	가져옴	dc20166	자유당
-SCO_conservative_3	b52a55a8365b	가져옴	dc20166	통일당
+SCO_conservative_3	b52a55a8365b	기계	claude-opus	연합주의당
 SCO_socialist	1fae044a4750	가져옴	dc20166	노동당
-SCO_liberal_2	af3f7ad82b4b	가져옴	dc20166	농민당
-SCO_reactionary	907f093abb52	가져옴	dc20166	국민당
+SCO_liberal_2	af3f7ad82b4b	기계	claude-opus	소농당
+SCO_reactionary	907f093abb52	기계	claude-opus	민족주의당
 SCO_radical	d4990125beb9	가져옴	dc20166	급진당
 SCO_communist	e49e27ed322d	가져옴	dc20166	공산당
-SCO_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+SCO_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 SHI_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 SHI_liberal	e34c663a429a	가져옴	dc20166	자유당
 SHI_reactionary	d27ad87651c6	가져옴	dc20166	국민당
@@ -7506,63 +7506,63 @@ SHI_communist	c839c54a1cb9	가져옴	dc20166	공산당
 SHI_fascist	cee531114d99	가져옴	dc20166	파쇼당
 SGF_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 SGF_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-SGF_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+SGF_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 SGF_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-SGF_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+SGF_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 SGF_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 SGF_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 SGF_reactionary	3cce80e52221	가져옴	dc20166	국민당
 SGF_conservative_2	5e085890c73f	가져옴	dc20166	보수당
 SGF_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
-SGF_radical	2b47ba3c874e	가져옴	dc20166	급진 노동당
-SGF_communist	788bab8113bc	가져옴	dc20166	공산노동당
-SGF_fascist	2e0c3d944695	가져옴	dc20166	나치당
+SGF_radical	2b47ba3c874e	기계	claude-opus	급진 노동자당
+SGF_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+SGF_fascist	2e0c3d944695	기계	claude-opus	NSDP
 SIA_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-SIA_socialist	f122827f9f6c	가져옴	dc20166	사회당
+SIA_socialist	f122827f9f6c	기계	claude-opus	사회주의파
 SIC_reactionary	3267f4e91c62	가져옴	dc20166	복고당
 SIC_conservative	811e7c4c06d4	가져옴	dc20166	온건당
 SIC_liberal	57984eaf2c93	가져옴	dc20166	개혁당
 SIC_liberal_2	c3c2f5740619	가져옴	dc20166	자유당
 SIC_socialist	f5f5c1fc4739	가져옴	dc20166	사회당
 SIC_conservative_2	a6c5dab369eb	가져옴	dc20166	민중당
-SIC_radical	3eab2324d5cf	가져옴	dc20166	급진주의자
+SIC_radical	3eab2324d5cf	기계	claude-opus	급진당
 SIC_communist	e92a1528fee1	가져옴	dc20166	공산당
-SIC_fascist	8391623ec03c	가져옴	dc20166	파쇼당
-SIE_liberal	e34c663a429a	가져옴	dc20166	자유당
-SIE_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-SIE_socialist	f122827f9f6c	가져옴	dc20166	사회당
-SIE_communist	c839c54a1cb9	가져옴	dc20166	공산당
-SIE_fascist	cee531114d99	가져옴	dc20166	파쇼당
-SIK_liberal	e34c663a429a	가져옴	dc20166	자유당
-SIK_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-SIK_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-SIK_socialist	f122827f9f6c	가져옴	dc20166	사회당
-SIK_communist	c839c54a1cb9	가져옴	dc20166	공산당
-SIK_fascist	cee531114d99	가져옴	dc20166	파쇼당
-SIN_liberal	e34c663a429a	가져옴	dc20166	자유당
-SIN_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-SIN_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-SIN_socialist	f122827f9f6c	가져옴	dc20166	사회당
-SIN_communist	c839c54a1cb9	가져옴	dc20166	공산당
-SIN_fascist	cee531114d99	가져옴	dc20166	파쇼당
+SIC_fascist	8391623ec03c	기계	claude-opus	파시스트파
+SIE_liberal	e34c663a429a	기계	claude-opus	자유주의파
+SIE_radical	b94e0fd3e17b	기계	claude-opus	급진파
+SIE_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+SIE_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+SIE_fascist	cee531114d99	기계	claude-opus	파시스트파
+SIK_liberal	e34c663a429a	기계	claude-opus	자유주의파
+SIK_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+SIK_radical	b94e0fd3e17b	기계	claude-opus	급진파
+SIK_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+SIK_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+SIK_fascist	cee531114d99	기계	claude-opus	파시스트파
+SIN_liberal	e34c663a429a	기계	claude-opus	자유주의파
+SIN_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+SIN_radical	b94e0fd3e17b	기계	claude-opus	급진파
+SIN_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+SIN_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+SIN_fascist	cee531114d99	기계	claude-opus	파시스트파
 SLO_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-SLO_liberal	e34c663a429a	가져옴	dc20166	자유당
-SLO_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-SLO_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-SLO_socialist	f122827f9f6c	가져옴	dc20166	사회당
-SLO_communist	c839c54a1cb9	가져옴	dc20166	공산당
-SLO_fascist	cee531114d99	가져옴	dc20166	파쇼당
+SLO_liberal	e34c663a429a	기계	claude-opus	자유주의파
+SLO_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+SLO_radical	b94e0fd3e17b	기계	claude-opus	급진파
+SLO_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+SLO_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+SLO_fascist	cee531114d99	기계	claude-opus	파시스트파
 SLV_liberal	e34c663a429a	가져옴	dc20166	자유당
-SOK_liberal	e34c663a429a	가져옴	dc20166	자유당
-SOK_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+SOK_liberal	e34c663a429a	기계	claude-opus	자유주의파
+SOK_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
 SOK1_reactionary	c76fb7a0b620	가져옴	dc20166	카디리야 파벌
-SOK_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-SOK_socialist	f122827f9f6c	가져옴	dc20166	사회당
-SOK_communist	c839c54a1cb9	가져옴	dc20166	공산당
-SOK_fascist	cee531114d99	가져옴	dc20166	파쇼당
+SOK_radical	b94e0fd3e17b	기계	claude-opus	급진파
+SOK_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+SOK_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+SOK_fascist	cee531114d99	기계	claude-opus	파시스트파
 SWE_conservative	f58086fb70b3	가져옴	dc20166	보수당
 SWE_liberal	0e0609f54fa1	가져옴	dc20166	자유당
-SWE_socialist	ba117132ea8d	가져옴	dc20166	스웨덴 사회민주노동당
+SWE_socialist	ba117132ea8d	기계	claude-opus	사회민주당
 SWE_conservative_2	124043a89007	가져옴	dc20166	스웨덴 농민연맹
 SWE_conservative_3	86d079a8d606	가져옴	dc20166	농민연맹
 SWE_liberal_2	9bac2ce48c3c	가져옴	dc20166	신농민당
@@ -7574,56 +7574,56 @@ SWE_conservative_5	124043a89007	가져옴	dc20166	스웨덴 농민연맹
 SWE_liberal_5	232e75b53e44	가져옴	dc20166	농민당
 SWE_liberal_6	986cc7d7b519	가져옴	dc20166	자유연합당
 SWE_reactionary	d86fd0087728	가져옴	dc20166	국민당
-SWE_fascist	2eef4dd04586	가져옴	dc20166	국민사회연합
-SWI_reactionary	bdd400abac57	가져옴	dc20166	보수당
+SWE_fascist	2eef4dd04586	기계	claude-opus	국가사회주의 블록
+SWI_reactionary	bdd400abac57	기계	claude-opus	보수파
 SWI_conservative	d2e04bcbae6a	가져옴	dc20166	천주교보수당
-SWI_socialist	8179c9b6fc8a	가져옴	dc20166	사회당
+SWI_socialist	8179c9b6fc8a	기계	claude-opus	사회주의파
 SWI_conservative_2	fade5195fd71	가져옴	dc20166	자유민주당
 SWI_reactionary_2	a0b464794344	가져옴	dc20166	프로테스탄트 기독교당
 SWI_conservative_3	10ccf0221012	가져옴	dc20166	프로테스탄트 보수당
 SWI_radical	aa72acdb712d	가져옴	dc20166	급진파
 TEX_liberal	e9ef116cf614	가져옴	dc20166	민주당
 TEX_conservative	7926dde78b69	가져옴	dc20166	휘그당
-TEX_conservative_2	dc4de8b2bfa4	가져옴	dc20166	대중당
+TEX_conservative_2	dc4de8b2bfa4	기계	claude-opus	인민당
 TEX_radical	d4990125beb9	가져옴	dc20166	급진당
-TEX_reactionary	907f093abb52	가져옴	dc20166	국민당
+TEX_reactionary	907f093abb52	기계	claude-opus	민족주의당
 TEX_socialist	86c45cd4b342	가져옴	dc20166	사회당
-TEX_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+TEX_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 TIB_conservative	d4766177c2cd	가져옴	dc20166	라마파
-TIB_liberal	e34c663a429a	가져옴	dc20166	자유당
-TIB_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-TIB_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-TIB_socialist	f122827f9f6c	가져옴	dc20166	사회당
-TIB_communist	c839c54a1cb9	가져옴	dc20166	공산당
-TIB_fascist	cee531114d99	가져옴	dc20166	파쇼당
-TRA_liberal	e34c663a429a	가져옴	dc20166	자유당
-TRA_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-TRA_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-TRA_socialist	f122827f9f6c	가져옴	dc20166	사회당
-TRA_communist	c839c54a1cb9	가져옴	dc20166	공산당
-TRA_fascist	cee531114d99	가져옴	dc20166	파쇼당
-TUN_liberal	e34c663a429a	가져옴	dc20166	자유당
-TUN_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-TUN_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 파벌
-TUN_socialist	f122827f9f6c	가져옴	dc20166	사회당
-TUN_communist	c839c54a1cb9	가져옴	dc20166	공산당
-TUN_fascist	cee531114d99	가져옴	dc20166	파쇼당
+TIB_liberal	e34c663a429a	기계	claude-opus	자유주의파
+TIB_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+TIB_radical	b94e0fd3e17b	기계	claude-opus	급진파
+TIB_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+TIB_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+TIB_fascist	cee531114d99	기계	claude-opus	파시스트파
+TRA_liberal	e34c663a429a	기계	claude-opus	자유주의파
+TRA_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+TRA_radical	b94e0fd3e17b	기계	claude-opus	급진파
+TRA_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+TRA_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+TRA_fascist	cee531114d99	기계	claude-opus	파시스트파
+TUN_liberal	e34c663a429a	기계	claude-opus	자유주의파
+TUN_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+TUN_radical	b94e0fd3e17b	기계	claude-opus	급진파
+TUN_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+TUN_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+TUN_fascist	cee531114d99	기계	claude-opus	파시스트파
 UCA_conservative	50e1c6631f93	가져옴	dc20166	보수당
 UCA_liberal	c8ad97617f30	가져옴	dc20166	자유당
-UCA_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+UCA_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 UCA_radical	98c39cd77f17	가져옴	dc20166	급진당
 UCA_socialist	e27a759eba3b	가져옴	dc20166	사회당
 UCA_communist	a957dfcd3461	가져옴	dc20166	공산당
-UCA_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+UCA_fascist	11476bcebe08	기계	claude-opus	파시스트당
 URU_conservative	a64726c102fd	가져옴	dc20166	백색당
-URU_conservative_2	dd74080d0da0	가져옴	dc20166	민족당
-URU_liberal	6b9f4fb98104	가져옴	dc20166	콜로라도당
+URU_conservative_2	dd74080d0da0	기계	claude-opus	국민당
+URU_liberal	6b9f4fb98104	기계	claude-opus	콜로라도파
 URU_conservative_3	0f14ace9f529	가져옴	dc20166	우루과이 시민연합
-URU_liberal_3	e58467009081	가져옴	dc20166	자유당
-URU_reactionary	5c99f4c05c5c	가져옴	dc20166	국민당
+URU_liberal_3	e58467009081	기계	claude-opus	자유주의파
+URU_reactionary	5c99f4c05c5c	기계	claude-opus	민족주의당
 URU_radical	98c39cd77f17	가져옴	dc20166	급진당
 URU_socialist_2	e27a759eba3b	가져옴	dc20166	사회당
-URU_fascist	11476bcebe08	가져옴	dc20166	파쇼당
+URU_fascist	11476bcebe08	기계	claude-opus	파시스트당
 REMOVE_USA_conservative_2	3af420d0f333	가져옴	dc20166	미국당
 REMOVE_USA_liberal_5	0b703e5bda6c	가져옴	dc20166	연합당
 REMOVE_USA_liberal_6	b47351ff1d90	가져옴	dc20166	공화당
@@ -7638,67 +7638,67 @@ WIA_communist	c839c54a1cb9	가져옴	dc20166	공산당
 WIA_fascist	cee531114d99	가져옴	dc20166	파쇼당
 VNZ_conservative	50e1c6631f93	가져옴	dc20166	보수당
 VNZ_liberal	c8ad97617f30	가져옴	dc20166	자유당
-VNZ_conservative_2	da96e379ed48	가져옴	dc20166	중앙당
+VNZ_conservative_2	da96e379ed48	기계	claude-opus	중앙집권당
 VNZ_liberal_2	e8bab9f23ee4	가져옴	dc20166	연방당
 VNZ_reactionary	791bb64f343e	검수	dc20166	통일당
-VNZ_liberal_3	ec4f25045301	가져옴	dc20166	자유복구당
+VNZ_liberal_3	ec4f25045301	기계	claude-opus	자유복고당
 VNZ_radical	98c39cd77f17	가져옴	dc20166	급진당
 VNZ_socialist	e27a759eba3b	가져옴	dc20166	사회당
 VNZ_communist	a957dfcd3461	가져옴	dc20166	공산당
-VNZ_fascist	11476bcebe08	가져옴	dc20166	파쇼당
-WAL_reactionary	1d80b6318eeb	가져옴	dc20166	귀족당
-WAL_liberal	4b2db3fdace2	가져옴	dc20166	민족당
+VNZ_fascist	11476bcebe08	기계	claude-opus	파시스트당
+WAL_reactionary	1d80b6318eeb	기계	claude-opus	보야르당
+WAL_liberal	4b2db3fdace2	기계	claude-opus	국민당
 WAL_liberal_2	209b31e45230	가져옴	dc20166	자유당
 WAL_conservative	c26ea6d5562f	가져옴	dc20166	보수당
 WAL_conservative_2	3933dda0c86a	가져옴	dc20166	농민당
 WAL_radical	6531121c3968	가져옴	dc20166	급진당
 WAL_socialist	6a775a22b1ee	가져옴	dc20166	사회민주당
 WAL_conservative_3	aaf1043db6be	가져옴	dc20166	보수민주당
-WAL_reactionary_2	a562f132e9c8	가져옴	dc20166	국민민주당
+WAL_reactionary_2	a562f132e9c8	기계	claude-opus	민족민주당
 WAL_communist	ce10abeca820	가져옴	dc20166	공산당
 WAL_fascist	79d4a1a41a34	가져옴	dc20166	철위단
 WEI_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 WEI_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-WEI_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+WEI_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 WEI_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-WEI_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+WEI_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 WEI_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 WEI_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 WEI_reactionary	3cce80e52221	가져옴	dc20166	국민당
 WEI_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-WEI_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
+WEI_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
 WEI_radical	2b47ba3c874e	가져옴	dc20166	급진 노동자당
-WEI_communist	788bab8113bc	가져옴	dc20166	공산노동당
-WLL_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-WLL_radical	b94e0fd3e17b	가져옴	dc20166	급진 파벌
+WEI_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+WLL_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+WLL_radical	b94e0fd3e17b	기계	claude-opus	급진파
 WUR_liberal	1b712bea174c	가져옴	dc20166	자유민주당
 WUR_conservative	ee6b488c7124	가져옴	dc20166	중앙당
-WUR_liberal_2	0cea76dff53a	가져옴	dc20166	국민자유당
+WUR_liberal_2	0cea76dff53a	기계	claude-opus	국민자유주의파
 WUR_liberal_3	b606a3e432cc	가져옴	dc20166	자유사상가당
-WUR_socialist	a5cc5c51fc95	가져옴	dc20166	독일노동자총연맹
+WUR_socialist	a5cc5c51fc95	기계	claude-opus	독일 노동자 협회
 WUR_socialist_2	71cf6821e06c	가져옴	dc20166	사회민주노동당
 WUR_socialist_3	4c63eabe1972	가져옴	dc20166	사회노동당
 WUR_reactionary	3cce80e52221	가져옴	dc20166	국민당
 WUR_conservative_2	5e085890c73f	가져옴	dc20166	보수당
-WUR_conservative_3	bf2c8b3a6a96	가져옴	dc20166	기독교노동당
-WUR_radical	2b47ba3c874e	가져옴	dc20166	급진 노동당
-WUR_communist	788bab8113bc	가져옴	dc20166	공산노동당
-WUR_fascist	2e0c3d944695	가져옴	dc20166	나치당
+WUR_conservative_3	bf2c8b3a6a96	기계	claude-opus	기독교사회 노동자당
+WUR_radical	2b47ba3c874e	기계	claude-opus	급진 노동자당
+WUR_communist	788bab8113bc	기계	claude-opus	공산주의 노동자당
+WUR_fascist	2e0c3d944695	기계	claude-opus	NSDP
 ZAN_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-ZAN_liberal	e34c663a429a	가져옴	dc20166	자유당
-ZAN_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+ZAN_liberal	e34c663a429a	기계	claude-opus	자유주의파
+ZAN_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
 ZAN_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-ZAN_socialist	f122827f9f6c	가져옴	dc20166	사회당
-ZAN_communist	c839c54a1cb9	가져옴	dc20166	공산당
-ZAN_fascist	cee531114d99	가져옴	dc20166	파쇼당
+ZAN_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+ZAN_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+ZAN_fascist	cee531114d99	기계	claude-opus	파시스트파
 ZUL_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-ZUL_liberal	e34c663a429a	가져옴	dc20166	자유당
-ZUL_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+ZUL_liberal	e34c663a429a	기계	claude-opus	자유주의파
+ZUL_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
 ZUL2_reactionary	c559963e3237	가져옴	dc20166	우수투파
 ZUL_radical	b94e0fd3e17b	가져옴	dc20166	급진파
-ZUL_socialist	f122827f9f6c	가져옴	dc20166	사회당
-ZUL_communist	c839c54a1cb9	가져옴	dc20166	공산당
-ZUL_fascist	cee531114d99	가져옴	dc20166	파쇼당
+ZUL_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+ZUL_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+ZUL_fascist	cee531114d99	기계	claude-opus	파시스트파
 nv_order	1d75774c0f96	가져옴	dc20166	질서
 nv_liberty	a2b1f2a38b23	가져옴	dc20166	자유
 nv_equality	7a9900d84e14	가져옴	dc20166	평등

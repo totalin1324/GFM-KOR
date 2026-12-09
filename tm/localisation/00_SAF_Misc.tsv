@@ -237,65 +237,65 @@ unite_with_transvaal_desc	94f0a2349160	가져옴	dc20166	동포 보어인들이 
 kruger_wildlife_preserve_title	6b9a795414c4	가져옴	dc20166	크루거 야생동물 보호구역 지정
 kruger_wildlife_preserve_desc	db00b4da68e7	가져옴	dc20166	"1895년, 야코프 루이 반 위크는 $COUNTRY$ 민중 의회에 훗날 크루거 국립공원이 될 수렵 금지 구역을 만들자는 안건을 제출했습니다. R. K. 러브데이라는 다른 의원과 함께 제출되어 한 표 차이로 가결된 이 안건은, 1898년 3월 26일 트란스발 공화국의 대통령 폴 크루거에 의해 ""정부 야생동물 공원""으로 선포되었습니다. 이 공원은 나중에 사비 수렵 금지 구역으로 알려졌으며 1926년에 크루거 국립공원으로 확장되었습니다."
 ORA_liberal	ec02ce73be38	가져옴	dc20166	자유당
-ORA_conservative	2212970e1fef	가져옴	dc20166	개척당
+ORA_conservative	2212970e1fef	기계	claude-opus	포르트레커당
 ORA_conservative_2	60e7ea4529de	가져옴	dc20166	농민당
-ORA_conservative_3	ccc08b1c9d58	가져옴	dc20166	오라녜 연맹 (Orangia Unie)
-ORA_socialist	bcf89588bd44	가져옴	dc20166	사회당
+ORA_conservative_3	ccc08b1c9d58	기계	claude-opus	오랑기아 연합
+ORA_socialist	bcf89588bd44	기계	claude-opus	인민당
 ORA_reactionary	8f71c9e39014	가져옴	dc20166	국민당
-ORA_radical	892bc4ebc214	가져옴	dc20166	급진파 (Die Radikale)
-ORA_communist	d91aea2e01c1	가져옴	dc20166	공산당
-ORA_fascist	57234df80bc7	가져옴	dc20166	파쇼당
-TRN_liberal	588db0ac5d8f	가져옴	dc20166	자유당
-TRN_conservative	2212970e1fef	가져옴	dc20166	개척당
+ORA_radical	892bc4ebc214	기계	claude-opus	급진파
+ORA_communist	d91aea2e01c1	기계	claude-opus	오라녜 공산당
+ORA_fascist	57234df80bc7	기계	claude-opus	보어 국가당
+TRN_liberal	588db0ac5d8f	기계	claude-opus	민주 동맹
+TRN_conservative	2212970e1fef	기계	claude-opus	포르트레커당
 TRN_conservative_2	60e7ea4529de	가져옴	dc20166	농민당
-TRN_conservative_3	86083416cdaf	가져옴	dc20166	민중 (Het Volk)
-TRN_socialist	880c96501ec1	가져옴	dc20166	사회당
+TRN_conservative_3	86083416cdaf	기계	claude-opus	인민
+TRN_socialist	880c96501ec1	기계	claude-opus	ZAR 사회당
 TRN_reactionary	8f71c9e39014	가져옴	dc20166	국민당
-TRN_radical	892bc4ebc214	가져옴	dc20166	급진파 (Die Radikale)
-TRN_communist	07f511a4e22c	가져옴	dc20166	공산당
-TRN_fascist	e0eb1988a622	가져옴	dc20166	파쇼당
+TRN_radical	892bc4ebc214	기계	claude-opus	급진파
+TRN_communist	07f511a4e22c	기계	claude-opus	인민당의 민주당
+TRN_fascist	e0eb1988a622	기계	claude-opus	ZAR 민족 형제단
 NAL_liberal	ec02ce73be38	가져옴	dc20166	자유당
-NAL_conservative	2212970e1fef	가져옴	dc20166	개척당
+NAL_conservative	2212970e1fef	기계	claude-opus	포르트레커당
 NAL_conservative_2	60e7ea4529de	가져옴	dc20166	농민당
-NAL_socialist	47e7407ac396	가져옴	dc20166	사회당
+NAL_socialist	47e7407ac396	기계	claude-opus	나탈리아 사회당
 NAL_reactionary	8f71c9e39014	가져옴	dc20166	국민당
-NAL_radical	892bc4ebc214	가져옴	dc20166	급진파 (Die Radikale)
-NAL_communist	cc08c9f465ed	가져옴	dc20166	공산당
-NAL_fascist	c2c28faf2f37	가져옴	dc20166	파쇼당
+NAL_radical	892bc4ebc214	기계	claude-opus	급진파
+NAL_communist	cc08c9f465ed	기계	claude-opus	나탈리아 노동자당
+NAL_fascist	c2c28faf2f37	기계	claude-opus	나탈리아 애국 연맹
 VLK	c0fba6519738	가져옴	dc20166	남아프리카 공화국
 VLK_ADJ	5a8df3111af2	가져옴	dc20166	보어령
-VLK_absolute_monarchy	019ec92bf514	가져옴	dc20166	보어국
-VLK_prussian_constitutionalism	019ec92bf514	가져옴	dc20166	보어국
-VLK_hms_government	019ec92bf514	가져옴	dc20166	보어국
-VLK_proletarian_dictatorship	61e2b25cd2e4	가져옴	dc20166	남아프리카 인민공화국
+VLK_absolute_monarchy	019ec92bf514	기계	claude-opus	아프리카너 왕국
+VLK_prussian_constitutionalism	019ec92bf514	기계	claude-opus	아프리카너 왕국
+VLK_hms_government	019ec92bf514	기계	claude-opus	아프리카너 왕국
+VLK_proletarian_dictatorship	61e2b25cd2e4	기계	claude-opus	남아프리카 사회주의 공화국
 VLK_fascist	93c636122879	가져옴	dc20166	자유전선 (Vryheidsfront)
 VLK_fascist_2	9a05711c28d2	가져옴	dc20166	브루더본드 (Die Broederbond)
 VLK_liberal	60e7ea4529de	가져옴	dc20166	보어인당 (Boeren Party)
 VLK_reactionary	d87bdd49c22e	가져옴	dc20166	배제파 (Uitsluiting)
 VLK_conservative	2212970e1fef	가져옴	dc20166	보르트레커당 (Voortrekker Party)
 VLK_radical	526f467551a5	가져옴	dc20166	자유무역파 (Vryehandel)
-VLK_communist	037931bfbfe1	가져옴	dc20166	민중 사회주의당
+VLK_communist	037931bfbfe1	기계	claude-opus	인민 사회당
 VLK_communist_2	712e77b1a5a8	가져옴	dc20166	야마냐마 쿵가카 아프리카
 VLK_socialist	d9fb54a7e408	가져옴	dc20166	노동조합 회의
 VLK_liberal_2	2c21ce94d5f1	가져옴	dc20166	야마냐마 아프리카
 VLK_conservative_2	c2412e5feeae	가져옴	dc20166	우리만의 노동 (Ons Eie Arbeid)
 ZOU	9afd3f249d6e	가져옴	dc20166	그리콰
-ZOU_ADJ	9afd3f249d6e	가져옴	dc20166	주트판뷔르흐령
-ZOU_conservative	2464dcf7e97f	가져옴	dc20166	코크 파벌
-ZOU_liberal	e2375228dc23	가져옴	dc20166	자유주의 파벌
-ZOU_reactionary	65f4a017b3b8	가져옴	dc20166	워터보어 파벌
+ZOU_ADJ	9afd3f249d6e	기계	claude-opus	그리쿠아령
+ZOU_conservative	2464dcf7e97f	기계	claude-opus	코크파
+ZOU_liberal	e2375228dc23	기계	claude-opus	자유주의파
+ZOU_reactionary	65f4a017b3b8	기계	claude-opus	바터부르파
 ZOU_socialist	55f577b36890	가져옴	dc20166	그리콰 사회민주당
-ZOU_radical	b954beea9078	가져옴	dc20166	워터보어랜드 자유 보어인
-SAF_fascist	4d3f4c8c75e3	가져옴	dc20166	파쇼당
+ZOU_radical	b954beea9078	기계	claude-opus	바터부르란트 자유 보어인
+SAF_fascist	4d3f4c8c75e3	기계	claude-opus	남아프리카 인민 행동
 SAF_liberal	3be850b17cea	가져옴	dc20166	아프리카너 연맹
-SAF_conservative	8016bdb54385	가져옴	dc20166	진보당
+SAF_conservative	8016bdb54385	기계	claude-opus	진보주의파
 SAF_socialist	d420e1f0f047	가져옴	dc20166	노동당
-SAF_conservative_2	2cd39f64d62c	가져옴	dc20166	통합당
+SAF_conservative_2	2cd39f64d62c	기계	claude-opus	노동조합당
 SAF_liberal_2	9e8103a04fb7	가져옴	dc20166	남아프리카당
-SAF_conservative_3	8f71c9e39014	가져옴	dc20166	민족당
-SAF_reactionary	b450b0a0c02e	가져옴	dc20166	국민당
+SAF_conservative_3	8f71c9e39014	기계	claude-opus	국민당
+SAF_reactionary	b450b0a0c02e	기계	claude-opus	보어 국가당
 SAF_radical	98fce969f8cb	가져옴	dc20166	급진당
-SAF_communist	430d9520a59e	가져옴	dc20166	공산당
+SAF_communist	430d9520a59e	기계	claude-opus	남아프리카 공산당
 native_reintegration	d6a2aeed5587	가져옴	dc20166	원주민 재통합
 native_reintegration_desc	ef4e892f5f4e	가져옴	dc20166	다양한 프로그램을 통해 아프리카인을 사회에 통합시키기 위한 정부 이니셔티브가 제안되었습니다.
 native_slaughter	e7c9ae0add77	가져옴	dc20166	원주민 제거
@@ -332,15 +332,15 @@ cape_qualified_franchise_desc	431201332e94	가져옴	dc20166	1838년 케이프 �
 EVTNAME18531887	07f57894912a	가져옴	dc20166	인종주의의 발흥
 EVTDESC18531887	474fedfda39a	가져옴	dc20166	1853년부터 현재 웨스턴 케이프로 알려진 케이프 식민지는 피부색에 관계없이 모든 남성에게 참정권을 부여하는 대의 민주주의를 실시했습니다. 그러나 1887년부터 영국 식민주의자들은 흑인 투표를 방해하기 위해 투표법을 변경하기 시작했습니다. 백인 인구 사이에서 인종주의가 심화되고 있는 것으로 보이며, 그들의 요구에 응하지 않으면 분노를 살 수도 있습니다.
 SAF	c0fba6519738	기계	claude-opus	남아프리카 공화국
-SAF_ADJ	393913a3ff5a	기계	claude-opus	남아프리카
+SAF_ADJ	393913a3ff5a	기계	claude-opus	남아프리카령
 SAF_absolute_monarchy	019ec92bf514	기계	claude-opus	아프리카너 왕국
-SAF_absolute_monarchy_ADJ	c313722ce5e1	기계	claude-opus	아프리카너
+SAF_absolute_monarchy_ADJ	c313722ce5e1	기계	claude-opus	아프리카너령
 SAF_prussian_constitutionalism	019ec92bf514	기계	claude-opus	아프리카너 왕국
-SAF_prussian_constitutionalism_ADJ	c313722ce5e1	기계	claude-opus	아프리카너
+SAF_prussian_constitutionalism_ADJ	c313722ce5e1	기계	claude-opus	아프리카너령
 SAF_hms_government	019ec92bf514	기계	claude-opus	아프리카너 왕국
-SAF_hms_government_ADJ	c313722ce5e1	기계	claude-opus	아프리카너
+SAF_hms_government_ADJ	c313722ce5e1	기계	claude-opus	아프리카너령
 SAF_absolute_empire	76c86b857b92	기계	claude-opus	남아프리카 연방
 SAF_semi_constitutional_empire	76c86b857b92	기계	claude-opus	남아프리카 연방
 SAF_constitutional_empire	76c86b857b92	기계	claude-opus	남아프리카 연방
-SAF_democracy_ADJ	5a8df3111af2	기계	claude-opus	보어
-SAF_presidential_dictatorship_ADJ	5a8df3111af2	기계	claude-opus	보어
+SAF_democracy_ADJ	5a8df3111af2	기계	claude-opus	보어령
+SAF_presidential_dictatorship_ADJ	5a8df3111af2	기계	claude-opus	보어령

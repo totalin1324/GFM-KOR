@@ -8,11 +8,11 @@ kongowar_portugal_desc	0696055ef18b	가져옴	dc20166	§R악명 5 획득§! 이�
 kongowar_won_title	b236a3b8c0fb	가져옴	dc20166	앙골라에서의 승리!
 kongowar_won_desc	8c519cd7a4e7	가져옴	dc20166	§R악명 5 획득§! 피비린내 나는 전쟁 끝에 우리는 사촌들을 해방하고 이 지역에 대한 우리의 통치를 확립했습니다. 우리는 이제 아프리카에서 가장 위대한 왕국입니다. 더 위대한 우리 왕국에 신의 축복을! 콩고에 신의 축복을!
 OYO_absolute_empire	52a9970b551e	가져옴	dc20166	이세인
-OYO_absolute_empire_ADJ	cff2360edc6f	가져옴	dc20166	요루바령
+OYO_absolute_empire_ADJ	cff2360edc6f	기계	claude-opus	이세인령
 OYO_semi_constitutional_empire	52a9970b551e	가져옴	dc20166	이세인
-OYO_semi_constitutional_empire_ADJ	cff2360edc6f	가져옴	dc20166	요루바령
+OYO_semi_constitutional_empire_ADJ	cff2360edc6f	기계	claude-opus	이세인령
 OYO_constitutional_empire	52a9970b551e	가져옴	dc20166	이세인
-OYO_constitutional_empire_ADJ	cff2360edc6f	가져옴	dc20166	요루바령
+OYO_constitutional_empire_ADJ	cff2360edc6f	기계	claude-opus	이세인령
 OYO_proletarian_dictatorship	0e9e8ad651c9	가져옴	dc20166	요루바 인민 공화국
 OYO_presidential_dictatorship	95725424150a	가져옴	dc20166	요루바 공화국
 OYO_colonial_company	db04ef2a4708	가져옴	dc20166	요루바랜드
@@ -32,28 +32,28 @@ accept_volta_niger_title	d151f02c6377	가져옴	dc20166	볼타 니제르 패권�
 accept_volta_niger_desc	347ac4ce548d	가져옴	dc20166	§R악명 15 획득§! 우리는 우리 지역의 모든 영토를 성공적으로 주장했습니다. 이웃 문화권이 우리와 합류하여 제국을 더욱 위대하게 만들 수 있을 것입니다!
 OYO	93315f2bb11e	가져옴	dc20166	오요
 OYO_ADJ	b161241f260f	가져옴	dc20166	요루바령
-OYO_conservative	51508aca187b	가져옴	dc20166	알라핀의 에그베
-OYO_liberal	ba66cd9b1e9d	가져옴	dc20166	오요 마우시 에그베
-OYO_reactionary	49d9112b6da1	가져옴	dc20166	이빌레 에그베
-OYO_radical	a09335f1b5f9	가져옴	dc20166	이야토 에그베
+OYO_conservative	51508aca187b	기계	claude-opus	알라핀 협회
+OYO_liberal	ba66cd9b1e9d	기계	claude-opus	오요 마우시 협회
+OYO_reactionary	49d9112b6da1	기계	claude-opus	전통 협회
+OYO_radical	a09335f1b5f9	기계	claude-opus	이야토 협회
 EGBA_conservative	067e94bade8d	가져옴	dc20166	알라케의 에그베
 EGBA_liberal	eee19fafb240	가져옴	dc20166	에그바도 파벌
 EGBA_reactionary	9d784e3c93c7	가져옴	dc20166	오우 파벌
 EGBA_radical	a09335f1b5f9	가져옴	dc20166	이야토 에그베
-IJB_conservative	2809646a833c	가져옴	dc20166	아우잘레의 에그베
-IJB_liberal	7b9a42f654d3	가져옴	dc20166	오수그보 파벌
-IJB_reactionary	a6f9c1c98d89	가져옴	dc20166	오반타 파벌
-IJB_radical	a09335f1b5f9	가져옴	dc20166	이야토 에그베
-EFO_conservative	d141be5c7ef1	가져옴	dc20166	알라예의 에그베
-EFO_liberal	34db4eab1d87	가져옴	dc20166	오그보니 파벌
-EFO_reactionary	a0e40f846ae8	가져옴	dc20166	바소룬 파벌
-EFO_radical	a09335f1b5f9	가져옴	dc20166	이야토 에그베
-OYO_socialist	3bd68a533aa0	가져옴	dc20166	오요 사회주의자
-OYO_communist	ed35bdb6072c	가져옴	dc20166	오요 공산주의자
-OYO_fascist	46615cf0d7bd	가져옴	dc20166	오요 파시스트
-SAA_colonial_company	a96364000d40	가져옴	dc20166	자르
-SAA_absolute_monarchy	3e49ca06b837	가져옴	dc20166	자를란트 공국
-SAA_prussian_constitutionalism	3e49ca06b837	가져옴	dc20166	자를란트 공국
-SAA_hms_government	3e49ca06b837	가져옴	dc20166	자를란트
+IJB_conservative	2809646a833c	기계	claude-opus	아우잘레 협회
+IJB_liberal	7b9a42f654d3	기계	claude-opus	오수그보파
+IJB_reactionary	a6f9c1c98d89	기계	claude-opus	오반타파
+IJB_radical	a09335f1b5f9	기계	claude-opus	이야토 협회
+EFO_conservative	d141be5c7ef1	기계	claude-opus	알라예 협회
+EFO_liberal	34db4eab1d87	기계	claude-opus	오그보니파
+EFO_reactionary	a0e40f846ae8	기계	claude-opus	바소룬파
+EFO_radical	a09335f1b5f9	기계	claude-opus	이야토 협회
+OYO_socialist	3bd68a533aa0	기계	claude-opus	인민 협회
+OYO_communist	ed35bdb6072c	기계	claude-opus	공산주의 협회
+OYO_fascist	46615cf0d7bd	기계	claude-opus	요루바 협회
+SAA_colonial_company	a96364000d40	기계	claude-opus	자르 분지
+SAA_absolute_monarchy	3e49ca06b837	기계	claude-opus	자르브뤼켄
+SAA_prussian_constitutionalism	3e49ca06b837	기계	claude-opus	자르브뤼켄
+SAA_hms_government	3e49ca06b837	기계	claude-opus	자르브뤼켄
 claim_oyo_real_title	70cabda0b897	가져옴	dc20166	오요 영유권 주장
 claim_oyo_real_desc	7e3627386989	가져옴	dc20166	오요 지하드를 이겨낸 우리는 이제 남쪽에 있던 우리의 옛 영토에 대한 영유권을 주장할 수 있게 되었습니다! 수십 년간 이어진 내전으로 에그바와 이제부 부족이 우리에게서 떨어져 나갔지만, 이제 전쟁이 끝났으니 다시 돌아갈 때입니다.

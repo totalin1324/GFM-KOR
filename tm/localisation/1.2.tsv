@@ -17,20 +17,20 @@ ICL	b3c92eecf0aa	가져옴	dc20166	아이슬란드
 ICL_ADJ	4908b12c142b	가져옴	dc20166	아이슬란드령
 ISR	4c197dfd67f1	가져옴	dc20166	이스라엘
 ISR_ADJ	4a29a6d852da	가져옴	dc20166	이스라엘령
-ISR_conservative	2f66f8dcf7b0	가져옴	dc20166	해방당
+ISR_conservative	2f66f8dcf7b0	기계	claude-opus	자유당
 ISR_reactionary	774733cb8931	가져옴	dc20166	연합종교전선
 ISR_liberal	6d1533b4f3f0	가져옴	dc20166	진보당
-ISR_radical	ddb112f095e6	가져옴	dc20166	치오님 클랄리임
-ISR_socialist	619217da7d5f	가져옴	dc20166	이스라엘 노동당
+ISR_radical	ddb112f095e6	기계	claude-opus	일반 시온주의파
+ISR_socialist	619217da7d5f	기계	claude-opus	이스라엘 땅 노동자당
 ISR_communist	e46a956b8860	가져옴	dc20166	이스라엘 공산당
 ISR_fascist	d259c2f3e061	가져옴	dc20166	실력자연맹
 ICL_conservative	0057f1545acf	가져옴	dc20166	독립당
 ICL_reactionary	1cd09548da2e	가져옴	dc20166	국민당
 ICL_liberal	8a08ace8557c	가져옴	dc20166	진보당
 ICL_radical	d30a031c0e26	가져옴	dc20166	최고당
-ICL_socialist	c173ced3262f	가져옴	dc20166	민주당
+ICL_socialist	c173ced3262f	기계	claude-opus	인민당
 ICL_communist	83e37bb169b9	가져옴	dc20166	아이슬란드 공산당
-ICL_fascist	ef0294683e68	가져옴	dc20166	티외데르니시나당
+ICL_fascist	ef0294683e68	기계	claude-opus	민족주의당
 ANY_CORE_LIMITED	82b663c2bf61	가져옴	dc20166	 임의 코어\n
 ANY_CORE_NORMAL	3f4c2e0497c3	가져옴	dc20166	 임의 코어 지역은 앞으로\n
 POLITICS_NOT_BEFORE	6b1aa834d6d2	가져옴	dc20166	§Y$DATE$§W 전까지는 여당을 변경할 수 없습니다.
@@ -91,7 +91,7 @@ EVTOPTA13358	80519cae3a2f	가져옴	dc20166	좋아!
 EVTOPTB13358	ff08e8cac096	가져옴	dc20166	흥, 쓸모없는 지역이야.
 RUS_absolute_monarchy	ebd025daec44	가져옴	dc20166	러시아 제국
 RUS_prussian_constitutionalism	ebd025daec44	가져옴	dc20166	러시아 제국
-ENG_prussian_constitutionalism	179cb0fca757	가져옴	dc20166	대브리튼 연합왕국
+ENG_prussian_constitutionalism	179cb0fca757	기계	claude-opus	대영 제국
 GER_absolute_monarchy	8461af3973f4	가져옴	dc20166	독일 제국
 GER_prussian_constitutionalism	8461af3973f4	가져옴	dc20166	독일 제국
 the_vega_expedition_title	73c228654421	가져옴	dc20166	베가 탐험

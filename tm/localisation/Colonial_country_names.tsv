@@ -1,11 +1,11 @@
 key	hash	status	source	ko
-FLA_colonial_company	c897207574be	가져옴	dc20166	플란데런
-LIB_colonial_company	13ec6a623dcc	가져옴	dc20166	라이베리아
+FLA_colonial_company	c897207574be	기계	claude-opus	안트베르펜 자유국
+LIB_colonial_company	13ec6a623dcc	기계	claude-opus	라이베리아 자치령
 LIB_colonial_company_2	c71f5b39a6f9	가져옴	dc20166	라이베리아
 LIB_colonial_company_3	b211b227abc7	가져옴	dc20166	라이베리아
-SXI_colonial_company	688a2c4a8591	가져옴	dc20166	산서
-SXI_colonial_company_4	dfb57e84a4af	가져옴	dc20166	진베이
-RGA_colonial_company	c1807b24acff	가져옴	dc20166	알제리 에야레트
+SXI_colonial_company	688a2c4a8591	기계	claude-opus	섬-감
+SXI_colonial_company_4	dfb57e84a4af	기계	claude-opus	진북
+RGA_colonial_company	c1807b24acff	기계	claude-opus	제자이리가르프 주
 RGA_colonial_company_2	d02282bf1075	가져옴	dc20166	알제리
 RGA_colonial_company_3	821148fd1645	가져옴	dc20166	알제리
 RGA_colonial_company_4	6c9da1348f9a	가져옴	dc20166	알제리
@@ -15,123 +15,123 @@ MOR_colonial_company	32e087f099be	가져옴	dc20166	모로코
 MOR_colonial_company_2	1ea29f71a8f3	가져옴	dc20166	모로코 보호령
 MOR_colonial_company_3	2db445844526	가져옴	dc20166	모로코 보호령
 MOR_colonial_company_4	6d97ee1df268	가져옴	dc20166	모로코 보호령
-TRE_colonial_company	e94c2660c062	가져옴	dc20166	트리에스테
-YEM_colonial_company	1f52193930a2	가져옴	dc20166	아덴
+TRE_colonial_company	e94c2660c062	기계	claude-opus	트리에스트 자유시
+YEM_colonial_company	1f52193930a2	기계	claude-opus	아덴 보호령
 YEM_colonial_company_2	1993541b52d4	가져옴	dc20166	남아라비아 보호령
 YEM_colonial_company_3	229dee1bf529	가져옴	dc20166	예멘 보호령
-MRU_colonial_company	e3b0af4baeb9	가져옴	dc20166	마리팀
-BOS_colonial_company	41093fc4ddb4	가져옴	dc20166	보스니아
-BOS_colonial_company_2	f094f5c736ab	가져옴	dc20166	보스니아-헤르체고비나 바노비나
+MRU_colonial_company	e3b0af4baeb9	기계	claude-opus	해양 자치령
+BOS_colonial_company	41093fc4ddb4	기계	claude-opus	보스니엔-헤르체고비나
+BOS_colonial_company_2	f094f5c736ab	기계	claude-opus	보스나-헤르체고비나 바노비나
 BOS_colonial_company_4	b8a93e0f7e96	가져옴	dc20166	보스니아 보호령
-CRO_colonial_company_4	e49d1833032a	가져옴	dc20166	크로아티아 공국
+CRO_colonial_company_4	e49d1833032a	기계	claude-opus	크로아차 공국
 MLI_colonial_company	daa6a489dbca	가져옴	dc20166	말리
 MLI_colonial_company_2	b68cb99633f8	가져옴	dc20166	수단
 MLI_colonial_company_3	daa6a489dbca	가져옴	dc20166	말리
 MLI_colonial_company_4	2386f7cca005	가져옴	dc20166	말리
-BUN_colonial_company	b46d84a7abd7	가져옴	dc20166	분델칸드
-BLC_colonial_company	e749348c84b1	가져옴	dc20166	발루치스탄
+BUN_colonial_company	b46d84a7abd7	기계	claude-opus	중앙인도 관리청
+BLC_colonial_company	e749348c84b1	기계	claude-opus	발루치스탄 관리청
 BLC_colonial_company_2	223b3814e39a	가져옴	dc20166	발루치스탄
-MEW_colonial_company	6d90b05f6486	가져옴	dc20166	우다이푸르
-SLS_colonial_company	1aba2ae59f15	가져옴	dc20166	실롱스크
+MEW_colonial_company	6d90b05f6486	기계	claude-opus	라지푸타나 관리청
+SLS_colonial_company	1aba2ae59f15	기계	claude-opus	슐레지엔
 DZG_colonial_company	e2d4024df3c3	가져옴	dc20166	서프로이센
-POL_colonial_company	0b73ada50bc7	가져옴	dc20166	폴란드
+POL_colonial_company	0b73ada50bc7	기계	claude-opus	폴란드 차르국
 POL_colonial_company_3	013a85188bfb	가져옴	dc20166	폴란드 왕국
-SCH_colonial_company	b6b9221e2d79	가져옴	dc20166	슐레스비히
-HOL_colonial_company	8449f2b318eb	가져옴	dc20166	홀슈타인
-SWH_colonial_company	a569f0b96c3a	가져옴	dc20166	슐레스비히-홀슈타인
+SCH_colonial_company	b6b9221e2d79	기계	claude-opus	슬레스비
+HOL_colonial_company	8449f2b318eb	기계	claude-opus	홀스텐
+SWH_colonial_company	a569f0b96c3a	기계	claude-opus	슬레스비-홀스텐
 OLD_colonial_company	4905b881bb33	가져옴	dc20166	올덴부르크
 NOR_colonial_company_2	0fd7a482ee5e	가져옴	dc20166	노르웨이 왕국
 MLW_colonial_company	875876b7f2d5	가져옴	dc20166	니아살랜드
 MLW_colonial_company_2	d923add90427	가져옴	dc20166	니아사
 MLW_colonial_company_3	e8afaaf0c6b9	가져옴	dc20166	마라빌랜드
 MLW_colonial_company_4	d517d74e85af	가져옴	dc20166	니아살란디아
-NAL_colonial_company	e21a148aea31	가져옴	dc20166	나탈리아
+NAL_colonial_company	e21a148aea31	기계	claude-opus	나탈
 NAL_colonial_company_2	e21a148aea31	가져옴	dc20166	나탈
-NAL_colonial_company_3	7adf999cc16e	가져옴	dc20166	피터마리츠랜드
-MUG_colonial_company	4198f09280d8	가져옴	dc20166	무굴
-NEW_colonial_company	d8f5a14aee20	가져옴	dc20166	뉴펀들랜드
+NAL_colonial_company_3	7adf999cc16e	기계	claude-opus	피트마리츠란트
+MUG_colonial_company	4198f09280d8	기계	claude-opus	인도 자치령
+NEW_colonial_company	d8f5a14aee20	기계	claude-opus	뉴펀들랜드 식민지
 NEW_colonial_company_2	c2c13806b8bf	가져옴	dc20166	뉴펀들랜드
 NEW_colonial_company_3	29ad5d891670	가져옴	dc20166	빈랜드
-AST_colonial_company	fe32f72922ae	가져옴	dc20166	오스트레일리아
+AST_colonial_company	fe32f72922ae	기계	claude-opus	오스트레일리아 자치령
 AST_colonial_company_2	3be59a9d646e	가져옴	dc20166	뉴홀란드 자치령
-AST_colonial_company_3	9faa348ec91c	가져옴	dc20166	뉴홀란드 보호구역
-AST_colonial_company_4	e5f89b51242d	가져옴	dc20166	호주
-NZL_colonial_company	cb00019b8bec	가져옴	dc20166	뉴질랜드
+AST_colonial_company_3	9faa348ec91c	기계	claude-opus	노이홀란트 보호령
+AST_colonial_company_4	e5f89b51242d	기계	claude-opus	고슈
+NZL_colonial_company	cb00019b8bec	기계	claude-opus	뉴질랜드 자치령
 NZL_colonial_company_2	6917e5ba891c	가져옴	dc20166	뉴질랜드 자치령
-NZL_colonial_company_3	c795a29d2af4	가져옴	dc20166	뉴질랜드 보호구역
-NZL_colonial_company_4	abb712212ebf	가져옴	dc20166	신새란
-CAN_colonial_company	8783b77cd6d2	가져옴	dc20166	캐나다
-CAN_colonial_company_3	d4accfe8832e	가져옴	dc20166	캐나다 보호구역
+NZL_colonial_company_3	c795a29d2af4	기계	claude-opus	뉴질랜드 보호령
+NZL_colonial_company_4	abb712212ebf	기계	claude-opus	신사이란
+CAN_colonial_company	8783b77cd6d2	기계	claude-opus	캐나다 자치령
+CAN_colonial_company_3	d4accfe8832e	기계	claude-opus	캐나다 보호령
 CAN_colonial_company_4	171f90efb00e	가져옴	dc20166	캐나다 부왕령
 VTU_colonial_company	c5058b681952	가져옴	dc20166	뉴헤브리디스
 VTU_colonial_company_2	546688f20a9b	가져옴	dc20166	뉴헤브리디스
 VTU_colonial_company_3	57ff512f5dad	가져옴	dc20166	뉴헤브리디스
 VTU_colonial_company_4	2caee2754f9c	가져옴	dc20166	가와나즈
-BEL_colonial_company	1241377e50d2	가져옴	dc20166	플란데런-왈롱
+BEL_colonial_company	1241377e50d2	기계	claude-opus	플란데른-발로니엔
 FRI_colonial_company_3	95a79f7abcfc	가져옴	dc20166	프리시아 영지
-MSK_colonial_company	de8a0d1af9b3	가져옴	dc20166	미스키토
+MSK_colonial_company	de8a0d1af9b3	기계	claude-opus	모스키티아 보호구역
 BLZ_colonial_company	23781b4c5556	가져옴	dc20166	영국령 온두라스
-MGL_colonial_company	25d5f46e4b71	가져옴	dc20166	몽골
-MGL_colonial_company_3	69a76dadc5c5	가져옴	dc20166	외몽고
-ALS_colonial_company	a79c9ecabc33	가져옴	dc20166	엘자스
-MCK_colonial_company	e19e4378c625	가져옴	dc20166	만주
-MCK_colonial_company_ADJ	dcad3e2ef36e	가져옴	dc20166	만주령
-MCK_colonial_company_3	6c044e68401c	가져옴	dc20166	만주국
+MGL_colonial_company	25d5f46e4b71	기계	claude-opus	외몽고
+MGL_colonial_company_3	69a76dadc5c5	기계	claude-opus	가이모코
+ALS_colonial_company	a79c9ecabc33	기계	claude-opus	엘자스-로트링겐
+MCK_colonial_company	e19e4378c625	기계	claude-opus	동삼성
+MCK_colonial_company_ADJ	dcad3e2ef36e	기계	claude-opus	청령
+MCK_colonial_company_3	6c044e68401c	기계	claude-opus	만슈코쿠
 MCK_colonial_company_4	0debc02d0146	가져옴	dc20166	젤토로시야
-XIN_colonial_company_ADJ	dcad3e2ef36e	가져옴	dc20166	청
+XIN_colonial_company_ADJ	dcad3e2ef36e	기계	claude-opus	청령
 TST_colonial_company	17ed55e7f6c8	가져옴	dc20166	쥐트티롤
-LOM_colonial_company	3db5e331c945	가져옴	dc20166	롬바르드
-ASI_colonial_company	f556c63bcfed	가져옴	dc20166	아시르 알 사라
-HDJ_colonial_company	892f2768a931	가져옴	dc20166	헤자즈
+LOM_colonial_company	3db5e331c945	기계	claude-opus	롬바르디아-베네치아
+ASI_colonial_company	f556c63bcfed	기계	claude-opus	아시르알사라
+HDJ_colonial_company	892f2768a931	기계	claude-opus	메카 샤리프국
 HDJ_colonial_company_2	892f2768a931	가져옴	dc20166	메카 샤리프국
 HDJ_colonial_company_4	f9b59c64d660	가져옴	dc20166	메카 샤리프 영지
-BAN_colonial_company	f1a72da11447	가져옴	dc20166	바나트
-SIE_colonial_company_3	fbe6d57e42b0	가져옴	dc20166	트란실바니아 대공국
-SIE_colonial_company_3_ADJ	53d9a4025688	가져옴	dc20166	트란실바니아령
+BAN_colonial_company	f1a72da11447	기계	claude-opus	바나트 자유국
+SIE_colonial_company_3	fbe6d57e42b0	기계	claude-opus	지벤뷔르겐 대공국
+SIE_colonial_company_3_ADJ	53d9a4025688	기계	claude-opus	지벤뷔르겐령
 HUN_colonial_company_3	2168b09864bf	가져옴	dc20166	헝가리 왕국
-BOH_colonial_company_3	2c9f5376db3a	가져옴	dc20166	보헤미아 자유국
+BOH_colonial_company_3	2c9f5376db3a	기계	claude-opus	뵈멘 자유국
 SLO_colonial_company_3	3658a0fca050	가져옴	dc20166	크라인 공국
 FIU_colonial_company_3	76efd950e818	가져옴	dc20166	오스트리아 연안 지대
-SLV_colonial_company	bcb75a24a007	가져옴	dc20166	슬로바키아
+SLV_colonial_company	bcb75a24a007	기계	claude-opus	상부 헝가리 슬로바키아 지구
 SLV_colonial_company_3	91f774222577	가져옴	dc20166	슬로바키아 대공국
 GLM_colonial_company_3	1bc3c34f04a5	가져옴	dc20166	갈리시아-로도메리아 왕국
 RUT_colonial_company_3	17be9ec69a80	가져옴	dc20166	렘베르크 특별구
-BKV_colonial_company_3	6039bc0e9a28	가져옴	dc20166	부코비나 공국
-SZK_colonial_company_3	d6e8f17c308c	가져옴	dc20166	세케클리랜드 공국
+BKV_colonial_company_3	6039bc0e9a28	기계	claude-opus	부헨란트 공국
+SZK_colonial_company_3	d6e8f17c308c	기계	claude-opus	세클러란트 공국
 DLM_colonial_company_3	68a05ce9a0c6	가져옴	dc20166	달마티아 왕국
-CRO_colonial_company_3	1649d02b27d9	가져옴	dc20166	크로아티아-슬라보니아 왕국
-MRV_colonial_company_3	b8160aac40f8	가져옴	dc20166	모라바 변경백국
-TRI_colonial_company	55949d4c1663	가져옴	dc20166	트리폴리
+CRO_colonial_company_3	1649d02b27d9	기계	claude-opus	크로아티엔-슬라보니엔 왕국
+MRV_colonial_company_3	b8160aac40f8	기계	claude-opus	메렌 변경백국
+TRI_colonial_company	55949d4c1663	기계	claude-opus	리비아
 TRI_colonial_company_2	99b8fe1d42d0	가져옴	dc20166	리비아
 TRI_colonial_company_3	3f9cf6cae20c	가져옴	dc20166	리비아
 TRI_colonial_company_4	1de656dec52d	가져옴	dc20166	리비아 보호령
 SIC_colonial_company_3	f5f0151256d9	가져옴	dc20166	시칠리아 왕국
-SIC_colonial_company_4	4a38ab9d18d0	가져옴	dc20166	나폴리 시칠리아
-ETH_colonial_company	bbc1ef41fa47	가져옴	dc20166	동아프리카
+SIC_colonial_company_4	4a38ab9d18d0	기계	claude-opus	나폴리와 시칠리아
+ETH_colonial_company	bbc1ef41fa47	기계	claude-opus	에티오피아 왕국
 ETH_colonial_company_2	cccefdffe290	가져옴	dc20166	아비시니아 보호령
 ETH_colonial_company_3	e9e23c65d971	가져옴	dc20166	아비시니아
 ETH_colonial_company_4	839652914a5b	가져옴	dc20166	에티오피아 왕국
-CYR_colonial_company_4	f6ab255f7355	가져옴	dc20166	아부 아리쉬
+CYR_colonial_company_4	f6ab255f7355	기계	claude-opus	아부아리시
 CYR_colonial_company_4_ADJ	d480548b0e5d	가져옴	dc20166	아시르령
-IVC_colonial_company	ffb0eaf998e6	가져옴	dc20166	아이보리 코스트
-IVC_colonial_company_2	66a2bb334960	가져옴	dc20166	코트디부아르
+IVC_colonial_company	ffb0eaf998e6	기계	claude-opus	상아 해안
+IVC_colonial_company_2	66a2bb334960	기계	claude-opus	상아 해안
 IVC_colonial_company_3	7b885e1a7b87	가져옴	dc20166	상아 해안
 CAR_colonial_company	4891c5b35c05	가져옴	dc20166	중앙아프리카
 CAR_colonial_company_2	7a263fa01a88	가져옴	dc20166	우방기-샤리
 CAR_colonial_company_3	6ba04e901cb6	가져옴	dc20166	중앙아프리카
-VLK_colonial_company	1b7836b41f3f	가져옴	dc20166	보어
-KOR_colonial_company	e8e0e0873ef4	가져옴	dc20166	조선
-KOR_colonial_company_2	10c81d8e4ebd	가져옴	dc20166	대한 보호령
+VLK_colonial_company	1b7836b41f3f	기계	claude-opus	남아프리카
+KOR_colonial_company	e8e0e0873ef4	기계	claude-opus	조선 보호령
+KOR_colonial_company_2	10c81d8e4ebd	기계	claude-opus	조선 보호령
 KOR_colonial_company_3	05d61a6762bc	가져옴	dc20166	조선 통감부
-KOR_colonial_company_4	6322ce4b3ab8	가져옴	dc20166	조선
+KOR_colonial_company_4	6322ce4b3ab8	기계	claude-opus	조선주
 SAF_colonial_company	de44dd2cb7e1	가져옴	dc20166	케이프 식민지
 SAF_colonial_company_2	4d9e91a7eb70	가져옴	dc20166	남아프리카
 SAF_colonial_company_3	fecd2643f700	가져옴	dc20166	남아프리카
 SAF_colonial_company_4	08caedc9fec7	가져옴	dc20166	케이프 식민지
-MAD_colonial_company	e90b2eb5dcb6	가져옴	dc20166	말라가시
+MAD_colonial_company	e90b2eb5dcb6	기계	claude-opus	왕립 메리나 회사
 MAD_colonial_company_2	6f4b1a52ec4d	가져옴	dc20166	마다가스카르 보호령
 MAD_colonial_company_3	9a0cceb47f4d	가져옴	dc20166	마다가스카르
-MAD_colonial_company_4	670dac85c504	가져옴	dc20166	상 로렌수
+MAD_colonial_company_4	670dac85c504	기계	claude-opus	상로렌수
 KNY_colonial_company	bd4ff952435b	가져옴	dc20166	동아프리카 자치령
 KNY_colonial_company_2	a9425842113d	가져옴	dc20166	동아프리카
 KNY_colonial_company_3	cc10edd6698d	가져옴	dc20166	케냐
@@ -140,23 +140,23 @@ NGR_colonial_company	bc7eda74c9c1	가져옴	dc20166	서아프리카 자치령
 NGR_colonial_company_2	6687e1896dd8	가져옴	dc20166	니제르
 NGR_colonial_company_3	b37db3f67102	가져옴	dc20166	하부 나이지리아
 NGR_colonial_company_4	9742d008c420	가져옴	dc20166	나이지리아
-IRE_colonial_company	afa33d5efae8	가져옴	dc20166	아일랜드
-UBD_colonial_company	1651bfcf1526	가져옴	dc20166	발트
+IRE_colonial_company	afa33d5efae8	기계	claude-opus	아일랜드 자치령
+UBD_colonial_company	1651bfcf1526	기계	claude-opus	리플랸디야현
 UBD_colonial_company_ADJ	c646cbab0617	가져옴	dc20166	리보니아령
-UBD_colonial_company_3	d235ac7bbd07	가져옴	dc20166	리보니아 대공국
-LAT_colonial_company	c0c1d44bb6e3	가져옴	dc20166	라트비아
-LAT_colonial_company_3	652ea3d4bb39	가져옴	dc20166	쿠를란트 공국
+UBD_colonial_company_3	d235ac7bbd07	기계	claude-opus	리블란드 대공국
+LAT_colonial_company	c0c1d44bb6e3	기계	claude-opus	쿠를랸디야 현
+LAT_colonial_company_3	652ea3d4bb39	기계	claude-opus	레틀란드 공국
 LAT_colonial_company_ADJ	d5c750005309	가져옴	dc20166	쿠로니아령
-LIT_colonial_company	c1b3dde354db	가져옴	dc20166	리투아니아
+LIT_colonial_company	c1b3dde354db	기계	claude-opus	리트바 현
 LIT_colonial_company_3	44015bf80745	가져옴	dc20166	리투아니아 자유국
 LIT_colonial_company_4	724146b802a2	가져옴	dc20166	리투아니아 공국
-EST_colonial_company	4722b8797a53	가져옴	dc20166	에스토니아
+EST_colonial_company	4722b8797a53	기계	claude-opus	에스틀랸디야 현
 EST_colonial_company_2	db4aa3ac5922	가져옴	dc20166	에스틀란트
-EST_colonial_company_3	e66f2bc8fbfa	가져옴	dc20166	에스틀란트 공국
-TCA_colonial_company	ac029940538b	가져옴	dc20166	카프카스
-LSK_colonial_company	7c832f458320	가져옴	dc20166	알래스카
+EST_colonial_company_3	e66f2bc8fbfa	기계	claude-opus	에스틀란드 공국
+TCA_colonial_company	ac029940538b	기계	claude-opus	카프카스 부왕령
+LSK_colonial_company	7c832f458320	기계	claude-opus	알래스카 자치령
 LSK_colonial_company_3	f87bd05e459b	가져옴	dc20166	산카이도
-LSK_colonial_company_4	6ff99a013c2f	가져옴	dc20166	알래스카
+LSK_colonial_company_4	6ff99a013c2f	기계	claude-opus	알랴스카
 MOZ_colonial_company	a40a9be00a9a	가져옴	dc20166	모잠비크
 MOZ_colonial_company_2	a40a9be00a9a	가져옴	dc20166	모잠비크
 MOZ_colonial_company_3	54a3c14d8458	가져옴	dc20166	모잠비크
@@ -181,24 +181,24 @@ SMO_colonial_company_4	16327e36b586	가져옴	dc20166	사모아도
 TNZ_colonial_company	907a9bb49d1b	가져옴	dc20166	탕가니카 영토
 TNZ_colonial_company_2	6e594df0f92d	가져옴	dc20166	탕가니카 보호령
 TNZ_colonial_company_3	fb187c1f3e8d	가져옴	dc20166	동아프리카
-UCA_colonial_company	fb79bee33b3e	가져옴	dc20166	중앙아메리카
+UCA_colonial_company	fb79bee33b3e	기계	claude-opus	누에바에스파냐 부왕령
 MEE_colonial_company_4	fb79bee33b3e	가져옴	dc20166	누에바에스파냐 부왕령
-YUC_colonial_company_4	b706884f525d	가져옴	dc20166	유카탄 도독령
-VNZ_colonial_company_4	90b333a6b12f	가져옴	dc20166	베네수엘라 도독령
-UCA_colonial_company_4	f86f48ce3797	가져옴	dc20166	과테말라 도독령
+YUC_colonial_company_4	b706884f525d	기계	claude-opus	유카탄 총독령
+VNZ_colonial_company_4	90b333a6b12f	기계	claude-opus	베네수엘라 총독령
+UCA_colonial_company_4	f86f48ce3797	기계	claude-opus	과테말라 총독령
 CHL_colonial_company_4	cd4b34de7a28	가져옴	dc20166	칠레 도독령
 VNG_colonial_company	5fa1d6e95a00	가져옴	dc20166	누에바그라나다 부왕령
 GCO_colonial_company_4	5fa1d6e95a00	가져옴	dc20166	누에바그라나다 부왕령
 LPL_colonial_company_4	8665e75fb742	가져옴	dc20166	리오데라플라타 부왕령
 PBC_colonial_company_4	b5d56fba8d8d	가져옴	dc20166	페루 부왕령
-IMG_colonial_company	eb54fe8bfcd4	가져옴	dc20166	우브르몽골
-IMG_colonial_company_3	abde8ba4f4c4	가져옴	dc20166	내몽고
-MIT_colonial_company	ec13b65f7b32	가져옴	dc20166	중앙아프리카
+IMG_colonial_company	eb54fe8bfcd4	기계	claude-opus	내몽고
+IMG_colonial_company_3	abde8ba4f4c4	기계	claude-opus	모코고쿠
+MIT_colonial_company	ec13b65f7b32	기계	claude-opus	중앙아프리카 자유국
 CPV_colonial_company	9b689126db76	가져옴	dc20166	카보베르데 영토
-CPV_colonial_company_2	5ad6393d54c4	가져옴	dc20166	카보베르데
-CPV_colonial_company_3	cec46b855505	가져옴	dc20166	대캅
+CPV_colonial_company_2	5ad6393d54c4	기계	claude-opus	카프베르
+CPV_colonial_company_3	cec46b855505	기계	claude-opus	그뤼네카프
 CPV_colonial_company_4	07dee45ea568	가져옴	dc20166	카보베르데
-WSA_colonial_company	b0de0add5270	가져옴	dc20166	서사하라 직할령
+WSA_colonial_company	b0de0add5270	기계	claude-opus	서사하라 왕실령
 WSA_colonial_company_2	6f8864403dc1	가져옴	dc20166	서사하라
 WSA_colonial_company_3	31eae4c51ac0	가져옴	dc20166	서사하라
 WSA_colonial_company_4	21bccba16232	가져옴	dc20166	사하라 영유지
@@ -217,15 +217,15 @@ SNG_colonial_company_4	d8973b8edfe5	가져옴	dc20166	세네갈
 GMB_colonial_company	7c39974f44b2	가져옴	dc20166	감비아
 GMB_colonial_company_2	4b2f8ccb0b07	가져옴	dc20166	감비아
 GMB_colonial_company_3	84d1fe79a3bf	가져옴	dc20166	감비아
-GMB_colonial_company_4	4b5aa7e2d44e	가져옴	dc20166	리오 데 감비아
+GMB_colonial_company_4	4b5aa7e2d44e	기계	claude-opus	감비아 강
 GBU_colonial_company	c6762366d53c	가져옴	dc20166	볼라마 식민지
 GBU_colonial_company_2	ae833ac8d125	가져옴	dc20166	기니비사우
 GBU_colonial_company_3	7c38ba51c63e	가져옴	dc20166	비사우
 GBU_colonial_company_4	be5dc4386fa3	가져옴	dc20166	기니비사우
 SLE_colonial_company	50df2d658581	가져옴	dc20166	시에라리온
-SLE_colonial_company_2	0e648d12ccf5	가져옴	dc20166	상아 해안
-SLE_colonial_company_3	053a07fc34af	가져옴	dc20166	레우엔베르크 보호령
-SLE_colonial_company_4	976ab629a772	가져옴	dc20166	세라 레오아
+SLE_colonial_company_2	0e648d12ccf5	기계	claude-opus	후추 해안
+SLE_colonial_company_3	053a07fc34af	기계	claude-opus	뢰벤베르크 보호령
+SLE_colonial_company_4	976ab629a772	기계	claude-opus	세하레오아
 GNE_colonial_company	b47b54fd3a46	가져옴	dc20166	기니
 GNE_colonial_company_2	d464cf918053	가져옴	dc20166	기니
 GNE_colonial_company_3	b47b54fd3a46	가져옴	dc20166	기니
@@ -235,8 +235,8 @@ BKF_colonial_company_2	656df802035a	가져옴	dc20166	오트볼타
 BKF_colonial_company_3	d1ad8d20ce17	가져옴	dc20166	오버볼타
 GHN_colonial_company	9176e942ecc4	가져옴	dc20166	골드 코스트
 GHN_colonial_company_2	133ff63d7377	가져옴	dc20166	황금 해안
-GHN_colonial_company_3	5bffdea93002	가져옴	dc20166	가나 황금해안
-GHN_colonial_company_4	588a40c6d914	가져옴	dc20166	고우드쿠스트
+GHN_colonial_company_3	5bffdea93002	기계	claude-opus	가나-황금 해안
+GHN_colonial_company_4	588a40c6d914	기계	claude-opus	황금 해안
 TOG_colonial_company	e7f7b63c5196	가져옴	dc20166	토고랜드
 TOG_colonial_company_2	30949d5f4a69	가져옴	dc20166	토고
 TOG_colonial_company_3	e7f7b63c5196	가져옴	dc20166	토고랜드
@@ -254,8 +254,8 @@ CHD_colonial_company_3	1ce5f95bc0d6	가져옴	dc20166	차드 보호령
 EQG_colonial_company	80eaf3087b0b	가져옴	dc20166	적도 기니
 EQG_colonial_company_2	caa31a415fdc	가져옴	dc20166	적도 기니
 EQG_colonial_company_3	bee6685fa2bf	가져옴	dc20166	적도 기니
-EQG_colonial_company_4	afd75b5f69fd	가져옴	dc20166	기니 국립 영토
-CNG_colonial_company	f6c42e9bbe29	가져옴	dc20166	콩고
+EQG_colonial_company_4	afd75b5f69fd	기계	claude-opus	기니 국가 영토
+CNG_colonial_company	f6c42e9bbe29	기계	claude-opus	콩고 자유국
 CNG_colonial_company_ADJ	e4872875875c	가져옴	dc20166	콩고령
 CNG_colonial_company_2	c1382df94107	가져옴	dc20166	대콩고
 CNG_colonial_company_2_ADJ	a8c96faf5827	가져옴	dc20166	콩고령
@@ -276,20 +276,20 @@ RWA_colonial_company_2	4a2e60a0f885	가져옴	dc20166	루안다
 RWA_colonial_company_3	4a2e60a0f885	가져옴	dc20166	루안다
 RWA_colonial_company_4	4a2e60a0f885	가져옴	dc20166	루안다
 CRE_colonial_company	a667bb9f4c9c	가져옴	dc20166	크레타
-CRE_colonial_company_2	4dd2aa3cef3b	가져옴	dc20166	크레타
+CRE_colonial_company_2	4dd2aa3cef3b	기계	claude-opus	크레트
 CRE_colonial_company_3	42e8b669344e	가져옴	dc20166	크레타
 CRE_colonial_company_4	e8f065b0f393	가져옴	dc20166	크레타
 CYP_colonial_company	852addab901c	가져옴	dc20166	키프로스
-CYP_colonial_company_2	5247adbafcab	가져옴	dc20166	키프로스
-CYP_colonial_company_3	85f5e537ed8f	가져옴	dc20166	키프로스
+CYP_colonial_company_2	5247adbafcab	기계	claude-opus	시프르
+CYP_colonial_company_3	85f5e537ed8f	기계	claude-opus	치페른
 CYP_colonial_company_4	9bf0f40ea6ed	가져옴	dc20166	치프로
-EGY_colonial_company	45881c377cd5	가져옴	dc20166	이집트
+EGY_colonial_company	45881c377cd5	기계	claude-opus	이집트 술탄국
 EGY_colonial_company_2	455a63c359e6	가져옴	dc20166	이집트 보호령
-EGY_colonial_company_3	c366b018f017	가져옴	dc20166	이집트 보호구역
+EGY_colonial_company_3	c366b018f017	기계	claude-opus	이집트 보호령
 EGY_colonial_company_4	c16f3dae69f8	가져옴	dc20166	이집트 왕국
 SUD_colonial_company	1193ba31f109	가져옴	dc20166	수단
 SUD_colonial_company_2	96095fc6ddff	가져옴	dc20166	누비아 보호령
-SUD_colonial_company_3	31bcdbeff78f	가져옴	dc20166	누비아 보호구역
+SUD_colonial_company_3	31bcdbeff78f	기계	claude-opus	누비아 보호령
 SUD_colonial_company_4	1193ba31f109	가져옴	dc20166	수단
 ANG_colonial_company	a42522a0cdd6	가져옴	dc20166	앙골라
 ANG_colonial_company_2	a42522a0cdd6	가져옴	dc20166	앙골라
@@ -305,23 +305,23 @@ SYC_colonial_company_3	ee8af2ecce54	가져옴	dc20166	시칠리아
 SYC_colonial_company_4	2382cb0e0ca4	가져옴	dc20166	시칠리아
 NPL_colonial_company_2	b4715991a65e	가져옴	dc20166	나폴리 왕국
 SVY_colonial_company_2	f29475e73166	가져옴	dc20166	치스파다나 공화국
-LBN_colonial_company	5b42630fba22	가져옴	dc20166	레바논
+LBN_colonial_company	5b42630fba22	기계	claude-opus	시단과 트리폴리
 LBN_colonial_company_2	88d42033d1dc	가져옴	dc20166	대레바논
 LBN_colonial_company_3	369d13b3253b	가져옴	dc20166	레바논
 DAR_colonial_company	072fa8c97fad	가져옴	dc20166	다르푸르 술탄국
 DAR_colonial_company_2	d680a17d6753	가져옴	dc20166	다르푸르
 DAR_colonial_company_3	59e2e8dc3e07	가져옴	dc20166	다르푸르
 DAR_colonial_company_4	59e2e8dc3e07	가져옴	dc20166	다르푸르
-IRQ_colonial_company	0bcfcca4536d	가져옴	dc20166	이라크
+IRQ_colonial_company	0bcfcca4536d	기계	claude-opus	메소포타미아
 IRQ_colonial_company_2	f231b4d5e51f	가져옴	dc20166	메소포타미아 연방
-IRQ_colonial_company_3	2dafb1241bfd	가져옴	dc20166	이라크 보호구역
+IRQ_colonial_company_3	2dafb1241bfd	기계	claude-opus	이라크 보호령
 JZR_colonial_company	251531962ac4	가져옴	dc20166	자지라
 JZR_colonial_company_2	d3a02f9de59f	가져옴	dc20166	자지라 연방
-JZR_colonial_company_3	04c6406c9b8d	가져옴	dc20166	자지라 보호구역
-KWT_colonial_company	d6758ab17fb5	가져옴	dc20166	쿠웨이트
+JZR_colonial_company_3	04c6406c9b8d	기계	claude-opus	자지라 보호령
+KWT_colonial_company	d6758ab17fb5	기계	claude-opus	쿠웨이트 토후국
 KWT_colonial_company_2	04a433fa7b98	가져옴	dc20166	쿠웨이트
 KWT_colonial_company_3	041797c094ac	가져옴	dc20166	쿠웨이트
-TIG_colonial_company	7ba12366cf0e	가져옴	dc20166	에리트레아
+TIG_colonial_company	7ba12366cf0e	기계	claude-opus	에리트라이아
 TIG_colonial_company_2	21a1f12fb2ab	가져옴	dc20166	에리트레아
 TIG_colonial_company_3	38f6133d56c8	가져옴	dc20166	에리트레아
 TIG_colonial_company_4	1d2a75988c1a	가져옴	dc20166	에리트레아 식민지
@@ -329,7 +329,7 @@ AWS_colonial_company	15edafde514e	가져옴	dc20166	지부티
 AWS_colonial_company_2	e5e57aa66947	가져옴	dc20166	소말리 해안
 AWS_colonial_company_3	180f723ca8c1	가져옴	dc20166	지부티
 AWS_colonial_company_4	a8cd68f6244c	가져옴	dc20166	니콜라예프카
-WRL_colonial_company	1c17adfa7374	가져옴	dc20166	와르상갈리
+WRL_colonial_company	1c17adfa7374	기계	claude-opus	소말릴란드 보호령
 WRL_colonial_company_2	40bf941408ba	가져옴	dc20166	아델 해안
 WRL_colonial_company_3	6e64aa50851b	가져옴	dc20166	소말리 해안
 WRL_colonial_company_4	1ae96d659bbd	가져옴	dc20166	북소말리아
@@ -339,20 +339,20 @@ SOM_colonial_company_3	8a4ba2bd8cd8	가져옴	dc20166	소말리아
 SOM_colonial_company_4	4dfdf195ecb7	가져옴	dc20166	소말리아
 CMS_colonial_company	e5bb59a27319	가져옴	dc20166	코모로
 CMS_colonial_company_2	c5c3bb4688cb	가져옴	dc20166	코모로 영토
-CMS_colonial_company_3	4810522bbe9e	가져옴	dc20166	코모로
+CMS_colonial_company_3	4810522bbe9e	기계	claude-opus	코모로스
 MZR_colonial_company	df57d74c5556	가져옴	dc20166	잔지바르 보호령
 MZR_colonial_company_2	8659e5b740a2	가져옴	dc20166	잔지바르
 MZR_colonial_company_3	687a2e8cf0f4	가져옴	dc20166	잔지바르
 MZR_colonial_company_4	6f42bcecae8a	가져옴	dc20166	몸바사
 CRS_colonial_company	ee2ee6b39c14	가져옴	dc20166	코르시카 왕국
-CRS_colonial_company_2	d00db3e5021e	가져옴	dc20166	코르시카
-CRS_colonial_company_3	af5a78ecf827	가져옴	dc20166	코르시카
-CRS_colonial_company_4	7f0e0d6860e8	가져옴	dc20166	코르시카
+CRS_colonial_company_2	d00db3e5021e	기계	claude-opus	코르스
+CRS_colonial_company_3	af5a78ecf827	기계	claude-opus	코르지카
+CRS_colonial_company_4	7f0e0d6860e8	기계	claude-opus	코르세가
 TSW_colonial_company	6e3a6ca9834e	가져옴	dc20166	베추아날란드 보호령
 TSW_colonial_company_2	50fbfeb96fab	가져옴	dc20166	베추아나 영토
 TSW_colonial_company_3	18937cbd51cc	가져옴	dc20166	베추아날란드
 ZBW_colonial_company	56f16a9d8779	가져옴	dc20166	남로디지아
-ZBW_colonial_company_2	3b2ef44d8378	가져옴	dc20166	마타벨레
+ZBW_colonial_company_2	3b2ef44d8378	기계	claude-opus	마타베지
 ZBW_colonial_company_3	f7b1dc9729eb	가져옴	dc20166	잠베지아
 ZBW_colonial_company_4	6481ed3102d7	가져옴	dc20166	마타벨레
 SUA_colonial_company	c985df0809c3	가져옴	dc20166	스와질란드
@@ -360,107 +360,107 @@ SUA_colonial_company_2	ff2f51270953	가져옴	dc20166	스와질란드
 SUA_colonial_company_3	8569102ed143	가져옴	dc20166	스와질란드
 SRI_colonial_company	f0f5e095c438	가져옴	dc20166	실론
 SRI_colonial_company_2	90d175253298	가져옴	dc20166	실론 식민지
-SRI_colonial_company_3	15e1a0bb68ab	가져옴	dc20166	스리랑카 관리부
+SRI_colonial_company_3	15e1a0bb68ab	기계	claude-opus	스리랑카 행정부
 SRI_colonial_company_4	9d72414d66c3	가져옴	dc20166	실론 식민지
-QAT_colonial_company	2cfff49b2888	가져옴	dc20166	카타르
+QAT_colonial_company	2cfff49b2888	기계	claude-opus	카타르 보호령
 QAT_colonial_company_2	e6dfb6f1ac54	가져옴	dc20166	카타르
 QAT_colonial_company_3	c00520635918	가져옴	dc20166	카타르
 BUR_colonial_company	96b26252097e	가져옴	dc20166	버마
 BUR_colonial_company_2	ca92a29fb19d	가져옴	dc20166	버마
 BUR_colonial_company_3	64fbe128846b	가져옴	dc20166	버마
-BUR_colonial_company_4	5c68d5cd33e0	가져옴	dc20166	버마성
-CAM_colonial_company	6f45965d5b4c	가져옴	dc20166	캄푸치아
+BUR_colonial_company_4	5c68d5cd33e0	기계	claude-opus	비루마성
+CAM_colonial_company	6f45965d5b4c	기계	claude-opus	캄보디아 보호령
 CAM_colonial_company_2	928a1e9e64b0	가져옴	dc20166	캄보디아
 CAM_colonial_company_3	387730d8936e	가져옴	dc20166	캄푸치아
-CAM_colonial_company_4	97258a3e4ec0	가져옴	dc20166	관서 왕국
-LUA_colonial_company	da10c51cd6cf	가져옴	dc20166	라오스
+CAM_colonial_company_4	97258a3e4ec0	기계	claude-opus	칸호사이 왕국
+LUA_colonial_company	da10c51cd6cf	기계	claude-opus	라오 보호령
 LUA_colonial_company_2	7998be8d446d	가져옴	dc20166	라오스
 LUA_colonial_company_3	c1439807deac	가져옴	dc20166	라오
-LUA_colonial_company_4	4285c3e1a06f	가져옴	dc20166	라오성
+LUA_colonial_company_4	4285c3e1a06f	기계	claude-opus	라오쇼
 IDC_colonial_company	fb2c45b3adf6	가져옴	dc20166	인도차이나
 IDC_colonial_company_ADJ	6b3500118f27	가져옴	dc20166	인도차이나령
 IDC_colonial_company_2	1234a43aecdc	가져옴	dc20166	인도차이나
 IDC_colonial_company_2_ADJ	380aac4aa0df	가져옴	dc20166	인도차이나령
-IDC_colonial_company_3	54711952b67b	가져옴	dc20166	힌터인디엔
+IDC_colonial_company_3	54711952b67b	기계	claude-opus	후인도
 IDC_colonial_company_3_ADJ	855d0dfbe8e1	가져옴	dc20166	힌터인디엔령
-IDC_colonial_company_4	240e9f59fbe9	가져옴	dc20166	인도차이나 보호령
+IDC_colonial_company_4	240e9f59fbe9	기계	claude-opus	인도시나 보호령
 AMA_colonial_company	0c8ba2cff186	가져옴	dc20166	기아나
 AMA_colonial_company_ADJ	2236b3070209	가져옴	dc20166	기아나령
-PRI_colonial_company	f9bfa2a972b9	가져옴	dc20166	푸에르토리코
-PRI_colonial_company_2	9720b743d102	가져옴	dc20166	푸에르토리코 식민지
-PRI_colonial_company_3	caad29d2ad06	가져옴	dc20166	푸에르토리코 도서 정부
-PRI_colonial_company_4	87e0db891573	가져옴	dc20166	푸에르토리코 도독령
-NEN_colonial_company	857d9c603fd0	가져옴	dc20166	뉴잉글랜드
+PRI_colonial_company	f9bfa2a972b9	기계	claude-opus	푸에르토리코 식민지
+PRI_colonial_company_2	9720b743d102	기계	claude-opus	포르토리코 식민지
+PRI_colonial_company_3	caad29d2ad06	기계	claude-opus	포르토리코 도서 정부
+PRI_colonial_company_4	87e0db891573	기계	claude-opus	푸에르토리코 총독령
+NEN_colonial_company	857d9c603fd0	기계	claude-opus	뉴잉글랜드 자치령
 NEN_colonial_company_2	7f7fdaf57111	가져옴	dc20166	남아카디아 자치령
 NEN_colonial_company_3	8c0b71737aac	가져옴	dc20166	뉴잉글랜드 연합 식민지
 NEN_colonial_company_4	8e45bf85181d	가져옴	dc20166	뉴잉글랜드 연맹
-FJN_colonial_company	99d7785aeed5	가져옴	dc20166	푸젠 조차지
-FJN_colonial_company_2	7d5adb201bc9	가져옴	dc20166	푸젠 조차지
-FJN_colonial_company_3	43cdb3be3f1a	가져옴	dc20166	푸젠 조차지
-FJN_colonial_company_4	ae3b82ed3d06	가져옴	dc20166	복건성
-FRO_colonial_company	84d3ae0e79c5	가져옴	dc20166	페로
+FJN_colonial_company	99d7785aeed5	기계	claude-opus	복건 조차지
+FJN_colonial_company_2	7d5adb201bc9	기계	claude-opus	복건 조차지
+FJN_colonial_company_3	43cdb3be3f1a	기계	claude-opus	복건 조차지
+FJN_colonial_company_4	ae3b82ed3d06	기계	claude-opus	훗켄쇼
+FRO_colonial_company	84d3ae0e79c5	기계	claude-opus	페로 제도 자치령
 FRO_colonial_company_2	0fb9340eecd5	가져옴	dc20166	페로 제도 영토
-TKS_colonial_company	2c130f37aedc	가져옴	dc20166	튀르케스탄
+TKS_colonial_company	2c130f37aedc	기계	claude-opus	중앙아시아 연방
 POR_colonial_company_3	ffabd8c75177	가져옴	dc20166	포르투갈 부왕령
 POR_colonial_company_4	a495190bcc2e	가져옴	dc20166	포르투갈
-ULA_colonial_company	47d195e02713	가져옴	dc20166	루이지안느
+ULA_colonial_company	47d195e02713	기계	claude-opus	루이지애나 자치령
 ULA_colonial_company_2	a03bbf805b9d	가져옴	dc20166	루이지애나 자치령
 ULA_colonial_company_3	0ec355a6361c	가져옴	dc20166	루트비히스란트
 ULA_colonial_company_4	4e70fc8508bd	가져옴	dc20166	루이지애나
-BHR_colonial_company	5f173b967c74	가져옴	dc20166	바레인
-AFG_colonial_company	95fb0630781c	가져옴	dc20166	아프가니스탄
+BHR_colonial_company	5f173b967c74	기계	claude-opus	바레인 보호령
+AFG_colonial_company	95fb0630781c	기계	claude-opus	아프가니스탄 에미르국
 AFG_colonial_company_4	3bebe4739b52	가져옴	dc20166	아프가니스탄 보호령
-HND_colonial_company	45b22a013de3	가져옴	dc20166	라자
+HND_colonial_company	45b22a013de3	기계	claude-opus	라지
 HND_colonial_company_2	cd54aadfbfb4	가져옴	dc20166	인도
 HND_colonial_company_3	03fe344ce340	가져옴	dc20166	인도
-HND_colonial_company_4	b3fcdeaa74a6	가져옴	dc20166	인도국
-EIC_colonial_company	ff15215d7f64	가져옴	dc20166	동인도회사
+HND_colonial_company_4	b3fcdeaa74a6	기계	claude-opus	인도코쿠
+EIC_colonial_company	ff15215d7f64	기계	claude-opus	동인도 회사
 EIC_colonial_company_2	0e6623e90f9c	가져옴	dc20166	동인도 회사
 EIC_colonial_company_3	73b500495507	가져옴	dc20166	동인도 회사
 EIC_colonial_company_4	f8305b85fbc2	가져옴	dc20166	남인도 회사
-TMR_colonial_company	6557aca8cd65	가져옴	dc20166	티모르
+TMR_colonial_company	6557aca8cd65	기계	claude-opus	동티모르
 TMR_colonial_company_4	2d79f6dbae28	가져옴	dc20166	동티모르
-HAW_colonial_company	017b5913540b	가져옴	dc20166	하와이
+HAW_colonial_company	017b5913540b	기계	claude-opus	샌드위치 제도 보호령
 HAW_colonial_company_2	6026d8bd4bce	가져옴	dc20166	불의 제도
 HAW_colonial_company_3	3ef87113d783	가져옴	dc20166	하와이 식민지
-HAW_colonial_company_4	be6c82905cc2	가져옴	dc20166	하와이도
-RIG_colonial_company_2	8a966b3a20e9	가져옴	dc20166	기아나
-PTG_colonial_company	f48619bf2d98	가져옴	dc20166	파타고니아
+HAW_colonial_company_4	be6c82905cc2	기계	claude-opus	하와이토
+RIG_colonial_company_2	8a966b3a20e9	기계	claude-opus	기안
+PTG_colonial_company	f48619bf2d98	기계	claude-opus	뉴웨일스 자치령
 PTG_colonial_company_2	2cd5f1cfaeda	가져옴	dc20166	누벨프랑스
 PTG_colonial_company_4	f8a13bccceeb	가져옴	dc20166	파타고니아 대공국
-HAI_colonial_company	2b17a3d8b439	가져옴	dc20166	아이티
+HAI_colonial_company	2b17a3d8b439	기계	claude-opus	히스파니올라 식민지
 HAI_colonial_company_2	08cdfdc088f7	가져옴	dc20166	생도맹그 식민지
 HAI_colonial_company_3	dc20cfd82ce5	가져옴	dc20166	아이티 도서 정부
 HAI_colonial_company_4	f919e260d609	가져옴	dc20166	아이티
-QUE_colonial_company	b3993040877a	가져옴	dc20166	퀘벡
+QUE_colonial_company	b3993040877a	기계	claude-opus	퀘벡 주
 QUE_colonial_company_2	aae56aa68938	가져옴	dc20166	퀘벡
-COL_colonial_company	37720b9d5f89	기계	claude-opus	컬럼비아 데파트먼트
-COL_colonial_company_3	96cb9fc5043b	가져옴	dc20166	컬럼비아 지역
-COL_colonial_company_4	14ebc904cd5e	가져옴	dc20166	컬럼비아 성
-TEX_colonial_company	7d22a82164f3	가져옴	dc20166	텍사스
+COL_colonial_company	37720b9d5f89	기계	claude-opus	컬럼비아 관구
+COL_colonial_company_3	96cb9fc5043b	기계	claude-opus	코론비아 지역
+COL_colonial_company_4	14ebc904cd5e	기계	claude-opus	콜룸비야 주
+TEX_colonial_company	7d22a82164f3	기계	claude-opus	텍사스 자치령
 TEX_colonial_company_2	5f699d1daf75	가져옴	dc20166	텍사스 식민지
-TEX_colonial_company_3	71353a5bbe2a	가져옴	dc20166	텍사스 보호구역
-TEX_colonial_company_4	cc06256b5730	가져옴	dc20166	텍사스 현
-ICL_colonial_company	7a2b46fdf865	가져옴	dc20166	아이슬란드
+TEX_colonial_company_3	71353a5bbe2a	기계	claude-opus	텍사스 보호령
+TEX_colonial_company_4	cc06256b5730	기계	claude-opus	테하스 주
+ICL_colonial_company	7a2b46fdf865	기계	claude-opus	아이슬란드 자치령
 ICL_colonial_company_2	db45768b39e6	가져옴	dc20166	아이슬란드 영토
 ICL_colonial_company_3	c73fd9b34fc7	가져옴	dc20166	아이슬란드 왕국
 ICL_colonial_company_4	9c8b9758a304	가져옴	dc20166	아이슬란드 왕국
-CAL_colonial_company	af2c63196bba	가져옴	dc20166	캘리포니아
+CAL_colonial_company	af2c63196bba	기계	claude-opus	캘리포니아 자치령
 CAL_colonial_company_2	cc0a5b27d7c3	가져옴	dc20166	캘리포니아 자치령
-CAL_colonial_company_3	f93a72f350ad	가져옴	dc20166	가주
+CAL_colonial_company_3	f93a72f350ad	기계	claude-opus	가슈
 CAL_colonial_company_4	04a91c11ab08	가져옴	dc20166	로스 식민지
-GRN_colonial_company	61db54381eea	가져옴	dc20166	그린란드
+GRN_colonial_company	61db54381eea	기계	claude-opus	북극 영토
 GRN_colonial_company_2	79e8480948f7	가져옴	dc20166	그린란드
 MAN_colonial_company	80b3a1fb8fc9	가져옴	dc20166	뉴욕 자치령
-MAN_colonial_company_4	016c2cb4c9be	가져옴	dc20166	니우네덜란드
-USA_colonial_company	ef889d497c84	가져옴	dc20166	미국
-FSA_colonial_company	a522889e7b79	가져옴	dc20166	자유미국
-CSA_colonial_company	82e9a7371a4d	가져옴	dc20166	딕시
+MAN_colonial_company_4	016c2cb4c9be	기계	claude-opus	니우네데를란트
+USA_colonial_company	ef889d497c84	기계	claude-opus	연합 식민지
+FSA_colonial_company	a522889e7b79	기계	claude-opus	오대호 영토
+CSA_colonial_company	82e9a7371a4d	기계	claude-opus	아메리카 주 연합
 NET_colonial_company_4	eeac4c96700d	가져옴	dc20166	네덜란드 공국
-OCC_colonial_company	bc5ae2fc1cdd	가져옴	dc20166	옥시타니아
-BRT_colonial_company	13ed18fcd9be	가져옴	dc20166	브르타뉴
-TIB_colonial_company_3	f1dba0568f22	가져옴	dc20166	서장국
-YNN_colonial_company_3	43ccd9ef7082	가져옴	dc20166	경숙국
+OCC_colonial_company	bc5ae2fc1cdd	기계	claude-opus	옥시타니아 자치령
+BRT_colonial_company	13ed18fcd9be	기계	claude-opus	브르타뉴 자치령
+TIB_colonial_company_3	f1dba0568f22	기계	claude-opus	세이조코쿠
+YNN_colonial_company_3	43ccd9ef7082	기계	claude-opus	게이슈코쿠
 CHI_colonial_company_3	9fe701a0d9fb	기계	claude-opus	유신 정부
 GAB_colonial_company	a06dcd71328f	가져옴	dc20166	가봉
 GAB_colonial_company_2	a06dcd71328f	가져옴	dc20166	가봉
@@ -468,7 +468,7 @@ GAB_colonial_company_3	a8771e122028	가져옴	dc20166	코모 강
 GAB_colonial_company_4	1905599a5de3	가져옴	dc20166	가봉
 LOA_colonial_company	06596ce30f3c	가져옴	dc20166	콩고-브라자빌
 LOA_colonial_company_2	29a04c917637	가져옴	dc20166	중부 콩고
-LOA_colonial_company_3	e625aa99a497	가져옴	dc20166	콩고-브라자빌 시
+LOA_colonial_company_3	e625aa99a497	기계	claude-opus	콩고-브라차슈타트
 LOA_colonial_company_4	cb9ee34129ba	가져옴	dc20166	자이르
 BUG_colonial_company	6fb3786053b7	가져옴	dc20166	우간다 보호령
 BUG_colonial_company_2	429fce34ef7b	가져옴	dc20166	우간다 보호령
@@ -481,14 +481,14 @@ MLT_colonial_company	1a591a3e91fc	가져옴	dc20166	몰타
 MLT_colonial_company_2	f47920a884a6	가져옴	dc20166	몰타
 MLT_colonial_company_3	1a591a3e91fc	가져옴	dc20166	몰타
 MLT_colonial_company_4	1a591a3e91fc	가져옴	dc20166	몰타
-PLS_colonial_company	a38dd04c30c7	가져옴	dc20166	팔레스타인
+PLS_colonial_company	a38dd04c30c7	기계	claude-opus	위임통치령 팔레스타인
 PLS_colonial_company_2	bb6bf2689f54	가져옴	dc20166	예루살렘국
 PLS_colonial_company_3	cb30caaf61d7	가져옴	dc20166	팔레스타인
 JOR_colonial_company	42e8998e3c96	가져옴	dc20166	트란스요르단
-JOR_colonial_company_2	25609dab3574	가져옴	dc20166	트랜스요르단
+JOR_colonial_company_2	25609dab3574	기계	claude-opus	트란스요르단
 JOR_colonial_company_3	e8cd097b9886	가져옴	dc20166	아나자
 ION_colonial_company	4715ac3c7db0	가져옴	dc20166	이오니아 제도 합중국
-ION_colonial_company_2	e9746368a57c	가져옴	dc20166	셉틴슐라 공화국
+ION_colonial_company_2	e9746368a57c	기계	claude-opus	칠도 공화국
 ION_colonial_company_3	871f6cc42f22	가져옴	dc20166	이오니아 제도
 ION_colonial_company_4	6f52b269a6bb	가져옴	dc20166	이오니아 제도
 SYR_colonial_company	3ed104337eb1	가져옴	dc20166	시리아
@@ -497,30 +497,30 @@ SYR_colonial_company_3	0737d5aea42b	가져옴	dc20166	시리아
 RUN_colonial_company	9c734a6ebd60	가져옴	dc20166	레위니옹
 RUN_colonial_company_2	5492e0f1474a	가져옴	dc20166	레위니옹 섬
 RUN_colonial_company_3	ce537a6d5e95	가져옴	dc20166	호엔촐레른 섬
-RUN_colonial_company_4	fef7bbfd1c2b	가져옴	dc20166	마스카레나스 제도
+RUN_colonial_company_4	fef7bbfd1c2b	기계	claude-opus	마스카레냐스 제도
 MAU_colonial_company	26160d23fb07	가져옴	dc20166	모리셔스
-MAU_colonial_company_2	64eab1a68960	가져옴	dc20166	일 드 프랑스
+MAU_colonial_company_2	64eab1a68960	기계	claude-opus	일드프랑스
 MAU_colonial_company_3	54fd92cdec2c	가져옴	dc20166	모리츠
 SEY_colonial_company	3d2d7b1c3400	가져옴	dc20166	세이셸
 SEY_colonial_company_2	2c6f9c6d4ede	가져옴	dc20166	세이셸 제도
 SEY_colonial_company_3	cc970f1d9d5b	가져옴	dc20166	세이셸
 ZAM_colonial_company	2d8227d2b017	가져옴	dc20166	북로디지아
 ZAM_colonial_company_2	8c83071f1697	가져옴	dc20166	잠베지
-ZAM_colonial_company_3	a8b7eaf8f2b1	가져옴	dc20166	잠베지랜드
-ZAM_colonial_company_4	2dfff58e3013	가져옴	dc20166	바루체
-BSH_colonial_company	f70773ae371c	가져옴	dc20166	바수토랜드
+ZAM_colonial_company_3	a8b7eaf8f2b1	기계	claude-opus	잠베지란트
+ZAM_colonial_company_4	2dfff58e3013	기계	claude-opus	바로체
+BSH_colonial_company	f70773ae371c	기계	claude-opus	바수톨란드
 BSH_colonial_company_2	34c28d6228ba	가져옴	dc20166	소토 영토
-BSH_colonial_company_3	f70773ae371c	가져옴	dc20166	바수토랜드
+BSH_colonial_company_3	f70773ae371c	기계	claude-opus	바수톨란드
 TRN_colonial_company	ea4dadee6212	가져옴	dc20166	트란스발
 TRN_colonial_company_2	ea4dadee6212	가져옴	dc20166	트란스발
-TRN_colonial_company_3	8afff52d35c6	가져옴	dc20166	위르발
+TRN_colonial_company_3	8afff52d35c6	기계	claude-opus	위버발
 ORA_colonial_company	fd5fc864d238	기계	claude-opus	오렌지강 식민지
-ORA_colonial_company_2	09fb6aaba794	가져옴	dc20166	오랑주
-ORA_colonial_company_3	09fb6aaba794	가져옴	dc20166	오랑주
-MLD_colonial_company	641b041dea46	가져옴	dc20166	몰디브
+ORA_colonial_company_2	09fb6aaba794	기계	claude-opus	오렌지
+ORA_colonial_company_3	09fb6aaba794	기계	claude-opus	오렌지
+MLD_colonial_company	641b041dea46	기계	claude-opus	몰디브 보호령
 MLD_colonial_company_2	592f38d78e5c	가져옴	dc20166	몰디브 제도
 MLD_colonial_company_3	b0d819c30a4e	가져옴	dc20166	몰디브
-MLD_colonial_company_4	6777e3a2df46	가져옴	dc20166	모루지부-쇼토
+MLD_colonial_company_4	6777e3a2df46	기계	claude-opus	모루지부 제도
 ALB_absolute_empire	8bc3d96fbb1d	가져옴	dc20166	스쿠타리 파샬리크
 ALB_semi_constitutional_empire	8bc3d96fbb1d	가져옴	dc20166	스쿠타리 파샬리크
 ALB_constitutional_empire	8bc3d96fbb1d	가져옴	dc20166	스쿠타리 파샬리크
@@ -528,48 +528,48 @@ ALB_colonial_company	79b9d273ac6d	가져옴	dc20166	알바니아
 ALB_colonial_company_2	c7a56b54d82a	가져옴	dc20166	알바니아
 ALB_colonial_company_3	d42f3f760fcc	가져옴	dc20166	알바니아
 ALB_colonial_company_4	42b5d38ce625	가져옴	dc20166	알바니아 보호령
-NEJ_colonial_company	5061a969b989	가져옴	dc20166	네지드
+NEJ_colonial_company	5061a969b989	기계	claude-opus	아라비아 보호령
 NYE_colonial_company	b65024316d76	가져옴	dc20166	북예멘
 NYE_colonial_company_2	a87d766a56f9	가져옴	dc20166	북예멘
 NYE_colonial_company_3	6ea25ec54694	가져옴	dc20166	북예멘
-SIA_colonial_company	6e5426022698	가져옴	dc20166	시암
+SIA_colonial_company	6e5426022698	기계	claude-opus	라따나꼬신 보호령
 SIA_colonial_company_2	a1cca5eaf0c5	가져옴	dc20166	시암
-SIA_colonial_company_3	cfdbe5f6c43f	가져옴	dc20166	프라이랜드
-SIA_colonial_company_4	9ccf24a25201	가져옴	dc20166	시암 왕국
-DAI_colonial_company	ce4d700610ea	가져옴	dc20166	인도차이나
+SIA_colonial_company_3	cfdbe5f6c43f	기계	claude-opus	프라이엘란트
+SIA_colonial_company_4	9ccf24a25201	기계	claude-opus	샤무 왕국
+DAI_colonial_company	ce4d700610ea	기계	claude-opus	안남
 DAI_colonial_company_2	ed77e13d0218	가져옴	dc20166	안남 보호령
-DAI_colonial_company_3	20d9646153ad	가져옴	dc20166	소비에트
-DAI_colonial_company_4	a0a642b581b2	가져옴	dc20166	월남
-GUY_colonial_company	d0bc81b205ce	가져옴	dc20166	가이아나
+DAI_colonial_company_3	20d9646153ad	기계	claude-opus	쥐트비트
+DAI_colonial_company_4	a0a642b581b2	기계	claude-opus	에쓰난
+GUY_colonial_company	d0bc81b205ce	기계	claude-opus	수리남 식민지
 GUY_colonial_company_2	a41588e85ebb	가져옴	dc20166	서기아나
 GUY_colonial_company_4	f0720ffc1fd4	가져옴	dc20166	수리남 식민지
 PNB_colonial_company_4	4809a34d52e4	가져옴	dc20166	네덜란드령 브라질
-CRB_colonial_company	28200a953c43	가져옴	dc20166	카리브
-CRB_colonial_company_2	9b3f73d86c9c	가져옴	dc20166	영국령 안틸레스
-CRB_colonial_company_3	9a69d577a28a	가져옴	dc20166	영국령 안틸레스
-CRB_colonial_company_4	48355d0a777d	가져옴	dc20166	영국령 안틸레스
-MTQ_colonial_company	ebb4328de92a	가져옴	dc20166	마르티니크
+CRB_colonial_company	28200a953c43	기계	claude-opus	영국령 앤틸리스
+CRB_colonial_company_2	9b3f73d86c9c	기계	claude-opus	영국령 앙티유
+CRB_colonial_company_3	9a69d577a28a	기계	claude-opus	영국령 안틸렌
+CRB_colonial_company_4	48355d0a777d	기계	claude-opus	영국령 안티야스
+MTQ_colonial_company	ebb4328de92a	기계	claude-opus	프랑스령 앤틸리스
 MTQ_colonial_company_2	3bbaa281e1f5	가져옴	dc20166	프랑스령 안틸레스
 MTQ_colonial_company_3	c6b9e4f51aed	가져옴	dc20166	프랑스령 안틸레스
 MTQ_colonial_company_4	0de584f216d8	가져옴	dc20166	프랑스령 안틸레스
 NAN_colonial_company_4	ccfcb6a00e79	가져옴	dc20166	네덜란드령 안틸레스
-CUB_colonial_company	9d64c8650fc3	가져옴	dc20166	쿠바
+CUB_colonial_company	9d64c8650fc3	기계	claude-opus	쿠바 자치령
 CUB_colonial_company_2	2502b4470fea	가져옴	dc20166	쿠바 식민지
 CUB_colonial_company_3	103923a9282a	가져옴	dc20166	쿠바 도서 정부
 CUB_colonial_company_4	f85333c8f6b8	가져옴	dc20166	쿠바 도독령
-DOM_colonial_company	8c529de5c2a0	가져옴	dc20166	도미니카
+DOM_colonial_company	8c529de5c2a0	기계	claude-opus	동히스파니올라 식민지
 DOM_colonial_company_2	28a69bf8e474	가져옴	dc20166	스페인령 아이티국
 DOM_colonial_company_3	fb795a0c18b2	가져옴	dc20166	산토도밍고 도서 정부
 DOM_colonial_company_4	20103b7dea1a	가져옴	dc20166	산토도밍고 도독령
 MEX_colonial_company	c9b2093f8d14	가져옴	dc20166	멕시코 연방
 IRE_colonial_company_2	9e9a548bfcdd	가져옴	dc20166	아일랜드 영토
-IRE_colonial_company_3	c726e6ae5dc9	가져옴	dc20166	아일랜드 보호구역
+IRE_colonial_company_3	c726e6ae5dc9	기계	claude-opus	아일랜드 보호령
 SCO_colonial_company_2	e59c9dce4461	가져옴	dc20166	스코틀랜드
 SCO_colonial_company_3	767ddb458066	가져옴	dc20166	스코틀랜드
-OMA_colonial_company	514757b0c688	가져옴	dc20166	오만
-OMA_colonial_company_2	07244a40939d	가져옴	dc20166	오만 무스카트 보호령
-OMA_colonial_company_3	74b3c2bd0eb5	가져옴	dc20166	오만 보호구역
-ABU_colonial_company	8ab0c7eae099	가져옴	dc20166	트루시알국
+OMA_colonial_company	514757b0c688	기계	claude-opus	무스카트 오만 술탄국
+OMA_colonial_company_2	07244a40939d	기계	claude-opus	오만 마스카트 보호령
+OMA_colonial_company_3	74b3c2bd0eb5	기계	claude-opus	오만 보호령
+ABU_colonial_company	8ab0c7eae099	기계	claude-opus	휴전 국가
 ABU_colonial_company_2	c7c09e77edea	가져옴	dc20166	걸프 보호령
 ABU_colonial_company_3	43a4c739e26a	가져옴	dc20166	협약 오만
 FIJ_colonial_company	bbb7ef7f2ec9	가져옴	dc20166	피지
@@ -583,100 +583,100 @@ TGA_colonial_company_4	837e6f1b7f20	가져옴	dc20166	통가 제도
 TMT_colonial_company	2f2f9b6d0a32	가져옴	dc20166	타히티
 TMT_colonial_company_2	29a2b2f12303	가져옴	dc20166	폴리네시아
 TMT_colonial_company_3	e8445ce25047	가져옴	dc20166	오타헤이테
-TMT_colonial_company_4	26c0a7651d7d	가져옴	dc20166	타히티도
+TMT_colonial_company_4	26c0a7651d7d	기계	claude-opus	타히치도
 PER_colonial_company	c732152e1036	가져옴	dc20166	페르시아
 PER_colonial_company_2	b558b2fc1117	가져옴	dc20166	페르시아
 PER_colonial_company_3	5499712699b9	가져옴	dc20166	페르시아
 PER_colonial_company_4	05f86b8b4c8e	가져옴	dc20166	페르시야
-KDS_colonial_company	685058a2a342	가져옴	dc20166	쿠르디스탄
+KDS_colonial_company	685058a2a342	기계	claude-opus	쿠르디스탄 보호령
 KDS_colonial_company_2	9a52ec139958	가져옴	dc20166	모술국
 KDS_colonial_company_3	0c6868153c40	가져옴	dc20166	쿠르디스탄 보호령
-PHL_colonial_company	dfd2d2426388	가져옴	dc20166	필리핀
+PHL_colonial_company	dfd2d2426388	기계	claude-opus	필리핀 연방
 PHL_colonial_company_2	f7ff25bd328c	가져옴	dc20166	필리핀 자치령
 PHL_colonial_company_3	6ea647f9a050	가져옴	dc20166	필리핀
-PHL_colonial_company_4	5d8cec26f660	가져옴	dc20166	필리핀 총독부
-TAI_colonial_company	7f47c3b44d2b	가져옴	dc20166	대만 보호령
-TAI_colonial_company_2	501f6c790f84	가져옴	dc20166	대만 보호령
-TAI_colonial_company_3	773c87d152f7	가져옴	dc20166	대만 보호령
+PHL_colonial_company_4	5d8cec26f660	기계	claude-opus	히리핀 총독부
+TAI_colonial_company	7f47c3b44d2b	기계	claude-opus	포르모사 보호령
+TAI_colonial_company_2	501f6c790f84	기계	claude-opus	포르모스 보호령
+TAI_colonial_company_3	773c87d152f7	기계	claude-opus	포르모사 보호령
 TAI_colonial_company_4	27e620f17f81	가져옴	dc20166	다카사고 총독부
-INO_colonial_company	78d7bc831401	가져옴	dc20166	동인도
+INO_colonial_company	78d7bc831401	기계	claude-opus	동인도 연방
 INO_colonial_company_2	9a3983a440c4	가져옴	dc20166	인도네시아 연합
 INO_colonial_company_3	d613009a9463	가져옴	dc20166	인도네시아
-INO_colonial_company_4	cb35c3ea7829	가져옴	dc20166	인도네시아
+INO_colonial_company_4	cb35c3ea7829	기계	claude-opus	인도니시아
 MLY_colonial_company	1b3da8496b3b	가져옴	dc20166	말레이 연방
 MLY_colonial_company_2	3d4825c5ee1b	가져옴	dc20166	말레이 연합
 MLY_colonial_company_3	2dcf9bf6ecf2	가져옴	dc20166	말레이시아
-MLY_colonial_company_4	ff135bf40872	가져옴	dc20166	말라이
+MLY_colonial_company_4	ff135bf40872	기계	claude-opus	마라이
 PPG_colonial_company	fbaa3c3e9e1b	가져옴	dc20166	파푸아뉴기니
 PPG_colonial_company_2	4a19f55ab076	가져옴	dc20166	뉴기니
 PPG_colonial_company_3	cc53a3f9044b	가져옴	dc20166	뉴기니
-PPG_colonial_company_4	03072c63b950	가져옴	dc20166	파푸아뉴기니도
-BNG_colonial_company	5916bf27a3f2	가져옴	dc20166	벵골
+PPG_colonial_company_4	03072c63b950	기계	claude-opus	파푸아뉴기니 섬
+BNG_colonial_company	5916bf27a3f2	기계	claude-opus	벵골 관구
 BNG_colonial_company_2	0d0836e3dfc6	가져옴	dc20166	벵골 보호령
 BNG_colonial_company_3	cab25d71ca17	가져옴	dc20166	독일령 벵골
-BYE_colonial_company	eaf59d9830a9	가져옴	dc20166	백루테니아
-UKR_colonial_company	fdfa1ee303f7	가져옴	dc20166	우크라이나
-ZUL_colonial_company	5a3c881d7394	가져옴	dc20166	줄루
+BYE_colonial_company	eaf59d9830a9	기계	claude-opus	벨로루시야
+UKR_colonial_company	fdfa1ee303f7	기계	claude-opus	말로로시야
+ZUL_colonial_company	5a3c881d7394	기계	claude-opus	줄루랜드
 XHO_colonial_company	f3bbdeb69e9e	가져옴	dc20166	카프라리아
 KAM_colonial_company_4	f0239469159c	가져옴	dc20166	카무사스카
 TNT_colonial_company_3	c85ed4d43e7c	가져옴	dc20166	쓰바 자치구
-SZC_colonial_company_3	57ccd1bbdb08	가져옴	dc20166	사천 자치정부
-BRY_colonial_company_4	962aa2978d51	가져옴	dc20166	부랴트 자치구
-GIZ_colonial_company_4	ef15ecd86cf2	가져옴	dc20166	귀주 자치정부
-GXI_colonial_company_4	22e315284513	가져옴	dc20166	광서 자치정부
-HNN_colonial_company_4	a7a236afe8a3	가져옴	dc20166	호남 자치정부
-HUI_colonial_company_4	d54390f7436e	가져옴	dc20166	안휘 자치정부
-QNG_colonial_company_4	f19ff7003b50	가져옴	dc20166	대청 통감부
-TPG_colonial_company_4	a3cb27dc17cb	가져옴	dc20166	태평천국
-XBI_colonial_company_4	3d8ccda086bb	가져옴	dc20166	서북 지방
+SZC_colonial_company_3	57ccd1bbdb08	기계	claude-opus	시센 자치정부
+BRY_colonial_company_4	962aa2978d51	기계	claude-opus	부리야토 자치구
+GIZ_colonial_company_4	ef15ecd86cf2	기계	claude-opus	기슈 자치 정부
+GXI_colonial_company_4	22e315284513	기계	claude-opus	고세이 자치 정부
+HNN_colonial_company_4	a7a236afe8a3	기계	claude-opus	고난 자치 정부
+HUI_colonial_company_4	d54390f7436e	기계	claude-opus	안키 자치 정부
+QNG_colonial_company_4	f19ff7003b50	기계	claude-opus	다이신 통감부
+TPG_colonial_company_4	a3cb27dc17cb	기계	claude-opus	다이헤이텐고쿠
+XBI_colonial_company_4	3d8ccda086bb	기계	claude-opus	세이호쿠 지방
 XIN_colonial_company_4	e4f8dc813b32	기계	claude-opus	동투르키스탄 지방
-YAK_colonial_company_4	62e73d12206a	가져옴	dc20166	야쿠트 자치구
+YAK_colonial_company_4	62e73d12206a	기계	claude-opus	야쿠토 자치구
 GRE_colonial_company_4	dc7a57e82ab0	가져옴	dc20166	그리스 왕국
-SAM_colonial_company_4	279f68ac7a96	가져옴	dc20166	사모스 영지
+SAM_colonial_company_4	279f68ac7a96	기계	claude-opus	사모스 공국
 MCD_colonial_company_4	8a1fa30209ad	가져옴	dc20166	마케도니아국
 ANT_colonial_company_4	211acab6c6a4	가져옴	dc20166	아나톨리아 관리구역
-PNT_colonial_company_4	0f006ba697c5	가져옴	dc20166	폰투스 자치국
+PNT_colonial_company_4	0f006ba697c5	기계	claude-opus	폰토스 자치국
 TUR_colonial_company_4	743f9d4504c0	가져옴	dc20166	아나톨리아 터키 자치령
-FIN_colonial_company	68722781ebfc	가져옴	dc20166	핀란드
+FIN_colonial_company	68722781ebfc	기계	claude-opus	핀랸디야 대공국
 FIN_colonial_company_4	c7e7e3ac2a78	가져옴	dc20166	핀란드 공국
-KRL_colonial_company_3	b3c3356d810e	가져옴	dc20166	카렐리아 공국
+KRL_colonial_company_3	b3c3356d810e	기계	claude-opus	카렐렌 공국
 KHI_colonial_company_4	73e6f2b3e65a	가져옴	dc20166	히바 칸국
 BUK_colonial_company_4	83ea16cfebaf	가져옴	dc20166	부하라 토후국
 CLC_colonial_company	a0eed11e59d0	가져옴	dc20166	킬리키아
-CLC_colonial_company_2	0ef280cf0295	가져옴	dc20166	킬리키아
-CLC_colonial_company_3	dbea014d392d	가져옴	dc20166	킬리키아
+CLC_colonial_company_2	0ef280cf0295	기계	claude-opus	실리시
+CLC_colonial_company_3	dbea014d392d	기계	claude-opus	킬리키엔
 CLC_colonial_company_4	a0eed11e59d0	가져옴	dc20166	킬리키아
-ROM_colonial_company_4	e92334400e38	기계	claude-opus	다키아 공국
+ROM_colonial_company_4	e92334400e38	기계	claude-opus	다키야 공국
 WAL_colonial_company_4	3cf78f7a7d77	가져옴	dc20166	발라히야
 MOL_colonial_company_4	bdf22f6d009d	가져옴	dc20166	몰다비야
 SIE_colonial_company_4	8b734245fc04	가져옴	dc20166	트란실바니야
-SAA_colonial_company_2	3b18bb8ad1e3	가져옴	dc20166	자르
-RHI_colonial_company_2	60837593a027	가져옴	dc20166	치스레니아 부
+SAA_colonial_company_2	3b18bb8ad1e3	기계	claude-opus	사레
+RHI_colonial_company_2	60837593a027	기계	claude-opus	시스레니앵 도
 WES_colonial_company_2	90a8a9584a58	가져옴	dc20166	베스트팔리
 OLD_colonial_company_2	dda2bd06f33f	가져옴	dc20166	한자 보호령
 SWI_colonial_company_2	42fe60a7b404	가져옴	dc20166	헬베티아 공화국
 NCT_colonial_company_2	15701ebb4b47	가져옴	dc20166	뇌샤텔 공국
-CRI_colonial_company	1065dca51d85	가져옴	dc20166	크림
-CRI_colonial_company_2	e01d7f128bce	가져옴	dc20166	크림 칸국
-CRI_colonial_company_3	9db8ccef82b1	가져옴	dc20166	크림 지역정부
+CRI_colonial_company	1065dca51d85	기계	claude-opus	크림 변경 정부
+CRI_colonial_company_2	e01d7f128bce	기계	claude-opus	키림 칸국
+CRI_colonial_company_3	9db8ccef82b1	기계	claude-opus	크림 지역 정부
 CRI_colonial_company_4	d30b91c923b2	가져옴	dc20166	타브리체스카야 현
-DAG_colonial_company	ccbabde4738f	가져옴	dc20166	다케스탄
-WLL_colonial_company_2	a923f8a79219	기계	claude-opus	왈롱 데파르트망
+DAG_colonial_company	ccbabde4738f	기계	claude-opus	테레크-다게스탄 주
+WLL_colonial_company_2	a923f8a79219	기계	claude-opus	왈로니 도
 ACA_colonial_company	06d374ec9a2f	기계	claude-opus	뉴아일랜드 자치령
 BER_colonial_company	5f5df938c7b6	기계	claude-opus	바로다 번왕국
 KUT_colonial_company	d21216722534	기계	claude-opus	쿠치 번왕국
-TRA_colonial_company	ac0eb9fe27ba	기계	claude-opus	트레번코르 번왕국
+TRA_colonial_company	ac0eb9fe27ba	기계	claude-opus	트라반코르 번왕국
 DZG_colonial_company_2	eedf3811ccd5	기계	claude-opus	단치히 자유국
 PLC_colonial_company_2	154e8243666e	기계	claude-opus	양국 총연맹
-PLR_colonial_company	a19dd2794028	기계	claude-opus	폴란드-록솔라니아 차르국
+PLR_colonial_company	a19dd2794028	기계	claude-opus	폴란드-록솔라니야 차르국
 MGL_colonial_company_4	4b33d24685ac	기계	claude-opus	몽골 변경주
 LOM_colonial_company_2	df86f797b6e4	기계	claude-opus	트란스파다나 공화국
 CZH_colonial_company_2	5983d7d91d6d	기계	claude-opus	체코슬로바키아 연합
 CZH_colonial_company_3	dca39d4d3870	기계	claude-opus	체코슬로바키아 연맹
 CZH_colonial_company_4	3dc53fc8068f	기계	claude-opus	체코슬로바키아 연방
-BOH_colonial_company	e286eccdddba	기계	claude-opus	보헤미아 공국
+BOH_colonial_company	e286eccdddba	기계	claude-opus	보게미야 공국
 SLV_colonial_company_4	0d1fab0dfb2b	기계	claude-opus	슬로바키아 공국
-MRV_colonial_company_4	4ad1bffc47e8	기계	claude-opus	모라비아 공국
+MRV_colonial_company_4	4ad1bffc47e8	기계	claude-opus	모라비야 공국
 LIT_colonial_company_2	4cadf4c16c44	기계	claude-opus	리투아니아 총독부
 LUC_colonial_company_2	544552d49f71	기계	claude-opus	루카 공화국
 PAP_colonial_company_2	3bb6c50573df	기계	claude-opus	교황령
@@ -687,8 +687,8 @@ CRN_colonial_company	6219d5262169	기계	claude-opus	콘월 공국
 SLG_colonial_company	26c409c1ac26	기계	claude-opus	슬랑오르 술탄국
 PHG_colonial_company	ce222c3cbf58	기계	claude-opus	파항 술탄국
 SWK_colonial_company	2e56fdb3153f	기계	claude-opus	사라왁 직할 식민지
-TNT_colonial_company	5dc750cffdf5	기계	claude-opus	우랑카이 변경주
+TNT_colonial_company	5dc750cffdf5	기계	claude-opus	우랸하이 변경주
 BRY_colonial_company	0f1b6df215d8	기계	claude-opus	자바이칼 카자크군
 XIN_colonial_company_3	1e7d6a5fefd4	검수	claude-opus	신쿄 자치정부
 WUR_colonial_company_2	0c33f7d842ee	기계	claude-opus	뷔르템베르크
-RGS_colonial_company_3	be363907a74d	기계	claude-opus	리우그란덴스 공화국
+RGS_colonial_company_3	be363907a74d	기계	claude-opus	리오그란데 공화국

@@ -479,7 +479,7 @@ found_the_school_of_military_aviation_desc	23a2e3b56f84	가져옴	dc20166	군사
 establish_the_observatorio_astronomico_title	cc9ace655c21	가져옴	dc20166	천문 관측소 설립
 establish_the_observatorio_astronomico_desc	c1df012acce0	가져옴	dc20166	안데스 산맥 높은 곳이자 적도에 걸쳐 있는 키토의 위치는 오랫동안 과학자들이 별을 연구하기 위해 이 도시를 방문하도록 이끌었습니다. 예수회의 후원과 영국, 프랑스, 미국 및 독일 과학 단체들의 지원을 바탕으로, 에콰도르 정부가 최신 과학적 방법과 도구를 사용하는 새로운 관측소 건설 자금을 지원하는 방안이 제안되었습니다. 이 프로젝트를 지원하시겠습니까?
 LCT	b0ddce0f54c9	가져옴	dc20166	리히텐슈타인
-LCT_ADJ	0c5d2371edc3	가져옴	dc20166	리히텐슈타인
+LCT_ADJ	0c5d2371edc3	기계	claude-opus	리히텐슈타인령
 LCT_liberal	c116c121c07a	가져옴	dc20166	자유주의 파벌 (Freisinnige Fraktion)
 LCT_reactionary	6cf9a73ade38	가져옴	dc20166	리히텐슈타인 가문
 LCT_conservative	bdd400abac57	가져옴	dc20166	보수주의 파벌 (Konservative Fraktion)
@@ -496,9 +496,9 @@ PBA_democracy	34bbbe08ca87	가져옴	dc20166	포르투갈 브라질 연방 공�
 PBA_hms_government	4b0707b83fad	가져옴	dc20166	포르투갈-브라질
 PBA_prussian_constitutionalism	e05601a1da63	가져옴	dc20166	포르투갈 브라질 연합 왕국
 PBA_absolute_monarchy	e05601a1da63	가져옴	dc20166	포르투갈 브라질 연합 왕국
-PBA_ADJ	ddc9f59f869c	가져옴	dc20166	브라질령
+PBA_ADJ	ddc9f59f869c	기계	claude-opus	포르투갈-브라질령
 RPL_democracy	3d3e8d6bb6c4	가져옴	dc20166	아시니보이아
-RPL_democracy_ADJ	9984fad25d22	가져옴	dc20166	애시니보이아
+RPL_democracy_ADJ	9984fad25d22	기계	claude-opus	아시니보이아령
 RPL_conservative	e6a1fe69db5b	가져옴	dc20166	허드슨 베이 회사
 WIF	721dcfff2882	가져옴	dc20166	서인도 연방
 WIF_ADJ	4a2e3865acb4	가져옴	dc20166	카리브령
@@ -594,13 +594,13 @@ oil_metropolis	ea781480b5e0	가져옴	dc20166	바쿠의 석유 붐
 desc_oil_metropolis	d571d1802726	가져옴	dc20166	전문가들은 바쿠가 미래에 세계 주요 석유 생산지가 될 것으로 예측하고 있습니다.
 sri_lankan	34e10920a14b	가져옴	dc20166	스리랑카
 NIP_reactionary	f45118518dca	가져옴	dc20166	막부파
-NIP_conservative	45935f4dda59	가져옴	dc20166	존왕양이파
-NIP_conservative_2	1e6da4aa1a7a	가져옴	dc20166	보황파
-NIP_reactionary_2	74d82a59d82a	가져옴	dc20166	국민당
-NIP_conservative_3	60e7ac161ec4	가져옴	dc20166	보수당
-NIP_liberal	e2375228dc23	가져옴	dc20166	자유당
-NIP_socialist	fc82476ec65e	가져옴	dc20166	마르크스파
-NIP_radical	38810439f65f	가져옴	dc20166	급진주의 파벌
+NIP_conservative	45935f4dda59	기계	claude-opus	조정파
+NIP_conservative_2	1e6da4aa1a7a	기계	claude-opus	원로
+NIP_reactionary_2	74d82a59d82a	기계	claude-opus	전통주의파
+NIP_conservative_3	60e7ac161ec4	기계	claude-opus	입헌정우회
+NIP_liberal	e2375228dc23	기계	claude-opus	자유주의파
+NIP_socialist	fc82476ec65e	기계	claude-opus	일본 사회당
+NIP_radical	38810439f65f	기계	claude-opus	급진파
 NIP_communist	ca2ab7d761c8	가져옴	dc20166	공산당
 NIP_conservative_4	60e7ac161ec4	가져옴	dc20166	입헌정우회
 NIP_liberal_2	2f210cc9c5b7	가져옴	dc20166	자유 민권 운동
@@ -641,41 +641,41 @@ SPA_liberal_3	dcceaa32d51c	가져옴	dc20166	단일공화당
 SPA_socialist	e27a759eba3b	가져옴	dc20166	사회당
 SPA_liberal_4	61284bb36dc5	가져옴	dc20166	급진공화당
 SPA_liberal_5	c00b3af4c459	가져옴	dc20166	공화연합
-SPA_communist	5bf640a50d86	가져옴	dc20166	향토연방당
+SPA_communist	5bf640a50d86	기계	claude-opus	지역 연맹
 SPA_liberal_6	e102fa7b7c43	가져옴	dc20166	개혁공화당
-SPA_conservative_3	6f1635ce5afd	가져옴	dc20166	카탈루냐 향토연맹
+SPA_conservative_3	6f1635ce5afd	기계	claude-opus	카탈루냐 지역주의 연맹
 SPA_liberal_7	940bfb4c43c8	가져옴	dc20166	카탈루냐 연대
-SPA_conservative_4	fc682e7e906a	가져옴	dc20166	바스크 국민당
+SPA_conservative_4	fc682e7e906a	기계	claude-opus	바스크 민족당
 SPA_conservative_5	beb3214665b3	가져옴	dc20166	국민연합
-SPA_radical	4dc4fc3f18d9	가져옴	dc20166	민주당 (Partido Democratico)
+SPA_radical	4dc4fc3f18d9	기계	claude-opus	민주당
 SPA_radical_2	e49b5dc39e16	가져옴	dc20166	연방 민주공화당
-SPA_radical_3	c00b3af4c459	가져옴	dc20166	공화연합 (Union Republicana)
-SPA_radical_4	a6cbe050ce4b	가져옴	dc20166	급진공화당 (Partido Republicano Radical)
+SPA_radical_3	c00b3af4c459	기계	claude-opus	공화연합
+SPA_radical_4	a6cbe050ce4b	기계	claude-opus	급진공화당
 SPA_radical_5	594ea96b028c	가져옴	dc20166	급진사회공화당
-SPA_radical_6	85e5d50a85d9	가져옴	dc20166	공화좌파 (Izquierda Republicana)
+SPA_radical_6	85e5d50a85d9	기계	claude-opus	공화좌파
 SPA_fascist	3324c0e773f3	가져옴	dc20166	팔랑헤
 TUR_conservative_4	cd17fa19f363	가져옴	dc20166	진보공화당 (Terakkiperver Cumhuriyet Firkasi)
-USA_conservative	c2a1d42ac5dc	가져옴	dc20166	민주당
+USA_conservative	c2a1d42ac5dc	기계	claude-opus	민주파
 USA_conservative_3	cb38d2e4cac8	가져옴	dc20166	합헌연합당
 USA_conservative_5	b47351ff1d90	가져옴	dc20166	공화당 (Republican Party)
 USA_conservative_6	cc495d12e250	가져옴	dc20166	그린백당 (Greenback Party)
 USA_conservative_7	7ab1ed3b8c10	가져옴	dc20166	금주당 (Prohibition Party)
 USA_liberal_2	307e946b0be5	가져옴	dc20166	휘그당
-USA_liberal_3	f28896fdf46b	가져옴	dc20166	자유지역당
+USA_liberal_3	f28896fdf46b	기계	claude-opus	국민 공화당
 USA_liberal_5	dc4de8b2bfa4	가져옴	dc20166	포퓰리즘당 (Populist Party)
 USA_liberal_6	6173791c083c	가져옴	dc20166	진보당 (Progressive Party)
 USA_reactionary_2	3af420d0f333	가져옴	dc20166	미국당 (American Party)
 USA_communist_2	e49e27ed322d	가져옴	dc20166	공산당 (Communist Party)
 PNJ_conservative_2	883a8bdb1c74	가져옴	dc20166	왕실파 (Shahi Panchayata)
-JAN_radical	d221151ebd0e	가져옴	dc20166	농민당 (Lantmanna)
-USA_radical	9a3186c2f9cb	가져옴	dc20166	평등권리당 (Equal Rights Party)
-USA_radical_2	695ce4bd1282	가져옴	dc20166	자유당 (Liberty Party)
-USA_radical_3	e2eaae883e9b	가져옴	dc20166	급진공화파 (Radical Republicans)
-USA_radical_4	cc495d12e250	가져옴	dc20166	그린백당 (Greenback Party)
-USA_radical_5	c6a820ee090d	가져옴	dc20166	그린백 노동당 (Greenback Labor Party)
-USA_radical_6	6f5e46622d14	가져옴	dc20166	연합 노동당 (Union Labor Party)
-USA_radical_7	dc4de8b2bfa4	가져옴	dc20166	포퓰리즘당 (Populist Party)
-USA_radical_8	59ababbb9057	가져옴	dc20166	불무스당 (Bull Moose Party)
-USA_radical_9	9b358193c83b	가져옴	dc20166	농민노동당 (Farmer-Labor Party)
+JAN_radical	d221151ebd0e	기계	claude-opus	농민당
+USA_radical	9a3186c2f9cb	기계	claude-opus	평등권리당
+USA_radical_2	695ce4bd1282	기계	claude-opus	자유당
+USA_radical_3	e2eaae883e9b	기계	claude-opus	급진공화파
+USA_radical_4	cc495d12e250	기계	claude-opus	그린백당
+USA_radical_5	c6a820ee090d	기계	claude-opus	그린백 노동당
+USA_radical_6	6f5e46622d14	기계	claude-opus	연합 노동당
+USA_radical_7	dc4de8b2bfa4	기계	claude-opus	인민당
+USA_radical_8	59ababbb9057	기계	claude-opus	불무스당
+USA_radical_9	9b358193c83b	기계	claude-opus	농민노동당
 ddt	c77068e60f29	기계	claude-opus	DDT
 LCT_fascist	93f544ba3ffe	기계	claude-opus	VDBL

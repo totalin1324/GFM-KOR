@@ -71,23 +71,23 @@ PROV3658	c40a6b147add	가져옴	dc20166	솔리캄스크
 PROV3666	b51b9348373c	가져옴	dc20166	트린다지 에 마르팅 바스
 PROV2401	1002cb971acd	기계	claude-opus	이사나
 AUS_702	3d31631a0522	기계	claude-opus	베스트갈리치엔
-RGS	168f2bb7a9cf	가져옴	dc20166	리오그란데 공화국
+RGS	168f2bb7a9cf	기계	claude-opus	히우그란지 공화국
 DES_theocracy	0b97935522e0	가져옴	dc20166	시온 신정민주국
 RGS_absolute_monarchy	e1d976c37425	가져옴	dc20166	히우그란지 왕국
 RGS_prussian_constitutionalism	e1d976c37425	가져옴	dc20166	히우그란지 왕국
-RGS_hms_government	e1d976c37425	가져옴	dc20166	히우그란지
-RGS_absolute_empire	e1d976c37425	가져옴	dc20166	리오그란데 제국
-RGS_semi_constitutional_empire	e1d976c37425	가져옴	dc20166	리오그란데 제국
-RGS_constitutional_empire	e1d976c37425	가져옴	dc20166	리오그란데 제국
+RGS_hms_government	e1d976c37425	기계	claude-opus	히우그란지 왕국
+RGS_absolute_empire	e1d976c37425	기계	claude-opus	히우그란지 왕국
+RGS_semi_constitutional_empire	e1d976c37425	기계	claude-opus	히우그란지 왕국
+RGS_constitutional_empire	e1d976c37425	기계	claude-opus	히우그란지 왕국
 RGS_fascist_dictatorship	1e87eda10378	가져옴	dc20166	히우그란지국
-RGS_prov_gov_conservative	7422e62b1ff0	가져옴	dc20166	상 페드로 주
+RGS_prov_gov_conservative	7422e62b1ff0	기계	claude-opus	상페드루 주
 RGS_prov_gov_liberal	be363907a74d	가져옴	dc20166	리오그란데 공화국
 RGS_ADJ	059eb694aac9	가져옴	dc20166	리오그란데령
 RGS_conservative	50e1c6631f93	가져옴	dc20166	보수당
 RGS_liberal	e8bab9f23ee4	가져옴	dc20166	연방당
-RGS_socialist	d2fc7b824d92	가져옴	dc20166	리오그란데 사회당
+RGS_socialist	d2fc7b824d92	기계	claude-opus	히우그란지 사회당
 RGS_communist	d9f214af20fa	가져옴	dc20166	인민당
-RGS_reactionary	c8a8d3107e8e	가져옴	dc20166	리오그란데 공화당
+RGS_reactionary	c8a8d3107e8e	기계	claude-opus	히우그란지 공화당
 RGS_radical	18621bfb5a3d	가져옴	dc20166	해방당
 RGS_fascist	9a30a63d6207	가져옴	dc20166	팜파스당
 SAC	292212b3c3ed	가져옴	dc20166	산타카타리나
@@ -108,17 +108,17 @@ PIA_ADJ	c62224e01d7b	가져옴	dc20166	피아우이령
 CEA	0609968b0b19	가져옴	dc20166	세아라
 CEA_ADJ	5531eb2c7a73	가져옴	dc20166	세아라령
 MGR	e3c6ffeb9ed3	가져옴	dc20166	미나스제라이스
-MGR_ADJ	06ae4febf793	가져옴	dc20166	미네이루
+MGR_ADJ	06ae4febf793	기계	claude-opus	미네이루령
 SAP	56ee1a445f4c	가져옴	dc20166	상파울루
-SAP_ADJ	fd5a4ef72015	가져옴	dc20166	파울리스타
-BAH_theocracy	b1ad5cea42eb	가져옴	dc20166	말레
+SAP_ADJ	fd5a4ef72015	기계	claude-opus	파울리스타령
+BAH_theocracy	b1ad5cea42eb	기계	claude-opus	말레스
 BAH_theocracy_ADJ	3f3a489c72de	가져옴	dc20166	말레령
 STP	6ddcb9e4747f	가져옴	dc20166	상투메 프린시페
 STP_ADJ	5626490d0c66	가져옴	dc20166	상투메령
 FRN	ed73400c64d5	가져옴	dc20166	중앙아프리카 연방
 FRN_ADJ	6bc37f265777	가져옴	dc20166	중앙아프리카령
 PNA	760e68af0ad8	가져옴	dc20166	파라나
-PNA_ADJ	380614468c25	가져옴	dc20166	파라나엔시령
+PNA_ADJ	380614468c25	기계	claude-opus	파라나령
 RDJ	03808d90fc91	가져옴	dc20166	리우데자네이루
 RDJ_ADJ	7ef336276225	가져옴	dc20166	플루미넨시령
 EPS	e67dd128d146	가져옴	dc20166	이스피리투산투
@@ -137,15 +137,15 @@ ERV_ADJ	ce19876b2965	가져옴	dc20166	에리반령
 CPD	4a1b98b9ab73	가져옴	dc20166	카파도키아
 CPD_ADJ	4a1b98b9ab73	가져옴	dc20166	카파도키아령
 FRS	c0b3168b28ee	가져옴	dc20166	파르스
-FRS_ADJ	ef83abf2a1fc	가져옴	dc20166	파르스령
+FRS_ADJ	ef83abf2a1fc	기계	claude-opus	파르시령
 PTR	252023b8849c	가져옴	dc20166	트리니다드 공국
 PTR_ADJ	b5829ef928e6	가져옴	dc20166	트리니다드령
-PZN_colonial_company	c2411812cbfa	가져옴	dc20166	포즈난
+PZN_colonial_company	c2411812cbfa	기계	claude-opus	포젠 대공국
 MON_colonial_company_4	f19aec55e487	가져옴	dc20166	몬테네그로 총독부
 patagonian	8540a9c2165f	가져옴	dc20166	파타고니아
-MCD_colonial_company	64f4badc55f7	가져옴	dc20166	마케도니아
-PTG_prussian_constitutionalism	f5f55be3dc18	가져옴	dc20166	파타고니아국
-PTG_hms_government	16826ae24333	가져옴	dc20166	파타고니아
+MCD_colonial_company	64f4badc55f7	기계	claude-opus	마케도니야 공국
+PTG_prussian_constitutionalism	f5f55be3dc18	기계	claude-opus	마푸체
+PTG_hms_government	16826ae24333	기계	claude-opus	아라우카니아 파타고니아 왕국
 colonial_company_2	f7da540df61e	가져옴	dc20166	자치령
 colonial_company_2_ruler	156cca7ba15e	가져옴	dc20166	총독
 colonial_company_3	f7da540df61e	가져옴	dc20166	자치령
@@ -156,7 +156,7 @@ QUE_absolute_empire	cd6a7b876852	가져옴	dc20166	캐나다
 QUE_semi_constitutional_empire	cd6a7b876852	가져옴	dc20166	캐나다
 QUE_constitutional_empire	cd6a7b876852	가져옴	dc20166	캐나다
 RUS_proletarian_dictatorship	82e20a9cf9fa	가져옴	dc20166	소비에트 사회주의 공화국 연방
-GCF_proletarian_dictatorship	de54f28d6b64	가져옴	dc20166	독일 소비에트 연방
+GCF_proletarian_dictatorship	de54f28d6b64	기계	claude-opus	사회주의 세계 공화국
 MOR_prov_gov_conservative	af4eb96c038d	가져옴	dc20166	탕헤르 국제지대
 lanzas_desc	998387283ac9	가져옴	dc20166	"2년 전, 흔히 ""블랑코(Blancos)""라 불리는 국민당의 지도자이자 카우디요인 티모테오 아파리시오가 ""창의 혁명(Revolucion de las Lanzas)""이라 알려진 혁명을 일으켰습니다. 티모테오가 이 혁명을 통해 원했던 것은 우루과이 정부 내 소수 정당의 대표성을 높이는 것이었습니다. 티모테오는 성공을 거두었고, 우리에게 권력 분점 조약을 비준하도록 강요하여 국민당이 세로 라르고, 플로리다, 카넬로네스, 산호세 주에 대한 정치적 통제권을 갖게 되었습니다."
 EVTOPTA46400	d5e03cc907f9	가져옴	dc20166	개혁의 때가왔다.
@@ -190,7 +190,7 @@ praieira_desc	9e5b85731f40	가져옴	dc20166	북동부의 불만을 품은 자�
 praieira_lib_desc	58d83eefb24b	가져옴	dc20166	우리가 승리했다! 힘겨운 전투 끝에 마침내 수도 리우데자네이루를 점령했다. 이제 브라질 정부가 우리의 요구를 받아들일 시간이다! 자유당 만세! 브라질 국민 만세!
 seca_desc	3a20960a545b	가져옴	dc20166	대가뭄이 우리를 덮쳐 북동부 세르탕 지역에서 수천 명이 사망했고, 수천 명이 아마존과 남부로 이주하고 있다. 해당 지역 사람들은 지역 관리 부실과 불규칙한 농업, 그리고 국가의 다른 지역에 비해 낙후되고 방치된 북동부의 상황으로 인해 악화된 가뭄에 전혀 대비하지 못했다.
 muckers_desc	ce178ac8f23f	가져옴	dc20166	"머커스(Muckers)는 야코비나 멘츠 마우러라는 ""기적의 치유사""를 따르던 독일 이민자 집단이었다. 그녀는 성난 폭도들을 이끌며 수백 명의 죽음과 수많은 방화 사건을 일으켰다. 다행히 군대가 임무를 완수하여 야코비나를 포함한 이 광기 어린 종교 극단주의자들을 진압했다. 다시는 이런 일을 겪지 않기를 바랄 뿐이다."
-BRZ_democracy	a62acfdcef02	가져옴	dc20166	브라질
+BRZ_democracy	a62acfdcef02	기계	claude-opus	브라질 합중국
 queiros_desc	f7982b25a428	가져옴	dc20166	"브라질 정부는 만연한 불법 노예 무역을 중단시키기 위한 시도로, 앙골라 출신의 폐지론자 상원의원의 이름을 딴 ""에우제비우 지 케이로스"" 법을 통과시켰다. 이 법 때문에 많은 노예 소유주들이 노예를 대량으로 수입하기 시작했다."
 comarca_desc	d9f342dadf47	가져옴	dc20166	리우 상 프란시스쿠 코마르카는 원래 페르남부쿠 주에 속해 있었다. 그러나 1824년 해당 지역 정부가 에콰도르 연방으로서 브라질 제국으로부터 분리 독립하자, 페드루 1세 황제는 페르남부쿠를 처벌하기 위해 해당 코마르카를 박탈하고 미나스제라이스 주로 소유권을 이전했다. 하지만 3년간의 미나스 통치 끝에 이 지역은 일시적으로 바히아에 넘겨졌다. 이제 바히아의 통제를 유지할지, 아니면 미나스제라이스나 페르남부쿠에 돌려줄지 결정해야 할 때이다.
 angola_purchase_title	26e130a540c9	가져옴	dc20166	앙골라 매입
@@ -331,8 +331,8 @@ rgs_coal_title	a091e0bd7559	가져옴	dc20166	자쿠이 강 인근 석탄 채굴
 rgs_coal_desc	50502a2ff88e	가져옴	dc20166	§R(300,000¤ 지불 또는 부채 발생)§! \n 우리 정부 내 영향력 있는 산업가들은 국가 산업이 수입 석탄에 너무 의존하게 되었다고 믿고 있습니다. 따라서 우리는 지질학자들을 고용하여 국내 석탄 매장지를 발견하는 임무를 맡겼습니다. 그들은 자쿠이 강 인근 지역에 석탄이 매장되어 있을 가능성이 높다는 지도를 가지고 돌아왔습니다. 그러나 현재 이 지역은 채굴 작업을 시작할 인프라와 자금이 부족합니다. 정부가 필요한 자금과 인프라를 제공한다면, 우리 산업이 수입 석탄으로부터 독립하는 데 도움이 될 뿐만 아니라 지역 경제도 개선될 것입니다.
 rumor_rgs_desc	3a778112aca6	가져옴	dc20166	"상 페드로 두 리우 그란데 두 술 주에서는 주앙 마누엘 드 리마 에 실바 소령이 브라질 군주제에 반대하는 혁명을 계획하고 있다는 소문이 퍼지고 있습니다. 주앙은 ""독일 사냥꾼 대대(Batalhao de Cacadores Alemaes)""의 독일 용병 대장입니다. 용병들이 국가 정부에 반기를 든 것은 이번이 처음이 아닙니다. 아우구스트 폰 슈타인하우젠이 지휘하고 아르헨티나 연합의 지원을 받는 3,000명 이상의 독일, 아일랜드, 이탈리아 용병들이 리우데자네이루 수도에서 3일간 지속된 반란을 일으킨 적이 있습니다. 우리는 주앙이 군주를 폐위시키려는 음모에 가담했다는 구체적인 증거는 없습니다. 그러나 이 외국인들을 체포하지 않는다면 그들의 주장하는 대의에 대한 지지가 확산되어 자유주의 엘리트들에게까지 닿을 수 있으며, 이는 대규모 지방 반란으로 이어질 가능성이 있습니다."
 early_farrapos_desc	951b02bb87f1	가져옴	dc20166	"이런! 주앙 마누엘 드 리마 에 실바 소령이 지휘하는 독일 용병들이 포르투 알레그리 수도를 기습 점령하고 독립적인 ""리우그란데 공화국(Riograndensische Republik)""을 선포하며 브라질 국가에 전쟁을 선포했습니다! 이 악당들은 히스패닉 이웃들을 괴롭히는 ""공화주의""라는 질병을 운운하며 우리의 관대한 황제에게 도전할 자격이 있다고 생각하는 모양입니다. 이 용병들과 그들의 반역적인 지도자를 최대한 빨리 진압해야 합니다!"
-PPG_communist	6b12ee4e1108	가져옴	dc20166	공산주의자
-PPG_fascist	5d62a24183b9	가져옴	dc20166	파시스트
+PPG_communist	6b12ee4e1108	기계	claude-opus	공산주의파
+PPG_fascist	5d62a24183b9	기계	claude-opus	파시스트파
 madagascar_purchase_title	190d8bb19670	가져옴	dc20166	마다가스카르 섬 매입
 madagascar_purchase_desc	190d8bb19670	가져옴	dc20166	마다가스카르 섬 매입
 VTNAME1500000	26f2feb77555	가져옴	dc20166	마다가스카르 매입

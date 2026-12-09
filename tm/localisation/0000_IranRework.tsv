@@ -2,21 +2,21 @@ key	hash	status	source	ko
 PER_absolute_monarchy_ADJ	a59bee4c9493	가져옴	dc20166	카자르령
 PER_prussian_constitutionalism	1f26d8ccac3c	가져옴	dc20166	이란 숭고국
 PER_prussian_constitutionalism_ADJ	1ab65965d820	가져옴	dc20166	페르시아령
-PER_hms_government	1f26d8ccac3c	가져옴	dc20166	이란
-PER_hms_government_ADJ	1ae6b39fd69d	가져옴	dc20166	페르시아령
+PER_hms_government	1f26d8ccac3c	기계	claude-opus	이란 숭고국
+PER_hms_government_ADJ	1ae6b39fd69d	기계	claude-opus	이란령
 PER_absolute_empire	30e050162e24	가져옴	dc20166	카자르 제국
 PER_absolute_empire_ADJ	a59bee4c9493	가져옴	dc20166	카자르령
 PER_semi_constitutional_empire	1f26d8ccac3c	가져옴	dc20166	이란 숭고국
 PER_semi_constitutional_empire_ADJ	1ab65965d820	가져옴	dc20166	페르시아령
 PER_constitutional_empire	1f26d8ccac3c	가져옴	dc20166	이란 숭고국
-PER_constitutional_empire_ADJ	1ae6b39fd69d	가져옴	dc20166	이란
+PER_constitutional_empire_ADJ	1ae6b39fd69d	기계	claude-opus	이란령
 PER_democracy	889224e3fca2	가져옴	dc20166	이란
-PER_presidential_dictatorship	889224e3fca2	가져옴	dc20166	이란 이슬람공화국
-PER_proletarian_dictatorship	330575ad7f7c	가져옴	dc20166	이란 소비에트 사회주의 공화국
+PER_presidential_dictatorship	889224e3fca2	기계	claude-opus	이란
+PER_proletarian_dictatorship	330575ad7f7c	기계	claude-opus	이란 사회주의 공화국
 PER_proletarian_dictatorship_ADJ	1ae6b39fd69d	가져옴	dc20166	이란령
-PER_fascist_dictatorship	889224e3fca2	가져옴	dc20166	숭고한 이란국
+PER_fascist_dictatorship	889224e3fca2	기계	claude-opus	이란
 PER_radical_republic	a7510cf16104	가져옴	dc20166	이란 공화국
-PER_ADJ	1ae6b39fd69d	가져옴	dc20166	페르시아령
+PER_ADJ	1ae6b39fd69d	기계	claude-opus	이란령
 AFG_absolute_empire	58107b2aaaa6	가져옴	dc20166	두라니 제국
 AFG_absolute_empire_ADJ	945b08ef2c79	가져옴	dc20166	두라니령
 AFG_semi_constitutional_empire	58107b2aaaa6	가져옴	dc20166	두라니 제국
@@ -25,7 +25,7 @@ AFG_constitutional_empire	58107b2aaaa6	가져옴	dc20166	두라니 제국
 AFG_constitutional_empire_ADJ	945b08ef2c79	가져옴	dc20166	두라니령
 KND	019d416a5219	가져옴	dc20166	칸다하르
 KND_ADJ	16f33dc66382	가져옴	dc20166	칸다하르령
-MYN	8513be7ed4c5	가져옴	dc20166	차하르 빌라예트
+MYN	8513be7ed4c5	기계	claude-opus	차하르빌라예트
 MYN_ADJ	f835185fdf9c	가져옴	dc20166	차하르령
 KHT	7d919fdf1f36	가져옴	dc20166	카이나트
 KHT_ADJ	9a47995138f0	가져옴	dc20166	카이나트령
@@ -39,7 +39,7 @@ SHD_colonial_company	7d46a86c4ca2	가져옴	dc20166	샤들루
 SHD_colonial_company_ADJ	b5181fb6bf4e	가져옴	dc20166	샤들루령
 MLN_colonial_company	90b5d11de357	가져옴	dc20166	밀리
 MLN_colonial_company_ADJ	90b5d11de357	가져옴	dc20166	밀리령
-BSR	387665508a3f	가져옴	dc20166	알 마즈쿠르 셰이크령
+BSR	387665508a3f	기계	claude-opus	알마즈쿠르 셰이크령
 BSR_ADJ	29b4100b8313	가져옴	dc20166	마즈쿠르령
 KGN	8ea516aa956a	가져옴	dc20166	캉간 셰이크령
 KGN_ADJ	ddd2263d7e1c	가져옴	dc20166	캉간령
@@ -51,37 +51,37 @@ QSM	b0c6ca7a7c79	가져옴	dc20166	카시미 연방
 QSM_ADJ	d05de3463a88	가져옴	dc20166	카시미령
 SIN	7759735e1263	가져옴	dc20166	신드
 SIN_ADJ	e0330c530209	가져옴	dc20166	신드령
-SIN_absolute_monarchy	7ab8ba563c58	가져옴	dc20166	봄베이 관할구
-SIN_prussian_constitutionalism	7ab8ba563c58	가져옴	dc20166	봄베이 관할구
-SIN_hms_government	7ab8ba563c58	가져옴	dc20166	봄베이 관할구
-KAL	d6fcda10b0f6	가져옴	dc20166	칼라트
-KAL_ADJ	b9658224c01e	가져옴	dc20166	칼라트령
+SIN_absolute_monarchy	7ab8ba563c58	기계	claude-opus	신드국
+SIN_prussian_constitutionalism	7ab8ba563c58	기계	claude-opus	신드국
+SIN_hms_government	7ab8ba563c58	기계	claude-opus	신드국
+KAL	d6fcda10b0f6	기계	claude-opus	브라후이 연맹
+KAL_ADJ	b9658224c01e	기계	claude-opus	브라후이령
 KAL_absolute_monarchy	8cc3e6ed81c1	가져옴	dc20166	칼라트 칸국
 KAL_prussian_constitutionalism	8cc3e6ed81c1	가져옴	dc20166	칼라트 칸국
-KAL_hms_government	8cc3e6ed81c1	가져옴	dc20166	칼라트
-KAL_democracy	06ec1e98ec56	가져옴	dc20166	칼라트
+KAL_hms_government	8cc3e6ed81c1	기계	claude-opus	칼라트 칸국
+KAL_democracy	06ec1e98ec56	기계	claude-opus	브라후이 연방
 KAL_democracy_ADJ	b9658224c01e	가져옴	dc20166	브라후이령
 DUB	478d1f419256	가져옴	dc20166	두바이 토후국
 DUB_ADJ	91310be76f85	가져옴	dc20166	두바이령
 BZD_colonial_company	56720db5d256	가져옴	dc20166	바야지드
 BZD_colonial_company_ADJ	72483eb4afc0	가져옴	dc20166	바야지드령
-BHT	99a240d15f5b	가져옴	dc20166	보탄
-BHT_ADJ	2bc75f92ca79	가져옴	dc20166	보탄령
-BHT_absolute_monarchy	5b07f0b9a2fb	가져옴	dc20166	보탄 공국
-BHT_hms_government	4bd2985af130	가져옴	dc20166	보탄 제국
-BHT_prussian_constitutionalism	4bd2985af130	가져옴	dc20166	보탄 공국
-BHT_fascist_dictatorship	5272c8ae48e7	가져옴	dc20166	보탄 쿠르드국
-BHT_proletarian_dictatorship	247c80750b3a	가져옴	dc20166	보탄 인민공화국
-BHT_proletarian_dictatorship_ADJ	ea4c157a381d	가져옴	dc20166	상하이령
-BHT_democracy	5cba7645ac27	가져옴	dc20166	보탄
-BHT_democracy_ADJ	ea4c157a381d	가져옴	dc20166	상하이령
-BHT_presidential_dictatorship	be3b1ded6ba8	가져옴	dc20166	보탄 공화국
+BHT	99a240d15f5b	기계	claude-opus	소도회
+BHT_ADJ	2bc75f92ca79	기계	claude-opus	소도회령
+BHT_absolute_monarchy	5b07f0b9a2fb	기계	claude-opus	소도회
+BHT_hms_government	4bd2985af130	기계	claude-opus	소도회
+BHT_prussian_constitutionalism	4bd2985af130	기계	claude-opus	소도회
+BHT_fascist_dictatorship	5272c8ae48e7	기계	claude-opus	소도회
+BHT_proletarian_dictatorship	247c80750b3a	기계	claude-opus	상해 코뮌
+BHT_proletarian_dictatorship_ADJ	ea4c157a381d	기계	claude-opus	상해령
+BHT_democracy	5cba7645ac27	기계	claude-opus	상해 공화국
+BHT_democracy_ADJ	ea4c157a381d	기계	claude-opus	상해령
+BHT_presidential_dictatorship	be3b1ded6ba8	기계	claude-opus	상해 천상 공화국
 KHL_colonial_company	f0cf64486f63	가져옴	dc20166	지르칸
 KHL_colonial_company_ADJ	2771a9e58048	가져옴	dc20166	지르칸령
 TSI_colonial_company	1f181d58dd04	가져옴	dc20166	타시니
 TSI_colonial_company_ADJ	1f181d58dd04	가져옴	dc20166	타시니령
-TSI	f6ab255f7355	가져옴	dc20166	아부 아리시
-TSI_ADJ	d480548b0e5d	가져옴	dc20166	아시리령
+TSI	f6ab255f7355	기계	claude-opus	아부아리시
+TSI_ADJ	d480548b0e5d	기계	claude-opus	아시르령
 SRN_colonial_company	c7523872668b	가져옴	dc20166	소란
 SRN_colonial_company_ADJ	43a48f645422	가져옴	dc20166	소란령
 KSN	84c6b9acefa0	가져옴	dc20166	디르
@@ -89,10 +89,10 @@ KSN_ADJ	f916f4fe8877	가져옴	dc20166	디르령
 RSH	45d8c4686e97	가져옴	dc20166	파미르
 RSH_ADJ	97f052ce1de8	가져옴	dc20166	파미르령
 SMD	76cec55d73ab	기계	claude-opus	사만
-SMD_ADJ	76cec55d73ab	가져옴	dc20166	타지크령
+SMD_ADJ	76cec55d73ab	기계	claude-opus	사만령
 SMD_absolute_monarchy	5378ec104921	가져옴	dc20166	사만 제국
 ILK	72f0541662ed	기계	claude-opus	일 칸
-ILK_absolute_monarchy	d8b09b5d176d	가져옴	dc20166	일 칸국
+ILK_absolute_monarchy	d8b09b5d176d	기계	claude-opus	일칸국
 PROV921	0e4ab77a7b9c	기계	claude-opus	니이데
 PROV934	47f7dc2c354a	기계	claude-opus	디와니야
 PROV1099	40f0c8d2dcec	가져옴	dc20166	기우므리
@@ -218,6 +218,6 @@ iran_natural_borders_title	b4da3f480dd9	가져옴	dc20166	이란의 자연 국�
 iran_natural_borders_desc	7e2d0b632ee5	가져옴	dc20166	§R악명 15 획득§! 쿠르드족은 그들의 이동이 터키 이웃들과의 수많은 국경 분쟁의 원인이 되어온 유목 민족입니다. 모술, 카르발라, 바그다드 도시들이 우리의 확고한 통제하에 들어왔으므로, 이제 티그리스강과 유프라테스강 동쪽의 쿠르드 영토로 우리의 영유권을 확장하고 쿠르드족을 우리 제국에 완전히 편입할 수 있는 위치에 섰습니다!
 SMD_prussian_constitutionalism	5378ec104921	기계	claude-opus	사만 제국
 SMD_hms_government	5378ec104921	기계	claude-opus	사만 제국
-ILK_ADJ	72f0541662ed	기계	claude-opus	일 칸
-ILK_prussian_constitutionalism	d8b09b5d176d	기계	claude-opus	일 칸국
-ILK_hms_government	d8b09b5d176d	기계	claude-opus	일 칸국
+ILK_ADJ	72f0541662ed	기계	claude-opus	일칸령
+ILK_prussian_constitutionalism	d8b09b5d176d	기계	claude-opus	일칸국
+ILK_hms_government	d8b09b5d176d	기계	claude-opus	일칸국

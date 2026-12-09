@@ -934,7 +934,7 @@ disable_canal_events_desc	335ebf712225	가져옴	dc20166	운하가 배당금을 
 enable_canal_events_title	d0cdc3b628f5	가져옴	dc20166	운하 배당금 이벤트 활성화
 enable_canal_events_desc	8eacddbecb88	가져옴	dc20166	운하 배당금 이벤트를 다시 보고 싶으신가요? 여기를 클릭해 활성화하세요!
 USS	ede749984aee	가져옴	dc20166	남미 연합
-USS_ADJ	fd2c09eb9d4b	가져옴	dc20166	남미의
+USS_ADJ	fd2c09eb9d4b	기계	claude-opus	남아메리카령
 USS_proletarian_dictatorship	b28bff34d7a2	가져옴	dc20166	남미 인민 연맹
 USS_fascist_dictatorship	8747cf37dffb	가져옴	dc20166	남미 대연합
 USS_absolute_monarchy	05ba598d35f7	가져옴	dc20166	남미 제국
@@ -942,7 +942,7 @@ USS_conservative	1b8cad7ba605	가져옴	dc20166	보수당
 USS_liberal	7efc75de6d63	가져옴	dc20166	자유당
 USS_reactionary	907f093abb52	가져옴	dc20166	민족주의당
 USS_radical	d4990125beb9	가져옴	dc20166	급진당
-USS_socialist	86c45cd4b342	가져옴	dc20166	사회주의당
+USS_socialist	86c45cd4b342	기계	claude-opus	사회당
 USS_communist	e49e27ed322d	가져옴	dc20166	공산당
 USS_fascist	28a7aae505e1	가져옴	dc20166	파시스트당
 steam_water_pumps	e3425babc363	가져옴	dc20166	증기 양수기

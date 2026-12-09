@@ -16,7 +16,7 @@ ALD_unciv_absolute_monarchy	a9c26667a90a	가져옴	dc20166	압델카데르 토�
 RHI_dominion	6dad414f7223	가져옴	dc20166	라인란트
 TUG	1651365f0ecb	가져옴	dc20166	투구르트
 TUG_ADJ	1651365f0ecb	가져옴	dc20166	투구르트령
-ABA	58aee32de9de	가져옴	dc20166	베니 아바스
+ABA	58aee32de9de	기계	claude-opus	베니아바스
 ABA_ADJ	d632baac69cc	가져옴	dc20166	모크라니령
 GNG_theocracy	ceab2e4f46bc	가져옴	dc20166	천지회
 BUS	200a5bf0b74b	가져옴	dc20166	일로린
@@ -26,8 +26,8 @@ YEK_ADJ	52541838bae3	가져옴	dc20166	가랑간제령
 SPA_absolute_empire	f904988f16d3	가져옴	dc20166	스페인 제국
 SPA_semi_constitutional_empire	f904988f16d3	가져옴	dc20166	스페인 제국
 SPA_constitutional_empire	f904988f16d3	가져옴	dc20166	스페인 제국
-MOR_conservative	08f2013f1249	가져옴	dc20166	왕당파
-MOR_reactionary	08f2013f1249	가져옴	dc20166	국민당
+MOR_conservative	08f2013f1249	기계	claude-opus	알라위 필랄리 왕조
+MOR_reactionary	08f2013f1249	기계	claude-opus	알라위 필랄리 왕조
 MEX_absolute_empire	1045b6b826b4	가져옴	dc20166	멕시코 제국
 MEX_semi_constitutional_empire	1045b6b826b4	가져옴	dc20166	멕시코 제국
 MEX_constitutional_empire	1045b6b826b4	가져옴	dc20166	멕시코 제국
@@ -40,9 +40,9 @@ PNJ_constitutional_empire	b416a3b8a621	가져옴	dc20166	시크 제국
 PNJ_absolute_empire_ADJ	9b483b3dfdf3	가져옴	dc20166	시크령
 PNJ_semi_constitutional_empire_ADJ	9b483b3dfdf3	가져옴	dc20166	시크령
 PNJ_constitutional_empire_ADJ	9b483b3dfdf3	가져옴	dc20166	시크령
-QNG_absolute_empire	3343be54e2e8	가져옴	dc20166	대청국
-QNG_semi_constitutional_empire	3343be54e2e8	가져옴	dc20166	대청국
-QNG_constitutional_empire	3343be54e2e8	가져옴	dc20166	대청국
+QNG_absolute_empire	3343be54e2e8	기계	claude-opus	청 제국
+QNG_semi_constitutional_empire	3343be54e2e8	기계	claude-opus	청 제국
+QNG_constitutional_empire	3343be54e2e8	기계	claude-opus	청 제국
 TUR_absolute_empire	4bb78ab2c310	가져옴	dc20166	오스만 제국
 TUR_semi_constitutional_empire	4bb78ab2c310	가져옴	dc20166	오스만 제국
 TUR_constitutional_empire	4bb78ab2c310	가져옴	dc20166	오스만 제국
@@ -54,60 +54,60 @@ semi_constitutional_empire	94eca108f1f9	가져옴	dc20166	반입헌 군주정
 semi_constitutional_empire_ruler	d938797b8086	가져옴	dc20166	군주
 constitutional_empire	019c968c9e27	가져옴	dc20166	입헌 군주정
 constitutional_empire_ruler	e03324d14c6e	가져옴	dc20166	총리
-TRE_dominion	e94c2660c062	가져옴	dc20166	트리에스테
-TUN_conservative	791c39586989	가져옴	dc20166	왕당파
-ORI_absolute_monarchy	8ed9f2faca9d	가져옴	dc20166	오리사국
-KAS_conservative	6fd7a34db1ad	가져옴	dc20166	왕당파
-NEP_conservative	5b92401436c4	가져옴	dc20166	왕당파
-SIK_conservative	dd7f9b5ffbcd	가져옴	dc20166	왕당파
-CAM_conservative	43e6f5d7573a	가져옴	dc20166	왕당파
+TRE_dominion	e94c2660c062	기계	claude-opus	트리에스트 자유시
+TUN_conservative	791c39586989	기계	claude-opus	베이파
+ORI_absolute_monarchy	8ed9f2faca9d	기계	claude-opus	칼라한디
+KAS_conservative	6fd7a34db1ad	기계	claude-opus	도그라 왕조
+NEP_conservative	5b92401436c4	기계	claude-opus	라나 왕조
+SIK_conservative	dd7f9b5ffbcd	기계	claude-opus	초걀 왕조
+CAM_conservative	43e6f5d7573a	기계	claude-opus	노로돔 왕조
 MLD_conservative	5582d1cc3400	가져옴	dc20166	후라 왕조
-BHU_conservative	6953bacaedda	가져옴	dc20166	왕당파
+BHU_conservative	6953bacaedda	기계	claude-opus	왕추크 왕조
 CRL_conservative	8cb44b6026b5	가져옴	dc20166	카투르 왕조
-AWA_conservative	013a38b6983e	가져옴	dc20166	왕당파
-TRA_conservative	279a4e630f15	가져옴	dc20166	왕당파
+AWA_conservative	013a38b6983e	기계	claude-opus	마하라자파
+TRA_conservative	279a4e630f15	기계	claude-opus	쿠파카 왕가
 MNP_conservative	013a38b6983e	가져옴	dc20166	마하라자파
-MYS_conservative	013a38b6983e	가져옴	dc20166	왕당파
-ORI_conservative	013a38b6983e	가져옴	dc20166	왕당파
-BAS_conservative	e15932887bae	가져옴	dc20166	왕당파
-NAG_conservative	934ed31774b4	가져옴	dc20166	왕당파
-HYD_conservative	28317ce74a2e	가져옴	dc20166	왕당파
-BUN_conservative	013a38b6983e	가져옴	dc20166	왕당파
-IND_conservative	013a38b6983e	가져옴	dc20166	왕당파
-BHO_conservative	9335c2aa5328	가져옴	dc20166	왕당파
-KUT_conservative	cd459e8534e5	가져옴	dc20166	왕당파
-BER_conservative	23d4d5df2e99	가져옴	dc20166	왕당파
-GWA_conservative	dd2ec677597a	가져옴	dc20166	왕당파
-MEW_conservative	c63bb976df74	가져옴	dc20166	왕당파
-JOD_conservative	c63bb976df74	가져옴	dc20166	왕당파
-JAI_conservative	c63bb976df74	가져옴	dc20166	왕당파
-BIK_conservative	c63bb976df74	가져옴	dc20166	왕당파
-JAS_conservative	c63bb976df74	가져옴	dc20166	왕당파
+MYS_conservative	013a38b6983e	기계	claude-opus	마하라자파
+ORI_conservative	013a38b6983e	기계	claude-opus	마하라자파
+BAS_conservative	e15932887bae	기계	claude-opus	반지 왕조
+NAG_conservative	934ed31774b4	기계	claude-opus	본슬레 왕조
+HYD_conservative	28317ce74a2e	기계	claude-opus	아사프 자 왕조
+BUN_conservative	013a38b6983e	기계	claude-opus	마하라자파
+IND_conservative	013a38b6983e	기계	claude-opus	마하라자파
+BHO_conservative	9335c2aa5328	기계	claude-opus	베굼파
+KUT_conservative	cd459e8534e5	기계	claude-opus	자데자 왕조
+BER_conservative	23d4d5df2e99	기계	claude-opus	가에크와드 왕조
+GWA_conservative	dd2ec677597a	기계	claude-opus	신디아 왕조
+MEW_conservative	c63bb976df74	기계	claude-opus	라지푸트파
+JOD_conservative	c63bb976df74	기계	claude-opus	라지푸트파
+JAI_conservative	c63bb976df74	기계	claude-opus	라지푸트파
+BIK_conservative	c63bb976df74	기계	claude-opus	라지푸트파
+JAS_conservative	c63bb976df74	기계	claude-opus	라지푸트파
 BHP_conservative	e9154edf9dde	가져옴	dc20166	나와브파
-SIN_conservative	6fb974611622	가져옴	dc20166	왕당파
+SIN_conservative	6fb974611622	기계	claude-opus	에미르파
 QAT_conservative	59a103ae3b74	가져옴	dc20166	알타니
 KWT_conservative	43f9418fdd06	가져옴	dc20166	알사바
-MAK_conservative	9a6c492e4561	가져옴	dc20166	왕당파
-KAL_conservative	9a6c492e4561	가져옴	dc20166	왕당파
+MAK_conservative	9a6c492e4561	기계	claude-opus	칸파
+KAL_conservative	9a6c492e4561	기계	claude-opus	칸파
 URM	c255148b6603	가져옴	dc20166	샤카크
-URM_ADJ	0ba5d2ba3656	가져옴	dc20166	샤카크령
-HEJ_conservative	cb49b954ba59	가져옴	dc20166	왕당파
-YEM_conservative	0c47b3d284bd	가져옴	dc20166	장로파
-YEM_reactionary	5d56921f0344	가져옴	dc20166	국민당
-OMA_conservative	96b88f97411c	가져옴	dc20166	왕당파
-DAI_conservative	42f9270f5ef3	가져옴	dc20166	왕당파
-DAI_liberal	42f9270f5ef3	가져옴	dc20166	자유당
-ATJ_conservative	094481a20c55	가져옴	dc20166	왕당파
-BAL_conservative	094481a20c55	가져옴	dc20166	왕당파
-BRU_conservative	094481a20c55	가져옴	dc20166	왕당파
-JAV_conservative	094481a20c55	가져옴	dc20166	왕당파
-JOH_conservative	094481a20c55	가져옴	dc20166	왕당파
+URM_ADJ	0ba5d2ba3656	기계	claude-opus	샤카키령
+HEJ_conservative	cb49b954ba59	기계	claude-opus	하심 가문
+YEM_conservative	0c47b3d284bd	기계	claude-opus	이맘파
+YEM_reactionary	5d56921f0344	기계	claude-opus	자이디야 평의회
+OMA_conservative	96b88f97411c	기계	claude-opus	알사이드
+DAI_conservative	42f9270f5ef3	기계	claude-opus	응우옌 왕조
+DAI_liberal	42f9270f5ef3	기계	claude-opus	응우옌 왕조
+ATJ_conservative	094481a20c55	기계	claude-opus	술탄파
+BAL_conservative	094481a20c55	기계	claude-opus	술탄파
+BRU_conservative	094481a20c55	기계	claude-opus	술탄파
+JAV_conservative	094481a20c55	기계	claude-opus	술탄파
+JOH_conservative	094481a20c55	기계	claude-opus	술탄파
 AZH	e8cd097b9886	가져옴	dc20166	아나자
 AZH_ADJ	517b0a89c67b	가져옴	dc20166	루왈라령
 ZFN_ADJ	fe6f24c4402e	가져옴	dc20166	자파란루령
 ZFN	fe6f24c4402e	가져옴	dc20166	자파란루
-LAS	483cd0d1843d	가져옴	dc20166	라스 벨라
-LAS_ADJ	207ea7f63291	가져옴	dc20166	발루치령
+LAS	483cd0d1843d	기계	claude-opus	라스벨라
+LAS_ADJ	207ea7f63291	기계	claude-opus	자모트령
 KUN	2de22e0fc040	가져옴	dc20166	쿤두즈
 KUN_ADJ	2de22e0fc040	가져옴	dc20166	쿤두즈령
 RIA	7352dcd95f6a	가져옴	dc20166	리아우-링가
@@ -117,49 +117,49 @@ MTN_ADJ	c8764945d041	가져옴	dc20166	마탄령
 SBS	e6823f21c060	가져옴	dc20166	삼바스
 SBS_ADJ	e6823f21c060	가져옴	dc20166	삼바스령
 PTK	7667147c1022	가져옴	dc20166	폰티아나크
-PTK_ADJ	7667147c1022	가져옴	dc20166	폰티아나크령
+PTK_ADJ	7667147c1022	기계	claude-opus	폰티아낙령
 BGN_ADJ	249cb5ff00f9	가져옴	dc20166	불룽간령
 BGN	249cb5ff00f9	가져옴	dc20166	불룽간
 STG_ADJ	4f30f2f3926d	가져옴	dc20166	신탕령
 STG	4f30f2f3926d	가져옴	dc20166	신탕
 SHA_absolute_monarchy	a9c86bb8f222	가져옴	dc20166	치앙마이
-YEM_dominion	1f52193930a2	가져옴	dc20166	아덴
-MRU_dominion	e3b0af4baeb9	가져옴	dc20166	마리팀
-BOS_dominion	41093fc4ddb4	가져옴	dc20166	보스니아
+YEM_dominion	1f52193930a2	기계	claude-opus	아덴 보호령
+MRU_dominion	e3b0af4baeb9	기계	claude-opus	해양 자치령
+BOS_dominion	41093fc4ddb4	기계	claude-opus	보스니엔-헤르체고비나
 MLI_dominion	d899eb925e93	가져옴	dc20166	프랑스령 수단
-OMA_absolute_monarchy	99e2d6c9866d	가져옴	dc20166	오만 술탄국
+OMA_absolute_monarchy	99e2d6c9866d	기계	claude-opus	무스카트-오만
 OMA_absolute_empire	e99c1976d7b3	가져옴	dc20166	오만 제국
-OMA_prussian_constitutionalism	99e2d6c9866d	가져옴	dc20166	오만 술탄국
-OMA_hms_government	99e2d6c9866d	가져옴	dc20166	오만
-SAR_absolute_monarchy	db9725c2f0ab	가져옴	dc20166	사르데냐 왕국
-SAR_prussian_constitutionalism	db9725c2f0ab	가져옴	dc20166	사르데냐 왕국
+OMA_prussian_constitutionalism	99e2d6c9866d	기계	claude-opus	무스카트-오만
+OMA_hms_government	99e2d6c9866d	기계	claude-opus	무스카트-오만
+SAR_absolute_monarchy	db9725c2f0ab	기계	claude-opus	사르데냐-피에몬테
+SAR_prussian_constitutionalism	db9725c2f0ab	기계	claude-opus	사르데냐-피에몬테
 SAR_hms_government	db9725c2f0ab	가져옴	dc20166	사르데냐-피에몬테
-BUN_dominion	b46d84a7abd7	가져옴	dc20166	분델칸드
-BLC_dominion	e749348c84b1	가져옴	dc20166	발루치스탄
-MEW_dominion	6d90b05f6486	가져옴	dc20166	우다이푸르
-MIG_ADJ	50b46e79ac14	가져옴	dc20166	민그렐령
+BUN_dominion	b46d84a7abd7	기계	claude-opus	중앙인도 관리청
+BLC_dominion	e749348c84b1	기계	claude-opus	발루치스탄 관리청
+MEW_dominion	6d90b05f6486	기계	claude-opus	라지푸타나 관리청
+MIG_ADJ	50b46e79ac14	기계	claude-opus	민그렐리아령
 MIG	8c758e8da76c	가져옴	dc20166	밍그렐리아
-SVA_ADJ	3abfef86ffc7	가져옴	dc20166	스바네티령
+SVA_ADJ	3abfef86ffc7	기계	claude-opus	스반령
 SVA	a31bbd89b7cf	가져옴	dc20166	스바네티
-SLS_dominion	1aba2ae59f15	가져옴	dc20166	실롱스크
-POL_dominion	e8ca6c82f57f	가져옴	dc20166	폴란드
-BOH_dominion	7e2059da91a3	가져옴	dc20166	보헤미아-모라비아
+SLS_dominion	1aba2ae59f15	기계	claude-opus	슐레지엔
+POL_dominion	e8ca6c82f57f	기계	claude-opus	총독부
+BOH_dominion	7e2059da91a3	기계	claude-opus	뵈멘-메렌
 SCH_dominion	b6b9221e2d79	가져옴	dc20166	슬레스비
-HOL_dominion	8449f2b318eb	가져옴	dc20166	홀슈타인
-SWH_dominion	a569f0b96c3a	가져옴	dc20166	슐레스비히-홀슈타인
+HOL_dominion	8449f2b318eb	기계	claude-opus	홀스텐
+SWH_dominion	a569f0b96c3a	기계	claude-opus	슬레스비-홀스텐
 AUS_conservative	38f19202d809	가져옴	dc20166	메테르니히파
 AUS_conservative_2	2c66d2e7c321	가져옴	dc20166	콜로브라트파
-AUS_reactionary	5e2b6d9f2d8b	가져옴	dc20166	신전제주의당
+AUS_reactionary	5e2b6d9f2d8b	기계	claude-opus	신절대주의파
 AUS_socialist	448303b879c8	가져옴	dc20166	급진당
-AUS_liberal	3f1dea57dfff	가져옴	dc20166	연방당
-AUS_conservative_3	b868ef97ca3d	가져옴	dc20166	바흐당
-AUS_conservative_4	4de88b574ffd	가져옴	dc20166	데어 아이제르네 링
-AUS_socialist_2	5f366561aa2a	가져옴	dc20166	사회당
+AUS_liberal	3f1dea57dfff	기계	claude-opus	헌법당
+AUS_conservative_3	b868ef97ca3d	기계	claude-opus	바흐파
+AUS_conservative_4	4de88b574ffd	기계	claude-opus	철의 고리
+AUS_socialist_2	5f366561aa2a	기계	claude-opus	오스트리아 사회민주당
 AUS_reactionary_2	4b79b1888bf5	가져옴	dc20166	독일 급진당
-AUS_conservative_5	92776ef87567	가져옴	dc20166	보수당
-AUS_liberal_2	70be024d2a7f	가져옴	dc20166	대소유주연방당
+AUS_conservative_5	92776ef87567	기계	claude-opus	기독교사회당
+AUS_liberal_2	70be024d2a7f	기계	claude-opus	연방주의 대지주파
 MLW_dominion	875876b7f2d5	가져옴	dc20166	니아살랜드
-NAL_dominion	e21a148aea31	가져옴	dc20166	나탈리아
+NAL_dominion	e21a148aea31	기계	claude-opus	나탈
 ZAM_dominion	2d8227d2b017	가져옴	dc20166	북로디지아
 ITA_theocracy	34c3a528400a	기계	claude-opus	이탈리아 연합
 ITA_radical_republic	3f1f0e1bfe33	가져옴	dc20166	이탈리아 연합주
@@ -172,19 +172,19 @@ SGP_communist	bd1028144794	가져옴	dc20166	싱가포르 공산당
 SGP_fascist	0388e754ff25	가져옴	dc20166	싱가포르 파시스트당
 MLY_dominon	55120daa14a4	가져옴	dc20166	말라야 연합
 MUG_dominon	bf913db7a8cd	가져옴	dc20166	인도 자치령
-NEW_dominion	d4d9c8e4779b	가져옴	dc20166	뉴펀들랜드
-AST_dominion	208884aa7b27	가져옴	dc20166	오스트레일리아
-AST_absolute_monarchy	208884aa7b27	가져옴	dc20166	오스트레일리아 왕국
-AST_prussian_constitutionalism	208884aa7b27	가져옴	dc20166	오스트레일리아 연합왕국
-AST_hms_government	208884aa7b27	가져옴	dc20166	오스트레일리아
-NZL_dominion	64fd76356e2a	가져옴	dc20166	뉴질랜드
-NZL_absolute_monarchy	64fd76356e2a	가져옴	dc20166	뉴질랜드 왕국
-NZL_prussian_constitutionalism	64fd76356e2a	가져옴	dc20166	뉴질랜드 왕국
-NZL_hms_government	64fd76356e2a	가져옴	dc20166	뉴질랜드
-CAN_dominion	41f36fe4ddc6	가져옴	dc20166	캐나다
-CAN_absolute_monarchy	41f36fe4ddc6	가져옴	dc20166	캐나다 왕국
-CAN_prussian_constitutionalism	41f36fe4ddc6	가져옴	dc20166	캐나다 왕국
-CAN_hms_government	41f36fe4ddc6	가져옴	dc20166	캐나다
+NEW_dominion	d4d9c8e4779b	기계	claude-opus	뉴펀들랜드 자치령
+AST_dominion	208884aa7b27	기계	claude-opus	오스트레일리아 자치령
+AST_absolute_monarchy	208884aa7b27	기계	claude-opus	오스트레일리아 자치령
+AST_prussian_constitutionalism	208884aa7b27	기계	claude-opus	오스트레일리아 자치령
+AST_hms_government	208884aa7b27	기계	claude-opus	오스트레일리아 자치령
+NZL_dominion	64fd76356e2a	기계	claude-opus	뉴질랜드 자치령
+NZL_absolute_monarchy	64fd76356e2a	기계	claude-opus	뉴질랜드 자치령
+NZL_prussian_constitutionalism	64fd76356e2a	기계	claude-opus	뉴질랜드 자치령
+NZL_hms_government	64fd76356e2a	기계	claude-opus	뉴질랜드 자치령
+CAN_dominion	41f36fe4ddc6	기계	claude-opus	캐나다 자치령
+CAN_absolute_monarchy	41f36fe4ddc6	기계	claude-opus	캐나다 자치령
+CAN_prussian_constitutionalism	41f36fe4ddc6	기계	claude-opus	캐나다 자치령
+CAN_hms_government	41f36fe4ddc6	기계	claude-opus	캐나다 자치령
 VTU_dominion	c5058b681952	가져옴	dc20166	뉴헤브리디스
 MAU_liberal	bb7c0dee9004	가져옴	dc20166	모리셔스 인민진보전선
 MAU_conservative	05b7e408ca1a	가져옴	dc20166	모리셔스 민주당
@@ -200,96 +200,96 @@ SEY_reactionary	79e41fd563dd	가져옴	dc20166	납세자 협회
 SEY_radical	9b13559d4e65	가져옴	dc20166	민주진보국민연합
 SEY_communist	f7fef257f83b	가져옴	dc20166	세이셸 공산당
 SEY_fascist	460e346160cc	가져옴	dc20166	세이셸 애국전선
-BEL_dominion	1241377e50d2	가져옴	dc20166	플란데런-왈롱
-ION	bb052a03ad07	가져옴	dc20166	이오니아
+BEL_dominion	1241377e50d2	기계	claude-opus	플란데른-발로니엔
+ION	bb052a03ad07	기계	claude-opus	이오니아 제도
 ION_democracy	4fccc59168b1	가져옴	dc20166	셉틴술라 공화국
-HGL_ADJ	da91388c72d3	가져옴	dc20166	헬골란트령
+HGL_ADJ	da91388c72d3	기계	claude-opus	독일령
 HGL	d6a16ed5a761	가져옴	dc20166	헬리골란트
 MSK_absolute_monarchy	2260f370508e	가져옴	dc20166	미스키토 왕국
 MSK_prussian_constitutionalism	2260f370508e	가져옴	dc20166	미스키토 왕국
-MSK_hms_government	2260f370508e	가져옴	dc20166	미스키토
-MSK_dominion	de8a0d1af9b3	가져옴	dc20166	미스키토
+MSK_hms_government	2260f370508e	기계	claude-opus	미스키토 왕국
+MSK_dominion	de8a0d1af9b3	기계	claude-opus	모스키티아 보호구역
 BLZ_dominion	23781b4c5556	가져옴	dc20166	영국령 온두라스
 MGL_theocracy	129ff6216dff	가져옴	dc20166	복드 칸국
 MGL_proletarian_dictatorship	c4cd07d770c5	가져옴	dc20166	몽골 인민공화국
-ALS_dominion	a79c9ecabc33	가져옴	dc20166	엘자스
+ALS_dominion	a79c9ecabc33	기계	claude-opus	엘자스-로트링겐
 MCK_absolute_empire	918b05550e91	가져옴	dc20166	만주 제국
 MCK_semi_constitutional_empire	918b05550e91	가져옴	dc20166	만주 제국
 MCK_constitutional_empire	918b05550e91	가져옴	dc20166	만주 제국
-MCK_liberal_2	383ceff4047c	가져옴	dc20166	동삼성 총독부
-MCK_conservative_2	383ceff4047c	가져옴	dc20166	동삼성 총독부
-MCK_reactionary_2	383ceff4047c	가져옴	dc20166	동삼성 총독부
-LOM_dominion	3db5e331c945	가져옴	dc20166	롬바르드
-HQJ_ADJ	fcb249512db0	가져옴	dc20166	흑기군령
+MCK_liberal_2	383ceff4047c	기계	claude-opus	동삼성 총독
+MCK_conservative_2	383ceff4047c	기계	claude-opus	동삼성 총독
+MCK_reactionary_2	383ceff4047c	기계	claude-opus	동삼성 총독
+LOM_dominion	3db5e331c945	기계	claude-opus	롬바르디아-베네치아
+HQJ_ADJ	fcb249512db0	기계	claude-opus	흑기령
 HQJ	b16fc0426ee5	가져옴	dc20166	흑기군
 HQJ_conservative	abff6cbb04bf	가져옴	dc20166	유영복
-BUR_conservative	051b2672a3a9	가져옴	dc20166	왕당파
-SIA_reactionary	09ca4d11e252	가져옴	dc20166	국민당
-SIA_fascist	4cb72016b70b	가져옴	dc20166	파쇼당
-SIA_communist	7a3d40db0855	가져옴	dc20166	공산당
-SIA_conservative	79fe9e2c518a	가져옴	dc20166	왕당파
-SIA_liberal	79fe9e2c518a	가져옴	dc20166	자유당
+BUR_conservative	051b2672a3a9	기계	claude-opus	꼰바웅 왕조
+SIA_reactionary	09ca4d11e252	기계	claude-opus	태국 육군
+SIA_fascist	4cb72016b70b	기계	claude-opus	인민당
+SIA_communist	7a3d40db0855	기계	claude-opus	태국 공산당
+SIA_conservative	79fe9e2c518a	기계	claude-opus	짜끄리 왕조
+SIA_liberal	79fe9e2c518a	기계	claude-opus	짜끄리 왕조
 SPA_democracy	05cab44307ca	가져옴	dc20166	스페인 공화국
-SPA_proletarian_dictatorship	05cab44307ca	가져옴	dc20166	에스파냐 공화국
-SPA_presidential_dictatorship	8681a4d1d60b	가져옴	dc20166	에스파냐국
-SPA_fascist_dictatorship	8681a4d1d60b	가져옴	dc20166	에스파냐국
+SPA_proletarian_dictatorship	05cab44307ca	기계	claude-opus	스페인 공화국
+SPA_presidential_dictatorship	8681a4d1d60b	기계	claude-opus	스페인국
+SPA_fascist_dictatorship	8681a4d1d60b	기계	claude-opus	스페인국
 BOR	e3772ac4b4db	가져옴	dc20166	프랑스
 BOR_absolute_monarchy	b1e689e943f4	가져옴	dc20166	프랑스 왕국
 BOR_prussian_constitutionalism	b1e689e943f4	가져옴	dc20166	프랑스 왕국
-BOR_hms_government	b1e689e943f4	가져옴	dc20166	프랑스
+BOR_hms_government	b1e689e943f4	기계	claude-opus	프랑스 왕국
 BOR_ADJ	44389f6a466e	가져옴	dc20166	프랑스령
 EGY_absolute_monarchy	3083693a7a8d	가져옴	dc20166	이집트 술탄국
-EGY_prussian_constitutionalism	465f3a5c7c32	가져옴	dc20166	이집트 술탄국
-EGY_hms_government	465f3a5c7c32	가져옴	dc20166	이집트
-SYR_dominion	88d42033d1dc	가져옴	dc20166	시리아
-HDJ_dominion	892f2768a931	가져옴	dc20166	헤자즈
-HDJ_absolute_monarchy	4e5667e06c35	가져옴	dc20166	헤자즈 왕국
-HDJ_prussian_constitutionalism	4e5667e06c35	가져옴	dc20166	헤자즈 왕국
-HDJ_hms_government	4e5667e06c35	가져옴	dc20166	헤자즈
-CAL	564e9f75998f	가져옴	dc20166	캘리포니아
-BAN_dominion	f1a72da11447	가져옴	dc20166	바나트
+EGY_prussian_constitutionalism	465f3a5c7c32	기계	claude-opus	이집트 왕국
+EGY_hms_government	465f3a5c7c32	기계	claude-opus	이집트 왕국
+SYR_dominion	88d42033d1dc	기계	claude-opus	대레바논
+HDJ_dominion	892f2768a931	기계	claude-opus	메카 샤리프국
+HDJ_absolute_monarchy	4e5667e06c35	기계	claude-opus	헤자즈 하심 왕국
+HDJ_prussian_constitutionalism	4e5667e06c35	기계	claude-opus	헤자즈 하심 왕국
+HDJ_hms_government	4e5667e06c35	기계	claude-opus	헤자즈 하심 왕국
+CAL	564e9f75998f	기계	claude-opus	캘리포니아 공화국
+BAN_dominion	f1a72da11447	기계	claude-opus	바나트 자유국
 SIE_dominion	d1a31cd8ed91	가져옴	dc20166	지벤뷔르겐
 SIE_dominion_ADJ	53d9a4025688	가져옴	dc20166	지벤뷔르겐령
-SIE_reactionary	57c90ef73601	가져옴	dc20166	국민당
-SIE_conservative	5b037c0c3ce3	가져옴	dc20166	왕당파
+SIE_reactionary	57c90ef73601	기계	claude-opus	작센 주의회
+SIE_conservative	5b037c0c3ce3	기계	claude-opus	세 민족 연합
 ETH_absolute_empire	2878e05f2ba8	가져옴	dc20166	아비시니아
-ETH_semi_constitutional_empire	2878e05f2ba8	가져옴	dc20166	아비시nia
+ETH_semi_constitutional_empire	2878e05f2ba8	기계	claude-opus	아비시니아
 ETH_constitutional_empire	2878e05f2ba8	가져옴	dc20166	아비시니아
-IVC_dominion	58f76ad9b377	가져옴	dc20166	코트디부아르
-VLK_dominion	1b7836b41f3f	가져옴	dc20166	보어
-KOR_dominion	ba09a6e97b86	가져옴	dc20166	조선
+IVC_dominion	58f76ad9b377	기계	claude-opus	상아 해안
+VLK_dominion	1b7836b41f3f	기계	claude-opus	남아프리카
+KOR_dominion	ba09a6e97b86	기계	claude-opus	조센
 TAI_dominion	8c4155b125c3	가져옴	dc20166	다카사고
 SAF_dominon	c8b5c3ab5a8e	가져옴	dc20166	남아프리카 연방
 KNY_dominion	64ee95314261	가져옴	dc20166	동아프리카 자치령
 NGR_dominion	ed324557c52b	가져옴	dc20166	서아프리카
-IRE_fascist_dictatorship	e7f0fa8ef244	가져옴	dc20166	아일랜드국
-IRE_dominion	5b91cdabf934	가져옴	dc20166	아일랜드
-UBD_dominion	1651bfcf1526	가져옴	dc20166	리블랸스카야현
+IRE_fascist_dictatorship	e7f0fa8ef244	기계	claude-opus	에이레
+IRE_dominion	5b91cdabf934	기계	claude-opus	아일랜드 자유국
+UBD_dominion	1651bfcf1526	기계	claude-opus	리플랸디야현
 UBD_dominion_ADJ	c646cbab0617	가져옴	dc20166	리보니아령
-LIT_dominion	c0c1d44bb6e3	가져옴	dc20166	리투아니아
+LIT_dominion	c0c1d44bb6e3	기계	claude-opus	쿠를랸디야 현
 LIT_dominion_ADJ	d5c750005309	가져옴	dc20166	쿠로니아령
-EST_dominion	4722b8797a53	가져옴	dc20166	에스토니아
+EST_dominion	4722b8797a53	기계	claude-opus	에스틀랸디야 현
 HND_dominon	bf913db7a8cd	가져옴	dc20166	인도 자치령
-LSK_dominion	6ff99a013c2f	가져옴	dc20166	알래스카
+LSK_dominion	6ff99a013c2f	기계	claude-opus	알랴스카
 ALD_dominion	bd6acc8626d1	가져옴	dc20166	알제리
-COL_hms_government	bbc48f34c8c5	가져옴	dc20166	컬럼비아
+COL_hms_government	bbc48f34c8c5	기계	claude-opus	컬럼비아 자치령
 NMB_dominon	7987516493fa	가져옴	dc20166	남서아프리카
 TNZ_dominion	fb187c1f3e8d	가져옴	dc20166	동아프리카
-AUS_absolute_monarchy	593905b31972	가져옴	dc20166	오스트리아 제국
-AUS_prussian_constitutionalism	593905b31972	가져옴	dc20166	오스트리아 제국
-AUS_hms_government	593905b31972	가져옴	dc20166	오스트리아 제국
+AUS_absolute_monarchy	593905b31972	기계	claude-opus	오스트리아
+AUS_prussian_constitutionalism	593905b31972	기계	claude-opus	오스트리아
+AUS_hms_government	593905b31972	기계	claude-opus	오스트리아
 AUS_absolute_empire	81476eb17e97	가져옴	dc20166	오스트리아 제국
 AUS_semi_constitutional_empire	81476eb17e97	가져옴	dc20166	오스트리아 제국
 AUS_constitutional_empire	81476eb17e97	가져옴	dc20166	오스트리아 제국
-MRU_conservative	7c0cd17785ae	가져옴	dc20166	해안주 보수당
+MRU_conservative	7c0cd17785ae	기계	claude-opus	해안주 보수파
 MRU_socialist	c7d7b25f497b	가져옴	dc20166	해안주 사회당
-MRU_reactionary	862de857a40a	가져옴	dc20166	해안주 토리당
+MRU_reactionary	862de857a40a	기계	claude-opus	해안주 토리파
 NET	79073eaaf28c	가져옴	dc20166	네덜란드
 SMR_fascist	71ef503c8090	가져옴	dc20166	산마리노 파시스트당
 MON_theocracy	a0c975b86de5	가져옴	dc20166	몬테네그로 주교후국
-VLG_fascist	6637bae17fd0	가져옴	dc20166	볼가 독일인 파시스트 연맹
+VLG_fascist	6637bae17fd0	기계	claude-opus	볼가 파시스트 연맹
 VLG_communist	dfff1fea9218	가져옴	dc20166	볼가 독일인 노동자당
-VLG_socialist	eb45d74545e4	가져옴	dc20166	볼가 노동사회주의 연맹
+VLG_socialist	eb45d74545e4	기계	claude-opus	볼가 노동자 사회주의자 연맹
 VLG_socialist_2	34f3ea6b96b6	가져옴	dc20166	볼가 노동당
 VLG_radicals	d4990125beb9	가져옴	dc20166	급진당
 VLG_liberal_2	a19d0f5c34ee	가져옴	dc20166	범독일 주의회
@@ -298,9 +298,9 @@ RUS_hms_government	ebd025daec44	가져옴	dc20166	러시아 제국
 RUS_absolute_empire	ebd025daec44	가져옴	dc20166	러시아 제국
 RUS_semi_constitutional_empire	ebd025daec44	가져옴	dc20166	러시아 제국
 RUS_constitutional_empire	ebd025daec44	가져옴	dc20166	러시아 제국
-RUS_democracy	9c6d4f94bdfd	가져옴	dc20166	러시아
+RUS_democracy	9c6d4f94bdfd	기계	claude-opus	러시아 연방 공화국
 ITA_prussian_constitutionalism	8c5cc97fa488	가져옴	dc20166	이탈리아 왕국
-ITA_hms_government	8c5cc97fa488	가져옴	dc20166	이탈리아
+ITA_hms_government	8c5cc97fa488	기계	claude-opus	이탈리아 왕국
 LOM_prov_gov_liberal	5380bcebfb8a	가져옴	dc20166	밀라노
 LOM_prov_gov_liberal_ADJ	4281960f3565	가져옴	dc20166	밀라노령
 FRA_presidential_dictatorship	946642ddc406	가져옴	dc20166	프랑스 공화국
@@ -308,9 +308,9 @@ FRA_fascist_dictatorship	48e2ccaacfe3	가져옴	dc20166	프랑스국
 FRA_absolute_empire	a067863519bc	가져옴	dc20166	프랑스 제국
 FRA_semi_constitutional_empire	a067863519bc	가져옴	dc20166	프랑스 제국
 FRA_constitutional_empire	a067863519bc	가져옴	dc20166	프랑스 제국
-FRA_absolute_monarchy	b1e689e943f4	가져옴	dc20166	프랑스 제국
-FRA_prussian_constitutionalism	b1e689e943f4	가져옴	dc20166	프랑스 제국
-FRA_hms_government	b1e689e943f4	가져옴	dc20166	프랑스 제국
+FRA_absolute_monarchy	b1e689e943f4	기계	claude-opus	프랑스 왕국
+FRA_prussian_constitutionalism	b1e689e943f4	기계	claude-opus	프랑스 왕국
+FRA_hms_government	b1e689e943f4	기계	claude-opus	프랑스 왕국
 GER_absolute_empire	8461af3973f4	가져옴	dc20166	독일 제국
 GER_semi_constitutional_empire	8461af3973f4	가져옴	dc20166	독일 제국
 GER_constitutional_empire	8461af3973f4	가져옴	dc20166	독일 제국
@@ -318,8 +318,8 @@ GER_hms_government	8461af3973f4	가져옴	dc20166	독일 제국
 NCT_prov_gov_conservative	be9bd3311708	가져옴	dc20166	존더분트
 NCT_prov_gov_conservative_ADJ	4636a540d610	가져옴	dc20166	존더분트령
 NIA	936871f43e0d	가져옴	dc20166	하남
-NIA_ADJ	f196fb483a47	가져옴	dc20166	염군령
-NIA_presidential_dictatorship	1b0d97cf7e11	가져옴	dc20166	염군
+NIA_ADJ	f196fb483a47	기계	claude-opus	하남령
+NIA_presidential_dictatorship	1b0d97cf7e11	기계	claude-opus	국민군
 NIA_presidential_dictatorship_ADJ	1b0d97cf7e11	가져옴	dc20166	국민군령
 NIA_absolute_monarchy	4c12a5b57bf9	가져옴	dc20166	염군
 NIA_absolute_monarchy_ADJ	076b9ac3b013	가져옴	dc20166	염군령
@@ -328,19 +328,19 @@ NIA_prussian_constitutionalism_ADJ	076b9ac3b013	가져옴	dc20166	염군령
 NIA_hms_government	4c12a5b57bf9	가져옴	dc20166	염군
 NIA_hms_government_ADJ	076b9ac3b013	가져옴	dc20166	염군령
 NIA_conservative	cecebccf67cc	가져옴	dc20166	장낙행파
-IMG_liberal_2	2a1713d9f9e1	가져옴	dc20166	앰반파
-IMG_conservative_2	2a1713d9f9e1	가져옴	dc20166	앰반파
-IMG_reactionary_2	2a1713d9f9e1	가져옴	dc20166	앰반파
-MGL_liberal	2a1713d9f9e1	가져옴	dc20166	자유당
-MGL_conservative	2a1713d9f9e1	가져옴	dc20166	보수당
-MGL_reactionary	2a1713d9f9e1	가져옴	dc20166	라마파
+IMG_liberal_2	2a1713d9f9e1	기계	claude-opus	암반파
+IMG_conservative_2	2a1713d9f9e1	기계	claude-opus	암반파
+IMG_reactionary_2	2a1713d9f9e1	기계	claude-opus	암반파
+MGL_liberal	2a1713d9f9e1	기계	claude-opus	암반파
+MGL_conservative	2a1713d9f9e1	기계	claude-opus	암반파
+MGL_reactionary	2a1713d9f9e1	기계	claude-opus	암반파
 MIT	45f0ee6cb812	가져옴	dc20166	미텔아프리카
-MIT_ADJ	da91388c72d3	가져옴	dc20166	중앙아프리카령
-MIT_dominion	ec13b65f7b32	가져옴	dc20166	중앙아프리카
+MIT_ADJ	da91388c72d3	기계	claude-opus	독일령
+MIT_dominion	ec13b65f7b32	기계	claude-opus	중앙아프리카 자유국
 MIT_republic	4acebc91475f	가져옴	dc20166	중앙아프리카 연방
 MIT_absolute_monarchy	ec13b65f7b32	가져옴	dc20166	중앙아프리카 자유국
 MIT_prussian_constitutionalism	ec13b65f7b32	가져옴	dc20166	중앙아프리카 자유국
-MIT_hms_government	ec13b65f7b32	가져옴	dc20166	중앙아프리카
+MIT_hms_government	ec13b65f7b32	기계	claude-opus	중앙아프리카 자유국
 GIZ	f801220b22db	가져옴	dc20166	귀주
 GIZ_ADJ	f801220b22db	가져옴	dc20166	귀주령
 GIZ_proletarian_dictatorship	c70c2be70cac	가져옴	dc20166	귀주 소비에트
@@ -349,33 +349,33 @@ GIZ_presidential_dictatorship	a5479028f55a	가져옴	dc20166	귀주 군벌
 KEB	2844de7bfba2	가져옴	dc20166	케비
 KEB_ADJ	2844de7bfba2	가져옴	dc20166	케비령
 MNC_conservative_92	4aa99ff34b4f	가져옴	dc20166	그리말디 가문
-MNC_liberal_79	011f2b581ca0	가져옴	dc20166	자유파
-MNC_liberal_87	234c9ff49919	가져옴	dc20166	국민 자유파
-MNC_socialist_85	49248ec7b821	가져옴	dc20166	사회주의자
-MNC_socialist_99	aae0087fa78a	가져옴	dc20166	국가 사회주의자
+MNC_liberal_79	011f2b581ca0	기계	claude-opus	자유주의파
+MNC_liberal_87	234c9ff49919	기계	claude-opus	국민자유파
+MNC_socialist_85	49248ec7b821	기계	claude-opus	사회주의파
+MNC_socialist_99	aae0087fa78a	기계	claude-opus	국가사회주의파
 MNC_reactionary_84	4aa99ff34b4f	가져옴	dc20166	그리말디 가문
-MNC_radical_93	bcdbea4c96d0	가져옴	dc20166	급진 자유파
-MNC_communist_86	6b12ee4e1108	가져옴	dc20166	공산주의자
-MNC_fascist_72	5d62a24183b9	가져옴	dc20166	파시스트
+MNC_radical_93	bcdbea4c96d0	기계	claude-opus	급진 자유주의파
+MNC_communist_86	6b12ee4e1108	기계	claude-opus	공산주의파
+MNC_fascist_72	5d62a24183b9	기계	claude-opus	파시스트파
 SCL	06a674b523b5	가져옴	dc20166	샤움부르크-리페
-SCL_ADJ	80c9614cd708	가져옴	dc20166	샤움부르크-리페령
+SCL_ADJ	80c9614cd708	기계	claude-opus	샤움부르크령
 REU	aa8f6904817c	가져옴	dc20166	로이스
 REU_ADJ	f4d477b543a1	가져옴	dc20166	로이스령
-SWG	036a5113f0af	가져옴	dc20166	슈바르츠부르크-루돌슈타트
+SWG	036a5113f0af	기계	claude-opus	슈바르츠부르크
 SWG_ADJ	7923d90780c3	가져옴	dc20166	슈바르츠부르크령
 WLD	bf4ef8714833	가져옴	dc20166	발데크-피르몬트
 WLD_ADJ	50f42a93df83	가져옴	dc20166	발데크령
 RUM	b692f9eead54	가져옴	dc20166	동루멜리아
-RUM_ADJ	f2be6378ba35	가져옴	dc20166	루멜리아령
+RUM_ADJ	f2be6378ba35	기계	claude-opus	동루멜리아령
 GCF_absolute_monarchy	11847ffc23ad	가져옴	dc20166	독일 연방
 GCF_prussian_constitutionalism	11847ffc23ad	가져옴	dc20166	독일 연방
 GCF_hms_government	11847ffc23ad	가져옴	dc20166	독일 연방
 GCF_absolute_empire	aee02b150ef1	가져옴	dc20166	신성 로마 제국
 GCF_semi_constitutional_empire	308f257c98de	가져옴	dc20166	독일 제국
 GCF_constitutional_empire	308f257c98de	가져옴	dc20166	독일 제국
-GCF_democracy	17d53e0e6a68	가져옴	dc20166	독일 연방
+GCF_democracy	17d53e0e6a68	기계	claude-opus	독일
 FRA_democracy	946642ddc406	기계	claude-opus	프랑스 공화국
 FRA_radical_republic	946642ddc406	기계	claude-opus	프랑스 공화국
-GIZ_absolute_monarchy	f070ae4c3631	기계	claude-opus	먀오장
-GIZ_prussian_constitutionalism	f070ae4c3631	기계	claude-opus	먀오장
-GIZ_hms_government	f070ae4c3631	기계	claude-opus	먀오장
+GIZ_absolute_monarchy	f070ae4c3631	기계	claude-opus	묘강
+GIZ_prussian_constitutionalism	f070ae4c3631	기계	claude-opus	묘강
+GIZ_hms_government	f070ae4c3631	기계	claude-opus	묘강

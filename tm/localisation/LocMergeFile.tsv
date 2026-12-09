@@ -191,23 +191,23 @@ the_gibraltar_question_title	c571510111b3	가져옴	dc20166	지브롤터 영유�
 the_gibraltar_question_desc	be410c05853b	가져옴	dc20166	지브롤터를 영국에 잃은 이래로 스페인은 이를 되찾기 위해 수많은 시도를 해왔습니다. 세계를 휩쓰는 새로운 민족주의적 정서와 열강으로서의 스페인의 우월한 지위와 함께, 지브롤터가 스페인의 영토 보전에 필수적이며 그 주권이 이 사실을 반영해야 한다는 점을 다시 한번 분명히 할 때일지도 모릅니다!
 CHR_prov_gov_conservative	2951e540efda	가져옴	dc20166	의회파
 CHR_prov_gov_liberal	d4524a5cd0b1	가져옴	dc20166	자유파
-CHL_conservative	50e1c6631f93	가져옴	dc20166	보수주의당
-CHL_liberal	c8ad97617f30	가져옴	dc20166	자유주의당
+CHL_conservative	50e1c6631f93	기계	claude-opus	보수당
+CHL_liberal	c8ad97617f30	기계	claude-opus	자유당
 CHL_pipiolos	be365914569d	가져옴	dc20166	피피올로스
 CHL_igualdad	33345678e5e5	가져옴	dc20166	평등 협회
-CHL_reactionary	d4f33eefca33	가져옴	dc20166	국민당
+CHL_reactionary	d4f33eefca33	기계	claude-opus	에스탄케로파
 CHL_pelucones	12e7a25e7ae8	가져옴	dc20166	펠루코네스
 CHL_ohigginistas	31e9fcc1c63b	가져옴	dc20166	오이기니스타스
-CHL_radical	daa6cd7678d1	가져옴	dc20166	무정부주의자
+CHL_radical	daa6cd7678d1	기계	claude-opus	무정부주의파
 CHL_fusion	559e890d7a64	가져옴	dc20166	자유-보수 연합
 CHL_nacional	dd74080d0da0	가져옴	dc20166	국민당
-CHL_liberal_2	aeff5d19df39	가져옴	dc20166	자유당
-CHL_liberal_3	0c6f31cb9b44	가져옴	dc20166	자유연합
-CHL_liberal_4	c8ad97617f30	가져옴	dc20166	자유민주당
+CHL_liberal_2	aeff5d19df39	기계	claude-opus	독립 자유당
+CHL_liberal_3	0c6f31cb9b44	기계	claude-opus	연합 자유당
+CHL_liberal_4	c8ad97617f30	기계	claude-opus	자유당
 CHL_neo	a9aedde49c3c	가져옴	dc20166	포르탈레스당
 CHL_ultramontanos	efdee493037d	가져옴	dc20166	울트라몬타노스 당
-CHL_communist	8f75709a7493	가져옴	dc20166	공산당
-CHL_socialist	05dca3c2f62b	가져옴	dc20166	사회당
+CHL_communist	8f75709a7493	기계	claude-opus	칠레 공산당
+CHL_socialist	05dca3c2f62b	기계	claude-opus	사회주의 노동당
 USA_social_liberal	6ec6ee548891	가져옴	dc20166	진보 공화파
 USA_social_liberal_2	70867158cf9e	가져옴	dc20166	자유 민주파
 GER_social_liberal	bf4753df2a05	가져옴	dc20166	독일 인민당
@@ -322,15 +322,15 @@ partition_of_land_title	438604e95e01	가져옴	dc20166	토지 분배
 partition_of_land_desc	89515bceb6a4	가져옴	dc20166	자본주의는 정의롭지 않습니다. 수많은 토지 개혁은 소작농들에게 큰 고통을 안겨주었으며, 이제 우리는 정의로운 토지 분배를 통해 이 고통을 덜어주어야 합니다.
 collectivization_of_agriculture_title	a58ede0f8f5b	가져옴	dc20166	농업 집단화
 collectivization_of_agriculture_desc	1aedb173ccdf	가져옴	dc20166	오직 국가가 주도하는 농업만이 유토피아, 즉 진정으로 산업화되고 평등한 사회로 가는 길을 닦을 수 있습니다.
-HND_fascist_dictatorship	58833b498ee6	가져옴	dc20166	대인도국
-HND_absolute_monarchy	53436d664b2f	가져옴	dc20166	인도 제국
+HND_fascist_dictatorship	58833b498ee6	기계	claude-opus	힌두스탄
+HND_absolute_monarchy	53436d664b2f	기계	claude-opus	힌두스탄 왕국
 HND_absolute_empire	18dfd2a9e80f	가져옴	dc20166	힌두스탄 제국
 HND_absolute_monarchy2	5e6d6ce2a4cf	가져옴	dc20166	동인도 회사
 HND_absolute_monarchy3	0623eb817f35	가져옴	dc20166	인도 제국
-HND_prussian_constitutionalism	18dfd2a9e80f	가져옴	dc20166	인도 제국
+HND_prussian_constitutionalism	18dfd2a9e80f	기계	claude-opus	힌두스탄 제국
 HND_prussian_constitutionalism2	5e6d6ce2a4cf	가져옴	dc20166	동인도 회사
 HND_prussian_constitutionalism3	0623eb817f35	가져옴	dc20166	인도 제국
-HND_hms_government	18dfd2a9e80f	가져옴	dc20166	인도 제국
+HND_hms_government	18dfd2a9e80f	기계	claude-opus	힌두스탄 제국
 HND_hms_government2	5e6d6ce2a4cf	가져옴	dc20166	동인도 회사
 HND_hms_government3	0623eb817f35	가져옴	dc20166	인도 제국
 germans_of_the_east_title	2c9ea2b8afa6	가져옴	dc20166	동방의 독일인들
@@ -506,19 +506,19 @@ INVESTED_IN_US_UNKNOWN	717e5d2c2bdf	가져옴	dc20166	$IAMOUNT$ 투자했습니�
 PRODUCTION_EXPAND_FACTORY_SHORTCUT_TOOLTIP	a3f72ad0b829	가져옴	dc20166	§G쉬프트+마우스 좌클릭§W으로 고용이 한계에 다다른 같은 종류의 공장(§Y$NUMSPECIALFACTORIES$§W개)을 확장합니다.\n§G쉬프트+마우스 좌클릭§W으로 고용이 한계에 다다른 모든 공장(§Y$NUMFACTORIES$§W개)을 확장합니다.
 AGRESSION_WAR_INDEPENDENCE_NAME	79c9536a3cf2	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$ 독립전쟁
 UBD_ADJ	044409ea2cd8	가져옴	dc20166	발트령
-BYE_radicals	045cd5ae5747	가져옴	dc20166	급진주의자
+BYE_radicals	045cd5ae5747	기계	claude-opus	급진파
 PLC_liberal	c2cf67c87420	가져옴	dc20166	애국당
-PLC_reactionary	9e3a9af76ea9	가져옴	dc20166	친러동맹
+PLC_reactionary	9e3a9af76ea9	기계	claude-opus	총연맹
 PLC_socialist	233bf376a05d	가져옴	dc20166	사회당
 PLC_fascist	773aae3e5ead	가져옴	dc20166	국민당
 form_gran_colombia_title	c232542feb3c	가져옴	dc20166	그란콜롬비아 결성
 form_gran_colombia_desc	887c5d536a78	가져옴	dc20166	그란콜롬비아는 시몬 볼리바르가 콜롬비아, 베네수엘라, 에콰도르를 에스파냐의 통치에서 성공적으로 해방한 후 남아메리카에 설립한 정치연합체입니다. 연방은 1831년에 해체됐으나, 현재 국력을 감안하면 그란콜롬비아를 재건해 다시 한번 북부 안데스인들을 단결시킬 수 있습니다.
-GCO_conservative	da96e379ed48	가져옴	dc20166	중앙집중당
+GCO_conservative	da96e379ed48	기계	claude-opus	중앙집권당
 GCO_conservative_2	2b4bdfd487b3	가져옴	dc20166	신중앙당
 GCO_liberal	e8bab9f23ee4	가져옴	dc20166	연방당
 GCO_liberal_2	a844c0ad30ce	가져옴	dc20166	신연방당
 GCO_liberal_3	daa7186ddf55	가져옴	dc20166	자치당
-GCO_reactionary	7f426c6cea67	가져옴	dc20166	전통당
+GCO_reactionary	7f426c6cea67	기계	claude-opus	전통주의당
 GCO_socialist	f2aa5567cfb2	가져옴	dc20166	사회혁명당
 arab	b6d1baf2389c	가져옴	dc20166	아랍
 form_arabia_title	dd35419634a9	가져옴	dc20166	아라비아 형성
@@ -682,14 +682,14 @@ EVTDESC999971	bafc5ad87be3	가져옴	dc20166	신자유주의 이론에 대한 �
 EVTNAME48300_NEWS_TITLE	70828b8f9ced	가져옴	dc20166	안할트의 공작
 EVTNAME23400_NEWS_TITLE	1cf2101f8713	가져옴	dc20166	국제 올림픽 위원회International Olympic Committee
 EVTNAME36700_NEWS_TITLE	b7bc31488867	가져옴	dc20166	플랑드르의 사자
-EIC	d0697df68f44	가져옴	dc20166	영국 동인도회사
-EIC_absolute_monarchy	8eb89e7bd637	가져옴	dc20166	영국 동인도회사
-EIC_prussian_constitutionalism	8eb89e7bd637	가져옴	dc20166	영국 동인도회사
-EIC_hms_government	8eb89e7bd637	가져옴	dc20166	영국 동인도회사
-EIC_absolute_monarchy_ADJ	5d3908ac11c0	가져옴	dc20166	제국의
-EIC_prussian_constitutionalism_ADJ	5d3908ac11c0	가져옴	dc20166	제국의
-EIC_hms_government_ADJ	5d3908ac11c0	가져옴	dc20166	제국의
-EIC_colonial_company_ADJ	e0f542c9d0e7	가져옴	dc20166	영국의
+EIC	d0697df68f44	기계	claude-opus	동인도
+EIC_absolute_monarchy	8eb89e7bd637	기계	claude-opus	동인도 제국
+EIC_prussian_constitutionalism	8eb89e7bd637	기계	claude-opus	동인도 제국
+EIC_hms_government	8eb89e7bd637	기계	claude-opus	동인도 제국
+EIC_absolute_monarchy_ADJ	5d3908ac11c0	기계	claude-opus	제국령
+EIC_prussian_constitutionalism_ADJ	5d3908ac11c0	기계	claude-opus	제국령
+EIC_hms_government_ADJ	5d3908ac11c0	기계	claude-opus	제국령
+EIC_colonial_company_ADJ	e0f542c9d0e7	기계	claude-opus	영국령
 EIC_reactionary	e274af404126	가져옴	dc20166	이사회
 EVTNAME9990000	575c2ce5dd05	가져옴	dc20166	동인도 회사의 종말
 EVTNAME9990009	38da03ce3a71	가져옴	dc20166	새로운 장난감
@@ -763,7 +763,7 @@ IGNORE_DECISION_ON	200b95d8f52e	가져옴	dc20166	이 결정은 실행 가능할
 IGNORE_DECISION_OFF	f3a6ca44abd0	가져옴	dc20166	이 결정은 실행 가능할 때 플레이어에게 알림을 보내도록 설정되었습니다.\n\n?알림 상태를 변경하려면 클릭하십시오.?
 SPLITINHALF	8f6d74d60c0e	가져옴	dc20166	반으로 나누기
 SPLITINHALF_DRO	7bb3d7877b68	가져옴	dc20166	반으로 나누기는 현재 부대를 대략 비슷한 크기의 두 부대로 나누고 그중 더 큰 부대를 선택합니다.
-JAN_reactionary	4d261923a423	가져옴	dc20166	전위당
+JAN_reactionary	4d261923a423	기계	claude-opus	투쟁당
 EXILED_DESC	43e2539a90e1	가져옴	dc20166	해당 부대는 평시에 군사통행권이 없는 상황에서 외국 영토에 주둔하는 §R추방상태§W입니다. 추방상태인 부대는 전투에 임할 수 없고, 정찰 능력 또한 떨어지지만, 외국 영토를 통과해 귀국할 수 있습니다. 가장 가까운 지역으로 귀국시켜야 합니다!
 TWS_FULFILLED	cc88df861127	가져옴	dc20166	$PERC$% 충족
 TWS_NOT_FULFILLED	32583da70ecf	가져옴	dc20166	§R불충족§W
@@ -937,26 +937,26 @@ south_andean	b678d2e4333e	가져옴	dc20166	남안데스
 gypsy	048e46bd3d06	가져옴	dc20166	집시
 lampung	5df65f2f79f7	가져옴	dc20166	람풍
 tsakhur	6aebfc39285d	가져옴	dc20166	차후르
-PAP_theocracy_ADJ	fd4a37bdde00	가져옴	dc20166	교황청의
+PAP_theocracy_ADJ	fd4a37bdde00	기계	claude-opus	교황령
 PAP_proletarian_dictatorship_ADJ	396bd07890bc	가져옴	dc20166	로마령
 PAP_presidential_dictatorship_ADJ	396bd07890bc	가져옴	dc20166	로마령
 PAP_parliamentary_republic_ADJ	396bd07890bc	가져옴	dc20166	로마의
 PAP_fascist_dictatorship_ADJ	396bd07890bc	가져옴	dc20166	로마령
 PAP_democracy_ADJ	396bd07890bc	가져옴	dc20166	로마령
-PAP_absolute_monarchy_ADJ	396bd07890bc	가져옴	dc20166	로마의
-PAP_prussian_constitutionalism_ADJ	396bd07890bc	가져옴	dc20166	로마의
-PAP_hms_government_ADJ	396bd07890bc	가져옴	dc20166	로마의
-CLT_ADJ	8318a7f7457f	가져옴	dc20166	켈트
+PAP_absolute_monarchy_ADJ	396bd07890bc	기계	claude-opus	로마령
+PAP_prussian_constitutionalism_ADJ	396bd07890bc	기계	claude-opus	로마령
+PAP_hms_government_ADJ	396bd07890bc	기계	claude-opus	로마령
+CLT_ADJ	8318a7f7457f	기계	claude-opus	켈트령
 CLT	613dd26ed04f	가져옴	dc20166	켈트 연합
-CLT_conservative_92	d544b4d61bee	가져옴	dc20166	보수당
-CLT_liberal_79	011f2b581ca0	가져옴	dc20166	자유당
-CLT_liberal_87	234c9ff49919	가져옴	dc20166	국민자유당
-CLT_socialist_85	49248ec7b821	가져옴	dc20166	사회당
-CLT_socialist_99	aae0087fa78a	가져옴	dc20166	국민사회당
+CLT_conservative_92	d544b4d61bee	기계	claude-opus	보수파
+CLT_liberal_79	011f2b581ca0	기계	claude-opus	자유주의파
+CLT_liberal_87	234c9ff49919	기계	claude-opus	국민자유파
+CLT_socialist_85	49248ec7b821	기계	claude-opus	사회주의파
+CLT_socialist_99	aae0087fa78a	기계	claude-opus	국가사회주의파
 CLT_reactionary_84	3a2d8898586c	가져옴	dc20166	군주제 지도부
-CLT_radical_93	bcdbea4c96d0	가져옴	dc20166	급진자유당
-CLT_communist_86	6b12ee4e1108	가져옴	dc20166	공산당
-CLT_fascist_72	5d62a24183b9	가져옴	dc20166	파시스트
+CLT_radical_93	bcdbea4c96d0	기계	claude-opus	급진 자유주의파
+CLT_communist_86	6b12ee4e1108	기계	claude-opus	공산주의파
+CLT_fascist_72	5d62a24183b9	기계	claude-opus	파시스트파
 sax_gorlitz_title	968fdc6355d2	가져옴	dc20166	작센 분할 번복
 sax_gorlitz_desc	ff4b26c05890	가져옴	dc20166	우리는 과거 괴를리츠에서 코트부스, 벨치히, 바위센제에 이르는 땅을 보유하고 있었습니다. 이 땅들은 빈 회의에서 프러시아에 의해 강탈당했습니다. 오스트리아, 프랑스, 영국의 개입 덕분에 프러시아가 우리를 완전히 합병하는 것을 겨우 막을 수 있었습니다. 이제 잃어버린 땅을 되찾고 신의 없는 프러시아인들을 제자리에 돌려놓을 때가 왔습니다.
 bra_calenberg_title	781415acc1e6	가져옴	dc20166	브라운슈바이크-뤼네부르크 수복
@@ -980,15 +980,15 @@ PROV3484	c69a03711cb3	가져옴	dc20166	노바야제믈랴
 PROV3485	dc70ba7bc421	가져옴	dc20166	배핀섬
 PROV3494	2f7db4fd6795	가져옴	dc20166	레코후
 BGR	efee1472272b	가져옴	dc20166	불가리아-루마니아
-BGR_ADJ	147b14ad78a2	가져옴	dc20166	불가로-루마니아
+BGR_ADJ	147b14ad78a2	기계	claude-opus	불가리아-루마니아령
 BGR_absolute_empire	4dc3841df6fd	가져옴	dc20166	로마인의 제국
 BGR_semi_constitutional_empire	4dc3841df6fd	가져옴	dc20166	로마인의 제국
 BGR_constitutional_empire	4dc3841df6fd	가져옴	dc20166	로마인의 제국
-BGR_absolute_empire_ADJ	396bd07890bc	가져옴	dc20166	로마
-BGR_semi_constitutional_empire_ADJ	396bd07890bc	가져옴	dc20166	로마
-BGR_constitutional_empire_ADJ	396bd07890bc	가져옴	dc20166	로마
+BGR_absolute_empire_ADJ	396bd07890bc	기계	claude-opus	로마령
+BGR_semi_constitutional_empire_ADJ	396bd07890bc	기계	claude-opus	로마령
+BGR_constitutional_empire_ADJ	396bd07890bc	기계	claude-opus	로마령
 SZK	e5ce8428706c	가져옴	dc20166	세클러랜드
-SZK_ADJ	a3772fbeeabc	가져옴	dc20166	세케이
+SZK_ADJ	a3772fbeeabc	기계	claude-opus	세케이령
 SZK_fascist_dictatorship	4936ac3d6ed3	가져옴	dc20166	세케이국
 SZK_proletarian_dictatorship	e12afeb37053	가져옴	dc20166	세케이 인민 공화국
 RIG_absolute_monarchy	1ba3b1bbf584	가져옴	dc20166	기안 왕국
@@ -996,83 +996,83 @@ RIG_prussian_constitutionalism	2ab851576e5a	가져옴	dc20166	기안 공화국
 RIG_fascist_dictatorship	4a7f17ccaa2d	가져옴	dc20166	쿠나니 독립국
 RIG_proletarian_dictatorship	0a6b29b38410	가져옴	dc20166	기안 노동자 공화국
 RIG_prov_gov_conservative	aaa351586860	가져옴	dc20166	쿠나니 자유국
-RIG_ADJ	1aed80227df9	가져옴	dc20166	기안
+RIG_ADJ	1aed80227df9	기계	claude-opus	기아나령
 RIG	8a966b3a20e9	가져옴	dc20166	기안
 RIG_presidential_dictatorship	ce89daeda5bf	가져옴	dc20166	쿠나니 공화국
-PRR	ee72e46455b5	가져옴	dc20166	페루 반군
+PRR	ee72e46455b5	기계	claude-opus	페루 반란
 PRR_prov_gov_conservative	740e81208afa	가져옴	dc20166	보수파
 PRR_prov_gov_liberal	d4524a5cd0b1	가져옴	dc20166	자유파
-PRR_ADJ	2e5358e5a163	가져옴	dc20166	페루
+PRR_ADJ	2e5358e5a163	기계	claude-opus	페루령
 CHR_absolute_monarchy	493971e5e2bb	가져옴	dc20166	칠레 왕당파
-CHR_hms_government	25af8a03b12c	가져옴	dc20166	칠레 반군
-CHR_prussian_constitutionalism	25af8a03b12c	가져옴	dc20166	칠레 반군
+CHR_hms_government	25af8a03b12c	기계	claude-opus	칠레 반란
+CHR_prussian_constitutionalism	25af8a03b12c	기계	claude-opus	칠레 반란
 CHR_fascist_dictatorship	f1420c6efe85	가져옴	dc20166	칠레 나치스타
 CHR_proletarian_dictatorship	6609890cec77	가져옴	dc20166	칠레 코뮌
-CHR_proletarian_dictatorship_ADJ	d8337df1b892	가져옴	dc20166	칠레
-CHR_democracy	25af8a03b12c	가져옴	dc20166	칠레 반군
-CHR_democracy_ADJ	d8337df1b892	가져옴	dc20166	칠레
-CHR_presidential_dictatorship	25af8a03b12c	가져옴	dc20166	칠레 반군
+CHR_proletarian_dictatorship_ADJ	d8337df1b892	기계	claude-opus	칠레령
+CHR_democracy	25af8a03b12c	기계	claude-opus	칠레 반란
+CHR_democracy_ADJ	d8337df1b892	기계	claude-opus	칠레령
+CHR_presidential_dictatorship	25af8a03b12c	기계	claude-opus	칠레 반란
 ALN	72c9b7ad037a	가져옴	dc20166	올란드
 ALN_absolute_monarchy	14cd82466c55	가져옴	dc20166	올란드 왕국
 ALN_hms_government	0f537fab0169	가져옴	dc20166	올란드 제도
 ALN_prussian_constitutionalism	0f537fab0169	가져옴	dc20166	올란드 제도
-ALN_ADJ	8a55eead615b	가져옴	dc20166	올란드
+ALN_ADJ	8a55eead615b	기계	claude-opus	올란드령
 ALN_fascist_dictatorship	1b41269d485a	가져옴	dc20166	올란드 노르덴국
 ALN_proletarian_dictatorship	662a3f8acfaa	가져옴	dc20166	올란드 사회주의 공화국
-ALN_proletarian_dictatorship_ADJ	8a55eead615b	가져옴	dc20166	올란드
+ALN_proletarian_dictatorship_ADJ	8a55eead615b	기계	claude-opus	올란드령
 ALN_democracy	edc531ecac0b	가져옴	dc20166	올란드 공화국
-ALN_democracy_ADJ	8a55eead615b	가져옴	dc20166	올란드
+ALN_democracy_ADJ	8a55eead615b	기계	claude-opus	올란드령
 ALN_presidential_dictatorship	4c1fbfd5a6f2	가져옴	dc20166	올란드 공화국
 AOS	670cf9d230e1	가져옴	dc20166	아오스타 밸리
-AOS_absolute_monarchy	a2b60460117a	가져옴	dc20166	발도테인 왕국
-AOS_hms_government	670cf9d230e1	가져옴	dc20166	아오스타 밸리
-AOS_prussian_constitutionalism	670cf9d230e1	가져옴	dc20166	아오스타 밸리
-AOS_ADJ	d52790b8d59d	가져옴	dc20166	발도스탄
+AOS_absolute_monarchy	a2b60460117a	기계	claude-opus	발도탱 왕국
+AOS_hms_government	670cf9d230e1	기계	claude-opus	아오스타 계곡
+AOS_prussian_constitutionalism	670cf9d230e1	기계	claude-opus	아오스타 계곡
+AOS_ADJ	d52790b8d59d	기계	claude-opus	발도스타령
 AOS_fascist_dictatorship	d65f4e4af36e	가져옴	dc20166	아오스타 국가
 AOS_proletarian_dictatorship	c31112ea65e6	가져옴	dc20166	발도스탄 사회주의 공화국
-AOS_proletarian_dictatorship_ADJ	d52790b8d59d	가져옴	dc20166	발도스탄
-AOS_democracy	8cfa9dde48ae	가져옴	dc20166	아오스타 밸리 공화국
-AOS_democracy_ADJ	83ddb7f8ee0e	가져옴	dc20166	아오스타
+AOS_proletarian_dictatorship_ADJ	d52790b8d59d	기계	claude-opus	발도스타령
+AOS_democracy	8cfa9dde48ae	기계	claude-opus	아오스타 계곡 공화국
+AOS_democracy_ADJ	83ddb7f8ee0e	기계	claude-opus	아오스타령
 AOS_presidential_dictatorship	c31dcec45939	가져옴	dc20166	발도스탄 공화국
 SOC	27aba3312776	가져옴	dc20166	쓰시마
 SOC_absolute_monarchy	27aba3312776	가져옴	dc20166	쓰시마
 SOC_hms_government	27aba3312776	가져옴	dc20166	쓰시마
 SOC_prussian_constitutionalism	27aba3312776	가져옴	dc20166	쓰시마
-SOC_absolute_monarchy_ADJ	26c0ca793e8f	가져옴	dc20166	소
-SOC_hms_government_ADJ	26c0ca793e8f	가져옴	dc20166	소
-SOC_prussian_constitutionalism_ADJ	26c0ca793e8f	가져옴	dc20166	소
-SOC_ADJ	27aba3312776	가져옴	dc20166	쓰시마
+SOC_absolute_monarchy_ADJ	26c0ca793e8f	기계	claude-opus	소령
+SOC_hms_government_ADJ	26c0ca793e8f	기계	claude-opus	소령
+SOC_prussian_constitutionalism_ADJ	26c0ca793e8f	기계	claude-opus	소령
+SOC_ADJ	27aba3312776	기계	claude-opus	쓰시마령
 SOC_proletarian_dictatorship	2c719083ade4	가져옴	dc20166	쓰시마 인민 공화국
 ARK_absolute_monarchy	17e4bc2cbaec	가져옴	dc20166	아르한겔스크 왕국
 ARK_hms_government	cdd0525ea856	가져옴	dc20166	아르한겔스크
 ARK_prussian_constitutionalism	cdd0525ea856	가져옴	dc20166	아르한겔스크
 ARK_fascist_dictatorship	e607899efbf0	가져옴	dc20166	아르한겔스크국
 ARK_proletarian_dictatorship	8e643b104d10	가져옴	dc20166	아르한겔스크 소비에트 공화국
-ARK_proletarian_dictatorship_ADJ	b904bd7614a7	가져옴	dc20166	아르한겔스카야
+ARK_proletarian_dictatorship_ADJ	b904bd7614a7	기계	claude-opus	아르한겔스카야령
 ARK_democracy	c468d5b666ae	가져옴	dc20166	아르한겔스크 공화국
-ARK_democracy_ADJ	b904bd7614a7	가져옴	dc20166	아르한겔스카야
+ARK_democracy_ADJ	b904bd7614a7	기계	claude-opus	아르한겔스카야령
 ARK_presidential_dictatorship	fb8feac58d43	가져옴	dc20166	아르한겔스크 공화국
 ACE	30e624d49737	가져옴	dc20166	아크레
 ACE_absolute_monarchy	d8877613a3fc	가져옴	dc20166	아크레 왕국
 ACE_hms_government	30e624d49737	가져옴	dc20166	아크레
 ACE_prussian_constitutionalism	30e624d49737	가져옴	dc20166	아크레
-ACE_ADJ	30e624d49737	가져옴	dc20166	아크레
+ACE_ADJ	30e624d49737	기계	claude-opus	아크레령
 ACE_fascist_dictatorship	6f920e6c082a	가져옴	dc20166	아크레 국가
 ACE_proletarian_dictatorship	67a42a7944a4	가져옴	dc20166	아크레 인민 공화국
-ACE_proletarian_dictatorship_ADJ	30e624d49737	가져옴	dc20166	아크레
+ACE_proletarian_dictatorship_ADJ	30e624d49737	기계	claude-opus	아크레령
 ACE_democracy	a944e04bcafe	가져옴	dc20166	아크레 공화국
-ACE_democracy_ADJ	30e624d49737	가져옴	dc20166	아크레
+ACE_democracy_ADJ	30e624d49737	기계	claude-opus	아크레령
 ACE_presidential_dictatorship	e10bd7a07447	가져옴	dc20166	아크레 공화국
 HNZ	d9699990c387	가져옴	dc20166	훈자-나가르
 HNZ_absolute_monarchy	d9699990c387	가져옴	dc20166	훈자-나가르
 HNZ_hms_government	d9699990c387	가져옴	dc20166	훈자-나가르
 HNZ_prussian_constitutionalism	d9699990c387	가져옴	dc20166	훈자-나가르
-HNZ_ADJ	cc55953da432	가져옴	dc20166	훈자
+HNZ_ADJ	cc55953da432	기계	claude-opus	훈자령
 HNZ_fascist_dictatorship	21ffeb396663	가져옴	dc20166	훈자-나가르국
 HNZ_proletarian_dictatorship	ae95929d6a3a	가져옴	dc20166	훈자-나가르 노동자 공화국
-HNZ_proletarian_dictatorship_ADJ	cc55953da432	가져옴	dc20166	훈자
+HNZ_proletarian_dictatorship_ADJ	cc55953da432	기계	claude-opus	훈자령
 HNZ_democracy	d9699990c387	가져옴	dc20166	훈자-나가르
-HNZ_democracy_ADJ	cc55953da432	가져옴	dc20166	훈자
+HNZ_democracy_ADJ	cc55953da432	기계	claude-opus	훈자령
 HNZ_presidential_dictatorship	59a9b7a764b4	가져옴	dc20166	훈자-나가르 공화국
 HSA	d6bc33f9a40a	가져옴	dc20166	파트리아 그란데
 AHU	84071c9e3e2f	가져옴	dc20166	오스트레일리아-헝가리
@@ -1084,17 +1084,17 @@ AHU_semi_constitutional_empire	92e465bcf6c5	가져옴	dc20166	오스트레일리
 AHU_constitutional_empire	92e465bcf6c5	가져옴	dc20166	오스트레일리아-헝가리 제국
 AHU_fascist_dictatorship	f78257f2c528	가져옴	dc20166	오스트레일리아-헝가리국
 AHU_proletarian_dictatorship	939f710d29e8	가져옴	dc20166	오스트레일리아-헝가리 코뮌
-AHU_ADJ	c518a6892d81	가져옴	dc20166	오스트레일리아-헝가리
+AHU_ADJ	c518a6892d81	기계	claude-opus	오스트레일리아-헝가리령
 HSA_absolute_monarchy	50758a7135a9	가져옴	dc20166	히스패닉 왕국
 HSA_hms_government	6ccdd28b6300	가져옴	dc20166	히스패닉 제국
 HSA_prussian_constitutionalism	50758a7135a9	가져옴	dc20166	히스패닉 왕국
-HSA_ADJ	04790fed22fa	가져옴	dc20166	히스패닉
-HSA_fascist_dictatorship	37960cc8a246	가져옴	dc20166	라 라사
-HSA_proletarian_dictatorship	388cc07cdb4f	가져옴	dc20166	라 라사 코뮌
-HSA_proletarian_dictatorship_ADJ	04790fed22fa	가져옴	dc20166	히스패닉
-HSA_democracy	d6bc33f9a40a	가져옴	dc20166	파트리아 그란데
-HSA_democracy_ADJ	04790fed22fa	가져옴	dc20166	히스패닉
-HSA_presidential_dictatorship	d6bc33f9a40a	가져옴	dc20166	파트리아 그란데
+HSA_ADJ	04790fed22fa	기계	claude-opus	히스패닉령
+HSA_fascist_dictatorship	37960cc8a246	기계	claude-opus	라라사
+HSA_proletarian_dictatorship	388cc07cdb4f	기계	claude-opus	라라사 코뮌
+HSA_proletarian_dictatorship_ADJ	04790fed22fa	기계	claude-opus	히스패닉령
+HSA_democracy	d6bc33f9a40a	기계	claude-opus	파트리아그란데
+HSA_democracy_ADJ	04790fed22fa	기계	claude-opus	히스패닉령
+HSA_presidential_dictatorship	d6bc33f9a40a	기계	claude-opus	파트리아그란데
 HSA_conservative	b5e6f6535c6a	가져옴	dc20166	헌법당
 HSA_liberal	9cc1f163c80c	가져옴	dc20166	진보당
 HSA_reactionary	dd74080d0da0	가져옴	dc20166	국민당
@@ -1106,21 +1106,21 @@ BNF	13eb4f6d4a00	가져옴	dc20166	벨기에-네덜란드
 BNF_absolute_monarchy	13eb4f6d4a00	가져옴	dc20166	벨기에-네덜란드
 BNF_hms_government	13eb4f6d4a00	가져옴	dc20166	벨기에-네덜란드
 BNF_prussian_constitutionalism	13eb4f6d4a00	가져옴	dc20166	벨기에-네덜란드
-BNF_ADJ	f620a7333016	가져옴	dc20166	벨기에-네덜란드
+BNF_ADJ	f620a7333016	기계	claude-opus	벨기에-네덜란드령
 BNF_fascist_dictatorship	13eb4f6d4a00	가져옴	dc20166	벨기에-네덜란드
 BNF_proletarian_dictatorship	13eb4f6d4a00	가져옴	dc20166	벨기에-네덜란드
-BNF_proletarian_dictatorship_ADJ	f620a7333016	가져옴	dc20166	벨기에-네덜란드
+BNF_proletarian_dictatorship_ADJ	f620a7333016	기계	claude-opus	벨기에-네덜란드령
 BNF_democracy	13eb4f6d4a00	가져옴	dc20166	벨기에-네덜란드
-BNF_democracy_ADJ	f620a7333016	가져옴	dc20166	벨기에-네덜란드
+BNF_democracy_ADJ	f620a7333016	기계	claude-opus	벨기에-네덜란드령
 BNF_presidential_dictatorship	13eb4f6d4a00	가져옴	dc20166	벨기에-네덜란드
 CLR	c8cda79eca26	가져옴	dc20166	콜롬비아 반군
 CLR_absolute_monarchy	cecbae118853	가져옴	dc20166	콜롬비아 왕당파
 CLR_hms_government	c8cda79eca26	가져옴	dc20166	콜롬비아 반군
 CLR_prussian_constitutionalism	c8cda79eca26	가져옴	dc20166	콜롬비아 반군
-CLR_ADJ	6d3a6b0736ab	가져옴	dc20166	콜롬비아
+CLR_ADJ	6d3a6b0736ab	기계	claude-opus	콜롬비아령
 CLR_fascist_dictatorship	13c6daad0a79	가져옴	dc20166	콜롬비아 파시스트
 CLR_proletarian_dictatorship	731cb365ab0b	가져옴	dc20166	콜롬비아 공산주의자
-CLR_proletarian_dictatorship_ADJ	6d3a6b0736ab	가져옴	dc20166	콜롬비아
+CLR_proletarian_dictatorship_ADJ	6d3a6b0736ab	기계	claude-opus	콜롬비아령
 COLONIAL_RANGE	198fec38b46e	가져옴	dc20166	식민지 범위: §G+$VAL$§W
 MODIFIER_LOCAL_SHIP_BUILD	21f1c4b71f6e	가져옴	dc20166	지역 전함 건조 기간
 CB_ALLOWED_ANNEX	cd464f0ed0b3	가져옴	dc20166	강제 합병
@@ -1223,7 +1223,7 @@ infamy_for_growth_selector_title	d119cdf4caf3	가져옴	dc20166	인구 성장 �
 infamy_for_growth_selector_desc	466b768b5667	가져옴	dc20166	더 많은 전반적인 인구 성장을 대가로 악명 수치와 조세 효율 감소를 감수하는 캠페인을 시작합니다.
 infamy_for_growth_modifier_removal_title	f3cbab48a76f	가져옴	dc20166	진행 중인 인구 캠페인 중단
 infamy_for_growth_modifier_removal_desc	a523672a74fd	가져옴	dc20166	현재 진행 중인 성장 캠페인을 취소합니다.
-EIC_ADJ	7a1994999d18	가져옴	dc20166	영국 동인도회사령
+EIC_ADJ	7a1994999d18	기계	claude-opus	회사령
 UTI	44f96ab41bd0	가져옴	dc20166	영토 교환
 EVTDESC9990001	cdda92ba68c7	가져옴	dc20166	최근 정복된 영토가 우리 행정에 완전히 통합되었습니다.
 EVTDESC9990002	63b14edda50a	가져옴	dc20166	당혹스러운 반란이 우리 의회의 행정을 어지럽혔습니다. 최근 회사를 청산하는 법안이 통과했고, 그들은 이제 우리의 인도를 빼앗으려 합니다.
@@ -1275,19 +1275,19 @@ organize_bostwana_desc	52a31c48c3ab	가져옴	dc20166	우리는 지역 구조를
 ISL_parliamentary_republic	1020298eb215	가져옴	dc20166	이슬람 공화국
 ISL_radicals	931779c7ff0d	가져옴	dc20166	아나키스트 정파
 SYC	77b4654ffc3b	가져옴	dc20166	시칠리아
-SYC_ADJ	3f79b52ad6b5	가져옴	dc20166	시칠리아
+SYC_ADJ	3f79b52ad6b5	기계	claude-opus	시칠리아령
 badboy	b1642c6daf22	가져옴	dc20166	악명
 disarming	086d01da6233	가져옴	dc20166	군비 제한
-ATJ_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 정파
-MAD_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 정파
+ATJ_radical	b94e0fd3e17b	기계	claude-opus	급진파
+MAD_radical	b94e0fd3e17b	기계	claude-opus	급진파
 TRI_radical	b94e0fd3e17b	가져옴	dc20166	급진주의 정파
 HAVE_MILITARY_SCORE_LESS_THAN	d3fed4524f30	가져옴	dc20166	 군사력 < 
 REMOVE_USA_prussian_constitutionalism	a1c9b56d8db1	가져옴	dc20166	미국
 DOM_absolute_empire	c371157e97ce	가져옴	dc20166	산토도밍고
 DOM_semi_constitutional_empire	c371157e97ce	가져옴	dc20166	산토도밍고
 DOM_constitutional_empire	c371157e97ce	가져옴	dc20166	산토도밍고
-DOM_absolute_monarchy	c371157e97ce	가져옴	dc20166	도미니카 왕국
-DOM_hms_government	c371157e97ce	가져옴	dc20166	도미니카
+DOM_absolute_monarchy	c371157e97ce	기계	claude-opus	산토도밍고
+DOM_hms_government	c371157e97ce	기계	claude-opus	산토도밍고
 become_guatemala_title	5f0c7a73b267	가져옴	dc20166	과테말라 결성
 become_guatemala_desc	fe04f83cb228	가져옴	dc20166	중앙아메리카 연합의 꿈이 무너졌습니다. 다른 지방들은 과테말라의 지배만을 걱정한 나머지, 연방의 유지를 위한 과테말라의 희생에 대해서는 깨닫지 못했습니다. 음, 그들과의 동거는 끝났습니다. 과테말라는 자신만의 운명을 찾아나갈 것입니다.
 become_el_salvador_title	a9215efbf689	가져옴	dc20166	엘살바도르가 됨
@@ -1503,7 +1503,7 @@ greatest_california_desc	6f94d35ab5b7	가져옴	dc20166	우리의 명백한 운�
 proclaim_pacific_states_title	862d95a822a7	가져옴	dc20166	태평양 연안국 선포
 proclaim_pacific_states_desc	5b4704938e65	가져옴	dc20166	해안선을 따라 주장해 온 영토를 확실히 장악했으므로, 이제 태평양 연안국을 선포할 수 있습니다.
 PAC	8dc8aa4967f3	가져옴	dc20166	퍼시피카
-PAC_ADJ	7a4567025fee	가져옴	dc20166	퍼시피카
+PAC_ADJ	7a4567025fee	기계	claude-opus	퍼시피카령
 PAC_proletarian_dictatorship	9265fcf998f0	가져옴	dc20166	태평양 인민 공화국
 PAC_fascist_dictatorship	796f544f6247	가져옴	dc20166	대태평양국
 PAC_absolute_empire	5bdf587b31d8	가져옴	dc20166	퍼시피카 제국
@@ -1862,29 +1862,29 @@ ARB_socialist	c393a43b6a69	가져옴	dc20166	알 이슈티라키
 ARB_communist	4e31c4185e7d	가져옴	dc20166	알 시우이
 ARB_fascist	fc3872214cd2	가져옴	dc20166	알 파시
 BYE	027a12c2fc85	가져옴	dc20166	벨라루스
-BYE_ADJ	2c7205595032	가져옴	dc20166	벨로루시령
-BYE_conservative	6d4e4a5854ab	가져옴	dc20166	보수당
-BYE_liberal	823625b3b888	가져옴	dc20166	자유당
-BYE_communist	7504280967c1	가져옴	dc20166	볼세비키
+BYE_ADJ	2c7205595032	기계	claude-opus	벨라루스령
+BYE_conservative	6d4e4a5854ab	기계	claude-opus	슬라브파
+BYE_liberal	823625b3b888	기계	claude-opus	서구파
+BYE_communist	7504280967c1	기계	claude-opus	사회민주당
 BYE_communist_2	670424bbcbeb	가져옴	dc20166	볼셰비키
-BYE_socialist	25b574fb162a	가져옴	dc20166	벨라루스 사회당
-BYE_reactionary	d5b4b8cb6382	가져옴	dc20166	반동당
+BYE_socialist	25b574fb162a	기계	claude-opus	멘셰비키
+BYE_reactionary	d5b4b8cb6382	기계	claude-opus	범슬라브주의파
 BYE_liberal_2	b977295ac7eb	가져옴	dc20166	카데트
 BYE_conservative_2	eab9df7dbc11	가져옴	dc20166	10월당
 BYE_socialist_2	6224236eb6fc	가져옴	dc20166	나로드니키
 BYE_socialist_3	e54366a62d14	가져옴	dc20166	사회주의 혁명당
 BYE_radical	045cd5ae5747	가져옴	dc20166	급진주의자
-BYE_fascist	5d62a24183b9	가져옴	dc20166	국가사회주의당
-CEQ_radical	98c39cd77f17	가져옴	dc20166	라디칼당
-CNG_ADJ	e1578959a40c	가져옴	dc20166	콩고령
+BYE_fascist	5d62a24183b9	기계	claude-opus	파시스트파
+CEQ_radical	98c39cd77f17	기계	claude-opus	급진당
+CNG_ADJ	e1578959a40c	기계	claude-opus	자이르령
 GXI	731d9d185b20	가져옴	dc20166	광서
 KMT_reactionary_2	de9cbe3c4ef4	가져옴	dc20166	국민당 양
 KUK_democracy	deaf401d123e	가져옴	dc20166	오스트리아-헝가리
-KUK_democracy_ADJ	92e0e6d15654	가져옴	dc20166	오스트로-헝가리령
+KUK_democracy_ADJ	92e0e6d15654	기계	claude-opus	오스트리아-헝가리령
 PLC_conservative	afcf541435e7	가져옴	dc20166	국민민주당
-PLC_radical	0abfaf094d38	가져옴	dc20166	급진 진영
-PLC_communist	3e8dc414fa99	가져옴	dc20166	사회민주당
-SPA_reactionary	19e8faad5729	가져옴	dc20166	카를로스파
+PLC_radical	0abfaf094d38	기계	claude-opus	급진당
+PLC_communist	3e8dc414fa99	기계	claude-opus	공산당
+SPA_reactionary	19e8faad5729	기계	claude-opus	사도 연합
 SYL	f21bc4620a9e	가져옴	dc20166	트란실바니아
 SYL_ADJ	86f12db9e5b7	가져옴	dc20166	트란실바니아령
 TRZ_absolute_monarchy	42065d5ec156	가져옴	dc20166	트라르자
@@ -2152,44 +2152,44 @@ appoint_thorbecke_title	c699ce2c435e	가져옴	dc20166	$YEAR$년 헌법 개정
 appoint_thorbecke_desc	9cc1630fef00	가져옴	dc20166	주변 국가에서 일어나는 혁명의 압박 속에서, 네덜란드의 빌렘 2세 국왕은 자유주의 의회 야당의 여러 요구에 동의했고 요한 루돌프 토르베케가 이끄는 국가 위원회를 임명하여 헌법 개혁 초안을 작성하게 했습니다. \n\n이 헌법은 국왕의 권력을 엄격히 제한하고 권력을 의회(Staates-General)로 넘길 것입니다. 네덜란드 헌법은 오늘날까지 사실상 변하지 않은 채 유지되고 있습니다.
 thorbecke_reforms	a8125cf35046	가져옴	dc20166	요한 루돌프 토르베케
 thorbecke_reforms_desc	9cf7ae5a427f	가져옴	dc20166	요한 루돌프 토르베케는 자유주의 성향의 네덜란드 정치가로, 19세기에 가장 중요한 네덜란드 정치인 중 한 명입니다. 1848년에 그는 거의 혼자 힘으로 네덜란드 헌법 개정안을 작성하여 국왕의 권력을 줄이고 의회에 더 많은 권력을 부여했으며, 국민에게 더 많은 종교적, 개인적, 정치적 자유를 보장했습니다.
-BYZ_ADJ	773042382f1a	가져옴	dc20166	로마 제국
-BYZ_conservative	3e16825514f8	가져옴	dc20166	국민당
+BYZ_ADJ	773042382f1a	기계	claude-opus	비잔티움령
+BYZ_conservative	3e16825514f8	기계	claude-opus	민족주의당
 BYZ_reactionary	ecc3e77bf6a3	가져옴	dc20166	팔라이올로고스당
 BYZ_liberal	acbd4855c5d2	가져옴	dc20166	자유당
-BYZ_radical	10cd2b9acce7	가져옴	dc20166	네오테리스티콘 코마
-BYZ_socialist	0f72fd64884c	가져옴	dc20166	로마 사회당
-BYZ_communist	e7564cecd5b5	가져옴	dc20166	로마 공산당
-BYZ_fascist	b842341685e8	가져옴	dc20166	자유열매당
+BYZ_radical	10cd2b9acce7	기계	claude-opus	혁신당
+BYZ_socialist	0f72fd64884c	기계	claude-opus	비잔티움 사회당
+BYZ_communist	e7564cecd5b5	기계	claude-opus	비잔티움 공산당
+BYZ_fascist	b842341685e8	기계	claude-opus	자유주의당
 form_byzantine_empire	82659f4de65b	가져옴	dc20166	로마 제국 재건: 콘스탄티노플은 다시 한번 왕중왕의 고향이 될 것입니다!
 form_byzantine_empire_desc	03d170a68c9a	가져옴	dc20166	로마 황제를 참칭하던 오스만 제국이 붕괴하면서, 그들이 로마(그리스)인들을 짓밟으면서 얻었던 잔인하고 기만적이며 어두웠던 1453년의 기억들이 빠르게 사라져가고 있습니다. 그리스인들에게 열망의 도시였던 콘스탄티노폴리스 또한 수세기의 터키 강점기 끝에 다시 그리스의 품에 안겼습니다. 바실레오스여, 제국의 부활을 선언합시다!
-BYZ_absolute_monarchy	0baa0ea11b07	가져옴	dc20166	로마 제국
-BYZ_hms_government	0baa0ea11b07	가져옴	dc20166	로마 제국
-BYZ_prussian_constitutionalism	0baa0ea11b07	가져옴	dc20166	로마 제국
+BYZ_absolute_monarchy	0baa0ea11b07	기계	claude-opus	라틴 제국
+BYZ_hms_government	0baa0ea11b07	기계	claude-opus	라틴 제국
+BYZ_prussian_constitutionalism	0baa0ea11b07	기계	claude-opus	라틴 제국
 BYZ_absolute_monarchy_ADJ	9bde795b72be	가져옴	dc20166	라틴령
 BYZ_prussian_constitutionalism_ADJ	9bde795b72be	가져옴	dc20166	라틴령
 BYZ_hms_government_ADJ	9bde795b72be	가져옴	dc20166	라틴령
-BYZ_proletarian_dictatorship	78a2a7820302	가져옴	dc20166	발칸 사회주의연합
-BYZ_democracy	b6b4ba388ade	가져옴	dc20166	로마 연방
-BYZ_fascist_dictatorship	03f2e1b59fb8	가져옴	dc20166	신로마 제국
+BYZ_proletarian_dictatorship	78a2a7820302	기계	claude-opus	로마 노동자 공화국
+BYZ_democracy	b6b4ba388ade	기계	claude-opus	로마 공화국
+BYZ_fascist_dictatorship	03f2e1b59fb8	기계	claude-opus	대로마 제국
 BYZ_proletarian_dictatorship_ADJ	396bd07890bc	가져옴	dc20166	로마령
 BYZ_fascist_dictatorship_ADJ	396bd07890bc	가져옴	dc20166	로마령
 BAB	08b98c573159	가져옴	dc20166	바빌론
 BAB_ADJ	e3af2d94c506	가져옴	dc20166	바빌론령
 BAB_conservative	a08dd13dbe4a	가져옴	dc20166	법전당
 BAB_liberal	17d78e579066	가져옴	dc20166	공중정원당
-BAB_reactionary	c7aff453e2e5	가져옴	dc20166	함무라비의 도움
-BAB_communist	455b3b29fb63	가져옴	dc20166	지구라트당
+BAB_reactionary	c7aff453e2e5	기계	claude-opus	함무라비 조력파
+BAB_communist	455b3b29fb63	기계	claude-opus	지구라트파
 BAB_radical	5f1615f0aaf0	가져옴	dc20166	아마기 인민 전선
-BAB_socialist	73a6186f81c3	가져옴	dc20166	탑 건축가들
+BAB_socialist	73a6186f81c3	기계	claude-opus	탑 건축파
 BAB_fascist	398fbf18e5cf	가져옴	dc20166	바빌론 동물원
 build_the_tower_of_babylon_title	429a86eb5718	가져옴	dc20166	바벨탑
 build_the_tower_of_babylon_desc	c470184601f6	가져옴	dc20166	지난 수천 년 동안 위대했던 조상들이 시작했던 바벨탑 계획은 처참히 실패했습니다. 최근 이라크가 부흥하면서, 어떤 대화가 오가고 있습니다... 요즘 모든 이야기가 이상하게 이해하기 힘들지만요... 여튼 바벨탑 계획을 다시 시작할 수 있습니다! 현대 기술로, 어떤 놀라운 일이 이루어질 수 있을지 누가 알겠나요?
 BAB_absolute_monarchy	4a49ef5a48ff	가져옴	dc20166	바빌론 제국
-BAB_hms_government	4a49ef5a48ff	가져옴	dc20166	바빌론
+BAB_hms_government	4a49ef5a48ff	기계	claude-opus	바빌론 제국
 BAB_prussian_constitutionalism	4a49ef5a48ff	가져옴	dc20166	바빌론 제국
-BAB_democracy	f2395bd177ac	가져옴	dc20166	바빌론
-BAB_fascist_dictatorship	af0374858f65	가져옴	dc20166	바빌론국
-BAB_proletarian_dictatorship	b19b29caed44	가져옴	dc20166	메소포타미아 공화국
+BAB_democracy	f2395bd177ac	기계	claude-opus	바빌로니아 공화국
+BAB_fascist_dictatorship	af0374858f65	기계	claude-opus	대바빌론
+BAB_proletarian_dictatorship	b19b29caed44	기계	claude-opus	유프라테스 노동자 공화국
 reclaim_anatolia_title	7dac04342f43	가져옴	dc20166	아나톨리아 테마 탈환
 reclaim_anatolia_desc	e27260c60ed0	가져옴	dc20166	보라색 불사조가 동방에서 떠오릅니다! 서방의 제국들 사이에서 자리를 다시 잡은 비잔티움 제국은 동방의 패권자라는 역할에서 몰락한 이래 수 세기 동안 사라센과 슬라브 무리들에게 잔인하게 빼앗긴 영토를 회복하기 위해 노력해야 합니다. 아나톨리아는 비잔티움 왕관의 두 번째 보석으로, 수많은 최고의 도시들과 영토의 대부분을 차지하고 있었습니다. 그러나 15세기 초 이래로 이 자랑스러운 땅은 오스만 제국의 지배 하에 있었습니다. 이러한 침해를 묵과할 수 없습니다! 우리는 황제와 그리스-로마 민족을 위해 아나톨리아를 해방시킬 것입니다!
 anatolia_retaken_title	2bfaede254c1	가져옴	dc20166	아나톨리아의 승리!

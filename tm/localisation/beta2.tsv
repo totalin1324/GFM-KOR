@@ -179,11 +179,11 @@ enlightenment_thought	f9074d6db5db	가져옴	dc20166	인권
 enlightenment_thought_desc	f9074d6db5db	가져옴	dc20166	인권
 springtime_of_nations	e2a7598466e6	가져옴	dc20166	민족국가의 봄!
 springtime_of_nations_desc	5bbcfc0fa8ae	가져옴	dc20166	유럽의 잠자던 민족국가들이 전제주의와 폭정의 망령을 떨쳐버리려 깨어납니다.
-HND_conservative	014bb77e4685	가져옴	dc20166	국민의회당
+HND_conservative	014bb77e4685	기계	claude-opus	민족주의 회의당
 HND_liberal	b98304a108f8	가져옴	dc20166	독립당
 HND_reactionary	dac134c35e43	가져옴	dc20166	국민전선
 HND_radical	862b58255c05	가져옴	dc20166	자유당
-HND_socialist	f1369a39d123	가져옴	dc20166	인도국민의회
+HND_socialist	f1369a39d123	기계	claude-opus	인도 국민 회의
 HND_communist	e49e27ed322d	가져옴	dc20166	공산당
 HND_fascist	b1b30d9e3cb6	가져옴	dc20166	통합당
 HND	967ce367d89d	가져옴	dc20166	인도

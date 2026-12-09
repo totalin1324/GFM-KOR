@@ -11,22 +11,22 @@ comanche_religion	3f1c59d817e9	가져옴	dc20166	토템 신앙
 dakota_religion	3f1c59d817e9	가져옴	dc20166	토템 신앙
 lakota_religion	3f1c59d817e9	가져옴	dc20166	토템 신앙
 nakota_religion	3f1c59d817e9	가져옴	dc20166	토템 신앙
-BMK_absolute_monarchy	886bff08f00a	가져옴	dc20166	카아르타
-BMK_prussian_constitutionalism	886bff08f00a	가져옴	dc20166	카아르타
-BMK_hms_government	886bff08f00a	가져옴	dc20166	카아르타
-BUK_fascist_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈베키스탄령
-BUK_presidential_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈베키스탄령
-BUK_proletarian_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈베키스탄령
+BMK_absolute_monarchy	886bff08f00a	기계	claude-opus	카르타
+BMK_prussian_constitutionalism	886bff08f00a	기계	claude-opus	카르타
+BMK_hms_government	886bff08f00a	기계	claude-opus	카르타
+BUK_fascist_dictatorship_ADJ	d67a39a9d54b	기계	claude-opus	우즈베크령
+BUK_presidential_dictatorship_ADJ	d67a39a9d54b	기계	claude-opus	우즈베크령
+BUK_proletarian_dictatorship_ADJ	d67a39a9d54b	기계	claude-opus	우즈베크령
 DJA	9f4cd753323d	기계	claude-opus	잠비
-DJA_ADJ	9f4cd753323d	기계	claude-opus	잠비
+DJA_ADJ	9f4cd753323d	기계	claude-opus	잠비령
 CYR_theocracy	6f19a157c842	가져옴	dc20166	세누시
-CYR_theocracy_ADJ	a846a9357e76	가져옴	dc20166	세누시령
+CYR_theocracy_ADJ	a846a9357e76	기계	claude-opus	사누시야령
 GLN_ADJ	ea78d1fbdbe2	가져옴	dc20166	길란령
 GLN	78041317cdbd	가져옴	dc20166	길란
 GLN_proletarian_dictatorship	dd59992d6623	가져옴	dc20166	길란 소비에트 사회주의 공화국
 GLN_presidential_dictatorship	230dd9aeff33	가져옴	dc20166	라슈트 공화국
 GLN_parliamentary_republic	230dd9aeff33	가져옴	dc20166	라슈트 공화국
-GLN_fascist_dictatorship	72fe0db1aca8	가져옴	dc20166	데일람 민족 공화국
+GLN_fascist_dictatorship	72fe0db1aca8	기계	claude-opus	데일람 민족주의 공화국
 GLN_absolute_monarchy	78041317cdbd	가져옴	dc20166	길란
 GLN_prussian_constitutionalism	78041317cdbd	가져옴	dc20166	길란
 GLN_hms_government	78041317cdbd	가져옴	dc20166	길란
@@ -53,12 +53,12 @@ HZJ_communist	c839c54a1cb9	가져옴	dc20166	공산주의 파벌
 HZJ_fascist	cee531114d99	가져옴	dc20166	파시스트 파벌
 JAL_conservative	9fce236346a5	가져옴	dc20166	소리야
 JAL_reactionary	f4b7397c5dc9	가져옴	dc20166	알파야
-JAV_absolute_monarchy	a0e6c7510965	가져옴	dc20166	자바 술탄국
-JAV_prussian_constitutionalism	a0e6c7510965	가져옴	dc20166	자바 술탄국
-JAV_hms_government	a0e6c7510965	가져옴	dc20166	자바
+JAV_absolute_monarchy	a0e6c7510965	기계	claude-opus	욕야카르타 술탄국
+JAV_prussian_constitutionalism	a0e6c7510965	기계	claude-opus	욕야카르타 술탄국
+JAV_hms_government	a0e6c7510965	기계	claude-opus	욕야카르타 술탄국
 KAZ_absolute_monarchy	8dc888f6f3bd	가져옴	dc20166	카자흐 칸국
 KRT	f452d9b27502	가져옴	dc20166	카아르타
-KRT_ADJ	73cffd62c74b	가져옴	dc20166	카아르타령
+KRT_ADJ	73cffd62c74b	기계	claude-opus	카르타령
 KDH_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 KDH_liberal	e34c663a429a	가져옴	dc20166	자유파
 KDH_reactionary	d27ad87651c6	가져옴	dc20166	민족주의파
@@ -67,14 +67,14 @@ KDH_socialist	f122827f9f6c	가져옴	dc20166	사회주의파
 KDH_communist	c839c54a1cb9	가져옴	dc20166	공산주의파
 KDH_fascist	cee531114d99	가져옴	dc20166	파시스트파
 KHI_parliamentary_republic	db800e86e9f3	가져옴	dc20166	우즈베키스탄
-KHI_democracy	db800e86e9f3	가져옴	dc20166	히바
-KHI_fascist_dictatorship	db800e86e9f3	가져옴	dc20166	히바국
-KHI_presidential_dictatorship	db800e86e9f3	가져옴	dc20166	히바국
-KHI_proletarian_dictatorship	e5a8d2683de4	가져옴	dc20166	히바 사회주의 공화국
+KHI_democracy	db800e86e9f3	기계	claude-opus	우즈베키스탄
+KHI_fascist_dictatorship	db800e86e9f3	기계	claude-opus	우즈베키스탄
+KHI_presidential_dictatorship	db800e86e9f3	기계	claude-opus	우즈베키스탄
+KHI_proletarian_dictatorship	e5a8d2683de4	기계	claude-opus	우즈베키스탄 SSR
 KHI_parliamentary_republic_ADJ	d67a39a9d54b	가져옴	dc20166	우즈벡령
-KHI_fascist_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈벡령
-KHI_presidential_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈벡령
-KHI_proletarian_dictatorship_ADJ	d67a39a9d54b	가져옴	dc20166	우즈벡령
+KHI_fascist_dictatorship_ADJ	d67a39a9d54b	기계	claude-opus	우즈베크령
+KHI_presidential_dictatorship_ADJ	d67a39a9d54b	기계	claude-opus	우즈베크령
+KHI_proletarian_dictatorship_ADJ	d67a39a9d54b	기계	claude-opus	우즈베크령
 KHR_ADJ	f1bdd1e9868b	가져옴	dc20166	호라산령
 KHR	0eca838ad3ff	가져옴	dc20166	호라산
 KHR_proletarian_dictatorship	2f7b6c34ff88	가져옴	dc20166	호라산 공화국
@@ -93,7 +93,7 @@ KHZ_parliamentary_republic	53cb1eb2082a	가져옴	dc20166	아라베스탄
 KHZ_fascist_dictatorship	53cb1eb2082a	가져옴	dc20166	아라베스탄
 KHZ_democracy	53cb1eb2082a	가져옴	dc20166	아라베스탄
 KNZ	2de22e0fc040	가져옴	dc20166	쿤두즈
-KNZ_ADJ	25a9a067c429	가져옴	dc20166	쿤두즈령
+KNZ_ADJ	25a9a067c429	기계	claude-opus	카타간령
 KNZ_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 KNZ_liberal	e34c663a429a	가져옴	dc20166	자유주의 파벌
 KNZ_reactionary	d27ad87651c6	가져옴	dc20166	민족주의 파벌
@@ -104,23 +104,23 @@ KNZ_fascist	cee531114d99	가져옴	dc20166	파시스트 파벌
 KOK_parliamentary_republic	279c771ae60c	가져옴	dc20166	타지키스탄
 KHI_prov_gov_conservative	b487360f3433	가져옴	dc20166	히바
 KOK_parliamentary_republic_ADJ	e301d53adc28	가져옴	dc20166	타지크령
-MAD_absolute_monarchy	794b60fe29d5	가져옴	dc20166	메리나 왕국
-MAD_prussian_constitutionalism	794b60fe29d5	가져옴	dc20166	메리나 왕국
+MAD_absolute_monarchy	794b60fe29d5	기계	claude-opus	이메리나
+MAD_prussian_constitutionalism	794b60fe29d5	기계	claude-opus	이메리나
 MAD_absolute_monarchy_ADJ	f5685ccc08f7	가져옴	dc20166	메리나령
 MAD_prussian_constitutionalism_ADJ	f5685ccc08f7	가져옴	dc20166	메리나령
 NYE_prussian_constitutionalism	26abe99d2a62	가져옴	dc20166	무타와킬 왕국
 NYE_hms_government	26abe99d2a62	가져옴	dc20166	무타와킬 왕국
 NYE_theocracy_ADJ	cb70df69af6d	가져옴	dc20166	자이디령
-PER_reactionary	e181549dda62	가져옴	dc20166	국민당
+PER_reactionary	e181549dda62	기계	claude-opus	울라마파
 SEG_absolute_monarchy	5c88ef8ffec5	가져옴	dc20166	세구
 SEG_prussian_constitutionalism	5c88ef8ffec5	가져옴	dc20166	세구
 SEG_hms_government	5c88ef8ffec5	가져옴	dc20166	세구
 SLW_absolute_monarchy	bcf605d6bb6a	가져옴	dc20166	보네
-SLW_prussian_constitutionalism	bcf605d6bb6a	가져옴	dc20166	보네령
-SLW_hms_government	bcf605d6bb6a	가져옴	dc20166	보네령
-SLW_absolute_monarchy_ADJ	bcf605d6bb6a	가져옴	dc20166	보네
-SLW_prussian_constitutionalism_ADJ	bcf605d6bb6a	가져옴	dc20166	프로이센식 입헌주의
-SLW_hms_government_ADJ	bcf605d6bb6a	가져옴	dc20166	입헌군주제
+SLW_prussian_constitutionalism	bcf605d6bb6a	기계	claude-opus	보네
+SLW_hms_government	bcf605d6bb6a	기계	claude-opus	보네
+SLW_absolute_monarchy_ADJ	bcf605d6bb6a	기계	claude-opus	보네령
+SLW_prussian_constitutionalism_ADJ	bcf605d6bb6a	기계	claude-opus	보네령
+SLW_hms_government_ADJ	bcf605d6bb6a	기계	claude-opus	보네령
 TAJ_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 TAJ_liberal	e34c663a429a	가져옴	dc20166	자유주의파
 TAJ_reactionary	d27ad87651c6	가져옴	dc20166	민족주의파
@@ -129,7 +129,7 @@ TAJ_socialist	f122827f9f6c	가져옴	dc20166	사회주의파
 TAJ_communist	c839c54a1cb9	가져옴	dc20166	공산주의파
 TAJ_fascist	cee531114d99	가져옴	dc20166	파시스트파
 TKM	1f8dc1a6076e	가져옴	dc20166	투르크메니스탄
-TKM_prussian_constitutionalism	6a6d8c4b1981	가져옴	dc20166	튀르크메니스탄 칸국
+TKM_prussian_constitutionalism	6a6d8c4b1981	기계	claude-opus	아할-테케
 TKM_ADJ	24a49d0317fb	가져옴	dc20166	투르크멘령
 TKM_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 TKM_liberal	e34c663a429a	가져옴	dc20166	자유주의파
@@ -140,11 +140,11 @@ TKM_communist	c839c54a1cb9	가져옴	dc20166	공산주의파
 TKM_fascist	cee531114d99	가져옴	dc20166	파시스트파
 WOL	d8973b8edfe5	가져옴	dc20166	세네갈
 WOL_ADJ	9a9a6a031c67	가져옴	dc20166	세네갈령
-WOL_absolute_monarchy	552dd93788f9	가져옴	dc20166	올로프
-WOL_absolute_monarchy_ADJ	552dd93788f9	가져옴	dc20166	올로프령
-WOL_prussian_constitutionalism	552dd93788f9	가져옴	dc20166	올로프
-WOL_prussian_constitutionalism_ADJ	552dd93788f9	가져옴	dc20166	올로프령
-WOL_hms_government	552dd93788f9	가져옴	dc20166	올로프
-WOL_hms_government_ADJ	552dd93788f9	가져옴	dc20166	올로프령
-WOL_theocracy	552dd93788f9	가져옴	dc20166	올로프
-WOL_theocracy_ADJ	552dd93788f9	가져옴	dc20166	올로프령
+WOL_absolute_monarchy	552dd93788f9	기계	claude-opus	월로프
+WOL_absolute_monarchy_ADJ	552dd93788f9	기계	claude-opus	월로프령
+WOL_prussian_constitutionalism	552dd93788f9	기계	claude-opus	월로프
+WOL_prussian_constitutionalism_ADJ	552dd93788f9	기계	claude-opus	월로프령
+WOL_hms_government	552dd93788f9	기계	claude-opus	월로프
+WOL_hms_government_ADJ	552dd93788f9	기계	claude-opus	월로프령
+WOL_theocracy	552dd93788f9	기계	claude-opus	월로프
+WOL_theocracy_ADJ	552dd93788f9	기계	claude-opus	월로프령

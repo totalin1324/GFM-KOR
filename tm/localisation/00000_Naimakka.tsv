@@ -13,9 +13,9 @@ EVTNAME48190004	0ab78ed188d3	가져옴	dc20166	$YEAR$ 로도스 혈통 비방 �
 EVTDESC48190004	f8a2d61e6d0e	가져옴	dc20166	2월, 로도스섬의 한 그리스인 소년이 실종되어 섬 전체를 수색했으나 아무런 성과가 없었습니다. 그리스인 기독교도들 사이에서는 소년이 유대인들에게 의식용으로 살해당했다는 소문이 퍼졌습니다. 현지 당국이 유대인 거주 구역을 조사했으나 역시 아무것도 발견하지 못했습니다. 며칠 후, 한 여성이 소년이 4명의 유대인에게 끌려가는 것을 보았다고 주장했습니다. 그녀가 지목한 남성 중 한 명이 즉시 체포되어 심문을 받고 500대의 매질을 당했습니다. 당국은 그 남성이 고문 끝에 의식 살인을 자백하자 다른 유대인 남성들도 체포했습니다. 총독은 체포 후 유대인 거주 구역을 봉쇄했으나, 소문은 유럽 전역의 유대인 공동체로 퍼져 나갔습니다. 유럽 외교관들의 압력 덕분에 유대인 남성들은 5월에 석방되었고 7월에 무죄 판결을 받았습니다. 영국 외교관은 우리가 혈통 비방을 공식적으로 규탄하는 칙령을 발표할 것을 제안했습니다. 그렇게 하면 유럽 열강 및 우리 유대인 공동체와의 관계는 개선되겠지만, 섬의 그리스인들을 자극할 위험이 있습니다.
 EVTOPTA48190004	1444ea5baa5c	가져옴	dc20166	의식 살인을 규탄한다!
 EVTOPTB48190004	aee3a21aae55	가져옴	dc20166	칙령에 서명한다
-SCA_colonial_company	1e9f68d84c23	가져옴	dc20166	스칸디나비아
-SCA_colonial_company_4	68fe1511fe5a	가져옴	dc20166	세리 로시야
-SCA_colonial_company_4_ADJ	36fe4dcfdf53	가져옴	dc20166	세리 루스키령
-SCA_proletarian_dictatorship	9ae9d1a413a5	가져옴	dc20166	스칸디나비아 소비에트 사회주의 공화국 연방
-SWE_proletarian_dictatorship	379fdfb50596	가져옴	dc20166	스웨덴 사회주의 공화국
+SCA_colonial_company	1e9f68d84c23	기계	claude-opus	스칸디나비아 연방
+SCA_colonial_company_4	68fe1511fe5a	기계	claude-opus	세리로시야
+SCA_colonial_company_4_ADJ	36fe4dcfdf53	기계	claude-opus	세리루스키령
+SCA_proletarian_dictatorship	9ae9d1a413a5	기계	claude-opus	스칸디나비아 노동자 공화국
+SWE_proletarian_dictatorship	379fdfb50596	기계	claude-opus	스웨덴 인민 공화국
 DNN_proletarian_dictatorship	6da4ce985863	가져옴	dc20166	덴마크-노르웨이 공화국

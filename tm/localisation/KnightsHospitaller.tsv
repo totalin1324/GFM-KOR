@@ -36,14 +36,14 @@ kni_buy_rejected_event_title	e3662f1797db	가져옴	dc20166	제안 거절됨
 kni_buy_rejected_event_desc	3aed6e536757	가져옴	dc20166	카리브해 섬을 매입하겠다는 우리의 최신 제안이 거절되었습니다. 참으로 불행한 일입니다!
 kni_claim_holy_land_title	afe1a31bc1b5	가져옴	dc20166	성지 영유권 주장
 kni_claim_holy_land_desc	957cc70402ed	가져옴	dc20166	로드스섬의 기지 복구와 열강으로서의 지위 확립을 통해, 우리는 우리의 운명이었던 일을 계속할 수 있습니다. 성지에서 사라센인들을 몰아내고 기독교 예루살렘 왕국을 건설해야 합니다.
-KNI_conservative	df25128587b7	가져옴	dc20166	예루살렘 성 요한 기사단
-KNI_reactionary	bed969399d86	가져옴	dc20166	솔로몬 성전 기사단
+KNI_conservative	df25128587b7	기계	claude-opus	예루살렘 성 요한파
+KNI_reactionary	bed969399d86	기계	claude-opus	솔로몬 성전파
 KNI_liberal	ce36ca43258b	가져옴	dc20166	자코뱅파
-KNI_liberal_2	455b88c58f6f	가져옴	dc20166	노동자당
+KNI_liberal_2	455b88c58f6f	기계	claude-opus	노동자파
 KNI_conservative_2	a4dce5243bcd	가져옴	dc20166	몰타파
-KNI_radical	b794d9c67b5c	가져옴	dc20166	자유의지당
+KNI_radical	b794d9c67b5c	기계	claude-opus	자유지상주의파
 KNI_socialist	b0b767d0b1e2	가져옴	dc20166	새로운 사태파
-KNI_communist	d4cf441b6096	가져옴	dc20166	자유당
+KNI_communist	d4cf441b6096	기계	claude-opus	자유파
 KNI_fascist	ccede36995dc	가져옴	dc20166	십자군파
 create_kni_title	07eb241fb08a	기계	claude-opus	기사단을 몰타로 귀환시키다
 create_kni_desc	5bff4bbb025a	기계	claude-opus	1530년, 카를 5세는 몰타를 성 요한 기사단에 하사하였습니다. 1798년, 기사단은 섬에서 쫓겨났습니다. 이제 천주교 그리스도교 세계의 이름으로 몰타를 기사단에 돌려주어 우리의 속국으로 삼고, 흰 십자가가 다시 한번 지중해를 수호하게 합시다.

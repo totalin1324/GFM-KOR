@@ -19,11 +19,11 @@ AES_ADJ	3b54f89d1c56	가져옴	dc20166	앵글로색슨령
 AFA	5a209a74a1b6	가져옴	dc20166	아파르
 AFA_ADJ	5a209a74a1b6	가져옴	dc20166	아파르령
 AGU	5722849f2ccb	가져옴	dc20166	앤귈라
-AGU_ADJ	e304266e4748	가져옴	dc20166	앤귈라령
+AGU_ADJ	e304266e4748	기계	claude-opus	앵귈라령
 AJU	2340b550af87	가져옴	dc20166	아주란
 AJU_ADJ	2340b550af87	가져옴	dc20166	아주란령
 AKK	73e42f1e1005	가져옴	dc20166	백양조
-AKK_ADJ	73e42f1e1005	가져옴	dc20166	백양조령
+AKK_ADJ	73e42f1e1005	기계	claude-opus	아크코윤루령
 ALE	a7ec3419bd3d	가져옴	dc20166	알랑송
 ALE_ADJ	a7ec3419bd3d	가져옴	dc20166	알랑송령
 ALH	babaf4fe83d3	가져옴	dc20166	하사
@@ -50,8 +50,8 @@ AMG	c3cf7ae79294	가져옴	dc20166	아르마냐크
 AMG_ADJ	c3cf7ae79294	가져옴	dc20166	아르마냐크령
 ANS	588e6b569bd6	가져옴	dc20166	안스바흐
 ANS_ADJ	b931ea9e2bf5	가져옴	dc20166	안스바흐령
-AOM_proletarian_dictatorship	6188d46b6d46	가져옴	dc20166	마카오
-AOM_proletarian_dictatorship_ADJ	6188d46b6d46	가져옴	dc20166	마카오령
+AOM_proletarian_dictatorship	6188d46b6d46	기계	claude-opus	오문
+AOM_proletarian_dictatorship_ADJ	6188d46b6d46	기계	claude-opus	오문령
 AQU	518a5a70ab1b	가져옴	dc20166	아퀼레이아
 AQU_ADJ	4eabc484899b	가져옴	dc20166	아퀼레이아령
 ARD	ab6db01908f3	가져옴	dc20166	아르달란
@@ -63,7 +63,7 @@ ASA_ADJ	9a27887ccd84	가져옴	dc20166	아사쿠라령
 ATH	b85c37fe604c	가져옴	dc20166	아테네
 ATH_ADJ	7eca7402b71d	가져옴	dc20166	아테네령
 AUR	4bbcdd5bea46	가져옴	dc20166	라우리니아
-AUR_ADJ	481e2bbf1819	가져옴	dc20166	라우리니아령
+AUR_ADJ	481e2bbf1819	기계	claude-opus	레신령
 AVA	0f752f56d57f	가져옴	dc20166	아바
 AVA_ADJ	0f752f56d57f	가져옴	dc20166	아바령
 AVI	12a5d2180188	가져옴	dc20166	아비뇽
@@ -90,7 +90,7 @@ BARB_socialist_3	ada6df2f8eeb	가져옴	dc20166	적색파
 BBD	93409af2f208	가져옴	dc20166	바베이도스
 BBD_ADJ	4ac349a359fa	가져옴	dc20166	바베이도스령
 BER	5365cfd90fd3	기계	claude-opus	바로다
-BER_ADJ	1a9999d8c631	기계	claude-opus	바로다
+BER_ADJ	1a9999d8c631	기계	claude-opus	바로다령
 BGL	144f515616a6	가져옴	dc20166	바겔칸드
 BGL_ADJ	ba54a897fcd3	가져옴	dc20166	바겔칸드령
 BIJ	962e6b4e3acd	가져옴	dc20166	비자푸르
@@ -110,7 +110,7 @@ CAD_ADJ	515723722a6a	가져옴	dc20166	카도령
 CAY	ee699d396355	가져옴	dc20166	카옌
 CAY_ADJ	ee699d396355	가져옴	dc20166	카옌령
 CCW	a47c654387db	가져옴	dc20166	초크토
-CCW_ADJ	a47c654387db	가져옴	dc20166	초크토령
+CCW_ADJ	a47c654387db	기계	claude-opus	촉토령
 CGO_parliamentary_republic	c8a35bd2c5b9	가져옴	dc20166	콩고 공화국
 CGO_democracy	c8a35bd2c5b9	가져옴	dc20166	콩고 공화국
 CGO_fascist_dictatorship	c8a35bd2c5b9	가져옴	dc20166	콩고 공화국
@@ -180,7 +180,7 @@ FRR_ADJ	524689db493f	가져옴	dc20166	갈리아령
 FUJ	3ed3562256db	가져옴	dc20166	후지와라
 FUJ_ADJ	3ed3562256db	가져옴	dc20166	후지와라령
 GAK	53ac1157c9de	가져옴	dc20166	가에크와르
-GAK_ADJ	53ac1157c9de	가져옴	dc20166	가에크와르령
+GAK_ADJ	53ac1157c9de	기계	claude-opus	가크와르령
 GBI	b07cb9a2b248	가져옴	dc20166	기니비사우
 GBI_ADJ	f17a38d85af3	가져옴	dc20166	기니령
 GBR	3648b2d5d2f0	가져옴	dc20166	알비온
@@ -201,13 +201,13 @@ GOC_ADJ	6dc0269688e9	가져옴	dc20166	골콘다령
 GOL	4d1bb5c72377	가져옴	dc20166	금장칸국
 GOL_ADJ	5019edc7036d	가져옴	dc20166	금장칸국령
 GOL_democracy	b4979c091562	가져옴	dc20166	황금 공화국
-GOL_democracy_ADJ	4f1911154774	가져옴	dc20166	황금 공화국
+GOL_democracy_ADJ	4f1911154774	기계	claude-opus	황금 공화국령
 GRD	dbf2a2da6458	가져옴	dc20166	그레나다
 GRD_ADJ	9a3e830e379f	가져옴	dc20166	그레나다령
 GRH	db936c62b552	가져옴	dc20166	대칸국
-GRH_ADJ	ed19a10f9435	가져옴	dc20166	대칸국령
+GRH_ADJ	ed19a10f9435	기계	claude-opus	대오르다령
 GRH_democracy	e174b1fbf26f	가져옴	dc20166	대공화국
-GRH_democracy_ADJ	dbe768f70bbb	가져옴	dc20166	대공화국
+GRH_democracy_ADJ	dbe768f70bbb	기계	claude-opus	대공화국령
 GRJ	0d27c48f4d73	가져옴	dc20166	가르자트
 GRJ_ADJ	0d27c48f4d73	가져옴	dc20166	가르자트령
 GUJ	4afa08181a7e	가져옴	dc20166	구자라트
@@ -226,8 +226,8 @@ HJO	1d7b3bfc13a2	가져옴	dc20166	호조
 HJO_ADJ	1d7b3bfc13a2	가져옴	dc20166	호조령
 HKG	2f488ffc82cc	가져옴	dc20166	홍콩
 HKG_ADJ	0afd834b5f55	가져옴	dc20166	홍콩령
-HKG_proletarian_dictatorship	506f21f80722	가져옴	dc20166	홍콩
-HKG_proletarian_dictatorship_ADJ	506f21f80722	가져옴	dc20166	홍콩령
+HKG_proletarian_dictatorship	506f21f80722	기계	claude-opus	향항
+HKG_proletarian_dictatorship_ADJ	506f21f80722	기계	claude-opus	향항령
 HRE	aee02b150ef1	가져옴	dc20166	신성 로마 제국
 HRE_ADJ	25858f5a843f	가져옴	dc20166	신성 로마령
 HRE_communist	0354270da219	가져옴	dc20166	프롤레타리아파
@@ -249,19 +249,19 @@ IGW_ADJ	fd72845a32b2	가져옴	dc20166	이마가와령
 IKE	24069336250a	가져옴	dc20166	이케다
 IKE_ADJ	24069336250a	가져옴	dc20166	이케다령
 ILL	9f11fad756f3	가져옴	dc20166	일라니웨크
-ILL_ADJ	9f11fad756f3	가져옴	dc20166	일라니웨크령
+ILL_ADJ	9f11fad756f3	기계	claude-opus	일리니웨크령
 IMG	d82f00ef224e	가져옴	dc20166	내몽골
-IMG_ADJ	28b44cd3ce5f	가져옴	dc20166	우브르몽골령
-SXI_theocracy	0a610f8c7bd9	가져옴	dc20166	회족
+IMG_ADJ	28b44cd3ce5f	기계	claude-opus	내몽골령
+SXI_theocracy	0a610f8c7bd9	기계	claude-opus	회
 SXI_theocracy_ADJ	0a610f8c7bd9	가져옴	dc20166	회족령
-IMG_fascist_dictatorship	7e6034785821	가져옴	dc20166	복드-우브르몽골국
-IMG_fascist_dictatorship_ADJ	7e6034785821	가져옴	dc20166	몽강국령
+IMG_fascist_dictatorship	7e6034785821	기계	claude-opus	몽강
+IMG_fascist_dictatorship_ADJ	7e6034785821	기계	claude-opus	몽강령
 INC	7746dbb29d45	가져옴	dc20166	인카
-INC_ADJ	15b26f0844a2	가져옴	dc20166	인카령
+INC_ADJ	15b26f0844a2	기계	claude-opus	잉카령
 IRO	f164b973628f	가져옴	dc20166	이로쿼이
 IRO_ADJ	f164b973628f	가져옴	dc20166	이로쿼이령
 JJI	941f61d2d269	가져옴	dc20166	잔지로
-JJI_ADJ	7dc158ef4f71	가져옴	dc20166	잔지로령
+JJI_ADJ	7dc158ef4f71	기계	claude-opus	잔지라령
 JNP	76c15bf175d0	가져옴	dc20166	자운푸르
 JNP_ADJ	76c15bf175d0	가져옴	dc20166	자운푸르령
 KAC	2bddff01a087	가져옴	dc20166	카차르
@@ -273,17 +273,17 @@ KGR_ADJ	64aa7009b56b	가져옴	dc20166	캉그라령
 KHA_democracy	f871ca2d8edc	가져옴	dc20166	할하 공화국
 KHA_proletarian_dictatorship	d679da54e483	가져옴	dc20166	할하 프롤레타리아트
 KHD	3f797dd1d72b	가져옴	dc20166	칸데슈
-KHD_ADJ	f53a734c8d85	가져옴	dc20166	칸데슈령
-KHO	7704f6df03ca	가져옴	dc20166	코라산
-KHO_ADJ	7704f6df03ca	가져옴	dc20166	코라산령
+KHD_ADJ	f53a734c8d85	기계	claude-opus	칸데시령
+KHO	7704f6df03ca	기계	claude-opus	홀로코에
+KHO_ADJ	7704f6df03ca	기계	claude-opus	홀로코에령
 KID	b9e28b63eb43	가져옴	dc20166	킬데어
 KID_ADJ	85a91d028476	가져옴	dc20166	킬데어령
 KIK	b6f1524e3175	가져옴	dc20166	키콘자
 KIK_ADJ	a05b5b344276	가져옴	dc20166	키콘자령
 KLN	7e227be2810f	가져옴	dc20166	켈라디
 KLN_ADJ	7e227be2810f	가져옴	dc20166	켈라디령
-KNI_democracy	e36c1a1cc38e	가져옴	dc20166	구호기사단
-KNI_democracy_ADJ	32e601b7e2fb	가져옴	dc20166	구호기사단령
+KNI_democracy	e36c1a1cc38e	기계	claude-opus	성 요한
+KNI_democracy_ADJ	32e601b7e2fb	기계	claude-opus	성 요한령
 KNI_proletarian_dictatorship	7555d9cda2b4	가져옴	dc20166	구호기사단 프롤레타리아트
 KNI_proletarian_dictatorship_ADJ	960fbe526acd	가져옴	dc20166	구호기사단령
 KRM	880baf2d99b7	가져옴	dc20166	카라만
@@ -301,7 +301,7 @@ LDU_ADJ	87c2a47d3bff	가져옴	dc20166	룬두령
 LEN	e6a5a154de66	가져옴	dc20166	레나페
 LEN_ADJ	e6a5a154de66	가져옴	dc20166	레나페령
 LGB	16eb897a5bb7	가져옴	dc20166	랑고바르디아
-LGB_ADJ	e388566c9b4a	가져옴	dc20166	랑고바르디아령
+LGB_ADJ	e388566c9b4a	기계	claude-opus	랑고바르드령
 LIE	b0ddce0f54c9	가져옴	dc20166	리히텐슈타인
 LIE_ADJ	0c5d2371edc3	가져옴	dc20166	리히텐슈타인령
 LIV_democracy	0ef31e9f8719	가져옴	dc20166	리보니아
@@ -333,7 +333,7 @@ MEN_ADJ	f3369cf6007b	가져옴	dc20166	멘테셰령
 MFA	854d91d77227	가져옴	dc20166	몬페라토
 MFA_ADJ	674abbd2c618	가져옴	dc20166	몬페라토령
 MHC	a281e44b964b	가져옴	dc20166	모히칸
-MHC_ADJ	a281e44b964b	가져옴	dc20166	모히칸령
+MHC_ADJ	a281e44b964b	기계	claude-opus	마히칸령
 MIA	45d3ab928887	가져옴	dc20166	카윗마우
 MIA_radical	9f362787fcc4	가져옴	dc20166	가필드파
 MIA_communist	d1e5f4faa5ec	가져옴	dc20166	하운드파
@@ -383,15 +383,15 @@ NAV_ADJ	2f6b0151eea1	가져옴	dc20166	나바라령
 NAX	67ddf398dc24	가져옴	dc20166	낙소스
 NAX_ADJ	98980f6a3972	가져옴	dc20166	낙소스령
 NEV	db61971d9d7e	가져옴	dc20166	느베르
-NEV_ADJ	c2b507623466	가져옴	dc20166	느베르령
+NEV_ADJ	c2b507623466	기계	claude-opus	니베르네령
 NIZ	9de86aebb93e	가져옴	dc20166	데바 벵골
-NIZ_ADJ	ae3f18013db2	가져옴	dc20166	데바 벵골령
+NIZ_ADJ	ae3f18013db2	기계	claude-opus	데바벵골령
 NKO	ea771cbd880f	가져옴	dc20166	은코레
 NKO_ADJ	ea771cbd880f	가져옴	dc20166	은코레령
 NOG	f40a42275bb5	가져옴	dc20166	노가이
 NOG_ADJ	f40a42275bb5	가져옴	dc20166	노가이령
 NOL	98885a9164ba	가져옴	dc20166	노섬벌랜드
-NOL_ADJ	89987ffaa2d5	가져옴	dc20166	노섬벌랜드령
+NOL_ADJ	89987ffaa2d5	기계	claude-opus	노섬브리아령
 NUB	764b9c61a675	가져옴	dc20166	푼지
 NUB_ADJ	764b9c61a675	가져옴	dc20166	푼지령
 NUM	4f9c7a917a75	가져옴	dc20166	뉘른베르크
@@ -438,21 +438,21 @@ PUE	0783d0dd66bc	가져옴	dc20166	푸에블로
 PUE_ADJ	0783d0dd66bc	가져옴	dc20166	푸에블로령
 PYO	10df5385dd6e	가져옴	dc20166	평양
 PYO_ADJ	10df5385dd6e	가져옴	dc20166	평양령
-PYO_proletarian_dictatorship	cc6160fe75f6	가져옴	dc20166	북한 공화국
-PYO_proletarian_dictatorship_ADJ	dec66c5bf0f7	가져옴	dc20166	한국령
+PYO_proletarian_dictatorship	cc6160fe75f6	기계	claude-opus	조선민주주의인민공화국
+PYO_proletarian_dictatorship_ADJ	dec66c5bf0f7	기계	claude-opus	조선령
 PYO_fascist_dictatorship	fa1851408e53	가져옴	dc20166	주체조선
-PYO_fascist_dictatorship_ADJ	dec66c5bf0f7	가져옴	dc20166	한국령
+PYO_fascist_dictatorship_ADJ	dec66c5bf0f7	기계	claude-opus	조선령
 QAR	89423a351063	가져옴	dc20166	흑양조
-QAR_ADJ	89423a351063	가져옴	dc20166	흑양조령
-QAS	4a01d604c46e	가져옴	dc20166	카심 칸국
-QAS_ADJ	4a01d604c46e	가져옴	dc20166	카심령
-QAS_democracy	6c8ddff10c3a	가져옴	dc20166	카심 공화국
-QAS_proletarian_dictatorship	9a07e396155e	가져옴	dc20166	카심 인민국
+QAR_ADJ	89423a351063	기계	claude-opus	카라코윤루령
+QAS	4a01d604c46e	기계	claude-opus	카슈카이
+QAS_ADJ	4a01d604c46e	기계	claude-opus	카슈카이령
+QAS_democracy	6c8ddff10c3a	기계	claude-opus	카슈카이 공화국
+QAS_proletarian_dictatorship	9a07e396155e	기계	claude-opus	카슈카이 인민국
 QIN	c03b17b45560	가져옴	dc20166	진왕조
 QIN_ADJ	0331a0045dce	가져옴	dc20166	진령
 QIN_democracy	b84385c6ba18	가져옴	dc20166	진 공화국
-QIN_fascist_dictatorship	4fbc9522bedc	가져옴	dc20166	베이징 공화국
-QIN_fascist_dictatorship_ADJ	7141d151711e	가져옴	dc20166	베이징령
+QIN_fascist_dictatorship	4fbc9522bedc	기계	claude-opus	북경 공화국
+QIN_fascist_dictatorship_ADJ	7141d151711e	기계	claude-opus	북경령
 QIN_proletarian_dictatorship	4f07e626de63	가져옴	dc20166	진 인민 공화국
 RAG	56c89f5aa1de	가져옴	dc20166	라구사
 RAG_ADJ	cfdcda4f9e6f	가져옴	dc20166	라구사령
@@ -476,7 +476,7 @@ RVA_ADJ	347fdf8d82ab	가져옴	dc20166	라벤스부르크령
 RYA	00d57c02e217	가져옴	dc20166	랴잔
 RYA_ADJ	13b0b9da41c9	가져옴	dc20166	랴잔령
 RZW	51f2df41b426	가져옴	dc20166	부투아
-RZW_ADJ	58d6ee870aa8	가져옴	dc20166	부투아령
+RZW_ADJ	58d6ee870aa8	기계	claude-opus	부투안령
 SAM	0b8416f8f5c7	가져옴	dc20166	사모스
 SAM_ADJ	e5f536de53b4	가져옴	dc20166	사모스령
 SDT	bc2b3516bbad	가져옴	dc20166	주데텐란트
@@ -486,13 +486,13 @@ SEY_ADJ	4468bb432b6d	가져옴	dc20166	세이셸령
 SGH	5869af75ac68	가져옴	dc20166	송가이
 SGH_ADJ	5869af75ac68	가져옴	dc20166	송가이령
 SHG	b99463d58a5c	가져옴	dc20166	상하이
-SHG_ADJ	b99463d58a5c	가져옴	dc20166	상하이령
+SHG_ADJ	b99463d58a5c	기계	claude-opus	상해령
 SHS	17aef5a02206	가져옴	dc20166	쇼쇼니
 SHS_ADJ	17aef5a02206	가져옴	dc20166	쇼쇼니령
 SHX	232745f065db	가져옴	dc20166	쇼니
 SHX_ADJ	232745f065db	가져옴	dc20166	쇼니령
 SIH	e33ba905f3ad	가져옴	dc20166	시비르
-SIH_ADJ	b7a3c6d332fd	가져옴	dc20166	시베리아령
+SIH_ADJ	b7a3c6d332fd	기계	claude-opus	시비르령
 SLN	56c2df228501	가져옴	dc20166	슬라이고
 SLN_ADJ	44b16395bc96	가져옴	dc20166	슬라이고령
 SLZ	cbda9fb72503	가져옴	dc20166	잘츠부르크
@@ -512,7 +512,7 @@ SRU_ADJ	fa543327e12e	가져옴	dc20166	사루한령
 SSU	6981f4026cf8	가져옴	dc20166	남수단
 SSU_ADJ	029df65fbd63	가져옴	dc20166	남수단령
 STV	3fa9b2dd85d2	가져옴	dc20166	세인트빈센트 그레나딘
-STV_ADJ	e72a004c8d19	가져옴	dc20166	빈센트령
+STV_ADJ	e72a004c8d19	기계	claude-opus	세인트빈센트령
 SUE	e1f6ce4b78e4	가져옴	dc20166	수에비 왕국
 SUE_ADJ	ac479ee120fe	가져옴	dc20166	수에비령
 SUE_parliamentary_republic	6af4ffd76468	가져옴	dc20166	수에비 상원
@@ -530,7 +530,7 @@ SWA_ADJ	4d07764fc120	가져옴	dc20166	스와힐리령
 SYO	aa1ee3e74695	가져옴	dc20166	소요
 SYO_ADJ	da8b7411f121	가져옴	dc20166	소요령
 TAC	75ccaf22dc08	가져옴	dc20166	타치바나
-TAC_ADJ	75ccaf22dc08	가져옴	dc20166	타치바나령
+TAC_ADJ	75ccaf22dc08	기계	claude-opus	다치바나령
 TAM	8f33a3a0041d	가져옴	dc20166	트란스아무르
 TAM_ADJ	d18b6e1dc734	가져옴	dc20166	트란스아무르령
 TAM_proletarian_dictatorship	4ed350269140	가져옴	dc20166	외동북
@@ -544,7 +544,7 @@ TEU_proletarian_dictatorship	d48f2b7ef23c	가져옴	dc20166	튜턴 프롤레타�
 TIM	1b46d4931692	가져옴	dc20166	티무르
 TIM_ADJ	1b46d4931692	가져옴	dc20166	티무르령
 TKD	31759effba9d	가져옴	dc20166	타케다
-TKD_ADJ	31759effba9d	가져옴	dc20166	타케다령
+TKD_ADJ	31759effba9d	기계	claude-opus	다케다령
 TOK	64ea6a30493b	가져옴	dc20166	통킹
 TOK_ADJ	64ea6a30493b	가져옴	dc20166	통킹령
 TRL	9b160f91b61a	가져옴	dc20166	트라팔란디아
@@ -553,14 +553,14 @@ TRL_communist	82bb789230e0	가져옴	dc20166	에쿠스당
 TRL_fascist	0566d225c866	가져옴	dc20166	글리터후프군
 TRL_reactionary	bf73d35d78e7	가져옴	dc20166	칼리굴라 지지파
 TST	2f8fe3c6798b	가져옴	dc20166	남부 티롤
-TST_ADJ	d3cc6a7a0d85	가져옴	dc20166	쥐트티롤령
+TST_ADJ	d3cc6a7a0d85	기계	claude-opus	남티롤령
 TTE	9af5c64f1c42	가져옴	dc20166	테르나테
 TTE_ADJ	9af5c64f1c42	가져옴	dc20166	테르나테령
 TUL	c824b1a6c6ee	가져옴	dc20166	툴루즈
 UES	3cbf6cf4faab	가져옴	dc20166	우에스기
 UES_ADJ	3cbf6cf4faab	가져옴	dc20166	우에스기령
 UGR	b6b654621a67	가져옴	dc20166	유그라
-UGR_ADJ	3d2c24f6bdfb	가져옴	dc20166	우그라령
+UGR_ADJ	3d2c24f6bdfb	기계	claude-opus	우그리아령
 UND	957ff3d2f4ca	가져옴	dc20166	언데드 군세
 UND_ADJ	a53cc9c68e5e	가져옴	dc20166	언데드령
 UND_radical	93b684a1125d	가져옴	dc20166	맘몬파
@@ -581,7 +581,7 @@ VAT_proletariat_dictatorship_ADJ	396bd07890bc	가져옴	dc20166	로마령
 VGO	b129f02e0d78	가져옴	dc20166	서고트
 VGO_ADJ	8738507dd0d4	가져옴	dc20166	서고트령
 VIJ	385b7a5f962d	가져옴	dc20166	비자야나가르
-VIJ_ADJ	7b528d7861a6	가져옴	dc20166	비자야나가르령
+VIJ_ADJ	7b528d7861a6	기계	claude-opus	비자야나가라령
 VND	e4c74b3bacae	가져옴	dc20166	베나드
 VND_ADJ	e4c74b3bacae	가져옴	dc20166	베나드령
 WCR	85f58e0f20f5	가져옴	dc20166	크리
@@ -593,7 +593,7 @@ WLY_ADJ	4cc8fe817150	가져옴	dc20166	웰라이타령
 WRS_presidential_dictatorship	755bcca5ca33	가져옴	dc20166	소말릴란드
 WRS_presidential_dictatorship_ADJ	755bcca5ca33	가져옴	dc20166	소말릴란드령
 WSF	42ebdc780244	가져옴	dc20166	자파도슬라비아
-WSF_ADJ	ac1a05b0bcc5	가져옴	dc20166	자코드니슬라비아령
+WSF_ADJ	ac1a05b0bcc5	기계	claude-opus	서슬라브령
 WSH	fab1a5239120	가져옴	dc20166	서사하라
 WSH_ADJ	d88e2f4935ee	가져옴	dc20166	서사하라령
 WUU	46abe0219bfe	가져옴	dc20166	오왕조
@@ -742,7 +742,7 @@ AYR_liberal	7efc75de6d63	가져옴	dc20166	자유당
 AYR_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 AYR_socialist	86c45cd4b342	가져옴	dc20166	사회당
 AYU	c42d0acfad6c	가져옴	dc20166	히슨 카이파
-AYU_ADJ	f5b27530188b	가져옴	dc20166	히슨 카이파령
+AYU_ADJ	f5b27530188b	기계	claude-opus	히슨카이파령
 AYU_radical	d4990125beb9	가져옴	dc20166	급진당
 AYU_communist	e49e27ed322d	가져옴	dc20166	공산당
 AYU_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1003,7 +1003,7 @@ CNK_liberal	7efc75de6d63	가져옴	dc20166	자유당
 CNK_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 CNK_socialist	86c45cd4b342	가져옴	dc20166	사회당
 CNP	04e3cd266853	가져옴	dc20166	칸 페치
-CNP_ADJ	04e3cd266853	가져옴	dc20166	칸 페치령
+CNP_ADJ	04e3cd266853	기계	claude-opus	칸페치령
 CNP_radical	d4990125beb9	가져옴	dc20166	급진당
 CNP_communist	e49e27ed322d	가져옴	dc20166	공산당
 CNP_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1137,7 +1137,7 @@ ENA_liberal	7efc75de6d63	가져옴	dc20166	자유당
 ENA_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 ENA_socialist	86c45cd4b342	가져옴	dc20166	사회당
 FAD	eefa7494e544	가져옴	dc20166	파들
-FAD_ADJ	d3d5ffba1ae2	가져옴	dc20166	파들령
+FAD_ADJ	d3d5ffba1ae2	기계	claude-opus	파들리령
 FAD_radical	d4990125beb9	가져옴	dc20166	급진당
 FAD_communist	e49e27ed322d	가져옴	dc20166	공산당
 FAD_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1187,7 +1187,7 @@ FZA_liberal	7efc75de6d63	가져옴	dc20166	자유당
 FZA_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 FZA_socialist	86c45cd4b342	가져옴	dc20166	사회당
 GAM	6ae86145bfbf	가져옴	dc20166	과마르
-GAM_ADJ	dc4132ea67ff	가져옴	dc20166	과마르령
+GAM_ADJ	dc4132ea67ff	기계	claude-opus	과마레스령
 GAM_radical	d4990125beb9	가져옴	dc20166	급진당
 GAM_communist	e49e27ed322d	가져옴	dc20166	공산당
 GAM_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1293,7 +1293,7 @@ HJA_liberal	7efc75de6d63	가져옴	dc20166	자유당
 HJA_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 HJA_socialist	86c45cd4b342	가져옴	dc20166	사회당
 HMI	d0e14bfb1f28	가져옴	dc20166	카라 델
-HMI_ADJ	d0e14bfb1f28	가져옴	dc20166	카라 델령
+HMI_ADJ	d0e14bfb1f28	기계	claude-opus	카라델령
 HMI_radical	d4990125beb9	가져옴	dc20166	급진당
 HMI_communist	e49e27ed322d	가져옴	dc20166	공산당
 HMI_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1372,7 +1372,7 @@ IME_liberal	7efc75de6d63	가져옴	dc20166	자유당
 IME_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 IME_socialist	86c45cd4b342	가져옴	dc20166	사회당
 ITZ	ffad124c1c6d	가져옴	dc20166	이찰
-ITZ_ADJ	ffad124c1c6d	가져옴	dc20166	이찰령
+ITZ_ADJ	ffad124c1c6d	기계	claude-opus	이차령
 ITZ_radical	d4990125beb9	가져옴	dc20166	급진당
 ITZ_communist	e49e27ed322d	가져옴	dc20166	공산당
 ITZ_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1399,7 +1399,7 @@ JGD_liberal	7efc75de6d63	가져옴	dc20166	자유당
 JGD_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 JGD_socialist	86c45cd4b342	가져옴	dc20166	사회당
 JLV	064ed836cc78	가져옴	dc20166	할라바드
-JLV_ADJ	ccb9dce06a9e	가져옴	dc20166	할라바드령
+JLV_ADJ	ccb9dce06a9e	기계	claude-opus	잘라바드령
 JLV_radical	d4990125beb9	가져옴	dc20166	급진당
 JLV_communist	e49e27ed322d	가져옴	dc20166	공산당
 JLV_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1433,7 +1433,7 @@ JNP_liberal	7efc75de6d63	가져옴	dc20166	자유당
 JNP_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 JNP_socialist	86c45cd4b342	가져옴	dc20166	사회당
 JPR	f2ce41f0e344	가져옴	dc20166	자이푸르
-JPR_ADJ	823662298481	가져옴	dc20166	자이푸르령
+JPR_ADJ	823662298481	기계	claude-opus	제이포르령
 JPR_radical	d4990125beb9	가져옴	dc20166	급진당
 JPR_communist	e49e27ed322d	가져옴	dc20166	공산당
 JPR_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1576,7 +1576,7 @@ KMN_liberal	7efc75de6d63	가져옴	dc20166	자유당
 KMN_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 KMN_socialist	86c45cd4b342	가져옴	dc20166	사회당
 KOC	a467ce790ed6	가져옴	dc20166	코친
-KOC_ADJ	8b4607c72039	가져옴	dc20166	코친령
+KOC_ADJ	8b4607c72039	기계	claude-opus	코치령
 KOC_radical	d4990125beb9	가져옴	dc20166	급진당
 KOC_communist	e49e27ed322d	가져옴	dc20166	공산당
 KOC_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1730,7 +1730,7 @@ MCA_liberal	7efc75de6d63	가져옴	dc20166	자유당
 MCA_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 MCA_socialist	86c45cd4b342	가져옴	dc20166	사회당
 MCM	e7a6ca6dd3b6	가져옴	dc20166	먼스터
-MCM_ADJ	e7a6ca6dd3b6	가져옴	dc20166	먼스터령
+MCM_ADJ	e7a6ca6dd3b6	기계	claude-opus	뮌스터령
 MCM_radical	d4990125beb9	가져옴	dc20166	급진당
 MCM_communist	e49e27ed322d	가져옴	dc20166	공산당
 MCM_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1764,7 +1764,7 @@ MDS_liberal	7efc75de6d63	가져옴	dc20166	자유당
 MDS_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 MDS_socialist	86c45cd4b342	가져옴	dc20166	사회당
 MED	0bef524059d1	가져옴	dc20166	메드리 바흐리
-MED_ADJ	0bef524059d1	가져옴	dc20166	메드리 바흐리령
+MED_ADJ	0bef524059d1	기계	claude-opus	메드리바흐리령
 MED_radical	d4990125beb9	가져옴	dc20166	급진당
 MED_communist	e49e27ed322d	가져옴	dc20166	공산당
 MED_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1805,7 +1805,7 @@ MHR_liberal	7efc75de6d63	가져옴	dc20166	자유당
 MHR_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 MHR_socialist	86c45cd4b342	가져옴	dc20166	사회당
 MHX	6cd7a08d6636	가져옴	dc20166	하이시
-MHX_ADJ	6cd7a08d6636	가져옴	dc20166	하이시령
+MHX_ADJ	6cd7a08d6636	기계	claude-opus	해서령
 MHX_radical	d4990125beb9	가져옴	dc20166	급진당
 MHX_communist	e49e27ed322d	가져옴	dc20166	공산당
 MHX_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1887,7 +1887,7 @@ MMI_liberal	7efc75de6d63	가져옴	dc20166	자유당
 MMI_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 MMI_socialist	86c45cd4b342	가져옴	dc20166	사회당
 MNA	f1a592279677	가져옴	dc20166	마닐라
-MNA_ADJ	bfeb16262a5f	가져옴	dc20166	마닐라령
+MNA_ADJ	bfeb16262a5f	기계	claude-opus	마이닐란령
 MNA_radical	d4990125beb9	가져옴	dc20166	급진당
 MNA_communist	e49e27ed322d	가져옴	dc20166	공산당
 MNA_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -1959,7 +1959,7 @@ MSY_liberal	7efc75de6d63	가져옴	dc20166	자유당
 MSY_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 MSY_socialist	86c45cd4b342	가져옴	dc20166	사회당
 MTL	87ec920b9502	가져옴	dc20166	마트라친카
-MTL_ADJ	68c86270da2f	가져옴	dc20166	마트라친카령
+MTL_ADJ	68c86270da2f	기계	claude-opus	마틀라친카령
 MTL_radical	d4990125beb9	가져옴	dc20166	급진당
 MTL_communist	e49e27ed322d	가져옴	dc20166	공산당
 MTL_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2050,7 +2050,7 @@ NJR_liberal	7efc75de6d63	가져옴	dc20166	자유당
 NJR_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 NJR_socialist	86c45cd4b342	가져옴	dc20166	사회당
 NNG	9b5095cfe526	가져옴	dc20166	닝
-NNG_ADJ	9b5095cfe526	가져옴	dc20166	닝령
+NNG_ADJ	9b5095cfe526	기계	claude-opus	영령
 NNG_radical	d4990125beb9	가져옴	dc20166	급진당
 NNG_communist	e49e27ed322d	가져옴	dc20166	공산당
 NNG_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2082,7 +2082,7 @@ OJI_liberal	7efc75de6d63	가져옴	dc20166	자유당
 OJI_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 OJI_socialist	86c45cd4b342	가져옴	dc20166	사회당
 ORD	34bbf6e4fa56	가져옴	dc20166	오몬드
-ORD_ADJ	34bbf6e4fa56	가져옴	dc20166	오몬드령
+ORD_ADJ	34bbf6e4fa56	기계	claude-opus	오먼드령
 ORD_radical	d4990125beb9	가져옴	dc20166	급진당
 ORD_communist	e49e27ed322d	가져옴	dc20166	공산당
 ORD_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2121,7 +2121,7 @@ OTT_liberal	7efc75de6d63	가져옴	dc20166	자유당
 OTT_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 OTT_socialist	86c45cd4b342	가져옴	dc20166	사회당
 PCJ	d0c27065fd28	가져옴	dc20166	파카헤스
-PCJ_ADJ	07ab09dfaf6d	가져옴	dc20166	파카헤스령
+PCJ_ADJ	07ab09dfaf6d	기계	claude-opus	파카자령
 PCJ_radical	d4990125beb9	가져옴	dc20166	급진당
 PCJ_communist	e49e27ed322d	가져옴	dc20166	공산당
 PCJ_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2306,7 +2306,7 @@ QTO_liberal	7efc75de6d63	가져옴	dc20166	자유당
 QTO_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 QTO_socialist	86c45cd4b342	가져옴	dc20166	사회당
 RAS	dd6b1b78edd7	가져옴	dc20166	라시드 가문
-RAS_ADJ	9fc781792404	가져옴	dc20166	라시드령
+RAS_ADJ	9fc781792404	기계	claude-opus	라스령
 RAS_radical	d4990125beb9	가져옴	dc20166	급진당
 RAS_communist	e49e27ed322d	가져옴	dc20166	공산당
 RAS_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2436,7 +2436,7 @@ SUS_liberal	7efc75de6d63	가져옴	dc20166	자유당
 SUS_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 SUS_socialist	86c45cd4b342	가져옴	dc20166	사회당
 SYG	b8ee95bf0683	가져옴	dc20166	사리그 요구르
-SYG_ADJ	b8ee95bf0683	가져옴	dc20166	사리그 요구르령
+SYG_ADJ	b8ee95bf0683	기계	claude-opus	사리그요기르령
 SYG_radical	d4990125beb9	가져옴	dc20166	급진당
 SYG_communist	e49e27ed322d	가져옴	dc20166	공산당
 SYG_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2517,7 +2517,7 @@ TLC_liberal	7efc75de6d63	가져옴	dc20166	자유당
 TLC_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 TLC_socialist	86c45cd4b342	가져옴	dc20166	사회당
 TLG	512f4280359a	가져옴	dc20166	텔랑가나
-TLG_ADJ	60731ac112dd	가져옴	dc20166	텔랑가나령
+TLG_ADJ	60731ac112dd	기계	claude-opus	텔링가나령
 TLG_radical	d4990125beb9	가져옴	dc20166	급진당
 TLG_communist	e49e27ed322d	가져옴	dc20166	공산당
 TLG_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2725,7 +2725,7 @@ X03_liberal	7efc75de6d63	가져옴	dc20166	자유당
 X03_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 X03_socialist	86c45cd4b342	가져옴	dc20166	사회당
 X04	c0b3168b28ee	가져옴	dc20166	파르스
-X04_ADJ	ef83abf2a1fc	가져옴	dc20166	파르스령
+X04_ADJ	ef83abf2a1fc	기계	claude-opus	파르시령
 X04_radical	d4990125beb9	가져옴	dc20166	급진당
 X04_communist	e49e27ed322d	가져옴	dc20166	공산당
 X04_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2806,7 +2806,7 @@ XAL_liberal	7efc75de6d63	가져옴	dc20166	자유당
 XAL_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 XAL_socialist	86c45cd4b342	가져옴	dc20166	사회당
 XIU	a3cfe5893efc	가져옴	dc20166	슈
-XIU_ADJ	a3cfe5893efc	가져옴	dc20166	슈령
+XIU_ADJ	a3cfe5893efc	기계	claude-opus	시우령
 XIU_radical	d4990125beb9	가져옴	dc20166	급진당
 XIU_communist	e49e27ed322d	가져옴	dc20166	공산당
 XIU_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2833,7 +2833,7 @@ YAQ_liberal	7efc75de6d63	가져옴	dc20166	자유당
 YAQ_reactionary	8b0ad88ab92f	가져옴	dc20166	국민당
 YAQ_socialist	86c45cd4b342	가져옴	dc20166	사회당
 YAS	bc24446bf4b5	가져옴	dc20166	야스
-YAS_ADJ	8ee423e6485c	가져옴	dc20166	야스령
+YAS_ADJ	8ee423e6485c	기계	claude-opus	야시령
 YAS_radical	d4990125beb9	가져옴	dc20166	급진당
 YAS_communist	e49e27ed322d	가져옴	dc20166	공산당
 YAS_conservative	1b8cad7ba605	가져옴	dc20166	보수당
@@ -2911,7 +2911,7 @@ FZN_ADJ	bd9428ca0bd1	가져옴	dc20166	페잔령
 KNO	ee58fabe2d3b	가져옴	dc20166	카노
 KNO_ADJ	13dffa80626b	가져옴	dc20166	카노령
 KAT	24777401ddeb	가져옴	dc20166	카치나
-KAT_ADJ	c854f8f8b36e	가져옴	dc20166	카치나령
+KAT_ADJ	c854f8f8b36e	기계	claude-opus	카친령
 ZAR	a0004dd2ebf0	가져옴	dc20166	자리아
 ZAR_ADJ	eb51a49bf3a3	가져옴	dc20166	자리아령
 MSA	b817d5073380	가져옴	dc20166	마사
@@ -2932,7 +2932,7 @@ LAR	a7f6aab017c5	가져옴	dc20166	라란투카
 LAR_absolute_monarchy	07eb28db1711	가져옴	dc20166	라란투카 왕국
 LAR_ADJ	a7f6aab017c5	가져옴	dc20166	라란투카령
 DAU	efb1a25b58d8	기계	claude-opus	도피네
-DAU_ADJ	efb1a25b58d8	기계	claude-opus	도피네
+DAU_ADJ	efb1a25b58d8	기계	claude-opus	도피네령
 HRE_fascist	e01b44f636a4	기계	claude-opus	국가사회주의 신성로마 노동자당
-PHA_ADJ	53f7da160740	기계	claude-opus	위
+PHA_ADJ	53f7da160740	기계	claude-opus	위령
 RME_XKM	060643d56162	기계	claude-opus	XKM

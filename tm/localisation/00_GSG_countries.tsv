@@ -17,8 +17,8 @@ ANK	de5ed5f40b0c	가져옴	dc20166	앙콜레
 ANK_ADJ	22d6b9036844	가져옴	dc20166	앙콜레령
 nyoro	252003e6b3d0	가져옴	dc20166	뇨로
 hema	205994320169	가져옴	dc20166	헤마
-PAP_reactionary	1fbff55c4282	가져옴	dc20166	복고당
-USA_reactionary	dbdf178dfe64	가져옴	dc20166	남부 민주당
+PAP_reactionary	1fbff55c4282	기계	claude-opus	추기경단
+USA_reactionary	dbdf178dfe64	기계	claude-opus	연방주의파
 USA_reactionary2	ae593f18420f	가져옴	dc20166	남부 민주당원
 ITP_reactionary	1fbff55c4282	가져옴	dc20166	추기경단
 KMT_fascist_dictatorship	cf90140ca6af	기계	claude-opus	한 공화국
@@ -28,14 +28,14 @@ BIA	512d9dbfea60	가져옴	dc20166	비아프라
 BIA_ADJ	64e8b98938b6	가져옴	dc20166	비아프라령
 GEN	5ffed455cfff	가져옴	dc20166	제노바
 GEN_ADJ	759b75d7d5ac	가져옴	dc20166	제노바령
-GEN_absolute_monarchy	5ffed455cfff	가져옴	dc20166	제노바 공국
-GEN_prussian_constitutionalism	5ffed455cfff	가져옴	dc20166	제노바 공국
+GEN_absolute_monarchy	5ffed455cfff	기계	claude-opus	제노바
+GEN_prussian_constitutionalism	5ffed455cfff	기계	claude-opus	제노바
 GEN_hms_government	5ffed455cfff	가져옴	dc20166	제노바
-GEN_fascist_dictatorship	5ffed455cfff	가져옴	dc20166	제노바 공화국
-GEN_presidential_dictatorship	a78b0f65df9d	가져옴	dc20166	제노바 해군본부
+GEN_fascist_dictatorship	5ffed455cfff	기계	claude-opus	제노바
+GEN_presidential_dictatorship	a78b0f65df9d	기계	claude-opus	리구리아 공화국
 GEN_democracy	5ffed455cfff	가져옴	dc20166	제노바
-GEN_proletarian_dictatorship	5ffed455cfff	가져옴	dc20166	제노바 코뮌
-ITA_absolute_monarchy	ad79ef0f076d	가져옴	dc20166	이탈리아 왕국
+GEN_proletarian_dictatorship	5ffed455cfff	기계	claude-opus	제노바
+ITA_absolute_monarchy	ad79ef0f076d	기계	claude-opus	이탈리아
 ITA_absolute_empire	8c5cc97fa488	가져옴	dc20166	이탈리아 왕국
 ITA_semi_constitutional_empire	8c5cc97fa488	가져옴	dc20166	이탈리아 왕국
 ITA_constitutional_empire	8c5cc97fa488	가져옴	dc20166	이탈리아 왕국
@@ -47,10 +47,10 @@ IDO_hms_government	fb2c45b3adf6	가져옴	dc20166	인도차이나
 IDO_fascist_dictatorship	32bff3e7566e	가져옴	dc20166	인도차이나 연합국
 IDO_presidential_dictatorship	fb2c45b3adf6	가져옴	dc20166	인도차이나
 IDO_democracy	fb2c45b3adf6	가져옴	dc20166	인도차이나
-IDO_proletarian_dictatorship	dc1d57a3385d	가져옴	dc20166	인도차이나 인민 연합
+IDO_proletarian_dictatorship	dc1d57a3385d	기계	claude-opus	인도차이나 인민주의 연합
 aromanian	f2bc7b27d799	가져옴	dc20166	아로마니아
 romansh	409295866100	가져옴	dc20166	로망슈
-ITA_fascist_dictatorship	a0d98a44e443	가져옴	dc20166	이탈리아 국가사회주의 공화국
+ITA_fascist_dictatorship	a0d98a44e443	기계	claude-opus	이탈리아 사회 공화국
 FRA_proletarian_dictatorship	b28084273f17	가져옴	dc20166	프랑스 코뮌
 CAT_proletarian_dictatorship	39f056ab3dc6	가져옴	dc20166	카탈루냐 사회주의 공화국
 AGN_proletarian_dictatorship	b921393e6c2c	가져옴	dc20166	아라곤 인민 공화국
@@ -84,14 +84,14 @@ SIO_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 SIO_communist	e49e27ed322d	가져옴	dc20166	공산당
 SIO_fascist	28a7aae505e1	가져옴	dc20166	파시스트당
 UCA_ADJ	40aea63a73cb	가져옴	dc20166	중앙아메리카령
-ETH_absolute_monarchy	2878e05f2ba8	가져옴	dc20166	에티오피아 제국
-ETH_prussian_constitutionalism	19328cf61c20	가져옴	dc20166	에티오피아 제국
+ETH_absolute_monarchy	2878e05f2ba8	기계	claude-opus	아비시니아
+ETH_prussian_constitutionalism	19328cf61c20	기계	claude-opus	아비시니아 제국
 PER_absolute_monarchy	c732152e1036	가져옴	dc20166	페르시아
-PER_fascist_dictatorship_ADJ	4854305897f3	가져옴	dc20166	이란령
+PER_fascist_dictatorship_ADJ	4854305897f3	기계	claude-opus	아리아령
 UES_fascist_dictatorship	f9bb390eb20c	가져옴	dc20166	미국 연합국
-BYZ_presidential_dictatorship	587ebc6772ac	가져옴	dc20166	로마 연방
-IRQ_absolute_monarchy	1aed9ecc6e1b	가져옴	dc20166	이라크 왕국
-IRQ_prussian_constitutionalism	1aed9ecc6e1b	가져옴	dc20166	이라크 왕국
+BYZ_presidential_dictatorship	587ebc6772ac	기계	claude-opus	대그리스
+IRQ_absolute_monarchy	1aed9ecc6e1b	기계	claude-opus	이라크
+IRQ_prussian_constitutionalism	1aed9ecc6e1b	기계	claude-opus	이라크
 IRQ_hms_government	1aed9ecc6e1b	가져옴	dc20166	이라크
 IRQ_absolute_empire	59ed836a576d	가져옴	dc20166	이라크 공국
 IRQ_semi_constitutional_empire	59ed836a576d	가져옴	dc20166	이라크 공국
@@ -128,12 +128,12 @@ UCV	169d66b04aeb	가져옴	dc20166	임시 비문명국
 UCV_ADJ	169d66b04aeb	가져옴	dc20166	임시 비문명국령
 EZO_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 CRB	6fa4caf08f5a	가져옴	dc20166	안틸레스 연합
-CRB_ADJ	0066e001c3aa	가져옴	dc20166	카리브령
-CRB_absolute_monarchy	af7fbeeb9933	가져옴	dc20166	카리브 왕국
-CRB_prussian_constitutionalism	af7fbeeb9933	가져옴	dc20166	카리브 연합왕국
-CRB_hms_government	af7fbeeb9933	가져옴	dc20166	카리브 연방
-CRB_proletarian_dictatorship	a3a5e3f4fa13	가져옴	dc20166	카리브 연방
-CRB_fascist_dictatorship	3c6ec895bb6c	가져옴	dc20166	카리브국
+CRB_ADJ	0066e001c3aa	기계	claude-opus	앤틸리스령
+CRB_absolute_monarchy	af7fbeeb9933	기계	claude-opus	앤틸리스 왕국
+CRB_prussian_constitutionalism	af7fbeeb9933	기계	claude-opus	앤틸리스 왕국
+CRB_hms_government	af7fbeeb9933	기계	claude-opus	앤틸리스 왕국
+CRB_proletarian_dictatorship	a3a5e3f4fa13	기계	claude-opus	앤틸리스 연합 프롤레타리아
+CRB_fascist_dictatorship	3c6ec895bb6c	기계	claude-opus	앤틸리스국
 SPQ	d6f443f51ba3	가져옴	dc20166	로마 제국
 SPQ_absolute_monarchy	d6f443f51ba3	가져옴	dc20166	로마 제국
 SPQ_prussian_constitutionalism	d6f443f51ba3	가져옴	dc20166	로마 제국
@@ -147,9 +147,9 @@ south_american_cultures	a4e5ee93fad3	가져옴	dc20166	남미 문화권
 central_american_cultures	8adc19912306	가져옴	dc20166	중미 문화권
 PAK_anarcho_liberal	d2307652ee3e	가져옴	dc20166	아와미 국민당
 GCF	11847ffc23ad	가져옴	dc20166	독일 연방
-GCF_fascist_dictatorship	0a1ea4b3775b	가져옴	dc20166	독일 연방국
+GCF_fascist_dictatorship	0a1ea4b3775b	기계	claude-opus	독일 연합
 GCF_ADJ	da91388c72d3	가져옴	dc20166	독일령
-ENG_absolute_monarchy	3114df4bb934	가져옴	dc20166	대브리튼 연합왕국
+ENG_absolute_monarchy	3114df4bb934	기계	claude-opus	대영 제국
 PIN	ed3e59f450b2	가져옴	dc20166	핀두스
 PIN_ADJ	9d3fa71c33e5	가져옴	dc20166	핀두스령
 GEO_anarcho_liberal	77b83faca09d	가져옴	dc20166	급진당
@@ -164,41 +164,41 @@ KOR_anarcho_liberal	07e033b9a237	가져옴	dc20166	급진당
 HAI_anarcho_liberal	199bb512b0e9	가져옴	dc20166	급진당
 CRO_anarcho_liberal	4925617aaaa3	가져옴	dc20166	급진당
 HUN_anarcho_liberal	ff5f2798e23c	가져옴	dc20166	중도우파
-HUN_reactionary	c14f24020c0a	가져옴	dc20166	반혁명동맹
-HUN_socialist	1a4331500be2	가져옴	dc20166	일반노동자당
+HUN_reactionary	c14f24020c0a	기계	claude-opus	연합 야당
+HUN_socialist	1a4331500be2	기계	claude-opus	일반 노동자당
 HUN_socialist_2	445c19df7e13	가져옴	dc20166	헝가리 사회민주당
-HUN_socialist_3	6184dbaa2eb2	가져옴	dc20166	개혁사회민주당
-HUN_socialist_4	d344f89ef42c	가져옴	dc20166	농민당
-HUN_liberal_3	df5e18daa022	가져옴	dc20166	전국급진시민당
+HUN_socialist_3	6184dbaa2eb2	기계	claude-opus	재건 사회민주당
+HUN_socialist_4	d344f89ef42c	기계	claude-opus	소농당
+HUN_liberal_3	df5e18daa022	기계	claude-opus	전국 시민 급진당
 HUN_communist	1192ab927475	가져옴	dc20166	헝가리 공산당
-HUN_conservative_2	850846c110eb	가져옴	dc20166	천주교도당
+HUN_conservative_2	850846c110eb	기계	claude-opus	가톨릭 인민당
 HUN_conservative_3	b102d6eaf7f9	가져옴	dc20166	루마니아 국민당
-HUN_conservative_4	c2df32ffbdd7	가져옴	dc20166	크로아티아주당
-HUN_reactionary_2	81a685f252c5	가져옴	dc20166	중도반혁명파
+HUN_conservative_4	c2df32ffbdd7	기계	claude-opus	크로아티아 국민당
+HUN_reactionary_2	81a685f252c5	기계	claude-opus	온건 야당
 HUN_fascist	f1397d1cff29	가져옴	dc20166	화살십자당
-FLA_fascist	91a92a0f00f4	가져옴	dc20166	파쇼당
+FLA_fascist	91a92a0f00f4	기계	claude-opus	베르디나소
 BEL_socialist	d8557a6bbe53	가져옴	dc20166	벨기에 노동당
 BEL_liberal	6814d0628a59	가져옴	dc20166	자유당
-BEL_conservative	da45767d5a77	가져옴	dc20166	벨기에 천주교당
-WLL_socialist	a00ce87870f4	가져옴	dc20166	사회당
-WLL_communist	1f4886695b54	가져옴	dc20166	공산당
+BEL_conservative	da45767d5a77	기계	claude-opus	가톨릭당
+WLL_socialist	a00ce87870f4	기계	claude-opus	왈롱 노동당
+WLL_communist	1f4886695b54	기계	claude-opus	왈롱 공산당
 WLL_fascist	793677624720	가져옴	dc20166	렉시스트당
 WLL_liberal	6814d0628a59	가져옴	dc20166	자유당
-WLL_conservative	da45767d5a77	가져옴	dc20166	왕당파
-FLA_socialist	2f6358b8451d	가져옴	dc20166	노동당
-FLA_communist	346e785489c4	가져옴	dc20166	공산당
+WLL_conservative	da45767d5a77	기계	claude-opus	가톨릭당
+FLA_socialist	2f6358b8451d	기계	claude-opus	플란데런 노동당
+FLA_communist	346e785489c4	기계	claude-opus	플란데런 공산당
 WLL_anarcho_liberal	199bb512b0e9	가져옴	dc20166	급진당
 BEL_anarcho_liberal	199bb512b0e9	가져옴	dc20166	급진당
 SCY	77b4654ffc3b	가져옴	dc20166	시칠리아
 SCY_ADJ	3f79b52ad6b5	가져옴	dc20166	시칠리아령
-SIC_ADJ	31a292176014	가져옴	dc20166	시칠리아령
+SIC_ADJ	31a292176014	기계	claude-opus	양시칠리아령
 UNY	3dddf7feb16b	가져옴	dc20166	뉴욕
-UNY_ADJ	d7532dd22609	가져옴	dc20166	맨해튼령
+UNY_ADJ	d7532dd22609	기계	claude-opus	뉴욕령
 UNY_proletarian_dictatorship	1acc1781deaf	가져옴	dc20166	맨해튼 코뮌
-UNY_proletarian_dictatorship_ADJ	563987f45e33	가져옴	dc20166	맨해튼의
-UNY_absolute_monarchy	a776e2c599f9	가져옴	dc20166	뉴욕 신왕국
-UNY_hms_government	a776e2c599f9	가져옴	dc20166	뉴욕 신왕국
-UNY_prussian_constitutionalism	a776e2c599f9	가져옴	dc20166	뉴욕 신왕국
+UNY_proletarian_dictatorship_ADJ	563987f45e33	기계	claude-opus	맨해튼령
+UNY_absolute_monarchy	a776e2c599f9	기계	claude-opus	요크 신왕국
+UNY_hms_government	a776e2c599f9	기계	claude-opus	요크 신왕국
+UNY_prussian_constitutionalism	a776e2c599f9	기계	claude-opus	요크 신왕국
 UNY_presidential_dictatorship	3dddf7feb16b	가져옴	dc20166	뉴욕
 UNY_fascist_dictatorship	9ae07d730667	가져옴	dc20166	뉴욕 주
 UNY_liberal	4cca63c06eca	가져옴	dc20166	자유토지당
@@ -208,7 +208,7 @@ UNY_reactionary	18e561a1fd83	가져옴	dc20166	영 아메리카 당
 UNY_communist	36f635cbc33c	가져옴	dc20166	맨해튼 공산당
 UNY_anarcho_liberal	f9ee992ed4da	가져옴	dc20166	뉴욕 티 파티
 UNY_fascist	e380eca01a0c	가져옴	dc20166	자유의 십자가당
-UNY_radical_republic	ae89af7f04a7	가져옴	dc20166	엠파이어 스테이트
+UNY_radical_republic	ae89af7f04a7	기계	claude-opus	엠파이어스테이트
 BUE_ADJ	82c6bc683764	가져옴	dc20166	포르테뇨령
 JER	e135a067fc09	가져옴	dc20166	예루살렘
 JER_absolute_monarchy	cdfb747a30fd	가져옴	dc20166	예루살렘 왕국
@@ -221,21 +221,21 @@ CEG_ADJ	b7219bda6af1	가져옴	dc20166	이집트령
 CAS	afed8394feec	가져옴	dc20166	캐스케이디아
 CAS_ADJ	dfb1afaba59c	가져옴	dc20166	캐스케이디아령
 MAF	45f0ee6cb812	가져옴	dc20166	미텔아프리카
-MAF_ADJ	da91388c72d3	가져옴	dc20166	미텔령
+MAF_ADJ	da91388c72d3	기계	claude-opus	독일령
 MAF_communist	fa3ef2a6db1c	가져옴	dc20166	첸트로아프리카
 ROM_anarcho_liberal	6531121c3968	가져옴	dc20166	급진당
 DRU	a5b46f1282a7	가져옴	dc20166	드루즈 산악국
-DRU_ADJ	9e35de2c4309	가져옴	dc20166	드루즈
-DAI_absolute_monarchy	0a948c904f40	가져옴	dc20166	대남 제국
-DAI_prussian_constitutionalism	0a948c904f40	가져옴	dc20166	대남 제국
+DRU_ADJ	9e35de2c4309	기계	claude-opus	드루즈령
+DAI_absolute_monarchy	0a948c904f40	기계	claude-opus	대남
+DAI_prussian_constitutionalism	0a948c904f40	기계	claude-opus	대남
 CIV	eedc74cf0a56	가져옴	dc20166	산업 해체
 CIV_ADJ	eedc74cf0a56	가져옴	dc20166	산업 해체
-ION_liberal	13ba7a6d3285	가져옴	dc20166	친이탈리아파
-ION_conservative	b48e0feef770	가져옴	dc20166	친영파
-ION_reactionary	864c68b0edb0	가져옴	dc20166	국민당
+ION_liberal	13ba7a6d3285	기계	claude-opus	급진파
+ION_conservative	b48e0feef770	기계	claude-opus	개혁파
+ION_reactionary	864c68b0edb0	기계	claude-opus	보호주의파
 ION_socialist	ccdcb2de95bf	가져옴	dc20166	사회당
 ION_communist	981febdea4a3	가져옴	dc20166	공산당
-ION_fascist	2ac3c876ea37	가져옴	dc20166	파쇼당
+ION_fascist	2ac3c876ea37	기계	claude-opus	민족 연합
 ION_anarcho_liberal	f42d9e8e4cce	가져옴	dc20166	급진당
 PIC_conservative	1b8cad7ba605	가져옴	dc20166	보수당
 PIC_liberal	7efc75de6d63	가져옴	dc20166	자유당
@@ -244,16 +244,16 @@ PIC_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 PIC_socialist	86c45cd4b342	가져옴	dc20166	사회당
 PIC_communist	e49e27ed322d	가져옴	dc20166	공산당
 PIC_fascist	28a7aae505e1	가져옴	dc20166	파시스트당
-CAL_absolute_monarchy	b109a7804798	가져옴	dc20166	캘리포니아 왕국
-CAL_prussian_constitutionalism	b109a7804798	가져옴	dc20166	캘리포니아 왕국
-CAL_hms_government	b109a7804798	가져옴	dc20166	캘리포니아 왕국
-DOM_prussian_constitutionalism	c371157e97ce	가져옴	dc20166	도미니카 왕국
-ARG_fascist	c6919f78b5d3	가져옴	dc20166	파쇼당
-NIP_fascist	284916902b94	가져옴	dc20166	파쇼당
+CAL_absolute_monarchy	b109a7804798	기계	claude-opus	캘리포니아 제국
+CAL_prussian_constitutionalism	b109a7804798	기계	claude-opus	캘리포니아 제국
+CAL_hms_government	b109a7804798	기계	claude-opus	캘리포니아 제국
+DOM_prussian_constitutionalism	c371157e97ce	기계	claude-opus	산토도밍고
+ARG_fascist	c6919f78b5d3	기계	claude-opus	아르헨티나 파시스트당
+NIP_fascist	284916902b94	기계	claude-opus	흑룡회
 TKU	a7d7e4dcb85c	가져옴	dc20166	튀르크 연합
 TKU_ADJ	12f7ce52d326	가져옴	dc20166	튀르크령
 PGU	72145deb65c3	가져옴	dc20166	평남국
-PGU_ADJ	0a610f8c7bd9	가져옴	dc20166	운남령
+PGU_ADJ	0a610f8c7bd9	기계	claude-opus	회족령
 PGU_reactionary	79647a259573	가져옴	dc20166	자흐리야 문환
 PGU_liberal	1d05a82761a2	가져옴	dc20166	개혁파 진영
 PGU_conservative	335b956d63d2	가져옴	dc20166	카이드 자미 알 무슬리민
@@ -262,10 +262,10 @@ PGU_socialist	293f947687c6	가져옴	dc20166	사회당
 PGU_communist	d16be912a8f5	가져옴	dc20166	공산당
 PGU_fascist	d5ebffabeba5	가져옴	dc20166	파시스트당
 SCA_absolute_empire	db55d3e48f1c	기계	claude-opus	발토스칸디아
-SCA_absolute_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아
+SCA_absolute_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아령
 SCA_semi_constitutional_empire	db55d3e48f1c	기계	claude-opus	발토스칸디아
-SCA_semi_constitutional_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아
+SCA_semi_constitutional_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아령
 SCA_constitutional_empire	db55d3e48f1c	기계	claude-opus	발토스칸디아
-SCA_constitutional_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아
+SCA_constitutional_empire_ADJ	f57e34850fd0	기계	claude-opus	발토스칸디아령
 HUN_democracy	e2980f69b35c	기계	claude-opus	헝가리국
 HUN_prov_gov_conservative	e2980f69b35c	기계	claude-opus	헝가리국

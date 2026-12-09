@@ -2,22 +2,22 @@ key	hash	status	source	ko
 HAS_NOT_RECENTLY_LOST_WAR	06dc11c37882	가져옴	dc20166	최근 5년간 패전하지 않았습니다.
 IN_SAME_SPHERE	5228a249352e	가져옴	dc20166	같은 영향권에 속합니다.
 NOR_reactionary	892c438d6f3f	가져옴	dc20166	근왕당
-ATJ_reactionary	d27ad87651c6	가져옴	dc20166	민족주의자
-ATJ_liberal	e34c663a429a	가져옴	dc20166	자유당
+ATJ_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+ATJ_liberal	e34c663a429a	기계	claude-opus	자유주의파
 ATJ_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진당
-ATJ_socialist	f122827f9f6c	가져옴	dc20166	사회당
-ATJ_communist	c839c54a1cb9	가져옴	dc20166	공산당
-ATJ_fascist	cee531114d99	가져옴	dc20166	파시스트당
-CAL_conservative	e9ef116cf614	가져옴	dc20166	캘리포니아 공화당
+ATJ_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+ATJ_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+ATJ_fascist	cee531114d99	기계	claude-opus	파시스트파
+CAL_conservative	e9ef116cf614	기계	claude-opus	민주당
 KHI_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진당
-KHI_fascist	cee531114d99	가져옴	dc20166	파시스트당
+KHI_fascist	cee531114d99	기계	claude-opus	파시스트파
 MAD_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
-MAD_liberal	e34c663a429a	가져옴	dc20166	자유당
-MAD_reactionary	d27ad87651c6	가져옴	dc20166	국민당
+MAD_liberal	e34c663a429a	기계	claude-opus	자유주의파
+MAD_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
 MAD_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진당
-MAD_socialist	f122827f9f6c	가져옴	dc20166	사회당
-MAD_communist	c839c54a1cb9	가져옴	dc20166	공산당
-MAD_fascist	cee531114d99	가져옴	dc20166	파시스트당
+MAD_socialist	f122827f9f6c	기계	claude-opus	사회주의파
+MAD_communist	c839c54a1cb9	기계	claude-opus	공산주의파
+MAD_fascist	cee531114d99	기계	claude-opus	파시스트파
 TRI_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 TRI_liberal	e34c663a429a	가져옴	dc20166	자유당
 TRI_reactionary	d27ad87651c6	가져옴	dc20166	국민당
@@ -26,9 +26,9 @@ TRI_socialist	f122827f9f6c	가져옴	dc20166	사회당
 TRI_communist	c839c54a1cb9	가져옴	dc20166	공산당
 TRI_fascist	cee531114d99	가져옴	dc20166	파시스트당
 TEX_communist	e49e27ed322d	가져옴	dc20166	공산당
-BAD_fascist	2e0c3d944695	가져옴	dc20166	나치당
-BAV_fascist	2e0c3d944695	가져옴	dc20166	나치당
-WEI_fascist	2e0c3d944695	가져옴	dc20166	나치당
+BAD_fascist	2e0c3d944695	기계	claude-opus	NSDP
+BAV_fascist	2e0c3d944695	기계	claude-opus	NSDP
+WEI_fascist	2e0c3d944695	기계	claude-opus	NSDP
 NEW_fascist	28a7aae505e1	가져옴	dc20166	파시스트당
 DIPLOMACY_CHANCE_JOIN_WAR	12664b109b71	가져옴	dc20166	참전 가능성: §Y$VAL$§W
 PO_ISBETTER	55cddb0e8bd0	가져옴	dc20166	제안을 거부할 경우:\n 불만도 §R+$MIL$§W, 염전도 §R+$WE$§W

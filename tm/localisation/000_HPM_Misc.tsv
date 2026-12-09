@@ -343,10 +343,10 @@ PROV2122	3065d26d7130	기계	claude-opus	모론다바
 PROV3541	15784504db6b	가져옴	dc20166	마하장가
 BAR	1fbe306ba780	가져옴	dc20166	바라 왕국
 BAR_ADJ	d2b3f80b26c2	가져옴	dc20166	바라령
-BOI_prov_gov_conservative	253e4dd86745	가져옴	dc20166	무함마드 샤리프
+BOI_prov_gov_conservative	253e4dd86745	기계	claude-opus	무함마드샤리프
 BOI_prov_gov_conservative_ADJ	8af35fa7a920	가져옴	dc20166	다르푸르령
 AKR	3a7862f2eae4	가져옴	dc20166	안탄카라나
-AKR_ADJ	e5bba1fdc443	가져옴	dc20166	안탄카라나
+AKR_ADJ	e5bba1fdc443	기계	claude-opus	안탄카라나령
 claim_madagascar_lowdesert_title	f2c97f00520f	가져옴	dc20166	마다가스카르 남부 영유권 주장
 claim_madagascar_lowdesert_desc	03e74907cd22	가져옴	dc20166	암파니히와 그 접경 지역은 우리 국가에 우호적인 비조직 부족들이 통제하고 있습니다. 바라가 제거된 지금, 그들을 합병하고 이 지역의 자원을 통제할 때가 왔습니다.
 move_capital_to_nanjing_title	dd3232ff496b	가져옴	dc20166	수도를 난징으로 이전
@@ -514,7 +514,7 @@ EUREKAREBELS	b5cc77db0a22	가져옴	dc20166	1851년 빅토리아 골드러시가
 AAN	3d1427855cfd	가져옴	dc20166	알 안달루스
 AAN_ADJ	5f4bc95d3578	가져옴	dc20166	안달루스령
 DNE	91d70cbf2992	가져옴	dc20166	데인로
-DNE_ADJ	9f9f264815f8	가져옴	dc20166	데인령
+DNE_ADJ	9f9f264815f8	기계	claude-opus	덴마크령
 ORK	9ae68304ac2a	가져옴	dc20166	오크니
 ORK_ADJ	7e21cf34806a	가져옴	dc20166	오크니령
 HEB	6d55d929ca06	가져옴	dc20166	헤브리디스
@@ -524,7 +524,7 @@ SHT_ADJ	031caf7122ec	가져옴	dc20166	셰틀랜드령
 LNC	07656df1c20b	가져옴	dc20166	랭커셔
 LNC_ADJ	73484ef0af7b	가져옴	dc20166	랭커스터령
 EAN	aaf790ffc43a	가져옴	dc20166	이스트 앵글리아
-EAN_ADJ	42713a736131	가져옴	dc20166	이스트 앵글리아령
+EAN_ADJ	42713a736131	기계	claude-opus	이스트앵글리아령
 KEN	4e168a993c2a	가져옴	dc20166	켄트
 KEN_ADJ	895542b604dc	가져옴	dc20166	켄트령
 LON	4c57f0c88d98	가져옴	dc20166	런던
@@ -544,34 +544,34 @@ CNI_ADJ	2d3f4f732de4	가져옴	dc20166	채널 제도령
 LAB	d78e940a2644	가져옴	dc20166	래브라도
 LAB_ADJ	454147b4789a	가져옴	dc20166	래브라도령
 GOT	fad63f68ba6f	가져옴	dc20166	고틀란드
-GOT_ADJ	20a6202d9cf2	가져옴	dc20166	고틀란드
+GOT_ADJ	20a6202d9cf2	기계	claude-opus	고틀란드령
 SKN	2c36ef7fb41c	가져옴	dc20166	스카니아
-SKN_ADJ	e3c1f320d3f4	가져옴	dc20166	스카니아
+SKN_ADJ	e3c1f320d3f4	기계	claude-opus	스카니아령
 NST	be70836b6a17	가져옴	dc20166	네네츠
-NST_ADJ	5a15ab77f7a9	가져옴	dc20166	네네츠
+NST_ADJ	5a15ab77f7a9	기계	claude-opus	네네츠령
 NST_proletarian_dictatorship	2c5917fc394c	가져옴	dc20166	네네츠 소비에트 사회주의 공화국
 BRH	3c99ae193ae2	가져옴	dc20166	보른홀름
-BRH_ADJ	30d8a6e0567c	가져옴	dc20166	보른홀름
+BRH_ADJ	30d8a6e0567c	기계	claude-opus	보른홀름령
 MCR	353a085c0547	가져옴	dc20166	마카로네시아
-MCR_ADJ	ff51c8fed050	가져옴	dc20166	마카로네시아
+MCR_ADJ	ff51c8fed050	기계	claude-opus	마카로네시아령
 CST	04ac5e4b7595	가져옴	dc20166	카스티야
-CST_ADJ	bb460d4aa49f	가져옴	dc20166	카스티야
+CST_ADJ	bb460d4aa49f	기계	claude-opus	카스티야령
 VAL	6459e854a241	가져옴	dc20166	발렌시아
-VAL_ADJ	41dad4945acd	가져옴	dc20166	발렌시아
+VAL_ADJ	41dad4945acd	기계	claude-opus	발렌시아령
 ANL	ded69d07a3a7	가져옴	dc20166	안달루시아
-ANL_ADJ	31f6543f58ea	가져옴	dc20166	안달루시아
+ANL_ADJ	31f6543f58ea	기계	claude-opus	안달루시아령
 MUR	fed56ba23761	가져옴	dc20166	무르시아
-MUR_ADJ	217e5422364f	가져옴	dc20166	무르시아
+MUR_ADJ	217e5422364f	기계	claude-opus	무르시아령
 EXT	18ebf3159645	가져옴	dc20166	에스트레마두라
-EXT_ADJ	4278b3e10707	가져옴	dc20166	에스트레마두라
+EXT_ADJ	4278b3e10707	기계	claude-opus	에스트레마두라령
 GIB	e51335897c0e	가져옴	dc20166	지브롤터
 GIB_ADJ	e9bd181a3c93	가져옴	dc20166	지브롤터령
 BAE	17bc0848a3b5	가져옴	dc20166	발레아레스 제도
-BAE_ADJ	04b8c0eedf40	가져옴	dc20166	발레아레스
+BAE_ADJ	04b8c0eedf40	기계	claude-opus	발레아레스령
 BEG	cc1e3078b66a	가져옴	dc20166	베르크
-BEG_ADJ	9d63f0c8d150	가져옴	dc20166	베르크령
+BEG_ADJ	9d63f0c8d150	기계	claude-opus	부르게타르령
 EVK	975f7f6126bb	가져옴	dc20166	에벤키아
-EVK_ADJ	7cebe89c5db5	가져옴	dc20166	에벤키
+EVK_ADJ	7cebe89c5db5	기계	claude-opus	에벤키령
 EVK_proletarian_dictatorship	c943873f0963	가져옴	dc20166	에벤키 소비에트 사회주의 공화국
 YGR	b6b654621a67	가져옴	dc20166	유그라
 YGR_ADJ	26aa109e817e	가져옴	dc20166	유그라령
@@ -590,7 +590,7 @@ RUN_ADJ	8f00e710da3b	가져옴	dc20166	레위니옹령
 VER	835aef515d0f	가져옴	dc20166	버몬트
 VER_ADJ	ad6cc556983b	가져옴	dc20166	버몬트령
 MSS	d429907f8fad	가져옴	dc20166	사모스
-MSS_ADJ	29e841d40be8	가져옴	dc20166	사모스령
+MSS_ADJ	29e841d40be8	기계	claude-opus	매사추세츠령
 RDI	26da45ed0ae8	가져옴	dc20166	로드아일랜드
 RDI_ADJ	acd5b483af99	가져옴	dc20166	로드아일랜드령
 CNT	ec4da38bde58	가져옴	dc20166	코네티컷
@@ -630,41 +630,41 @@ JMT_ADJ	086ea17cd6b2	가져옴	dc20166	옘틀란드령
 BHL	70a6eaee143a	가져옴	dc20166	보후슬렌
 BHL_ADJ	40fb0db5e1f7	가져옴	dc20166	보후슬렌령
 UPP	8f9d48bcb066	가져옴	dc20166	우플란드
-UPP_ADJ	fa8974bf1a5a	가져옴	dc20166	우플란드령
+UPP_ADJ	fa8974bf1a5a	기계	claude-opus	웁란드령
 GTA	9bff55448817	가져옴	dc20166	예탈란드
 GTA_ADJ	5bd4d5b5f3d8	가져옴	dc20166	예탈란드령
 KOM	043623e4e8c7	가져옴	dc20166	코미
-KOM_ADJ	043623e4e8c7	가져옴	dc20166	코미
+KOM_ADJ	043623e4e8c7	기계	claude-opus	코미령
 KOM_democracy	21d17ae8d124	가져옴	dc20166	코미 공화국
 KOM_presidential_dictatorship	21d17ae8d124	가져옴	dc20166	코미 공화국
 KOM_proletarian_dictatorship	a79ec7aa4649	가져옴	dc20166	코미 소비에트 사회주의 공화국
 MRI	7b58fa946fb9	가져옴	dc20166	마리 엘
-MRI_ADJ	1726e6e072d0	가져옴	dc20166	마리
+MRI_ADJ	1726e6e072d0	기계	claude-opus	마리령
 MRI_proletarian_dictatorship	979a47804959	가져옴	dc20166	마리 소비에트 사회주의 공화국
 BSK	c0e57620c3ba	가져옴	dc20166	바시키리아
-BSK_ADJ	06e28ce784d9	가져옴	dc20166	바시키르
+BSK_ADJ	06e28ce784d9	기계	claude-opus	바시키르령
 BSK_democracy	de5ff5aa32e0	가져옴	dc20166	바슈쿠르디스탄
-BSK_presidential_dictatorship	de5ff5aa32e0	가져옴	dc20166	바슈코르토스탄
+BSK_presidential_dictatorship	de5ff5aa32e0	기계	claude-opus	바슈쿠르디스탄
 BSK_proletarian_dictatorship	ae021b36cd62	가져옴	dc20166	바슈키르 소비에트 사회주의 공화국
 UDM	e1d63e5f498f	가져옴	dc20166	우드무르티야
-UDM_ADJ	4875481686f6	가져옴	dc20166	우드무르트
+UDM_ADJ	4875481686f6	기계	claude-opus	우드무르트령
 UDM_proletarian_dictatorship	280abdff9011	가져옴	dc20166	우드무르트 소비에트 사회주의 공화국
 MRD	2cdad7ba0960	가져옴	dc20166	모르도비야
-MRD_ADJ	4bf5a6d0fed3	가져옴	dc20166	모르도바
-MRD_proletarian_dictatorship	37ab526f7e77	가져옴	dc20166	모르도바 소비에트 사회주의 공화국
+MRD_ADJ	4bf5a6d0fed3	기계	claude-opus	모르도바령
+MRD_proletarian_dictatorship	37ab526f7e77	기계	claude-opus	모르드빈 소비에트 사회주의 공화국
 CHV	17b628114e5e	가져옴	dc20166	추바시야
-CHV_ADJ	e7681e388907	가져옴	dc20166	추바시
+CHV_ADJ	e7681e388907	기계	claude-opus	추바시령
 CHV_proletarian_dictatorship	83a7f80ef4a9	가져옴	dc20166	추바시 소비에트 사회주의 공화국
 KKA	1b5016111b43	가져옴	dc20166	하카시야
-KKA_ADJ	026a0e316857	가져옴	dc20166	하카스
+KKA_ADJ	026a0e316857	기계	claude-opus	하카스령
 KKA_proletarian_dictatorship	5d5a61cb4fbc	가져옴	dc20166	하카스 소비에트 사회주의 공화국
 KYK	edc17f9aa711	가져옴	dc20166	코랴키야
-KYK_ADJ	edc17f9aa711	가져옴	dc20166	코랴크
+KYK_ADJ	edc17f9aa711	기계	claude-opus	코랴크령
 KYA_proletarian_dictatorship	75755709cc27	가져옴	dc20166	코랴크 소비에트 사회주의 공화국
 KYK_democracy	1d13e2d895ee	가져옴	dc20166	코랴크 공화국
 KYK_presidential_dictatorship	1d13e2d895ee	가져옴	dc20166	코랴크 공화국
 PMY	2237b47bed0c	가져옴	dc20166	페르먀키야
-PMY_ADJ	9f41f7a370fe	가져옴	dc20166	페름령
+PMY_ADJ	9f41f7a370fe	기계	claude-opus	페르먀크령
 PRM	327a2b8cad2b	가져옴	dc20166	페름
 PRM_ADJ	dfb3a86ddb87	가져옴	dc20166	페름령
 PRM_proletarian_dictatorship	211c4d7decac	가져옴	dc20166	페름 소비에트 사회주의 공화국
@@ -678,10 +678,10 @@ CHU_presidential_dictatorship	90e1c6712b2a	가져옴	dc20166	추크치 공화국
 OKH	852bbf247ca3	가져옴	dc20166	오호츠크
 OKH_ADJ	29fd43abb48e	가져옴	dc20166	오호츠크령
 OKH_democracy	c73eac829977	가져옴	dc20166	오호츠크-에벤 공화국
-OKH_proletarian_dictatorship	8f7ed5eb0c80	가져옴	dc20166	오호츠크-에벤 소비에트 사회주의 공화국
-PMY_proletarian_dictatorship	f004f196d506	가져옴	dc20166	코미-페름 소비에트 사회주의 공화국
-PMY_democracy	1ba3bcb7e1e9	가져옴	dc20166	코미-페름 공화국
-PMY_presidential_dictatorship	1ba3bcb7e1e9	가져옴	dc20166	코미-페름 공화국
+OKH_proletarian_dictatorship	8f7ed5eb0c80	기계	claude-opus	오호츠키-에벤스키 소비에트 사회주의 공화국
+PMY_proletarian_dictatorship	f004f196d506	기계	claude-opus	코미-페르먀크 소비에트 사회주의 공화국
+PMY_democracy	1ba3bcb7e1e9	기계	claude-opus	코미-페르먀크 공화국
+PMY_presidential_dictatorship	1ba3bcb7e1e9	기계	claude-opus	코미-페르먀크 공화국
 SMA	8c2e71d85853	가져옴	dc20166	스몰란드
 SMA_ADJ	5929ab71da0b	가져옴	dc20166	스몰란드령
 SCI	781948594c72	가져옴	dc20166	실리
@@ -696,23 +696,23 @@ YAM_democracy	7cf978be538d	가져옴	dc20166	야말로네네츠 공화국
 YAM_presidential_dictatorship	7cf978be538d	가져옴	dc20166	야말로네네츠 공화국
 YAM_proletarian_dictatorship	7fd5e9d72963	가져옴	dc20166	야말로네네츠 소비에트 사회주의 공화국
 KBN	747bd9cefb31	가져옴	dc20166	쿠반
-KBN_ADJ	747bd9cefb31	가져옴	dc20166	쿠반
+KBN_ADJ	747bd9cefb31	기계	claude-opus	쿠반령
 DMS	d95d8bbc2345	가져옴	dc20166	디마사
 DMS_ADJ	8a29a7c71955	가져옴	dc20166	디마사령
 FUL	426b6f0f68d3	가져옴	dc20166	풀다
-FUL_ADJ	426b6f0f68d3	가져옴	dc20166	풀다
+FUL_ADJ	426b6f0f68d3	기계	claude-opus	풀다령
 SGL	ea6350b2f930	가져옴	dc20166	세미갈리아
 SGL_ADJ	2029c6c881ba	가져옴	dc20166	세미갈리아령
 IGL	5c015c31c501	가져옴	dc20166	이가라
-IGL_ADJ	5c015c31c501	가져옴	dc20166	이가라
+IGL_ADJ	5c015c31c501	기계	claude-opus	이갈라령
 KAK	80e51dd533e8	가져옴	dc20166	카르틀리
-KAK_ADJ	da8bb786ff40	가져옴	dc20166	카르틀리
+KAK_ADJ	da8bb786ff40	기계	claude-opus	카르틀리령
 KKH	8e53278b7f69	가져옴	dc20166	카헤티
-KKH_ADJ	8e53278b7f69	가져옴	dc20166	카헤티
-KBN_absolute_monarchy	d4698603df01	가져옴	dc20166	쿠바
-KBN_democracy	2c86fc3cd344	가져옴	dc20166	쿠바 인민 공화국
-KBN_presidential_dictatorship	2c86fc3cd344	가져옴	dc20166	쿠바 인민 공화국
-KBN_proletarian_dictatorship	62d02a0ce876	가져옴	dc20166	쿠바-흑해 소비에트 사회주의 공화국
+KKH_ADJ	8e53278b7f69	기계	claude-opus	카헤티령
+KBN_absolute_monarchy	d4698603df01	기계	claude-opus	쿠반 군단
+KBN_democracy	2c86fc3cd344	기계	claude-opus	쿠반 인민 공화국
+KBN_presidential_dictatorship	2c86fc3cd344	기계	claude-opus	쿠반 인민 공화국
+KBN_proletarian_dictatorship	62d02a0ce876	기계	claude-opus	쿠반-흑해 소비에트 사회주의 공화국
 ASC	2de8f87cb665	가져옴	dc20166	어센션
 ASC_ADJ	2e23e3af7da9	가져옴	dc20166	어센션령
 SHE	03bdca149f93	가져옴	dc20166	세인트헬레나
@@ -727,27 +727,27 @@ TVE_ADJ	7b15cfaa11b7	가져옴	dc20166	트베리령
 TVE_proletarian_dictatorship	26124cd8ae52	가져옴	dc20166	칼리닌 SSR
 MUS	408f956ec4f4	가져옴	dc20166	모스크바
 MUS_ADJ	3d20c0833ce5	가져옴	dc20166	모스크바령
-MUS_proletarian_dictatorship	a5bc47509c57	가져옴	dc20166	모스크바 SSR
+MUS_proletarian_dictatorship	a5bc47509c57	기계	claude-opus	모스크바 소비에트 사회주의 공화국
 SML	5a7439bf8e2f	가져옴	dc20166	스몰렌스크
 SML_ADJ	499d722bc9ac	가져옴	dc20166	스몰렌스크령
 SML_proletarian_dictatorship	0dc00766eff8	가져옴	dc20166	스몰렌스크 SSR
 YAR	b91139bf24cf	가져옴	dc20166	야로슬라블
-YAR_ADJ	a6d0a909236d	가져옴	dc20166	야로슬라블령
+YAR_ADJ	a6d0a909236d	기계	claude-opus	야로슬라프령
 YAR_proletarian_dictatorship	173777cf4f89	가져옴	dc20166	야로슬라블 SSR
 RYZ	00d57c02e217	가져옴	dc20166	랴잔
 RYZ_ADJ	e07519cdb38e	가져옴	dc20166	랴잔령
-RYZ_proletarian_dictatorship	3a21bfabf8f1	가져옴	dc20166	랴잔 SSR
+RYZ_proletarian_dictatorship	3a21bfabf8f1	기계	claude-opus	랴잔 소비에트 사회주의 공화국
 NZH	59977d915295	가져옴	dc20166	니즈니노브고로드
 NZH_ADJ	a7e19e34d162	가져옴	dc20166	니즈니노브고로드령
-NZH_proletarian_dictatorship	4147153fe1a6	가져옴	dc20166	고리키 SSR
+NZH_proletarian_dictatorship	4147153fe1a6	기계	claude-opus	고리키 소비에트 사회주의 공화국
 SNP	ab8f72e1312e	가져옴	dc20166	상트페테르부르크
 SNP_ADJ	19df622275f1	가져옴	dc20166	상트페테르부르크령
 SNP_proletarian_dictatorship	908f3dc070f7	가져옴	dc20166	페트로그라드 소비에트
 MNM	67adcdfaf34a	가져옴	dc20166	민마
-MNM_ADJ	11575ce34535	가져옴	dc20166	토르네달리아령
-MNM_proletarian_dictatorship	b6248d5846ea	가져옴	dc20166	토르네달리아 인민 공화국
+MNM_ADJ	11575ce34535	기계	claude-opus	토르네달렌령
+MNM_proletarian_dictatorship	b6248d5846ea	기계	claude-opus	토르네달 인민 공화국
 SVF	7a6365f8a06c	가져옴	dc20166	스벤스크핀란드
-SVF_ADJ	2001ad56d350	가져옴	dc20166	핀란드인령
+SVF_ADJ	2001ad56d350	기계	claude-opus	핀란드령
 RMA	da7705caa156	가져옴	dc20166	로마
 RMA_proletarian_dictatorship	19d89f1d6c49	기계	claude-opus	로마 인민 공화국
 RMA_absolute_monarchy	7107c667cc3c	기계	claude-opus	로마 왕국
@@ -758,19 +758,19 @@ RMA_absolute_empire	5d8460184de3	가져옴	dc20166	로마 제국
 RMA_semi_constitutional_empire	5d8460184de3	가져옴	dc20166	로마 제국
 RMA_constitutional_empire	5d8460184de3	가져옴	dc20166	로마 제국
 RMA_ADJ	396bd07890bc	가져옴	dc20166	로마령
-RMA_fascist_dictatorship	6ce1d4eeab30	가져옴	dc20166	대로마 국가
+RMA_fascist_dictatorship	6ce1d4eeab30	기계	claude-opus	대로마국
 RMA_presidential_dictatorship	6c791af3273a	기계	claude-opus	로마국
 RMA_theocracy	bf43890ccf0f	기계	claude-opus	신의 제국
 PLU	e5e0b68adfac	가져옴	dc20166	팔라우
 PLU_ADJ	1fa5b0646919	가져옴	dc20166	팔라우령
 CHM	72406f22fe14	가져옴	dc20166	차모로
-CHM_ADJ	72406f22fe14	가져옴	dc20166	차모로
+CHM_ADJ	72406f22fe14	기계	claude-opus	차모로령
 ELB	489bdfceaed1	가져옴	dc20166	엘바
 ELB_ADJ	bbb1508e82dc	가져옴	dc20166	엘바령
 PIE	9fde2b6c68a6	가져옴	dc20166	피에몬테
 PIE_ADJ	9ea1fd42aa3e	가져옴	dc20166	피에몬테령
 WAS	bbeee0ef619a	가져옴	dc20166	웨스트레일리아
-WAS_ADJ	2e475dd8b83f	가져옴	dc20166	서호주령
+WAS_ADJ	2e475dd8b83f	기계	claude-opus	웨스트랄리아령
 WAS_dominion	e8af2250055d	가져옴	dc20166	서오스트레일리아
 WAS_monarchy	e8af2250055d	가져옴	dc20166	서오스트레일리아
 VIC	df8cd538ba12	가져옴	dc20166	빅토리아
@@ -778,13 +778,13 @@ VIC_ADJ	4f6705d21182	가져옴	dc20166	빅토리아령
 TAS_dominion	b65885fb601d	가져옴	dc20166	밴디먼스랜드
 TAS_monarchy	b65885fb601d	가져옴	dc20166	밴디먼스랜드
 TAS	ef1772413e66	가져옴	dc20166	태즈메이니아
-TAS_ADJ	9aaa862d8028	가져옴	dc20166	태즈메이니아령
+TAS_ADJ	9aaa862d8028	기계	claude-opus	태즈먼령
 NSW	3b79bb875b81	가져옴	dc20166	뉴사우스웨일스
 NSW_ADJ	937ff979cd29	가져옴	dc20166	뉴사우스웨일스령
 NFK	fedb20736102	가져옴	dc20166	노퍽섬
 NFK_ADJ	acfbeb6ddcea	가져옴	dc20166	노퍽령
 SOA	daa0cbe0fef5	가져옴	dc20166	사우스오스트레일리아
-SOA_ADJ	9799c097f826	가져옴	dc20166	남호주령
+SOA_ADJ	9799c097f826	기계	claude-opus	남오스트레일리아령
 QEN	95a7a732eda7	가져옴	dc20166	퀸즐랜드
 QEN_ADJ	50f95289bf06	가져옴	dc20166	퀸즐랜드령
 CSC	ac4b31f4cf03	가져옴	dc20166	찬 산타 크루스
@@ -802,7 +802,7 @@ TYR_ADJ	0b27529ed8a0	가져옴	dc20166	티롤령
 STY	62c39e6bfd57	가져옴	dc20166	슈타이어마르크
 STY_ADJ	6e5805fc7f63	가져옴	dc20166	슈타이어마르크령
 NDO	263292b8d8a3	가져옴	dc20166	니더외스터라이히
-NDO_ADJ	36647d89d1a4	가져옴	dc20166	니더외스터라이히령
+NDO_ADJ	36647d89d1a4	기계	claude-opus	하부 오스트리아령
 OBO	88b2907998e9	가져옴	dc20166	오버외스터라이히
 OBO_ADJ	6b9d740e50de	가져옴	dc20166	상부 오스트리아령
 SAL	cbda9fb72503	가져옴	dc20166	잘츠부르크
@@ -818,17 +818,17 @@ SLA_ADJ	5fb265c5bff2	가져옴	dc20166	슬라보니아령
 DBR	41ce221dbd55	가져옴	dc20166	도브루자
 DBR_ADJ	b9c036fce6b8	가져옴	dc20166	도브루자령
 CHH	c505a9eeb430	가져옴	dc20166	치와와
-CHH_ADJ	b88f540098dc	가져옴	dc20166	차타버령
+CHH_ADJ	b88f540098dc	기계	claude-opus	치와와령
 IDF	e9a67d81936d	가져옴	dc20166	일드프랑스
 IDF_ADJ	7983603ad846	가져옴	dc20166	일드프랑스령
 IDF_proletarian_dictatorship	da734ba08706	가져옴	dc20166	파리 코뮌
-IDF_proletarian_dictatorship_ADJ	5725576e3f20	가져옴	dc20166	코뮌주의자
+IDF_proletarian_dictatorship_ADJ	5725576e3f20	기계	claude-opus	코뮌령
 GAS	9fa0085fae3f	가져옴	dc20166	가스코뉴
 GAS_ADJ	5613df87d667	가져옴	dc20166	가스코뉴령
 POI	d751d83dcae2	가져옴	dc20166	푸아투
 POI_ADJ	b1d3fcb0697a	가져옴	dc20166	푸아투령
 ORL	eff7bd48ce2e	가져옴	dc20166	오를레앙
-ORL_ADJ	da58b68ecf7b	가져옴	dc20166	오를레앙령
+ORL_ADJ	da58b68ecf7b	기계	claude-opus	오를레아네령
 BRR	790456c61a24	가져옴	dc20166	베리
 BRR_ADJ	21ee8843481c	가져옴	dc20166	베리령
 MNE	8dc02447c9ff	가져옴	dc20166	멘
@@ -840,15 +840,15 @@ LIM_ADJ	ef9cc191f403	가져옴	dc20166	리무쟁령
 AUV	6c5411ecdce8	가져옴	dc20166	오베르뉴
 AUV_ADJ	192ab95dbd44	가져옴	dc20166	오베르뉴령
 LYN	3941db16d462	가져옴	dc20166	리요네
-LYN_ADJ	f72265e652ee	가져옴	dc20166	리요네령
+LYN_ADJ	f72265e652ee	기계	claude-opus	리오네령
 LGD	bf2ef235eae8	가져옴	dc20166	랑그독
-LGD_ADJ	3b857b6e0583	가져옴	dc20166	랑그독령
+LGD_ADJ	3b857b6e0583	기계	claude-opus	랑그도크령
 STB	652925eb914d	가져옴	dc20166	생바르텔레미
 STB_ADJ	facf8a4972df	가져옴	dc20166	생바르텔레미령
 BOB	f7221d2007f4	가져옴	dc20166	부르보네
-BOB_ADJ	bbb429b862db	가져옴	dc20166	부르봉
+BOB_ADJ	bbb429b862db	기계	claude-opus	부르봉령
 FAC	79b6597834b7	가져옴	dc20166	프랑슈콩테
-FAC_ADJ	710194ade2a0	가져옴	dc20166	콩투아
+FAC_ADJ	710194ade2a0	기계	claude-opus	콩투아령
 CMP	3439d5767ca9	가져옴	dc20166	샹파뉴
 CMP_ADJ	bdaf70d09965	가져옴	dc20166	샹파뉴령
 MUL	e227484a5d2f	가져옴	dc20166	뮐루즈
@@ -856,17 +856,17 @@ MUL_ADJ	9d0037d0b70e	가져옴	dc20166	뮐루즈령
 HLL	62e78bb1a0c8	가져옴	dc20166	홀란트
 HLL_ADJ	aef52685c034	가져옴	dc20166	홀란트령
 GLD	59c3743ea31b	가져옴	dc20166	헬레르
-GLD_ADJ	05cb4f91d0c4	가져옴	dc20166	헬레르령
+GLD_ADJ	05cb4f91d0c4	기계	claude-opus	헬데를란트령
 ZEE	e1fd329b9514	가져옴	dc20166	젤란트
-ZEE_ADJ	b21c6be980c7	가져옴	dc20166	젤란트령
+ZEE_ADJ	b21c6be980c7	기계	claude-opus	제일란트령
 BBN	aa82e1268d38	가져옴	dc20166	브라반트
 BBN_ADJ	1d27403a5f9e	가져옴	dc20166	브라반트령
 DRE	5a3d5d40ef03	가져옴	dc20166	드렌터
 DRE_ADJ	88d8065770eb	가져옴	dc20166	드렌터령
 RMD	9ed4d91c5644	가져옴	dc20166	로망디
-RMD_ADJ	98b160b81e85	가져옴	dc20166	로망
+RMD_ADJ	98b160b81e85	기계	claude-opus	로망드령
 NOA	197ba90e3161	가져옴	dc20166	노던 준주
-NOA_ADJ	568d388c30e5	가져옴	dc20166	호주령
+NOA_ADJ	568d388c30e5	기계	claude-opus	오스트레일리아령
 RAE	6f619c541042	가져옴	dc20166	라이티아
 RAE_ADJ	6fefbd8c3ce2	가져옴	dc20166	라이티아령
 BNE	94fa2a5396a4	가져옴	dc20166	베른
@@ -885,7 +885,7 @@ VOR_ADJ	57e2e2e0fa9a	가져옴	dc20166	타르투령
 KAI	ede25e880117	가져옴	dc20166	카이누
 KAI_ADJ	ede25e880117	가져옴	dc20166	카이누령
 CNC	0bd728ef4259	가져옴	dc20166	코나트
-CNC_ADJ	e5881798158c	가져옴	dc20166	코나트령
+CNC_ADJ	e5881798158c	기계	claude-opus	코노트령
 MS2	e7a6ca6dd3b6	가져옴	dc20166	먼스터
 MS2_ADJ	b6ded768e132	가져옴	dc20166	먼스터령
 ULS	566382016e8e	가져옴	dc20166	얼스터
@@ -893,11 +893,11 @@ ULS_ADJ	b275baacc692	가져옴	dc20166	얼스터령
 LEI	556c0089b0d0	가져옴	dc20166	렌스터
 LEI_ADJ	3b7c7e9bbb3f	가져옴	dc20166	렌스터령
 LVL	6f086beef668	가져옴	dc20166	리플란트
-LVL_ADJ	dd87361d31e3	가져옴	dc20166	리플란트령
+LVL_ADJ	dd87361d31e3	기계	claude-opus	리브령
 AIB	12f7eae758bc	가져옴	dc20166	문순트
-AIB_ADJ	12f7eae758bc	가져옴	dc20166	문순트령
+AIB_ADJ	12f7eae758bc	기계	claude-opus	몬준트령
 GRP	cb8ffcc20a54	가져옴	dc20166	대폴란드
-GRP_ADJ	d4592e8cde27	가져옴	dc20166	폴란드령
+GRP_ADJ	d4592e8cde27	기계	claude-opus	대폴란드령
 KUJ	780ce824c383	가져옴	dc20166	쿠야비
 KUJ_ADJ	5dc3dd5704fb	가져옴	dc20166	쿠야비령
 LEP	20ccf469652c	가져옴	dc20166	소폴란드
@@ -913,7 +913,7 @@ VOL_ADJ	2e10e0900fd9	가져옴	dc20166	볼히니아령
 SMG	8caf0d511a3d	가져옴	dc20166	사모기티아
 SMG_ADJ	40d8531fc6f6	가져옴	dc20166	사모기티아령
 CRP	c4f200e51a66	가져옴	dc20166	카르파티아 루테니아
-CRP_ADJ	d36b2c6a08af	가져옴	dc20166	루테니아령
+CRP_ADJ	d36b2c6a08af	기계	claude-opus	카르파티아루테니아령
 LEM	ee3f80299b04	가져옴	dc20166	렘코
 LEM_ADJ	ee3f80299b04	가져옴	dc20166	렘코령
 STL	56bd439c6fd3	가져옴	dc20166	동주데텐란트
@@ -921,7 +921,7 @@ STL_ADJ	d49d1cdec457	가져옴	dc20166	동주데텐란트령
 WTL	bc2b3516bbad	가져옴	dc20166	주데텐란트
 WTL_ADJ	897b8600f191	가져옴	dc20166	주데텐란트령
 LFD	38e23d153fa5	가져옴	dc20166	알?드
-LFD_ADJ	281af4f5178a	가져옴	dc20166	알?드령
+LFD_ADJ	281af4f5178a	기계	claude-opus	알푈드령
 TRD	2788df5fa7dd	가져옴	dc20166	트란스다누비아
 TRD_ADJ	39f6b59bd8bc	가져옴	dc20166	트란스다누비아령
 MNS	33b70b3446ec	가져옴	dc20166	민스크
@@ -937,13 +937,13 @@ DZU_ADJ	d2bd84d7b16f	가져옴	dc20166	주키야령
 DZU_democracy	bb27c36bad4d	가져옴	dc20166	중앙 리투아니아
 DZU_democracy_ADJ	198141dac8b5	가져옴	dc20166	빌뉴스령
 AUK	e28896e3a54d	가져옴	dc20166	아우크슈타이티야
-AUK_ADJ	a2d1dd824fd8	가져옴	dc20166	아우크슈타이티야
+AUK_ADJ	a2d1dd824fd8	기계	claude-opus	아우크슈타이티야령
 KYV	da2e05414706	가져옴	dc20166	키예프
 KYV_ADJ	73e2669f45a2	가져옴	dc20166	키예프령
 SEV	8d87b89da4d3	가져옴	dc20166	세베리아
 SEV_ADJ	4a696e702fd4	가져옴	dc20166	세베리아령
 ZAP	522d79a401e3	가져옴	dc20166	자포리자
-ZAP_absolute_monarchy	4877480c5120	가져옴	dc20166	자포리자 호스트
+ZAP_absolute_monarchy	4877480c5120	기계	claude-opus	자포리자 군단
 ZAP_ADJ	8917afd7b1f2	가져옴	dc20166	자포리자령
 POE	5991938ef619	가져옴	dc20166	폴레시아
 POE_ADJ	ef6bfeae397a	가져옴	dc20166	폴레시아령
@@ -960,11 +960,11 @@ SNL_ADJ	11a699022b0f	가져옴	dc20166	세인트루시아령
 GND	dbf2a2da6458	가져옴	dc20166	그레나다
 GND_ADJ	703e99b8198e	가져옴	dc20166	그레나다령
 ANB	530670dca740	가져옴	dc20166	앤티가 바부다
-ANB_ADJ	6d7df3078c2e	가져옴	dc20166	앤티가 바부다령
+ANB_ADJ	6d7df3078c2e	기계	claude-opus	앤티가령
 LAZ	dc914f22f734	가져옴	dc20166	라지스탄
 LAZ_ADJ	e2c4164d142c	가져옴	dc20166	라즈령
 KNN	3ad2dd829664	가져옴	dc20166	세인트키츠 네비스
-KNN_ADJ	cff7980a61bc	가져옴	dc20166	세인트키츠 네비스령
+KNN_ADJ	cff7980a61bc	기계	claude-opus	세인트키츠령
 HUT	2a87ce7ba48f	가져옴	dc20166	후출
 HUT_ADJ	2a87ce7ba48f	가져옴	dc20166	후출령
 ALA_absolute_empire	c24e9f79c182	가져옴	dc20166	알라위 제국
@@ -991,7 +991,7 @@ BTM_ADJ	31d685880426	가져옴	dc20166	바투미령
 SCC	fc07fb5e7a17	가져옴	dc20166	메스헤티
 SCC_ADJ	2f05ad7b681f	가져옴	dc20166	메스헤티령
 SWB	f3483d94b0f6	가져옴	dc20166	시베르옌
-SWB_ADJ	f3483d94b0f6	가져옴	dc20166	시베르옌령
+SWB_ADJ	f3483d94b0f6	기계	claude-opus	시베베르옌령
 BJC	e7d5547e316c	가져옴	dc20166	바하칼리포르니아
 BJC_ADJ	214b5cbd0234	가져옴	dc20166	캘리포니아령
 VAR	926ca5d2661b	가져옴	dc20166	베름란드
@@ -999,12 +999,12 @@ VAR_ADJ	8e96e23f40ae	가져옴	dc20166	베름란드령
 EPR	74687e83344f	가져옴	dc20166	에피루스
 EPR_ADJ	733ee32593b9	가져옴	dc20166	에피루스령
 CBD	31357e08d189	가져옴	dc20166	코르도바
-CBD_absolute_monarchy	7394920a6d5c	가져옴	dc20166	누에바 안달루시아
-CBD_prussian_constitutionalism	7394920a6d5c	가져옴	dc20166	누에바 안달루시아
-CBD_hms_government	7394920a6d5c	가져옴	dc20166	누에바 안달루시아
-CBD_absolute_empire	7394920a6d5c	가져옴	dc20166	누에바 안달루시아
-CBD_semi_constitutional_empire	7394920a6d5c	가져옴	dc20166	누에바 안달루시아
-CBD_constitutional_empire	7394920a6d5c	가져옴	dc20166	누에바 안달루시아
+CBD_absolute_monarchy	7394920a6d5c	기계	claude-opus	신안달루시아
+CBD_prussian_constitutionalism	7394920a6d5c	기계	claude-opus	신안달루시아
+CBD_hms_government	7394920a6d5c	기계	claude-opus	신안달루시아
+CBD_absolute_empire	7394920a6d5c	기계	claude-opus	신안달루시아
+CBD_semi_constitutional_empire	7394920a6d5c	기계	claude-opus	신안달루시아
+CBD_constitutional_empire	7394920a6d5c	기계	claude-opus	신안달루시아
 CBD_ADJ	000184ee560e	가져옴	dc20166	코르도바령
 STF	eb982466958c	가져옴	dc20166	산타페
 STF_ADJ	f6dd126273fd	가져옴	dc20166	산타페령
@@ -1013,11 +1013,11 @@ CUY_ADJ	9d2e9a1c9dff	가져옴	dc20166	쿠요령
 TUC	8fce1ac4b9d4	가져옴	dc20166	투쿠만
 TUC_ADJ	82be704012f1	가져옴	dc20166	투쿠만령
 SLT	42805b15cc57	가져옴	dc20166	살타
-SLT_ADJ	54aaedef73e7	가져옴	dc20166	살탄령
+SLT_ADJ	54aaedef73e7	기계	claude-opus	살타령
 AKH	6c28ac27573f	가져옴	dc20166	아스트라한
 AKH_ADJ	811914c9a604	가져옴	dc20166	아스트라한령
 VLG	bcc9f6a63287	가져옴	dc20166	볼가
-VLG_ADJ	da91388c72d3	가져옴	dc20166	볼가령
+VLG_ADJ	da91388c72d3	기계	claude-opus	독일령
 NYM	20e9fc8268e2	가져옴	dc20166	마사이
 NYM_ADJ	20e9fc8268e2	가져옴	dc20166	마사이령
 SHO_absolute_monarchy	5cbdcb90c94f	가져옴	dc20166	마니카
@@ -1028,7 +1028,7 @@ SHO_prussian_constitutionalism	5cbdcb90c94f	가져옴	dc20166	마니카
 SHO_prussian_constitutionalism_ADJ	5cbdcb90c94f	가져옴	dc20166	마니카령
 SHO_semi_constitutional_empire	4df7cc848b2d	가져옴	dc20166	바트웨
 SHO_semi_constitutional_empire_ADJ	4df7cc848b2d	가져옴	dc20166	바트웨령
-SHO_hms_government	5cbdcb90c94f	가져옴	dc20166	마니카령
+SHO_hms_government	5cbdcb90c94f	기계	claude-opus	마니카
 SHO_hms_government_ADJ	5cbdcb90c94f	가져옴	dc20166	마니카령
 SHO_constitutional_empire	4df7cc848b2d	가져옴	dc20166	바트웨
 SHO_constitutional_empire_ADJ	4df7cc848b2d	가져옴	dc20166	바트웨령
@@ -1060,7 +1060,7 @@ PIRARAREQUEST	1dc2fa9fc96b	가져옴	dc20166	아마존과 에세키보 유역 �
 ITALYDECIDESPIRARA	9496d238771e	가져옴	dc20166	영국과 브라질이 피라라 지역의 분쟁에 대한 중재를 우리에게 요청했습니다. 이 분쟁은 아마존과 에세키보 유역 사이의 마우 강 주변 지역을 포함합니다. 이제 국경을 획정하는 것은 우리의 몫입니다.
 PROV2287	54eed00ba9c2	기계	claude-opus	하엔
 DINGWUQIHUANG	e77363766ffb	가져옴	dc20166	기근으로 인해 산시, 산시, 허난, 산둥 성에서 약 1천만 명이 사망했습니다. 이는 지난 200년간 기근으로 인한 사망자 중 가장 많은 수치이며, 막대한 경제적, 사회적 침체를 야기했습니다. 지역을 휩쓴 혼란으로 인해 아내와 딸을 인신매매로 팔아넘기는 일이 흔해졌습니다. 인신매매범들은 산시와 허난의 황무지에서 수천 명의 여성을 정기적으로 남쪽과 동쪽으로 끌고 가고 있습니다. 이번 기근은 쌀이 자라던 곳에 아편 농장이 들어서면서 주민들이 이용할 수 있는 쌀 생산량이 줄어든 데다, 엘니뇨로 인한 가뭄으로 작물까지 흉작이 겹치면서 발생했을 가능성이 큽니다. 돌 같은 마음을 가진 자라도 우리를 덮친 죽음 앞에 눈물을 흘리지 않을 수 없을 것입니다.
-XIN_theocracy	4a93c28ea0e1	가져옴	dc20166	아파크 호자
+XIN_theocracy	4a93c28ea0e1	기계	claude-opus	아파키호자
 Qihezhuo_Rebellion_title	5e5288733a66	가져옴	dc20166	카타 티아올레 자금 지원
 Qihezhuo_Rebellion_desc	2659ccd56431	가져옴	dc20166	§R악명 2 증가§! 1830년, 유수프 호자는 청나라로부터 야르칸드를 탈환하려 했으나 패배하여 톈산 산맥을 넘어 우리 영토로 도망쳐야 했습니다. 그의 반란은 그의 혈통이 주도한 이 지역의 긴 갈등의 마지막 고리였습니다. 그의 장남 이샨한 호자는 호자 가문의 대공을 뜻하는 '카타 티아올레'라는 칭호를 자처했습니다. 그는 이슬람을 위해 카슈가르를 탈환하려는 마지막 영광스러운 시도를 위해 병력을 모으고 있으나 자금이 부족합니다. 그의 성전을 지원하는 것은 비용이 많이 들겠지만, 신장 지역의 청나라 통치에 결정적인 타격을 줄 수 있을 것입니다.
 QIHEZHUOREBELLION	2545d0e1c400	가져옴	dc20166	코칸트 칸국의 지원을 받아, 1759년 우리가 신장에서 몰아냈던 호자 왕조의 후계자 카타 티아올레가 산맥을 넘어 침공하여 카슈가르 시를 점령했습니다. 호자 가문은 1830년 마지막 침공 이후 오랫동안 우리의 골칫거리였습니다. 이번 전장에서 그들을 결정적으로 격파한다면, 우리는 영원히 그들을 몰아낼 수 있을 것입니다.
@@ -1210,10 +1210,10 @@ hawaiian_constitution_1840_desc	b28a0ee126a7	가져옴	dc20166	우리 국가가 
 HAWAIIANDOLAR	ae70c0fe383d	가져옴	dc20166	지금까지 우리 인구는 경제 활동을 위해 주로 전통적인 교환 수단이나 외국 화폐에 의존해 왔습니다. 그러나 왕국은 최근 국왕의 얼굴이 새겨진 새로운 “하와이 달러” 주화를 발행했습니다.
 MEASLESNOO	819f053e23a4	가져옴	dc20166	유럽인들과 처음 접촉한 이후 식민지 질병이 풍토병이 되었지만, 홍역이 놀라운 속도로 섬 전체에 퍼져 주로 하와이 원주민들의 목숨을 앗아가고 있습니다. 이 참사는 농촌 생활을 파탄으로 몰아넣었으며, 농장주들이 죽거나 죽어가는 마을로부터 더 많은 토지를 획득할 수 있게 만들었습니다. \n시간이 지나면 전염병은 사라지겠지만, 지금 당장은 홍역이 하와이를 지배하고 있습니다.
 PLY	4bd06ba4fae5	가져옴	dc20166	폴리네시아
-PLY_ADJ	0842fa722196	가져옴	dc20166	폴리네시아의
+PLY_ADJ	0842fa722196	기계	claude-opus	폴리네시아령
 PLY_proletarian_dictatorship	c70c8ad31f01	가져옴	dc20166	폴리네시아 인민 공화국
 PLY_hms_government	fe20aa113915	가져옴	dc20166	폴리네시아 연합
-PLY_prussian_constitutionalism	fe20aa113915	가져옴	dc20166	폴리네시아 연방
+PLY_prussian_constitutionalism	fe20aa113915	기계	claude-opus	폴리네시아 연합
 PLY_absolute_monarchy	0f36ab2d10c6	가져옴	dc20166	폴리네시아 제국
 PLY_fascist	3642950c8418	가져옴	dc20166	오세아니아
 LATTERSAINTSHAWAII	8522c778d389	가져옴	dc20166	이상한 종교 운동이 하와이로 퍼졌습니다. 흔히 “몰몬”이라 불리는 예수 그리스도 후기 성도 교회의 선교사들이 우리 왕국에 정착했습니다. 그들은 기독교인이지만, 다른 개신교와는 다른 신념 때문에 큰 박해를 받아왔습니다. 그럼에도 불구하고 그들은 그들의 행동으로 어느 정도 찬사를 받기도 했습니다.
@@ -1765,19 +1765,19 @@ CERRODELAGLORIA	56692ac75d76	가져옴	dc20166	"차카부코에서 스페인 왕
 CERRODELAGLORIAOPT	7bc55cac73c0	가져옴	dc20166	영광이 끝없이 이어지기를!
 BERARQUESTION	350dc2ad2408	가져옴	dc20166	베라르 지구는 1804년 분할 조약에 따라 하이데라바드의 니잠에게 영구적으로 할양되었습니다. 과거 마라타 신디아 왕조가 보유했던 이 땅은 전쟁이 갑자기 중단되면서 풀려난 난폭한 요소들의 먹잇감이 되었습니다. 때때로 우리가 통제할 수 없는 군인 무리가 시골을 휩쓸며 마을을 약탈하고 공포에 떨게 합니다. 우리가 할 수 없는 질서 유지를 위해 이 골치 아픈 지구를 동인도 회사에 할양하자는 제안이 나왔습니다. 공식적으로는 여전히 니잠의 영토로 남겠지만, 영국이 전적으로 관리하게 될 것입니다.
 TRN_prov_gov_liberal	14bc6577fe08	가져옴	dc20166	포체프스트룸 공화국
-TRN_prov_gov_liberal_ADJ	8e5e20e81cd7	가져옴	dc20166	포체프스트룸인
+TRN_prov_gov_liberal_ADJ	8e5e20e81cd7	기계	claude-opus	포체프스트룸령
 TRN_prov_gov_conservative	41b49ef703c5	가져옴	dc20166	윈버그-포체프스트룸
-TRN_prov_gov_conservative_ADJ	9bfd178cd365	가져옴	dc20166	포체프스트룸-윈버그인
+TRN_prov_gov_conservative_ADJ	9bfd178cd365	기계	claude-opus	포체프스트룸-윈버그령
 ORA_prov_gov_liberal	c1492dc047d1	가져옴	dc20166	윈버그
-ORA_prov_gov_liberal_ADJ	a19ba21923da	가져옴	dc20166	윈버그인
-ORA_prov_gov_conservative	3187f379e2cb	가져옴	dc20166	보어인
-ORA_prov_gov_conservative_ADJ	6f7ef382d89b	가져옴	dc20166	보어인
+ORA_prov_gov_liberal_ADJ	a19ba21923da	기계	claude-opus	윈버그령
+ORA_prov_gov_conservative	3187f379e2cb	기계	claude-opus	포르트레커
+ORA_prov_gov_conservative_ADJ	6f7ef382d89b	기계	claude-opus	포르트레커령
 TSW_absolute_monarchy	84676a300312	가져옴	dc20166	바타와나
-TSW_absolute_monarchy_ADJ	84676a300312	가져옴	dc20166	바타와나
+TSW_absolute_monarchy_ADJ	84676a300312	기계	claude-opus	바타와나령
 TSW_prussian_constitutionalism	84676a300312	가져옴	dc20166	바타와나
-TSW_prussian_constitutionalism_ADJ	84676a300312	가져옴	dc20166	바타와나
+TSW_prussian_constitutionalism_ADJ	84676a300312	기계	claude-opus	바타와나령
 TSW_hms_government	84676a300312	가져옴	dc20166	바타와나
-TSW_hms_government_ADJ	84676a300312	가져옴	dc20166	바타와나
+TSW_hms_government_ADJ	84676a300312	기계	claude-opus	바타와나령
 TSW_absolute_empire	adc9e737f622	가져옴	dc20166	츠와나 제국
 TSW_semi_constitutional_empire	adc9e737f622	가져옴	dc20166	츠와나 제국
 TSW_constitutional_empire	adc9e737f622	가져옴	dc20166	츠와나 제국
@@ -1843,7 +1843,7 @@ homeland_gaza_title	fd5d675d68bf	가져옴	dc20166	서부 확보
 homeland_gaza_desc	3501116323f4	가져옴	dc20166	북쪽이 우리 통제하에 들어오고 포르투갈인들이 거의 괴멸된 지금, 서쪽으로 확장할 때가 왔습니다. 보어인들과 줄루족은 우리에게 거듭해서 많은 문제를 일으켰습니다. 우리의 안보를 보장하고 힘을 키우기 위해, 우리는 서부 국경 지대를 정복해야만 합니다.
 great_zimbabwe_title	a3c7168e8b55	가져옴	dc20166	그레이트 짐바브웨 주장
 great_zimbabwe_desc	09f9f37d2b79	가져옴	dc20166	철기 시대 후기에 우리는 오늘날까지 일부 남아 있는 그레이트 짐바브웨라는 위대한 도시를 건설했습니다. 그곳은 위대한 왕국의 왕궁이 있었던 곳이며, 따라서 우리 쇼나족의 조상 대대로 내려오는 수도입니다. 전설적인 뿌리로 돌아감으로써 우리는 과거의 영광을 되찾거나, 심지어 그 이상을 이룰 수도 있을 것입니다.
-ZBW_theocracy	474641f1cd0b	가져옴	dc20166	그레이트 짐바브웨
+ZBW_theocracy	474641f1cd0b	기계	claude-opus	그레이트짐바브웨
 REVOLUCION1893ARG	5c4e23a2f6be	가져옴	dc20166	아르헨티나 정부가 다시 한번 위기에 처했습니다. 공원 혁명 이후 불과 3년 만에, 시민 연합(Union Civica)의 구성원들이 폭력을 통해 국민 자치당(PAN)의 독재 통치를 전복하려 시도했습니다. 그러나 시민 연합의 지도자 바르톨로메 미트레가 곧 PAN과의 협력을 모색하면서 균열이 생겼고, 이로 인해 동료 시민 연합 지도자 레안드로 알렘이 급진 시민 연합(UCR)을 결성하게 되었습니다. 이 무장 세력들은 부에노스아이레스, 산타페, 투쿠만, 코리엔테스를 장악하고 PAN이 반복적으로 승리하는 부정 선거를 끝낼 것을 요구하고 있습니다. 그들은 진정으로 자유로운 민주주의를 희망합니다.
 REVOLUCION1905ARG	96c67d9be617	가져옴	dc20166	급진 시민 연합이 다시 한번 권력을 장악하고 자유 선거를 요구하고 있습니다. 그들은 이폴리토 이리고옌의 지도하에 봉기를 일으켜 부에노스아이레스, 캄포 데 마요, 바이아 블랑카, 멘도사, 코르도바, 산타페를 포위했습니다. 무장 세력들은 호세 피게로아 알코르타 부통령을 인질로 잡았으며, 전 대통령 훌리오 아르헨티노 로카에게도 같은 시도를 했습니다.
 VICTORYBLOODRIVERWHATNOW	91fa245c8cdf	가져옴	dc20166	줄루와의 장기적인 분쟁에 대한 우리의 개입 덕분에 나탈리아가 승리를 거두었습니다. 이제 남은 것은 우리가 트레커들이 그들만의 새로운 독립 국가를 세운 것으로 인정할지, 아니면 그들이 여전히 영국 왕실 아래에 있는 식민지 개척자일 뿐이라고 주장할지 결정하는 것뿐입니다.
@@ -1873,16 +1873,16 @@ harari	8f123b7ba694	가져옴	dc20166	아베샤
 PROV3663	e355ffa08404	가져옴	dc20166	탕산
 PROV3664	4dce44b1157e	가져옴	dc20166	장자커우
 PROV3665	569c0b0cf9ab	가져옴	dc20166	타웅두트
-FWI	ebb4328de92a	가져옴	dc20166	프랑스령 안틸레스
-FWI_ADJ	beb0a7758b2b	가져옴	dc20166	안틸레스
+FWI	ebb4328de92a	기계	claude-opus	프랑스령 앤틸리스
+FWI_ADJ	beb0a7758b2b	기계	claude-opus	앙티유령
 LUA_democracy	7998be8d446d	가져옴	dc20166	라오스
-LUA_democracy_ADJ	c1439807deac	가져옴	dc20166	라오스
+LUA_democracy_ADJ	c1439807deac	기계	claude-opus	라오스령
 LUA_absolute_empire	09eaec7c6fa9	가져옴	dc20166	란쌍
-LUA_absolute_empire_ADJ	09eaec7c6fa9	가져옴	dc20166	란쌍
+LUA_absolute_empire_ADJ	09eaec7c6fa9	기계	claude-opus	란쌍령
 LUA_semi_constitutional_empire	09eaec7c6fa9	가져옴	dc20166	란쌍
-LUA_semi_constitutional_empire_ADJ	09eaec7c6fa9	가져옴	dc20166	란쌍
+LUA_semi_constitutional_empire_ADJ	09eaec7c6fa9	기계	claude-opus	란쌍령
 LUA_constitutional_empire	09eaec7c6fa9	가져옴	dc20166	란쌍
-LUA_constitutional_empire_ADJ	09eaec7c6fa9	가져옴	dc20166	란쌍
+LUA_constitutional_empire_ADJ	09eaec7c6fa9	기계	claude-opus	란쌍령
 1840SPAINREV	d3bac6c1584c	가져옴	dc20166	두 달 전, 스페인의 양대 정당인 자유주의 성향의 진보당과 보수주의 성향의 온건당 사이의 관계가 에바리스토의 시의회 개혁안으로 인해 파탄 났습니다. 시의회의 자치권을 축소하고 마드리드에서 전원 임명하도록 하는 이 계획은 거대한 정치적 분열을 야기했습니다. 진보당은 1837년 헌법에 위배된다며 즉각 이 계획을 거부했습니다. 그러나 온건당 다수파에 의해 계획이 승인되자 진보당은 의회를 떠나 언론을 통해 온건당과 설전을 벌였습니다.\n최근 진보당은 카를로스 전쟁의 승리를 이끌며 정치권에 막대한 영향력을 행사하게 된 발도메로 에스파르테로 장군의 지원을 구했습니다. 에스파르테로는 진보당을 돕기로 합의하고 15일 전 바르셀로나 총사령부를 상대로 평화적인 쿠데타를 일으켰습니다. 오늘 스페인 전역에서 섭정 마리아 크리스티나의 퇴진을 요구하는 반란이 일어났습니다. 그녀는 오후 3시에 섭정직에서 물러났으며, 에스파르테로 장군이 이끄는 새 정부가 의회의 열쇠를 쥐게 될 것입니다.
 1843SPAINREV	e415acd2f31f	가져옴	dc20166	국민의 눈에 비친 에스파르테로의 정당성은 끝났습니다. 그의 통치에 반대하는 다양한 연합 세력이 그를 압박하여 코르테스 헤네랄레스를 해산하고 새로운 선거를 실시하게 했습니다. 선거가 완료되면 에스파르테로는 아직 성년이 되기까지 1년이 남은 스페인의 새로운 군주 이사벨 2세의 즉위를 위해 물러날 것으로 예상됩니다.
 ISABELIITHRONE	e6090ad7fc50	가져옴	dc20166	에스파르테로의 섭정직 축출을 마무리하기 위해, 코르테스 헤네랄레스는 이사벨 2세가 1년 일찍 성년이 되었음을 선언하고 스페인 역사상 최초의 여왕으로 즉위시켰습니다. 그녀의 즉위는 그녀의 아버지 페르난도 7세 국왕이 아들이 없더라도 왕조가 이어질 수 있도록 국본칙령을 발표한 결과입니다. 이 조치는 진보주의자, 자유주의자, 그리고 신흥 카를로스주의 운동 세력 사이에 긴장을 조성할 운명입니다. 다행히 군부의 지지는 쿠데타를 막기에 충분한 방파제가 되어주고 있습니다.
@@ -1943,13 +1943,13 @@ PROV3281	ca38461a3d6b	가져옴	dc20166	타르타르호
 PROV2033	f8311acd0d90	기계	claude-opus	분다
 PROV2024	ce40948fa264	기계	claude-opus	나뉴키
 EMC_absolute_empire	3ad32c531e66	가져옴	dc20166	마케도니아 제국
-EMC_absolute_empire_ADJ	b3fe571f349f	가져옴	dc20166	마케도니아의
+EMC_absolute_empire_ADJ	b3fe571f349f	기계	claude-opus	마케도니아령
 EMC_semi_constitutional_empire	3ad32c531e66	가져옴	dc20166	마케도니아 제국
-EMC_semi_constitutional_empire_ADJ	b3fe571f349f	가져옴	dc20166	마케도니아
+EMC_semi_constitutional_empire_ADJ	b3fe571f349f	기계	claude-opus	마케도니아령
 EMC_constitutional_empire	3ad32c531e66	가져옴	dc20166	마케도니아 제국
-EMC_constitutional_empire_ADJ	b3fe571f349f	가져옴	dc20166	마케도니아
+EMC_constitutional_empire_ADJ	b3fe571f349f	기계	claude-opus	마케도니아령
 EMC	663c7e513437	가져옴	dc20166	마케도니아
-EMC_ADJ	b3fe571f349f	가져옴	dc20166	마케도니아
+EMC_ADJ	b3fe571f349f	기계	claude-opus	마케도니아령
 CHIMBORAZOASCENT	e327f65354ad	가져옴	dc20166	에콰도르에서 가장 높은 산인 침보라소 산이 런던의 등반가이자 탐험가, 삽화가, 작가인 에드워드 윔퍼에 의해 정복되었습니다. 그는 1865년 마터호른을 최초로 등정한 것으로 가장 잘 알려져 있습니다. 그는 이탈리아 등반가 루이 카렐과 장-앙투안 카렐과 동행했습니다. 해발 6,263m에 달하는 이 등정은 유럽 등반가들이 도달한 가장 높은 지점을 기록했습니다. 17세기와 18세기에 이 산은 지구상에서 가장 높은 지점으로 여겨졌지만, 현재 우리는 히말라야에 아직 정복되지 않은 더 높은 봉우리들이 있다는 것을 알고 있습니다. 에드워드 윔퍼는 또한 양서류와 파충류를 수집하여 대영 박물관의 조지 앨버트 불렌저에게 전달했으며, 현재 전시 중입니다.
 fra_slavery_no_more_title	c005136e502b	가져옴	dc20166	프랑스 식민지의 노예제 폐지
 fra_slavery_no_more_desc	d2955c0ea097	가져옴	dc20166	해군 및 식민지 담당 차관이자 노예제 폐지의 확고하고 변함없는 옹호자인 빅토르 셸셰르의 주도로, 임시 정부는 노예제가 인간의 존엄성에 대한 공격이며, 인간의 자유 의지를 파괴하고 권리와 의무라는 자연적 원칙을 억압하는 행위이므로 “자유, 평등, 박애”라는 공화주의 원칙에 대한 명백한 위반이라는 포고령을 발표했습니다. 이에 따라 해당 포고령은 모든 프랑스 식민지와 영토에서 모든 형태의 노예제가 폐지되었음을 선언하며, 모든 프랑스 시민은 어떠한 방식으로든 이 관행에 참여하는 것이 금지되고, 모든 전 노예는 프랑스 시민의 지위를 부여받게 됩니다.
@@ -2349,8 +2349,8 @@ THOMASSTEVENSBIKE	160a5fd66a07	가져옴	dc20166	대담한 세계 일주 여행�
 THOMASSTEVENSBIKEOPT	f1ef521ad2d3	가져옴	dc20166	정말 감탄할 만한 업적입니다.
 NELLIEBLYCIRCUMNAVIGATION	87596b5c66e9	가져옴	dc20166	기록적인 72일 만에 세계 일주를 마친 용감한 저널리스트 넬리 블라이의 대담한 항해는 전 세계 사람들의 상상력을 사로잡았습니다. 그녀의 비범한 여정에 대한 소식이 우리 국가에 전해지면서, 대중은 여성도 전통적으로 남성의 직업이라 여겨지던 분야에서 남성 못지않게 능력을 발휘할 수 있다는 단순한 현실을 마주하게 되었습니다. 이는 사회의 성 역할에 대한 재평가를 불러올지도 모릅니다.
 NELLIEBLYCIRCUMNAVIGATIONOPT	e043d90dd637	가져옴	dc20166	놀라운 저널리즘적 업적입니다.
-BUL_reactionary	d27ad87651c6	가져옴	dc20166	국민당
-BUL_fascist	cee531114d99	가져옴	dc20166	파쇼당
+BUL_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
+BUL_fascist	cee531114d99	기계	claude-opus	파시스트파
 1927GULANGEARTHQUAKE	1589af582122	가져옴	dc20166	5월 22일, 극심한 지진이 간쑤성 중부를 강타하여 40,912명의 사망자와 수십만 마리의 가축이 폐사하고 지역의 넓은 범위가 파괴되었습니다. \n\n지진의 진앙은 북부 실크로드 인근의 농업 마을인 구랑 근처였으나, 지진은 700km 떨어진 곳에서도 느껴질 정도였습니다. 구랑에서 거의 유일하게 남아있는 것은 20m 길이의 성벽 일부와 몇 개의 장식된 아치형 문뿐이었습니다.
 1927GULANGEARTHQUAKEOPT	8fb6c1a7daec	가져옴	dc20166	끔찍하군요.
 1925SANTABARBARAEARTHQUAKE	2f6816d7f132	가져옴	dc20166	6월 29일, 캘리포니아 남부를 강타한 강력한 지진으로 13명이 사망하고 8,000,000달러의 재산 피해가 발생했습니다. \n\n지진은 오전 6시 44분에 발생했으며 진앙은 해안 도시인 샌타바버라였습니다. 샌타바버라의 대부분이 파괴되었으나, 세 명의 시민이 영웅적인 행동으로 마을의 가스와 전기를 차단하여 대형 화재를 막아 더 큰 재난을 예방했습니다.
@@ -2465,9 +2465,9 @@ pact_for_ashanti_desc	0e7ca3764474	가져옴	dc20166	우리 왕 콰쿠 두아 �
 EXCHANGEASHANTI	100de8fec14e	가져옴	dc20166	세콘디를 방문한 우리에게 아샨티의 왕 콰쿠 두아 파닌이 다음과 같은 교환을 제안했습니다. 아샨티 신병 1,000명을 1년 이내에 네덜란드령 동인도 군대에 입대시키는 대신 총기를 받는 것입니다. 수락하시겠습니까?
 invade_gonma_title	6ec3685e8f40	가져옴	dc20166	곤자 침공
 invade_gonma_desc	fd8039213def	가져옴	dc20166	§R악명 3 획득§! 우리 북쪽의 국가들은 수십 년 동안 반복적으로 국경 마을을 습격했으며, 우리를 자신들의 반항적인 속주라고 주장하고 있습니다. 이번 최신 습격을 계기로, 우리는 마침내 그들을 우리 통치 아래 굴복시킬 명분을 얻었습니다.
-KYR_radical_1	cf95bf98d5e3	가져옴	dc20166	타라키파르바르라르
+KYR_radical_1	cf95bf98d5e3	기계	claude-opus	진보파
 KAZ_radical_1	cf95bf98d5e3	가져옴	dc20166	타라키파르바르라르
-TKM_radical_1	cf95bf98d5e3	가져옴	dc20166	타라키파르바르라르
+TKM_radical_1	cf95bf98d5e3	기계	claude-opus	진보파
 kaffa_big_title	beadb82ab59a	가져옴	dc20166	대 카파 영유권 주장
 kaffa_big_desc	4fefc90b7356	가져옴	dc20166	우리 국가가 중앙집권화되었으니, 이제 지난 수 세기 동안 산발적으로 통제했으나 현재 우리 아래에 있는 더 큰 국가들에 의해 상실되었던 국경 지대에 대해 공식적으로 영유권을 주장할 수 있습니다. 카파여 영원하라!
 join_rabih_azzubayr_title	08ca1cbadbcd	가져옴	dc20166	라비흐 아즈 주바이르와 함께 제국 건설
@@ -3296,17 +3296,17 @@ NORMAL_WAR_PUPPET_NAME_JAP_CHO	ff9dfac9ad88	기계	claude-opus	$ORDER$조슈 원
 AAN_absolute_monarchy	b67b69ea8b10	기계	claude-opus	그라나다 토후국
 AAN_prussian_constitutionalism	b67b69ea8b10	기계	claude-opus	그라나다 토후국
 AAN_hms_government	b67b69ea8b10	기계	claude-opus	그라나다 토후국
-AAN_absolute_monarchy_ADJ	c67255ecf678	기계	claude-opus	그라나다
-AAN_prussian_constitutionalism_ADJ	c67255ecf678	기계	claude-opus	그라나다
-AAN_hms_government_ADJ	c67255ecf678	기계	claude-opus	그라나다
+AAN_absolute_monarchy_ADJ	c67255ecf678	기계	claude-opus	그라나다령
+AAN_prussian_constitutionalism_ADJ	c67255ecf678	기계	claude-opus	그라나다령
+AAN_hms_government_ADJ	c67255ecf678	기계	claude-opus	그라나다령
 RMA_radical_republic	05dd268ccad1	기계	claude-opus	로마 공화국
-RMA_conservative	df54c529b574	기계	claude-opus	옵티마테스
-RMA_liberal	85a16577538b	기계	claude-opus	포풀라레스
-RMA_reactionary	85d5c9da7cdd	기계	claude-opus	보니
-RMA_radical	f7c43c85b170	기계	claude-opus	리베라토레스
-RMA_socialist	2f6fe068842e	기계	claude-opus	프라트레스 그라키
-RMA_communist	877ab9f9549d	기계	claude-opus	팍티오 스파르타키
-RMA_fascist	b09355041083	기계	claude-opus	팍티오 파스키움
+RMA_conservative	df54c529b574	기계	claude-opus	벌족파
+RMA_liberal	85a16577538b	기계	claude-opus	민중파
+RMA_reactionary	85d5c9da7cdd	기계	claude-opus	선인파
+RMA_radical	f7c43c85b170	기계	claude-opus	해방파
+RMA_socialist	2f6fe068842e	기계	claude-opus	그라쿠스 형제파
+RMA_communist	877ab9f9549d	기계	claude-opus	스파르타쿠스파
+RMA_fascist	b09355041083	기계	claude-opus	파스케스파
 create_Andalus_title	3f399199cbd0	기계	claude-opus	알안달루스 만들기
 create_Andalus_desc	08e6866af945	기계	claude-opus	1492년, 그라나다가 함락되며 알안달루스는 역사 속으로 사라졌습니다. 그로부터 4세기가 넘게 흐른 지금, 마그레브는 우리의 것이 되었고 이베리아는 우리 손이 닿는 곳에 있습니다. 해협을 건너 코르도바로 돌아갑시다. 초승달이 다시 한번 반도를 비추게 하고, 수 세기에 걸친 망명을 끝냅시다.
 PROV3648	238bfb6502e0	기계	claude-opus	음콘도
@@ -3320,7 +3320,7 @@ FWI_hms_government	9e646da9d82a	기계	claude-opus	카리브 연방국
 FWI_absolute_empire	427b4437407d	기계	claude-opus	카리브 제국
 FWI_semi_constitutional_empire	427b4437407d	기계	claude-opus	카리브 제국
 FWI_constitutional_empire	427b4437407d	기계	claude-opus	카리브 제국
-FWI_proletarian_dictatorship	e33c1ddde4df	기계	claude-opus	카리브 도서 공화국 연방
+FWI_proletarian_dictatorship	e33c1ddde4df	기계	claude-opus	카리브 도서 공화국 연합
 FWI_radical_republic	4aee80e0f76c	기계	claude-opus	카리브 연합
 FWI_fascist_dictatorship	457122dea030	기계	claude-opus	카리브국
 PROV3671	7e68b9b6de8b	기계	claude-opus	그시르나우

@@ -9,12 +9,12 @@ NAF_absolute_monarchy	d94ad0cd7b8c	가져옴	dc20166	신아프리카 왕국
 NAF_prussian_constitutionalism	d94ad0cd7b8c	가져옴	dc20166	신아프리카 왕국
 NAF_hms_government	ffe04c4e07ac	가져옴	dc20166	신아프리카
 NAF_democracy	bfc67c7cf712	가져옴	dc20166	신아프리카 공화국
-NAF_conservative_99	45294c736b62	가져옴	dc20166	자유민 연합
-NAF_liberal_84	4165b944a083	가져옴	dc20166	신공화당
+NAF_conservative_99	45294c736b62	기계	claude-opus	자유민 동지회
+NAF_liberal_84	4165b944a083	기계	claude-opus	신공화파
 NAF_liberal_85	0d4d661878ee	가져옴	dc20166	평등당
-NAF_socialist_101	51fd41542c5a	가져옴	dc20166	국제 노예제 폐지론자
-NAF_reactionary_77	4f07ee0c55af	가져옴	dc20166	고립주의자
-NAF_radical_96	e2eaae883e9b	가져옴	dc20166	급진 공화당
+NAF_socialist_101	51fd41542c5a	기계	claude-opus	국제 노예제 폐지파
+NAF_reactionary_77	4f07ee0c55af	기계	claude-opus	고립주의파
+NAF_radical_96	e2eaae883e9b	기계	claude-opus	급진공화파
 NAF_socialist_100	dcd5a847b3f0	가져옴	dc20166	혁명 인민당
 NAF_fascist_81	2e307a732bbd	가져옴	dc20166	스토노당
 NAF_communist_89	6a56d9496446	가져옴	dc20166	40에이커당

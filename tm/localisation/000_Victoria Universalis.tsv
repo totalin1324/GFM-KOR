@@ -32,7 +32,7 @@ synthetic_nitrate_factory_desc	e8f286c619d0	가져옴	dc20166	하버-보슈법�
 haber_bosch_process	4d4a8f2d26fe	가져옴	dc20166	하버-보슈법
 haber_bosch_process_desc	e8f286c619d0	가져옴	dc20166	하버-보슈법은 인공 질소 고정 공정으로, 오늘날 암모니아를 생산하는 주요 산업 공정입니다. 이 공정은 고온 고압 하에서 금속 촉매를 사용하여 대기 중의 질소(N2)를 수소(H2)와 반응시켜 암모니아(NH3)로 전환합니다.
 PNJ	f54fc7f1a09c	가져옴	dc20166	펀자브
-PNJ_ADJ	feaafc60ba98	가져옴	dc20166	펀자브의
+PNJ_ADJ	feaafc60ba98	기계	claude-opus	펀자브령
 PRU_370	27105cc81614	가져옴	dc20166	슐레스비히
 PRU_546	165a35262cee	가져옴	dc20166	포메른
 MEC_544	8cd12526f5ac	가져옴	dc20166	홀슈타인

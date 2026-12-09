@@ -357,30 +357,30 @@ south_georgia_whaling_desc	b60d6e439ac6	가져옴	dc20166	북대서양과 남대
 TBS_radical	79fe25b9cc7f	가져옴	dc20166	급진파
 TBS_radical_1	90cf8a3ca976	가져옴	dc20166	협약파
 TBS_radical_2	79fe25b9cc7f	가져옴	dc20166	급진파
-TBS_communist	8c06faa39341	가져옴	dc20166	공산파
+TBS_communist	8c06faa39341	기계	claude-opus	공산주의파
 TBS_communist_1	4c04d1bf0cff	가져옴	dc20166	타바스코 공산당
 TBS_conservative	50e1c6631f93	가져옴	dc20166	보수당
 TBS_conservative_1	f7a5fbd24bb8	가져옴	dc20166	산타나파
 TBS_conservative_2	106c90e7c215	가져옴	dc20166	포르피리오 국가 회로
 TBS_conservative_3	d4e722f8887e	가져옴	dc20166	포르피리오파
 TBS_conservative_4	42dce2932ebb	가져옴	dc20166	중도파
-PNG_fascist	cee531114d99	가져옴	dc20166	파시스트 파벌
-TBS_fascist	9e08a7bdcb68	가져옴	dc20166	파시스트 파벌
+PNG_fascist	cee531114d99	기계	claude-opus	파시스트파
+TBS_fascist	9e08a7bdcb68	기계	claude-opus	파시스트파
 TBS_fascist_1	033f8d1e609c	가져옴	dc20166	타바스코 파시스트당
-TBS_fascist_2	b9e1e701d85f	가져옴	dc20166	타바스코 파시스트 혁명 행동
+TBS_fascist_2	b9e1e701d85f	기계	claude-opus	타바스코 혁명 행동
 TBS_liberal	c8ad97617f30	가져옴	dc20166	자유당
 TBS_liberal_1	8b3df3a2c4b4	가져옴	dc20166	진보 헌법당
-TBS_liberal_2	ee63887d6239	가져옴	dc20166	헌법주의자
+TBS_liberal_2	ee63887d6239	기계	claude-opus	입헌주의파
 TBS_liberal_3	61051f639ea7	가져옴	dc20166	반재선 국민당
-TBS_reactionary	d71640f50e36	가져옴	dc20166	제국주의자
-TBS_socialist	9011e1e1d656	가져옴	dc20166	사회주의 파벌
+TBS_reactionary	d71640f50e36	기계	claude-opus	제국주의파
+TBS_socialist	9011e1e1d656	기계	claude-opus	사회주의파
 TBS_socialist_1	7583d2ebd1e3	가져옴	dc20166	타바스코 자유당
 TBS_socialist_2	428a084ee295	가져옴	dc20166	헌법 자유당
 TBS_socialist_3	64cbf91ad6c2	가져옴	dc20166	타바스코 노동당
-TBS_socialist_4	bba3ebeebd4d	가져옴	dc20166	국가혁명당
+TBS_socialist_4	bba3ebeebd4d	기계	claude-opus	국가 혁명당
 TBS_absolute_monarchy	9244279d98fa	가져옴	dc20166	타바스코
 TBS_democracy	9244279d98fa	가져옴	dc20166	타바스코
-TBS_fascist_dictatorship	41dcd105f485	가져옴	dc20166	타바스코 국가
+TBS_fascist_dictatorship	41dcd105f485	기계	claude-opus	타바스코주
 TBS_hms_government	9244279d98fa	가져옴	dc20166	타바스코
 TBS_presidential_dictatorship	9244279d98fa	가져옴	dc20166	타바스코
 TBS_proletarian_dictatorship	622cbb0d06b9	가져옴	dc20166	타바스코 인민 공화국
@@ -394,8 +394,8 @@ BRB_dominion	93409af2f208	가져옴	dc20166	바베이도스
 BRB_hms_government	93409af2f208	가져옴	dc20166	바베이도스
 BRB_parliamentary_republic	93409af2f208	가져옴	dc20166	바베이도스
 BRB_radical	045cd5ae5747	가져옴	dc20166	급진파
-BRB_radical_2	bcdbea4c96d0	가져옴	dc20166	급진 자유주의자
-BRB_communist	ee775ac4e976	가져옴	dc20166	공산주의 파벌
+BRB_radical_2	bcdbea4c96d0	기계	claude-opus	급진 자유주의파
+BRB_communist	ee775ac4e976	기계	claude-opus	공산주의파
 BRB_communist_1	69a4285783f9	가져옴	dc20166	바베이도스 사회당
 BRB_communist_2	d2d453771d20	가져옴	dc20166	혁명 사회당
 BRB_communist_3	5e8390a6b5c4	가져옴	dc20166	반의회 공산주의 연맹
@@ -405,30 +405,30 @@ BRB_conservative_1	1aef6fc01e7f	가져옴	dc20166	보호주의 보수파
 BRB_conservative_2	bd5e9cfe14a8	가져옴	dc20166	자유 보수파
 BRB_conservative_3	1b8cad7ba605	가져옴	dc20166	보수당
 BRB_conservative_4	f865975a4fd0	가져옴	dc20166	자유 연합당
-BRB_conservative_5	75cd499a9c98	가져옴	dc20166	보수연합당
+BRB_conservative_5	75cd499a9c98	기계	claude-opus	보수 연합당
 BRB_conservative_6	09f800271a89	가져옴	dc20166	바베이도스 노동자 연맹
-BRB_fascist	c30991428c4d	가져옴	dc20166	파시스트 파벌
-BRB_fascist_1	192b532589d7	가져옴	dc20166	바베이도스 파시스트
+BRB_fascist	c30991428c4d	기계	claude-opus	파시스트파
+BRB_fascist_1	192b532589d7	기계	claude-opus	바베이도스 파시스트파
 BRB_fascist_2	3d1ffa3b24dd	가져옴	dc20166	바베이도스 파시스트 연합
 BRB_liberal	307e946b0be5	가져옴	dc20166	휘그당
 BRB_liberal_1	33ef387656cc	가져옴	dc20166	폐지 협회
 BRB_liberal_2	4094add99b13	가져옴	dc20166	차티스트
 BRB_liberal_3	7efc75de6d63	가져옴	dc20166	자유당
-BRB_liberal_5	a325c325c982	가져옴	dc20166	자유국민당
+BRB_liberal_5	a325c325c982	기계	claude-opus	자유 국민당
 BRB_reactionary	14fc19cf6561	가져옴	dc20166	토리당
-BRB_socialist	3c85981cceb7	가져옴	dc20166	사회주의 파벌
+BRB_socialist	3c85981cceb7	기계	claude-opus	사회주의파
 BRB_socialist_1	805cb20cf8fd	가져옴	dc20166	사회민주연맹
-BRB_socialist_2	12efecd3b02d	가져옴	dc20166	독립노동당
+BRB_socialist_2	12efecd3b02d	기계	claude-opus	독립 노동당
 BRB_socialist_3	1fae044a4750	가져옴	dc20166	노동당
 BRB_socialist_4	1822e330e966	가져옴	dc20166	사회주의노동당
 BRB_socialist_5	0281b1181c12	가져옴	dc20166	바베이도스 사회당
 BRB_socialist_6	6a6efd827805	가져옴	dc20166	국가사회당
 BRB_socialist_7	820b2e2b9c78	가져옴	dc20166	협동당
 NAN	a342026fdf4f	가져옴	dc20166	네덜란드령 안틸레스
-NAN_ADJ	c24559c9ef7d	가져옴	dc20166	안틸레스령
+NAN_ADJ	c24559c9ef7d	기계	claude-opus	네덜란드 앤틸리스령
 NAN_anarchist_1	b4c29595fffb	가져옴	dc20166	자유 연맹
-NAN_radical_1	1ed48d2645a4	가져옴	dc20166	자유지상주의자
-NAN_radical_2	774cb3d2da11	가져옴	dc20166	자유주의자 연맹
+NAN_radical_1	1ed48d2645a4	기계	claude-opus	자유지상주의파
+NAN_radical_2	774cb3d2da11	기계	claude-opus	자유 자유주의자 연맹
 NAN_radical_3	f5fb8535ddb7	가져옴	dc20166	농촌 연맹
 NAN_radical_4	840b1c591303	가져옴	dc20166	중산층당
 NAN_radical_5	405d03dadd80	가져옴	dc20166	납세자 연맹
@@ -436,13 +436,13 @@ NAN_radical_6	545fe22b3ba5	가져옴	dc20166	국가 긴축 연맹
 NAN_radical_7	740ae88d5687	가져옴	dc20166	도시와 농촌을 위한 중도당
 NAN_radical_8	8b4e308d4b83	가져옴	dc20166	국가 농민, 원예가 및 중산층당
 NAN_communist	40776c24fae9	가져옴	dc20166	홀란드 공산당
-NAN_communist_1	d13c34a430c9	가져옴	dc20166	공산주의자
+NAN_communist_1	d13c34a430c9	기계	claude-opus	공산주의파
 NAN_communist_2	3c5f07e2cd1d	가져옴	dc20166	사회민주당
 NAN_communist_3	c6a57a0d6a17	가져옴	dc20166	사회당
 NAN_communist_4	f94ed77a8b92	가져옴	dc20166	공산당
 NAN_communist_5	f136e6ccb6a9	가져옴	dc20166	독립사회당
 NAN_communist_6	a9e1b7da0bc2	가져옴	dc20166	혁명적 사회주의 노동자당
-NAN_conservative_1	82495dee41c5	가져옴	dc20166	보수주의자
+NAN_conservative_1	82495dee41c5	기계	claude-opus	보수파
 NAN_conservative_2	86a940548046	가져옴	dc20166	기독교 역사 유권자 연맹
 NAN_conservative_3	bfa7e516183b	가져옴	dc20166	자유 반혁명당
 NAN_conservative_4	b4b6f6b92b9b	가져옴	dc20166	프리슬란트 연맹
@@ -451,8 +451,8 @@ NAN_conservative_6	84eae48f7155	가져옴	dc20166	기독교 민주당
 NAN_conservative_7	618690fb494b	가져옴	dc20166	로마 가톨릭 일반 연맹
 NAN_conservative_8	ec6d4a4a0b8a	가져옴	dc20166	기독교 역사 연합
 NAN_conservative_9	e3b960b66476	가져옴	dc20166	로마 가톨릭 국가당
-NAN_fascist_1	b3ad812577c5	가져옴	dc20166	급진 민족주의자
-NAN_fascist_10	44dd5659b012	가져옴	dc20166	오라녜 파시스트
+NAN_fascist_1	b3ad812577c5	기계	claude-opus	급진 민족주의파
+NAN_fascist_10	44dd5659b012	기계	claude-opus	오라녜 파시스트파
 NAN_fascist_11	21b47248d173	가져옴	dc20166	검은 전선
 NAN_fascist_12	20a507646920	가져옴	dc20166	국가사회주의당
 NAN_fascist_2	f71ea127fdcd	가져옴	dc20166	현실주의자 연맹
@@ -463,18 +463,18 @@ NAN_fascist_6	8322aa863428	가져옴	dc20166	일반 파시스트 연맹
 NAN_fascist_7	531681acac97	가져옴	dc20166	프리슬란트 파시스트 전선
 NAN_fascist_8	d4f65198b23b	가져옴	dc20166	파시스트 연합
 NAN_fascist_9	8959da7711ee	가져옴	dc20166	파시스트 연맹
-NAN_liberal_1	5479e44f4cfe	가져옴	dc20166	자유주의자
+NAN_liberal_1	5479e44f4cfe	기계	claude-opus	자유주의파
 NAN_liberal_2	2307ae0b0dce	가져옴	dc20166	자유주의 연합
 NAN_liberal_3	f8ec480355eb	가져옴	dc20166	경제 연맹
 NAN_liberal_4	37323051e137	가져옴	dc20166	중립당
 NAN_liberal_5	0c4b8673f040	가져옴	dc20166	자유 연맹
 NAN_liberal_6	28c2933c2496	가져옴	dc20166	자유당
-NAN_reactionary_1	88487c93988f	가져옴	dc20166	오렌지파
+NAN_reactionary_1	88487c93988f	기계	claude-opus	오라녜파
 NAN_reactionary_2	bb334420070e	가져옴	dc20166	반혁명당
 NAN_reactionary_3	b0c8a1c2e7c5	가져옴	dc20166	개혁 개신교 국가당
 NAN_reactionary_4	eb0b0dc718c8	가져옴	dc20166	애국 연맹
 NAN_reactionary_5	8520d7750885	가져옴	dc20166	국가 회복 연맹
-NAN_socialist_1	0818e3b624a0	가져옴	dc20166	사회민주당
+NAN_socialist_1	0818e3b624a0	기계	claude-opus	사회민주주의파
 NAN_socialist_10	d91e387090c7	가져옴	dc20166	기독교민주연합
 NAN_socialist_11	5fbd33f21da9	가져옴	dc20166	가톨릭민주당
 NAN_socialist_2	86868f4c0c9e	가져옴	dc20166	사회민주연맹
@@ -490,7 +490,7 @@ BMD_ADJ	43a810fdbc74	가져옴	dc20166	버뮤다령
 BMD_colonial_company	059d5c3f11e4	가져옴	dc20166	버뮤다 제도
 BMD_radical	d4990125beb9	가져옴	dc20166	급진당
 BMD_dominion	059d5c3f11e4	가져옴	dc20166	버뮤다 제도
-BMD_communist	ee775ac4e976	가져옴	dc20166	공산주의 파벌
+BMD_communist	ee775ac4e976	기계	claude-opus	공산주의파
 BMD_communist_1	ee2a432d9c0c	가져옴	dc20166	버뮤다 사회당
 BMD_communist_2	d2d453771d20	가져옴	dc20166	혁명 사회당
 BMD_communist_3	5e8390a6b5c4	가져옴	dc20166	반의회 공산주의 연맹
@@ -502,8 +502,8 @@ BMD_conservative_3	1b8cad7ba605	가져옴	dc20166	보수당
 BMD_conservative_4	f865975a4fd0	가져옴	dc20166	자유 연합당
 BMD_conservative_5	75cd499a9c98	가져옴	dc20166	보수 연합당
 BMD_conservative_6	a860cefa0689	가져옴	dc20166	버뮤다 노동자 연맹
-BMD_fascist	c30991428c4d	가져옴	dc20166	파시스트 파벌
-BMD_fascist_1	559806bbf264	가져옴	dc20166	버뮤다 파시스트
+BMD_fascist	c30991428c4d	기계	claude-opus	파시스트파
+BMD_fascist_1	559806bbf264	기계	claude-opus	버뮤다 파시스트파
 BMD_fascist_2	44c0feb76e7f	가져옴	dc20166	버뮤다 파시스트 연합
 BMD_liberal	307e946b0be5	가져옴	dc20166	휘그당
 BMD_liberal_1	33ef387656cc	가져옴	dc20166	폐지 협회
@@ -511,8 +511,8 @@ BMD_liberal_2	4094add99b13	가져옴	dc20166	차티스트
 BMD_liberal_3	7efc75de6d63	가져옴	dc20166	자유당
 BMD_liberal_5	a325c325c982	가져옴	dc20166	자유 국민당
 BMD_reactionary	14fc19cf6561	가져옴	dc20166	토리당
-BMD_socialist	3c85981cceb7	가져옴	dc20166	사회주의 파벌
-BMD_socialist_1	805cb20cf8fd	가져옴	dc20166	사회민주주의 연맹
+BMD_socialist	3c85981cceb7	기계	claude-opus	사회주의파
+BMD_socialist_1	805cb20cf8fd	기계	claude-opus	사회민주연맹
 BMD_socialist_2	12efecd3b02d	가져옴	dc20166	독립 노동당
 BMD_socialist_3	1fae044a4750	가져옴	dc20166	노동당
 BMD_socialist_4	1822e330e966	가져옴	dc20166	사회주의 노동당
@@ -524,8 +524,8 @@ BHM_dominion	fcbd199668f6	가져옴	dc20166	바하마 연방
 BHM_hms_government	4ed0535a22b7	가져옴	dc20166	바하마
 BHM_parliamentary_republic	4ed0535a22b7	가져옴	dc20166	바하마
 BHM_radical	045cd5ae5747	가져옴	dc20166	급진파
-BHM_radical_2	bcdbea4c96d0	가져옴	dc20166	급진 자유주의자
-BHM_communist	ee775ac4e976	가져옴	dc20166	공산주의 파벌
+BHM_radical_2	bcdbea4c96d0	기계	claude-opus	급진 자유주의파
+BHM_communist	ee775ac4e976	기계	claude-opus	공산주의파
 BHM_communist_1	d33948d71321	가져옴	dc20166	바하마 사회당
 BHM_communist_2	d2d453771d20	가져옴	dc20166	혁명 사회당
 BHM_communist_3	5e8390a6b5c4	가져옴	dc20166	반의회 공산주의 연맹
@@ -537,17 +537,17 @@ BHM_conservative_3	1b8cad7ba605	가져옴	dc20166	보수당
 BHM_conservative_4	f865975a4fd0	가져옴	dc20166	자유 연합당
 BHM_conservative_5	75cd499a9c98	가져옴	dc20166	보수 연합당
 BHM_conservative_6	c81d43bd7043	가져옴	dc20166	바하마 노동자 연맹
-BHM_fascist	c30991428c4d	가져옴	dc20166	파시스트 파벌
-BHM_fascist_1	0ff06fa1b974	가져옴	dc20166	바하마 파시스트
+BHM_fascist	c30991428c4d	기계	claude-opus	파시스트파
+BHM_fascist_1	0ff06fa1b974	기계	claude-opus	바하마 파시스트파
 BHM_fascist_2	3de374e9496a	가져옴	dc20166	바하마 파시스트 연합
 BHM_liberal	307e946b0be5	가져옴	dc20166	휘그당
 BHM_liberal_1	33ef387656cc	가져옴	dc20166	폐지 협회
-BHM_liberal_2	4094add99b13	가져옴	dc20166	차티스트
+BHM_liberal_2	4094add99b13	기계	claude-opus	차티스트파
 BHM_liberal_3	7efc75de6d63	가져옴	dc20166	자유당
 BHM_liberal_5	a325c325c982	가져옴	dc20166	자유 국민당
 BHM_reactionary	14fc19cf6561	가져옴	dc20166	토리당
-BHM_socialist	3c85981cceb7	가져옴	dc20166	사회주의 파벌
-BHM_socialist_1	805cb20cf8fd	가져옴	dc20166	사회민주주의 연맹
+BHM_socialist	3c85981cceb7	기계	claude-opus	사회주의파
+BHM_socialist_1	805cb20cf8fd	기계	claude-opus	사회민주연맹
 BHM_socialist_2	12efecd3b02d	가져옴	dc20166	독립 노동당
 BHM_socialist_3	1fae044a4750	가져옴	dc20166	노동당
 BHM_socialist_4	1822e330e966	가져옴	dc20166	사회주의 노동당
@@ -560,22 +560,22 @@ ZAC_democracy	c41869a79c9e	가져옴	dc20166	사카테카스
 ZAC_radical	79fe25b9cc7f	가져옴	dc20166	급진파
 ZAC_radical_1	90cf8a3ca976	가져옴	dc20166	협약파
 ZAC_radical_2	79fe25b9cc7f	가져옴	dc20166	급진파
-ZAC_communist	89ef5795a813	가져옴	dc20166	공산파
+ZAC_communist	89ef5795a813	기계	claude-opus	공산주의파
 ZAC_communist_1	6c8cbbd202d4	가져옴	dc20166	사카테카스 공산당
 ZAC_conservative	50e1c6631f93	가져옴	dc20166	보수당
 ZAC_conservative_1	f7a5fbd24bb8	가져옴	dc20166	산타나파
-ZAC_conservative_2	106c90e7c215	가져옴	dc20166	포르피리오 국가 연합
-ZAC_conservative_3	d4e722f8887e	가져옴	dc20166	포르피리스타
+ZAC_conservative_2	106c90e7c215	기계	claude-opus	포르피리오 국가 회로
+ZAC_conservative_3	d4e722f8887e	기계	claude-opus	포르피리오파
 ZAC_conservative_4	42dce2932ebb	가져옴	dc20166	중도파
-ZAC_fascist	bad371b1fff2	가져옴	dc20166	파시스트 파벌
+ZAC_fascist	bad371b1fff2	기계	claude-opus	파시스트파
 ZAC_fascist_1	e9b9057df4bd	가져옴	dc20166	사카테카스 파시스트당
-ZAC_fascist_2	78e8123996af	가져옴	dc20166	사카테카스 혁명 행동당
+ZAC_fascist_2	78e8123996af	기계	claude-opus	사카테카스 혁명 행동
 ZAC_liberal	c8ad97617f30	가져옴	dc20166	자유당
 ZAC_liberal_1	8b3df3a2c4b4	가져옴	dc20166	진보 헌법당
-ZAC_liberal_2	ee63887d6239	가져옴	dc20166	헌법주의자
-ZAC_liberal_3	61051f639ea7	가져옴	dc20166	국가 반재선당
-ZAC_reactionary	d71640f50e36	가져옴	dc20166	제국주의자
-ZAC_socialist	9b0a2534f735	가져옴	dc20166	사회주의 파벌
+ZAC_liberal_2	ee63887d6239	기계	claude-opus	입헌주의파
+ZAC_liberal_3	61051f639ea7	기계	claude-opus	반재선 국민당
+ZAC_reactionary	d71640f50e36	기계	claude-opus	제국주의파
+ZAC_socialist	9b0a2534f735	기계	claude-opus	사회주의파
 ZAC_socialist_1	b3db2ee3defd	가져옴	dc20166	사카테카스 자유당
 ZAC_socialist_2	428a084ee295	가져옴	dc20166	헌법 자유당
 ZAC_socialist_3	f7d330749685	가져옴	dc20166	사카테카스 노동당
@@ -583,32 +583,32 @@ ZAC_socialist_4	bba3ebeebd4d	가져옴	dc20166	국가 혁명당
 STK	785a783f8bfb	가져옴	dc20166	스티킨
 STK_ADJ	785a783f8bfb	가져옴	dc20166	스티킨령
 STK_democracy	dd058f166aaf	가져옴	dc20166	스티킨 공화국
-STK_dominion	3527ef167da0	가져옴	dc20166	스티킨 연방
+STK_dominion	3527ef167da0	기계	claude-opus	스티킨 준주
 STK_anarcho_liberal	045cd5ae5747	가져옴	dc20166	급진파
-STK_communist	ee775ac4e976	가져옴	dc20166	공산주의 파벌
+STK_communist	ee775ac4e976	기계	claude-opus	공산주의파
 STK_communist_1	3523e18db218	가져옴	dc20166	스티킨 공산당
 STK_conservative	e6a1fe69db5b	가져옴	dc20166	허드슨 베이 회사
-STK_conservative_1	1f019cdabe72	가져옴	dc20166	회사원들
-STK_conservative_2	d544b4d61bee	가져옴	dc20166	보수주의자
+STK_conservative_1	1f019cdabe72	기계	claude-opus	회사파
+STK_conservative_2	d544b4d61bee	기계	claude-opus	보수파
 STK_conservative_3	f4a9924860c8	가져옴	dc20166	스티킨 자유보수당
 STK_conservative_4	895092b61574	가져옴	dc20166	스티킨 지방당
-STK_fascist	c30991428c4d	가져옴	dc20166	파시스트 파벌
+STK_fascist	c30991428c4d	기계	claude-opus	파시스트파
 STK_fascist_1	2db8e5baa168	가져옴	dc20166	스티킨 파시스트 연합
 STK_liberal	e6a1fe69db5b	가져옴	dc20166	허드슨 베이 회사
 STK_liberal_1	82c4d77438da	가져옴	dc20166	개혁파
-STK_liberal_2	011f2b581ca0	가져옴	dc20166	자유주의자
+STK_liberal_2	011f2b581ca0	기계	claude-opus	자유주의파
 STK_liberal_3	eb57cd30a583	가져옴	dc20166	스티킨 자유당
 STK_liberal_4	eb57cd30a583	가져옴	dc20166	스티킨 자유당
 STK_liberal_5	eb57cd30a583	가져옴	dc20166	스티킨 자유당
 STK_reactionary	e6a1fe69db5b	가져옴	dc20166	허드슨 베이 회사
-STK_reactionary_1	7b3c6008516a	가져옴	dc20166	블루 토리
+STK_reactionary_1	7b3c6008516a	기계	claude-opus	블루 토리파
 STK_socialist	3c85981cceb7	가져옴	dc20166	사회주의 파벌
 STK_socialist_1	40f58613490f	가져옴	dc20166	스티킨 사회당
 STK_socialist_2	12efecd3b02d	가져옴	dc20166	독립 노동당
 STK_socialist_3	ee8a714dcba1	가져옴	dc20166	병사-농부-노동자당
-STK_socialist_4	7c2012c0e1ce	가져옴	dc20166	협동조합 연방
+STK_socialist_4	7c2012c0e1ce	기계	claude-opus	협동 연방 연맹
 PEI	c5d072a967d7	가져옴	dc20166	프린스에드워드
-PEI_ADJ	2995c5ffe506	가져옴	dc20166	프린스에드워드령
+PEI_ADJ	2995c5ffe506	기계	claude-opus	프린스에드워드아일랜드령
 PEI_anarcho_liberal	045cd5ae5747	가져옴	dc20166	급진파
 PEI_communist	ee775ac4e976	가져옴	dc20166	공산주의 파벌
 PEI_communist_1	26ce5db46002	가져옴	dc20166	PEI 공산당
@@ -625,14 +625,14 @@ PEI_reactionary_1	7b3c6008516a	가져옴	dc20166	블루 토리당
 PEI_socialist	3c85981cceb7	가져옴	dc20166	사회주의 파벌
 PEI_socialist_1	57e6d6647c58	가져옴	dc20166	PEI 연합 농민당
 PEI_colonial_company	6d441fd45950	가져옴	dc20166	프린스에드워드아일랜드 식민지
-PEI_dominion	3d2dbe903c88	가져옴	dc20166	프린스 에드워드 아일랜드 자치령
+PEI_dominion	3d2dbe903c88	기계	claude-opus	프린스에드워드아일랜드 자치령
 PEI_hms_governmenr	c5d072a967d7	가져옴	dc20166	프린스 에드워드 아일랜드
 PEI_parliamentary_republic	c5d072a967d7	가져옴	dc20166	프린스 에드워드 아일랜드
-VAN_dominion	6853ea02ea71	가져옴	dc20166	밴쿠버 아일랜드 자치령
+VAN_dominion	6853ea02ea71	기계	claude-opus	밴쿠버아일랜드 자치령
 VAN_hms_governmenr	dde1a04b1e05	가져옴	dc20166	밴쿠버 아일랜드
 VAN_parliamentary_republic	dde1a04b1e05	가져옴	dc20166	밴쿠버 아일랜드
 VAN	dde1a04b1e05	가져옴	dc20166	밴쿠버
-VAN_ADJ	ec34b8374bb4	가져옴	dc20166	밴쿠버령
+VAN_ADJ	ec34b8374bb4	기계	claude-opus	밴쿠버섬령
 VAN_anarcho_liberal	045cd5ae5747	가져옴	dc20166	급진파
 VAN_communist	ee775ac4e976	가져옴	dc20166	공산주의 파벌
 VAN_communist_1	62088f64a362	가져옴	dc20166	밴쿠버 아일랜드 공산당
@@ -656,40 +656,40 @@ VAN_socialist_1	6a5fc03a4a69	가져옴	dc20166	밴쿠버섬 사회당
 VAN_socialist_2	12efecd3b02d	가져옴	dc20166	독립 노동당
 VAN_socialist_3	ee8a714dcba1	가져옴	dc20166	군인-농민-노동당
 VAN_socialist_4	7c2012c0e1ce	가져옴	dc20166	협동조합 연방
-NSC_radical	045cd5ae5747	가져옴	dc20166	급진주의자
-NSC_communist	ee775ac4e976	가져옴	dc20166	공산주의 파벌
+NSC_radical	045cd5ae5747	기계	claude-opus	급진파
+NSC_communist	ee775ac4e976	기계	claude-opus	공산주의파
 NSC_communist_1	b683187d63f6	가져옴	dc20166	노바스코샤 공산당
-NSC_conservative	d544b4d61bee	가져옴	dc20166	보수주의자
+NSC_conservative	d544b4d61bee	기계	claude-opus	보수파
 NSC_conservative_1	240c7e8796c9	가져옴	dc20166	연방당
 NSC_conservative_2	005f58cdf872	가져옴	dc20166	보수 협회
-NSC_fascist	c30991428c4d	가져옴	dc20166	파시스트 파벌
-NSC_liberal	82c4d77438da	가져옴	dc20166	개혁주의자
+NSC_fascist	c30991428c4d	기계	claude-opus	파시스트파
+NSC_liberal	82c4d77438da	기계	claude-opus	개혁파
 NSC_liberal_1	66e72dd82245	가져옴	dc20166	반연방당
-NSC_liberal_2	011f2b581ca0	가져옴	dc20166	자유주의자
+NSC_liberal_2	011f2b581ca0	기계	claude-opus	자유주의파
 NSC_liberal_3	f59d1d9ea2f8	가져옴	dc20166	노바스코샤 자유당
 NSC_reactionary	64fe1d665dd1	가져옴	dc20166	연합 제국 충성파
-NSC_reactionary_1	7b3c6008516a	가져옴	dc20166	블루 토리
-NSC_socialist	3c85981cceb7	가져옴	dc20166	사회주의 파벌
-NSC_socialist_1	3659f9ea98ca	가져옴	dc20166	노바스코샤 연합 농민당
+NSC_reactionary_1	7b3c6008516a	기계	claude-opus	블루 토리파
+NSC_socialist	3c85981cceb7	기계	claude-opus	사회주의파
+NSC_socialist_1	3659f9ea98ca	기계	claude-opus	노바스코샤 농민 연합
 NSC_ADJ	7b8a3ec90901	가져옴	dc20166	노바스코샤령
 NSC_colonial_company	8c8f2b117ebf	가져옴	dc20166	노바스코샤 식민지
 NSC_dominion	6956f2467a4d	가져옴	dc20166	노바스코샤 자치령
 NSC_hms_governmenr	59a057ae5ed0	가져옴	dc20166	노바스코샤
 NSC_parliamentary_republic	59a057ae5ed0	가져옴	dc20166	노바스코샤
-NBR_radical	045cd5ae5747	가져옴	dc20166	급진주의자
-NBR_communist	ee775ac4e976	가져옴	dc20166	공산주의 파벌
+NBR_radical	045cd5ae5747	기계	claude-opus	급진파
+NBR_communist	ee775ac4e976	기계	claude-opus	공산주의파
 NBR_communist_1	89991557ac15	가져옴	dc20166	뉴브런즈윅 공산당
-NBR_conservative	d544b4d61bee	가져옴	dc20166	보수주의자
+NBR_conservative	d544b4d61bee	기계	claude-opus	보수파
 NBR_conservative_1	240c7e8796c9	가져옴	dc20166	연합당
 NBR_conservative_2	840a05951e74	가져옴	dc20166	뉴브런즈윅 보수당
-NBR_fascist	c30991428c4d	가져옴	dc20166	파시스트 파벌
+NBR_fascist	c30991428c4d	기계	claude-opus	파시스트파
 NBR_liberal	c067c76387eb	가져옴	dc20166	개혁당
-NBR_liberal_1	66e72dd82245	가져옴	dc20166	반연합당
-NBR_liberal_2	011f2b581ca0	가져옴	dc20166	자유주의자
+NBR_liberal_1	66e72dd82245	기계	claude-opus	반연방당
+NBR_liberal_2	011f2b581ca0	기계	claude-opus	자유주의파
 NBR_liberal_3	f628022b5a3d	가져옴	dc20166	뉴브런즈윅 자유당 협회
 NBR_reactionary	64fe1d665dd1	가져옴	dc20166	연합 제국 충성파
-NBR_reactionary_1	7b3c6008516a	가져옴	dc20166	청색 보수당
-NBR_socialist	3c85981cceb7	가져옴	dc20166	사회주의 파벌
+NBR_reactionary_1	7b3c6008516a	기계	claude-opus	블루 토리파
+NBR_socialist	3c85981cceb7	기계	claude-opus	사회주의파
 NBR_socialist_1	a175e3676a94	가져옴	dc20166	뉴브런즈윅 연합 농민당
 NBR_ADJ	7892330a1499	가져옴	dc20166	뉴브런즈윅령
 NBR	33db135d2354	가져옴	dc20166	뉴브런즈윅
@@ -1043,15 +1043,15 @@ troll_pauil_desc	f32b0b61f2b7	가져옴	dc20166	우리의 남쪽 이웃인 바�
 RICKROLL	0accb0fed3bb	가져옴	dc20166	당신도 규칙을 알고 나도 알지. 내가 생각하는 건 완전한 헌신이야, 다른 누구에게서도 이런 건 얻지 못할걸. 내 기분이 어떤지 말해주고 싶어, 당신이 이해하게 만들어야겠어. \n\n절대 당신을 포기하지 않을 거야, 절대 당신을 실망시키지 않을 거야, 절대 도망쳐서 당신을 버리지 않을 거야.
 AUS_635	fc4d90eb3987	가져옴	dc20166	카르파텐란트
 HUR	1d46771b27e5	가져옴	dc20166	헝가리-루마니아
-HUR_ADJ	07feffee9c7c	가져옴	dc20166	헝가리-루마니아의
+HUR_ADJ	07feffee9c7c	기계	claude-opus	헝가리-루마니아령
 HUR_proletarian_dictatorship	04002d9a7cb4	가져옴	dc20166	카르파티아 인민 연합
-HUR_proletarian_dictatorship_ADJ	ac26c594524a	가져옴	dc20166	카르파티아
+HUR_proletarian_dictatorship_ADJ	ac26c594524a	기계	claude-opus	카르파티아령
 HUR_fascist_dictatorship	f633a6f66473	가져옴	dc20166	카르파티아
-HUR_fascist_dictatorship_ADJ	ac26c594524a	가져옴	dc20166	카르파티아
+HUR_fascist_dictatorship_ADJ	ac26c594524a	기계	claude-opus	카르파티아령
 HUR_presidential_dictatorship	f633a6f66473	가져옴	dc20166	카르파티아
-HUR_presidential_dictatorship_ADJ	ac26c594524a	가져옴	dc20166	카르파티아
+HUR_presidential_dictatorship_ADJ	ac26c594524a	기계	claude-opus	카르파티아령
 HUR_radical_republic	fa7a430f1ed3	가져옴	dc20166	카르파티아 공화국
-HUR_radical_republic_ADJ	ac26c594524a	가져옴	dc20166	카르파티아
+HUR_radical_republic_ADJ	ac26c594524a	기계	claude-opus	카르파티아령
 form_hungary_romania_romania_title	1256be0f8827	가져옴	dc20166	$YEAR$ 헝가리-루마니아 통합
 form_hungary_romania_romania_desc	73c4415862a8	가져옴	dc20166	헝가리와 루마니아의 민중은 생각보다 많은 공통점을 지니고 있습니다. 양국 모두 수 세기 동안 강대국이나 소국들 사이에서 분열되어 왔으며, 통합을 열망하고 있습니다. 또한 양국 모두 트란실바니아에 대한 영유권을 주장하고 있어 언제든 충돌이 발생할 수 있는 상황입니다. 함께하면 더 강해질 수 있는데, 왜 서로 싸워야 합니까?
 form_hungary_romania_hungary_title	1256be0f8827	가져옴	dc20166	$YEAR$ 헝가리-루마니아 통합
@@ -1061,7 +1061,7 @@ QCI_absolute_monarchy	d5fb0fabc232	가져옴	dc20166	퀸샬럿 제도
 QCI_prussian_constitutionalism	d5fb0fabc232	가져옴	dc20166	퀸샬럿 제도
 QCI_hms_government	d5fb0fabc232	가져옴	dc20166	퀸샬럿 제도
 QCI	7965e5870fd1	가져옴	dc20166	하이다 과이
-QCI_ADJ	f4bf4414e119	가져옴	dc20166	하이다
+QCI_ADJ	f4bf4414e119	기계	claude-opus	하이다령
 LILIENTHAL	e30b1d788800	가져옴	dc20166	"""비행하는 인간""으로 알려진 항공의 선구자 카를 빌헬름 오토 릴리엔탈은 글라이더를 이용해 성공적인 비행을 반복하며 이를 상세히 기록으로 남긴 최초의 인물입니다. 신문과 잡지들은 릴리엔탈이 활공하는 사진을 게재했고, 이는 비행 기계가 실용화될 수 있다는 대중과 과학계의 인식에 긍정적인 영향을 미쳤습니다. 1896년 8월 9일, 그의 글라이더가 실속하며 통제 불능 상태에 빠졌습니다. 약 15m 높이에서 추락한 그는 목뼈가 부러졌고 다음 날 사망했습니다. 그의 마지막 유언은 다음과 같습니다:"
 badische_soda_anilin_fabrik_desc	9eccefdc2c9e	가져옴	dc20166	바덴 주의 투자자인 프리드리히 엥겔호른이 합성 염료와 화학 제품을 생산할 '바덴 아닐린-소다 공장(Badische Anilin- und Soda Fabrik)' 설립을 제안했습니다. 그는 최첨단 기술을 활용해 성장하는 시장을 공략하고자 합니다. 만하임 출신인 엥겔호른은 1861년 시 의회를 위해 가스 공장과 가로등을 설치하여 도시를 현대화한 바 있습니다. 이 공장은 도시의 재생을 완성하고 향후 수년간 수천 명의 노동자에게 일자리를 보장할 것입니다.
 OPPAUEXPLOSION	15d338c00ce0	가져옴	dc20166	오늘 오전 7시 32분, 오파우의 BASF 공장에서 타워 사일로에 저장되어 있던 약 4,500톤의 황산암모늄과 질산암모늄 비료 혼합물이 폭발하여 560명 이상이 사망하고 마을에 거대한 구멍이 뚫렸으며 멀리 떨어진 주택들까지 파손되었습니다. 폭발로 생긴 분화구만 해도 가로 90m, 세로 125m, 깊이 19m에 달했습니다. 30km 떨어진 하이델베르크에서도 거리의 깨진 유리 파편들로 인해 교통이 마비되었고, 전차가 탈선했으며, 일부 지붕이 파괴되었습니다. 폭발음은 뮌헨까지 들릴 정도였습니다.
@@ -1092,15 +1092,15 @@ prov_gov_conservative	7d9c4c9580dd	가져옴	dc20166	임시 정부
 prov_gov_liberal	7d9c4c9580dd	가져옴	dc20166	임시 정부
 prov_gov_liberal_three	7d9c4c9580dd	가져옴	dc20166	임시 정부
 prov_gov_liberal_two	7d9c4c9580dd	가져옴	dc20166	임시 정부
-CLR_prov_gov_liberal	967063571d52	가져옴	dc20166	로스 수프레모스
-CLR_presidential_dictatorship	960dd1e0d1c4	가져옴	dc20166	로스 멜리스타스
+CLR_prov_gov_liberal	967063571d52	기계	claude-opus	수프레모스
+CLR_presidential_dictatorship	960dd1e0d1c4	기계	claude-opus	멜리스타스
 CLR_democracy	3e18bc563370	가져옴	dc20166	카우카 주권국
-CLR_radical_republic	d61b16b6b02b	가져옴	dc20166	급진 자유당
-CLR_prov_gov_conservative	740e81208afa	가져옴	dc20166	보수당
+CLR_radical_republic	d61b16b6b02b	기계	claude-opus	급진 자유파
+CLR_prov_gov_conservative	740e81208afa	기계	claude-opus	보수파
 SOV	cfc6224b5c5f	가져옴	dc20166	러시아 SFSR
-RUS_prov_gov_conservative	21060b802101	가져옴	dc20166	백군
+RUS_prov_gov_conservative	21060b802101	기계	claude-opus	백색 운동
 prov_gov_communist	b1cdd44ec48c	가져옴	dc20166	전러시아 소비에트 대회
-BOR_reactionary	90758f8d5d7b	가져옴	dc20166	울트라로얄리스트
+BOR_reactionary	90758f8d5d7b	기계	claude-opus	과격왕당파
 EVTNAME81350	d15be52c29c6	가져옴	dc20166	파살레앙 사건
 EVTDESC81350	aff384969074	가져옴	dc20166	마카오 총독 주앙 마리아 페레이라 두 아마랄이 중국인 거주민들에게 황실 관리가 아닌 포르투갈에 세금을 납부할 것을 요구하고, 이를 거부하는 관리들을 추방한 것에 대응하여 지역 관료들이 아마랄의 목에 현상금을 걸자 몇몇 중국인 노동자들에 의해 암살당했습니다. 양측 사이에 작은 교전이 발생하여 포르투갈인 1명 부상, 중국인 15명이 사망했습니다. 우리는 포르투갈에 사과하고 책임자를 체포하여 상황을 완화하거나, 이 사건을 마카오 침공의 구실로 삼을 수 있습니다.
 EVTOPTA81350	8eb1b43bc403	가져옴	dc20166	포르투갈에 사과하십시오.
@@ -1192,9 +1192,9 @@ VALPARAISOQUAKE	e7da7d94af07	가져옴	dc20166	오후 7시 55분, 대부분의 �
 zastava_arms_title	2464d463b042	가져옴	dc20166	자스타바 암스
 zastava_arms_desc	3f12fa4351aa	가져옴	dc20166	우리나라는 자체적으로 포병 무기를 생산할 능력이 부족하여 군대 보급을 강대국에 의존하고 있습니다. 따라서 우리 군을 위한 대포를 제조할 주조소를 설립해야 합니다. 크라구예바츠의 투자자들은 실업률을 낮추기 위해 현지에 주조소를 건설할 것을 제안하고 있습니다.
 AMAZONCIRCUMNAVIGATION	d96fb94fac03	가져옴	dc20166	호세 보테린 함장이 지휘하는 BAP 아마존호가 길고 험난한 항해를 마치고 카야오 항구로 귀환했습니다. 증기 엔진을 장착한 프리깃함이었으나 여러 차례 수리가 필요했고, 승무원들은 항해 거리의 대부분을 부실한 증기 엔진 대신 돛에 의존해야 했습니다. 엔진 수리와 폭풍 피해 복구를 위해 캘커타, 케이프타운, 런던에서 몇 주씩 정박하기도 했습니다. 이러한 어려움에도 불구하고 아마존호는 역사에 이름을 남겼습니다. 라틴 아메리카 선박 최초로 세계 일주에 성공한 것입니다.
-RGR_prov_gov_conservative	4e7a3216bd25	가져옴	dc20166	로스 크리스테로스
+RGR_prov_gov_conservative	4e7a3216bd25	기계	claude-opus	크리스테로스
 aborigine	ad68927d103e	가져옴	dc20166	아보리진
-KAZ_prov_gov_liberal	bb199ee31a1e	가져옴	dc20166	알라쉬 자치 정부
+KAZ_prov_gov_liberal	bb199ee31a1e	기계	claude-opus	알라시 자치 정부
 SNATCHBOUVET	2c6c53cce993	가져옴	dc20166	1739년 1월 1일 프랑스의 장 바티스트 샤를 부베 드 로지에가 남대서양 탐사 임무 중 처음 발견한 리버풀 섬은 1825년 스프라이틀리호의 선장 조지 노리스가 상륙하여 영국령임을 선포하고 이름을 붙였습니다. 이제 배신자 노르웨이인들이 이 섬을 차지하기 위해 원정대를 보냈습니다. 어떻게 대응해야 할까요?
 bouvet_island_title	a5a73832da51	가져옴	dc20166	부베 섬 합병
 bouvet_island_desc	fb6619f831fe	가져옴	dc20166	남대서양에 위치한 부베 섬은 세계에서 가장 외딴 섬입니다. 자연 항구가 없고 얼음과 눈으로 덮여 있지만, 수십만 마리의 물개가 서식하고 있어 사냥을 통해 수익을 올릴 수 있습니다. 주인이 없는 땅이 드문 오늘날, 다른 강대국이 차지하기 전에 우리가 먼저 점령해야 합니다.
@@ -1344,10 +1344,10 @@ NET_radical_republic	3c46fcd749b1	가져옴	dc20166	바타비아 공화국
 NET_radical_republic_ADJ	f2bb4022775d	가져옴	dc20166	바타비아령
 RHI_radical_republic	3defef134a3d	가져옴	dc20166	치스레니아 공화국
 RHI_radical_republic_ADJ	6afdaf8e5443	가져옴	dc20166	치스레니아령
-SAR_radical_republic	f545b65369e0	가져옴	dc20166	알프스 산맥 및 사르데냐 공화국
-SAR_radical_republic_ADJ	f29d3bf8945a	가져옴	dc20166	사르데냐령
-SVY_radical_republic	4a17669a65f6	가져옴	dc20166	알프스 산맥 공화국
-SVY_radical_republic_ADJ	9988305f8e8e	가져옴	dc20166	알프스령
+SAR_radical_republic	f545b65369e0	기계	claude-opus	수발피나 및 사르데냐 공화국
+SAR_radical_republic_ADJ	f29d3bf8945a	기계	claude-opus	수발피나-사르데냐령
+SVY_radical_republic	4a17669a65f6	기계	claude-opus	수발피나 공화국
+SVY_radical_republic_ADJ	9988305f8e8e	기계	claude-opus	수발피나령
 SIC_radical_republic	aad192f61590	가져옴	dc20166	파르테노페 공화국
 SIC_radical_republic_ADJ	319ecdfd994f	가져옴	dc20166	파르테노페령
 LOM_radical_republic	628b827efd63	가져옴	dc20166	트란스파다나 공화국

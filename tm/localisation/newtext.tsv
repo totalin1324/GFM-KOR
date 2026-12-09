@@ -71,11 +71,11 @@ TECH_FARM_SIZE	d77c3bec5318	가져옴	dc20166	농장 규모
 USA_absolute_monarchy_ADJ	ee70dc0a6c26	가져옴	dc20166	미국령
 USA_hms_government_ADJ	ee70dc0a6c26	가져옴	dc20166	미국령
 USA_proletarian_dictatorship_ADJ	ee70dc0a6c26	가져옴	dc20166	미국령
-ENG_proletarian_dictatorship	c146f1bf0627	가져옴	dc20166	노동자 커먼웰스
+ENG_proletarian_dictatorship	c146f1bf0627	기계	claude-opus	노동자 연방
 ENG_proletarian_dictatorship_ADJ	e0f542c9d0e7	가져옴	dc20166	영국령
 BOH_democracy_ADJ	eea467c6cfe0	가져옴	dc20166	체코령
-TUR_democracy	d7153e6702b4	가져옴	dc20166	튀르키예
-TUR_democracy_ADJ	ab650a1a4b8f	가져옴	dc20166	튀르키예령
+TUR_democracy	d7153e6702b4	기계	claude-opus	터키
+TUR_democracy_ADJ	ab650a1a4b8f	기계	claude-opus	터키령
 BAV_proletarian_dictatorship	f41575546339	가져옴	dc20166	바이에른 평의회 공화국
 RUS_proletarian_dictatorship_ADJ	42724976abf2	가져옴	dc20166	소비에트령
 NO_TECH_SELECTED	d5cc34361fff	가져옴	dc20166	 미선택
@@ -318,26 +318,26 @@ AZB	213598a7e922	가져옴	dc20166	아제르바이잔
 AZB_ADJ	68852895e057	가져옴	dc20166	아제르바이잔령
 AZB_fascist	dac134c35e43	가져옴	dc20166	국민전선
 AZB_socialist	d06e4924efdd	가져옴	dc20166	무슬림 사회민주당
-AZB_conservative	cec22df43963	가져옴	dc20166	이티하드
-AZB_liberal	cf181882362d	가져옴	dc20166	평등당
-AZB_communist	5bf166b2717a	가져옴	dc20166	볼셰비키
-AZB_reactionary	907f093abb52	가져옴	dc20166	국민당
+AZB_conservative	cec22df43963	기계	claude-opus	연합
+AZB_liberal	cf181882362d	기계	claude-opus	평등
+AZB_communist	5bf166b2717a	기계	claude-opus	볼셰비키당
+AZB_reactionary	907f093abb52	기계	claude-opus	민족주의당
 AZB_radical	862b58255c05	가져옴	dc20166	자유당
 IRQ	1aed9ecc6e1b	가져옴	dc20166	이라크
 IRQ_ADJ	c60ce4397aa2	가져옴	dc20166	이라크령
-IRQ_reactionary	7dc713bf394a	가져옴	dc20166	하심가 파벌
+IRQ_reactionary	7dc713bf394a	기계	claude-opus	하심파
 IRQ_socialist	15dcd5a7fbef	가져옴	dc20166	바트당
 IRQ_communist	e49e27ed322d	가져옴	dc20166	공산당
 IRQ_liberal	7efc75de6d63	가져옴	dc20166	자유당
 IRQ_radical	862b58255c05	가져옴	dc20166	자유당
 IRQ_conservative	1b8cad7ba605	가져옴	dc20166	보수당
-IRQ_fascist	b1b30d9e3cb6	가져옴	dc20166	통일당
+IRQ_fascist	b1b30d9e3cb6	기계	claude-opus	통합당
 MGL	f54da380bade	가져옴	dc20166	몽골
 MGL_ADJ	c3bdbab40a4b	가져옴	dc20166	몽골령
 MGL_socialist	86c45cd4b342	가져옴	dc20166	사회당
 MGL_communist	e49e27ed322d	가져옴	dc20166	공산당
 MGL_radical	862b58255c05	가져옴	dc20166	자유당
-MGL_fascist	b1b30d9e3cb6	가져옴	dc20166	통일당
+MGL_fascist	b1b30d9e3cb6	기계	claude-opus	통합당
 PHI	8067364d44f5	가져옴	dc20166	필리핀
 PHI_ADJ	3a68fe0740c5	가져옴	dc20166	필리핀령
 PHI_reactionary	e902380710f8	가져옴	dc20166	전통당
@@ -347,30 +347,30 @@ PHI_liberal	c8ad97617f30	가져옴	dc20166	자유당
 PHI_radical	672d2f4b0d2c	가져옴	dc20166	자유당
 PHI_conservative	5c99f4c05c5c	가져옴	dc20166	국민당
 PHI_fascist	11476bcebe08	가져옴	dc20166	파쇼당
-MCK_reactionary	dd8ebcad85f5	가져옴	dc20166	복고당
+MCK_reactionary	dd8ebcad85f5	기계	claude-opus	복고파
 MCK_socialist	531a673b8313	가져옴	dc20166	만주 사회당
 MCK_communist	ed9dba4cfb81	가져옴	dc20166	중국 공산당
 MCK_liberal	7efc75de6d63	가져옴	dc20166	자유당
 MCK_conservative	5100731fccf6	가져옴	dc20166	궁정파
-MCK_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+MCK_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 MCK_radical	3cde44f2eb1c	가져옴	dc20166	당선 가능성 낮은 후보
 CHI_1504	8a0ce48596eb	가져옴	dc20166	광서
 GXI_ADJ	731d9d185b20	가져옴	dc20166	광서령
-GXI_reactionary	81b98dedaf7f	가져옴	dc20166	육영정파
+GXI_reactionary	81b98dedaf7f	기계	claude-opus	영정파
 GXI_socialist	86c45cd4b342	가져옴	dc20166	사회당
 GXI_communist	ed9dba4cfb81	가져옴	dc20166	중국 공산당
 GXI_liberal	7efc75de6d63	가져옴	dc20166	자유당
-GXI_conservative	21ff6a02feb7	가져옴	dc20166	국민당
-GXI_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+GXI_conservative	21ff6a02feb7	기계	claude-opus	국민당파
+GXI_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 GXI_radical	862b58255c05	가져옴	dc20166	자유당
 CHI_1576	cefe47805993	가져옴	dc20166	산시
 SXI_ADJ	cefe47805993	가져옴	dc20166	산서령
-SXI_reactionary	8f5a267b1891	가져옴	dc20166	염석산파
+SXI_reactionary	8f5a267b1891	기계	claude-opus	석산파
 SXI_socialist	86c45cd4b342	가져옴	dc20166	사회당
 SXI_communist	ed9dba4cfb81	가져옴	dc20166	중국 공산당
 SXI_liberal	7efc75de6d63	가져옴	dc20166	자유당
-SXI_conservative	21ff6a02feb7	가져옴	dc20166	국민당
-SXI_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+SXI_conservative	21ff6a02feb7	기계	claude-opus	국민당파
+SXI_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 SXI_radical	862b58255c05	가져옴	dc20166	자유당
 REAL_DEMAND	4ff97e60cfd1	가져옴	dc20166	실수요: $VAL$
 YNN_ADJ	6f4509bb812e	가져옴	dc20166	운남령
@@ -378,17 +378,17 @@ YNN_reactionary	ee1976880350	가져옴	dc20166	채악파
 YNN_socialist	86c45cd4b342	가져옴	dc20166	사회당
 YNN_communist	ed9dba4cfb81	가져옴	dc20166	중국 공산당
 YNN_liberal	7efc75de6d63	가져옴	dc20166	자유당
-YNN_conservative	21ff6a02feb7	가져옴	dc20166	국민당
-YNN_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+YNN_conservative	21ff6a02feb7	기계	claude-opus	국민당파
+YNN_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 YNN_radical	862b58255c05	가져옴	dc20166	자유당
 CHI_1557	e83a27ce195d	가져옴	dc20166	청해
 CHI_2062	aee82978178e	가져옴	dc20166	영하
-XBI_reactionary	d817dcc99469	가져옴	dc20166	마씨일족
+XBI_reactionary	d817dcc99469	기계	claude-opus	마씨 가문
 XBI_socialist	86c45cd4b342	가져옴	dc20166	사회당
 XBI_communist	ed9dba4cfb81	가져옴	dc20166	중국 공산당
 XBI_liberal	7efc75de6d63	가져옴	dc20166	자유당
-XBI_conservative	21ff6a02feb7	가져옴	dc20166	국민당
-XBI_fascist	28a7aae505e1	가져옴	dc20166	파쇼당
+XBI_conservative	21ff6a02feb7	기계	claude-opus	국민당파
+XBI_fascist	28a7aae505e1	기계	claude-opus	파시스트당
 XBI_radical	862b58255c05	가져옴	dc20166	자유당
 XIN_reactionary	193cdd87decd	가져옴	dc20166	양증신파
 XIN_socialist	86c45cd4b342	가져옴	dc20166	사회당

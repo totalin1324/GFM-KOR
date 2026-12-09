@@ -4,9 +4,9 @@ AIN	6f4c53ee138d	가져옴	dc20166	아이누
 AIN_ADJ	6f4c53ee138d	가져옴	dc20166	아이누령
 AIN_absolute_monarchy	73ba7944fa13	가져옴	dc20166	아이누 모시르
 AIN_conservative	406caec4ec40	가져옴	dc20166	보수파
-AIN_liberal	3169cbbd4da8	가져옴	dc20166	개혁파
+AIN_liberal	3169cbbd4da8	기계	claude-opus	개혁주의파
 AIN_socialist	7860eda82ed6	가져옴	dc20166	진보파
-AIN_communist	ee775ac4e976	가져옴	dc20166	공산파
+AIN_communist	ee775ac4e976	기계	claude-opus	공산주의파
 AIN_reactionary	e6d0b462f685	가져옴	dc20166	민족주의파
 AIN_radical	38810439f65f	가져옴	dc20166	급진파
 AIN_fascist	f3c092f43edb	가져옴	dc20166	파시스트파
@@ -31,7 +31,7 @@ BRT_anarcho_liberal	57c861a8a398	가져옴	dc20166	급진당
 BSQ_anarcho_liberal	486240843ff8	가져옴	dc20166	아나키스트당
 CEQ	13e2748cad68	가져옴	dc20166	에콰도르 연합
 CEQ_proletarian_dictatorship	4da24b50a8c2	가져옴	dc20166	킬롬볼라
-CEQ_ADJ	97a27251100f	가져옴	dc20166	에콰도르령
+CEQ_ADJ	97a27251100f	기계	claude-opus	노르데스치누령
 CEQ_liberal	c8ad97617f30	가져옴	dc20166	자유당
 CEQ_conservative	50e1c6631f93	가져옴	dc20166	보수당
 CEQ_reactionary	b053f79782e4	가져옴	dc20166	카라무루당
@@ -75,17 +75,17 @@ ITA_anarcho_liberal	65226c13b85e	가져옴	dc20166	급진당
 JAM_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 JNG_anarcho_liberal	931779c7ff0d	가져옴	dc20166	아나키스트 파벌
 JOR_anarcho_liberal	233a85122357	가져옴	dc20166	알 아나르킬리베랄리
-KAZ_anarcho_liberal	2e7d99fcf253	가져옴	dc20166	자유지상주의자
+KAZ_anarcho_liberal	2e7d99fcf253	기계	claude-opus	자유지상주의파
 KER_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 KMK_anarcho_liberal	2e7d99fcf253	가져옴	dc20166	자유지상주의자
 KMT_anarcho_liberal	67b5d36ae713	가져옴	dc20166	공화당
 KRL_anarcho_liberal	663be947079f	가져옴	dc20166	활동적 저항당
-KRN_radical_republic	6111b3c1fec4	가져옴	dc20166	타밀 나두
+KRN_radical_republic	6111b3c1fec4	기계	claude-opus	타밀나두
 KRN_radical_republic_ADJ	86c2b6275f07	가져옴	dc20166	타밀령
 KRN_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진 파벌
 KRY_anarcho_liberal	2e7d99fcf253	가져옴	dc20166	자유지상주의자
 KWT	93295b0c76b9	가져옴	dc20166	쿠웨이트
-KWT_ADJ	048b78ad379d	가져옴	dc20166	쿠웨이트의
+KWT_ADJ	048b78ad379d	기계	claude-opus	쿠웨이트령
 KTI_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 KTI_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진 파벌
 KYR_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진파
@@ -97,7 +97,7 @@ LOM_anarcho_liberal	3eab2324d5cf	가져옴	dc20166	급진당
 LOS_anarcho_liberal	98c39cd77f17	가져옴	dc20166	급진당
 LSK_anarcho_liberal	67cdb99b61df	가져옴	dc20166	자유주의 경제학자
 LUZ_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
-LXA_ADJ	95aa71db7b3c	가져옴	dc20166	란상인
+LXA_ADJ	95aa71db7b3c	기계	claude-opus	란쌍령
 LXA_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진파
 MAH_conservative	d2d4d503eb4e	가져옴	dc20166	왕당파
 MCK_absolute_monarchy	4d57ddf29123	가져옴	dc20166	만주
@@ -114,7 +114,7 @@ NTA_anarcho_liberal	bcdbea4c96d0	가져옴	dc20166	급진 자유주의자
 OAX_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 OCC_anarcho_liberal	e12a7562858a	가져옴	dc20166	무정부주의당
 PAR_anarcho_liberal	3eab2324d5cf	가져옴	dc20166	급진당
-PBC_presidential_dictatorship	be891a026680	가져옴	dc20166	페루-볼리비아 연방
+PBC_presidential_dictatorship	be891a026680	기계	claude-opus	페루-볼리비아
 PBC_presidential_dictatorship_ADJ	b8b7f84cb6c7	가져옴	dc20166	페루-볼리비아령
 PLS_anarcho_liberal	233a85122357	가져옴	dc20166	무정부 자유주의자
 PHL_anarcho_liberal	672d2f4b0d2c	가져옴	dc20166	자유당
@@ -124,17 +124,17 @@ PNJ_prussian_constitutionalism	c47fac3aaf03	가져옴	dc20166	시크 제국
 PNJ_hms_government	c47fac3aaf03	가져옴	dc20166	시크 제국
 PNJ_absolute_monarchy_ADJ	9b483b3dfdf3	가져옴	dc20166	시크령
 PNJ_prussian_constitutionalism_ADJ	9b483b3dfdf3	가져옴	dc20166	시크령
-PNJ_hms_government_ADJ	9b483b3dfdf3	가져옴	dc20166	시크
+PNJ_hms_government_ADJ	9b483b3dfdf3	기계	claude-opus	시크령
 PRI_anarcho_liberal	31de438412b4	가져옴	dc20166	무정부주의당
 PTG_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진 파벌
 QLD_anarcho_liberal	bcdbea4c96d0	가져옴	dc20166	급진 자유주의자
 MEW_radical_republic	ba4ce17f5a0b	가져옴	dc20166	라자스탄
-MEW_radical_republic_ADJ	467b5ec5e854	가져옴	dc20166	라자스탄의
-MEW_fascist_dictatorship	ba4ce17f5a0b	가져옴	dc20166	메와르국
-MEW_fascist_dictatorship_ADJ	467b5ec5e854	가져옴	dc20166	라자스탄의
-MEW_proletarian_dictatorship	ba4ce17f5a0b	가져옴	dc20166	메와르 소비에트
-MEW_proletarian_dictatorship_ADJ	467b5ec5e854	가져옴	dc20166	라자스탄의
-RGR_fascist_dictatorship	be1d3ecfaba8	가져옴	dc20166	리오 브라보
+MEW_radical_republic_ADJ	467b5ec5e854	기계	claude-opus	라자스탄령
+MEW_fascist_dictatorship	ba4ce17f5a0b	기계	claude-opus	라자스탄
+MEW_fascist_dictatorship_ADJ	467b5ec5e854	기계	claude-opus	라자스탄령
+MEW_proletarian_dictatorship	ba4ce17f5a0b	기계	claude-opus	라자스탄
+MEW_proletarian_dictatorship_ADJ	467b5ec5e854	기계	claude-opus	라자스탄령
+RGR_fascist_dictatorship	be1d3ecfaba8	기계	claude-opus	리오브라보
 RGR_anarcho_liberal	e8bab9f23ee4	가져옴	dc20166	연방주의자당
 RGS_anarcho_liberal	18621bfb5a3d	가져옴	dc20166	해방당
 RHI_anarcho_liberal	d4bbeee357da	가져옴	dc20166	급진 노동자당
@@ -147,7 +147,7 @@ SIB_anarcho_liberal	045cd5ae5747	가져옴	dc20166	급진파
 SLS_anarcho_liberal	d4bbeee357da	가져옴	dc20166	급진 노동자당
 SMI_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 SNZ_radical_republic	99408fba9b02	가져옴	dc20166	남섬 공화국
-SNZ_radical_republic_ADJ	36d5a620c2df	가져옴	dc20166	남섬인
+SNZ_radical_republic_ADJ	36d5a620c2df	기계	claude-opus	남섬령
 SNZ_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 SON_anarcho_liberal	e8bab9f23ee4	가져옴	dc20166	연방주의자당
 SRI_absolute_monarchy	f0f5e095c438	가져옴	dc20166	실론
@@ -165,7 +165,7 @@ TAI_anarcho_liberal	d4990125beb9	가져옴	dc20166	급진당
 TAJ_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진 파벌
 TAR_anarcho_liberal	2e7d99fcf253	가져옴	dc20166	자유지상주의자들
 TAS_anarcho_liberal	bcdbea4c96d0	가져옴	dc20166	급진 자유주의자들
-TKM_hms_government	00599fdf69a7	가져옴	dc20166	튀르크메니스탄
+TKM_hms_government	00599fdf69a7	기계	claude-opus	살로르 연맹
 TKM_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진파
 TKS_anarcho_liberal	b94e0fd3e17b	가져옴	dc20166	급진파
 TNT_anarcho_liberal	862b58255c05	가져옴	dc20166	자유당

@@ -20,11 +20,11 @@ ANR_presidential_dictatorship	d8f5ca29a941	가져옴	dc20166	안데스 국가
 ANR_proletarian_dictatorship	ab6ef573375b	가져옴	dc20166	안데스 인민 연맹
 ANR_proletarian_dictatorship_ADJ	00ec9c0fcb64	가져옴	dc20166	안데스령
 ANR_fascist_dictatorship	95c23549bf84	가져옴	dc20166	안데스 성국
-ANR_radical_republic	93c3bd9459bb	가져옴	dc20166	안데스 연합 공화국
+ANR_radical_republic	93c3bd9459bb	기계	claude-opus	안데스 공화국 연합
 ANR_ADJ	00ec9c0fcb64	가져옴	dc20166	안데스령
-ATJ_colonial_company	0a4ecc7e7d10	가져옴	dc20166	아체
-ATJ_colonial_company_2	2dc9a7bb3fb6	가져옴	dc20166	낭그로 아체 다루살람
-ATJ_colonial_company_3	800badf4cfde	가져옴	dc20166	아체 술탄국
+ATJ_colonial_company	0a4ecc7e7d10	기계	claude-opus	아체 술탄국
+ATJ_colonial_company_2	2dc9a7bb3fb6	기계	claude-opus	낭그로아체다루살람
+ATJ_colonial_company_3	800badf4cfde	기계	claude-opus	수마트라 식민지
 ATJ_colonial_company_4	14386c1ab052	가져옴	dc20166	아체 직할 식민지
 FGC_absolute_monarchy	8357ae316ce3	가져옴	dc20166	콜롬비아 제국
 FGC_absolute_monarchy_ADJ	d2df7b5a376a	가져옴	dc20166	볼리바르령
@@ -33,10 +33,10 @@ FGC_prussian_constitutionalism_ADJ	d2df7b5a376a	가져옴	dc20166	볼리바르�
 FGC_hms_government	3455f095f732	가져옴	dc20166	콜롬비아 왕국
 FGC_hms_government_ADJ	d2df7b5a376a	가져옴	dc20166	볼리바르령
 FGC_democracy	07542fbf8ccb	가져옴	dc20166	콜롬비아 합중국
-FGC_presidential_dictatorship	9d55e548260b	가져옴	dc20166	그란 콜롬비아 연방
+FGC_presidential_dictatorship	9d55e548260b	기계	claude-opus	그란콜롬비아 연방
 FGC_proletarian_dictatorship	533054d67bba	가져옴	dc20166	볼리바르 사회주의 공화국 연맹
 FGC_proletarian_dictatorship_ADJ	d2df7b5a376a	가져옴	dc20166	볼리바르령
-FGC_fascist_dictatorship	d6bc33f9a40a	가져옴	dc20166	파트리아 그란데
+FGC_fascist_dictatorship	d6bc33f9a40a	기계	claude-opus	파트리아그란데
 FGC_radical_republic	8700a26e1175	가져옴	dc20166	콜롬비아 혁명군
 FGC_ADJ	04790fed22fa	가져옴	dc20166	히스패닉령
 FGC_conservative	1eba6869cc8f	가져옴	dc20166	온건당

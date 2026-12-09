@@ -144,13 +144,13 @@ TICKING_WARSCORE_FULFILL_TERRITORY_WG	b25bcced1f3f	가져옴	dc20166	§G전쟁�
 TICKING_WARSCORE_FULFILL_TERRITORY_ANY	5cc896410f38	가져옴	dc20166	§G피청구국 영토의 $MIN$% 이상을 점령했습니다.§W
 TICKING_WARSCORE_FULFILL_BATTLE	3833a407fd95	가져옴	dc20166	§G§G$BAT$§W번 이상의 전투를 통해 전쟁점수를 충족했습니다.§W
 CREATE_PROTECTORATE	bfca02486f4d	가져옴	dc20166	보호령 설립
-JAN	b6b237de15c9	가져옴	dc20166	얀마웬
-JAN_ADJ	b6b237de15c9	가져옴	dc20166	얀마웬
+JAN	b6b237de15c9	기계	claude-opus	얀마옌
+JAN_ADJ	b6b237de15c9	기계	claude-opus	얀마옌령
 JAN_liberal	eb387b9004b3	가져옴	dc20166	자유당
 JAN_conservative	7ba14ee15fdb	가져옴	dc20166	보수당
-JAN_socialist	e3aa3010bbfb	가져옴	dc20166	사회당
-JAN_communist	6b12ee4e1108	가져옴	dc20166	공산당
-JAN_fascist	922d99c70528	가져옴	dc20166	국민전선
+JAN_socialist	e3aa3010bbfb	기계	claude-opus	노동당
+JAN_communist	6b12ee4e1108	기계	claude-opus	공산주의파
+JAN_fascist	922d99c70528	기계	claude-opus	국민연합
 COUNTRYALERT_NO_Colonial	b9b5e64f5013	가져옴	dc20166	식민지가 평화롭습니다.
 COUNTRYALERT_NO_Crisis	f9b2f8a60f79	가져옴	dc20166	분쟁이 없습니다.
 COUNTRYALERT_Crisis	126429f20bfb	가져옴	dc20166	분쟁 강도: §Y$TEMPERATURE$§W
