@@ -1,0 +1,11 @@
+key	hash	status	source	ko
+44123:prov:1	e4f5af34eba8	기계	claude-opus	포틀랜드
+44123:prov:2	17ce9e261791	기계	claude-opus	베이커시티
+44123:prov:3	7baa01abf3d9	기계	claude-opus	클래머스폴스
+44123:prov:4	06de62b0f20b	기계	claude-opus	유진
+441255:prov:1	a04dcb758f46	기계	claude-opus	앨카이
+441255:prov:2	48f0bdc7c891	기계	claude-opus	밴쿠버
+441255:prov:3	0878401efc3b	기계	reuse	포트타운센드
+441256:prov:1	26bcaeae2550	기계	claude-opus	시애틀
+441256:prov:2	a2bc00c55e35	기계	claude-opus	듀앰스
+441256:prov:3	a04dcb758f46	기계	claude-opus	앨카이

@@ -1,0 +1,39 @@
+key	hash	status	source	ko
+global_setup:prov:1	5bdda331cf92	기계	claude-opus	아술
+global_setup:prov:2	e37a99e16fc5	기계	claude-opus	나오라우켄
+global_setup:prov:3	1a7ca66348e8	기계	reuse	지린
+global_setup:prov:4	3fbd87be1c27	기계	claude-opus	관두
+global_setup:prov:5	9ffa9d2ebcb7	기계	claude-opus	마스트리흐트
+global_setup:prov:6	f25cd78f54c2	기계	claude-opus	브뤼허
+global_setup:prov:7	205ea7868cf2	기계	claude-opus	헨트
+global_setup:prov:8	d8a371b3fa45	기계	claude-opus	안트베르펜
+global_setup:prov:9	af2156f49306	기계	reuse	하설트
+global_setup:prov:10	73a098820fcb	기계	claude-opus	뢰번
+global_setup:prov:11	2f867448c17d	기계	reuse	튀른하우트
+global_setup:state:1	d51552b6be51	기계	claude-opus	플란데런
+global_setup:prov:12	190d6b89ff6b	기계	claude-opus	도르니크
+global_setup:prov:13	3ae4a0e57fae	기계	reuse	베르겐
+global_setup:prov:14	fb7711c2a778	기계	claude-opus	나먼
+global_setup:prov:15	318b0a1ef425	기계	claude-opus	라위크
+global_setup:prov:16	bf6bae76ebcc	기계	claude-opus	아를런
+global_setup:prov:17	e486a39af0ad	기계	claude-opus	룩셈부르크
+global_setup:prov:18	83befc1f0666	기계	claude-opus	스완리버세틀먼트
+global_setup:state:2	fd8423677570	기계	claude-opus	스완리버콜로니
+global_setup:prov:19	71e7836d42bf	기계	reuse	와흐란
+global_setup:prov:20	5b6c5621758a	기계	reuse	알자자이르
+global_setup:prov:21	59bb79878d31	기계	claude-opus	엔나브
+global_setup:prov:22	7c08e6557bef	기계	claude-opus	브가예트
+global_setup:prov:23	18e83f1636e5	기계	claude-opus	보차벨로
+global_setup:prov:24	c12d8fabe690	기계	reuse	요크
+global_setup:prov:25	a95e02f3f4b8	기계	claude-opus	리오로호
+global_setup:prov:26	8993377762bc	기계	reuse	트리니다드
+global_setup:prov:27	2afa1544ea85	기계	claude-opus	산하비에르
+global_setup:state:3	98125dc77105	기계	reuse	텍사스
+global_setup:prov:28	4f985ef32ac4	기계	claude-opus	산사바
+global_setup:prov:29	f23c93bd1fd3	기계	reuse	산앙헬로
+global_setup:prov:30	6f040ccc3359	기계	claude-opus	말비나스 제도
+global_setup:prov:31	41c46ca729c4	기계	claude-opus	말비나스 제도 해안
+global_setup:prov:32	09a6b012de75	기계	claude-opus	말비나스해대지
+global_setup:prov:33	a69c549e4e54	기계	claude-opus	말비나스급사면
+global_setup:state:4	e0eb23d60a00	기계	claude-opus	보스나헤르세크
+global_setup:state:5	a4c6a9596428	기계	claude-opus	사르데냐 및 코르시카

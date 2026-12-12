@@ -1,0 +1,9 @@
+key	hash	status	source	ko
+build_teresina:prov:1	a283d4b376e7	기계	claude-opus	테레지나
+build_belo_horizonte:prov:1	306da4d07a1b	기계	claude-opus	벨루오리존치
+brazilian_rubber_boom:prov:1	e77bf5b7cacb	기계	reuse	캄푸그란지
+brazilian_rubber_boom:prov:2	1aa787982a0e	기계	claude-opus	보카두아크리
+brazilian_rubber_boom:prov:3	cf422591d168	기계	claude-opus	에이루네페
+brazilian_rubber_boom:prov:4	83e0c0c22362	기계	claude-opus	포르투벨류
+brazilian_rubber_boom:prov:5	e6ad609b360d	기계	claude-opus	보아비스타
+puerto_suarez:prov:1	8d7dc4a80daf	기계	claude-opus	푸에르토수아레스

@@ -238,7 +238,7 @@ TIP_KICK	46b1ddb629e9	가져옴	dc20166	플레이어를 킥
 TIP_BAN	27df3952341b	가져옴	dc20166	플레이어를 금시시켜 이 세션으로부터 추방합니다
 PLAYER_KICKED	3600a23d5148	가져옴	dc20166	$NAME$(은)는 호스트로부터 추방되었습니다.
 PLAYER_BANNED	cd8796d7824b	가져옴	dc20166	$NAME$(은)는 호스트로부터 금지당했습니다.
-YOUKICKED	49ebe4359b72	가져옴	dc20166	당신은, 당신의 행동떄문에 호스트로부터 추방 되었습니다!
+YOUKICKED	49ebe4359b72	검수	dc20166	당신은, 당신의 행동때문에 호스트로부터 추방 되었습니다!
 BAD_VERSION	3777fd6fc383	가져옴	dc20166	호스트가 다른 버젼을 사용하고 있습니다!
 JOINED_CHANNEL	085a54b4fab0	가져옴	dc20166	채널$CHAN$에 참가합니다.
 USER_JOINED_CHANNEL	b3f170f885b0	가져옴	dc20166	$NAME$(이)가 채널에 참가.
@@ -2852,7 +2852,7 @@ EVTDESC130	69da6179d4af	가져옴	dc20166	극심한 알콜중독에 동반되는
 EVTOPTA130	eaa7641fc9db	가져옴	dc20166	주점을 폐쇄해라!
 EVTOPTB130	414b8490ddcd	가져옴	dc20166	이번엔 넘어가자
 EVTNAME140	de00b13159d3	가져옴	dc20166	음주반대 데모
-EVTDESC140	bfdd99cd1779	가져옴	dc20166	금주동맹 회원들이 오늘 $PROVINCENAME$ 지역의 한 술집에서 지나친 음주가 가정파괴, 결혼파탄, 기물파손 밎 $STATENAME$에서 발생하는 각종 문제들을 일으키는 원흉이라며 금주 데모를 했습니다. 집회 참가자들은 주점 폐쇄를 요구했지만 경찰의 만류로 데모 참가자들이 자력으로 주점을 파괴하는 데에는 이르지 않았습니다.
+EVTDESC140	bfdd99cd1779	검수	dc20166	금주동맹 회원들이 오늘 $PROVINCENAME$ 지역의 한 술집에서 지나친 음주가 가정파괴, 결혼파탄, 기물파손 및 $STATENAME$에서 발생하는 각종 문제들을 일으키는 원흉이라며 금주 데모를 했습니다. 집회 참가자들은 주점 폐쇄를 요구했지만 경찰의 만류로 데모 참가자들이 자력으로 주점을 파괴하는 데에는 이르지 않았습니다.
 EVTOPTA140	82545a2e4fa5	가져옴	dc20166	술집을 폐쇄해라
 EVTOPTB140	a3500d0811d0	가져옴	dc20166	마시고 싶은 사람은 놔둬
 EVTNAME150	9a2ab0f991fb	가져옴	dc20166	종교 근본주의
@@ -2943,7 +2943,7 @@ EVTNAME1210	2600e3a2bf51	가져옴	dc20166	폭력단 - 문제해결
 EVTDESC1210	3bef8d1e6d2c	가져옴	dc20166	치안 예산이 추가되면서 폭력단간 충돌에 대응하는 역량이 강화되었습니다.
 EVTOPTA1210	61dedcf053ff	가져옴	dc20166	좋아
 EVTNAME1211	5d8cac3d1da9	가져옴	dc20166	불법사업 - 문제해결
-EVTDESC1211	6f9f6d3b4793	가져옴	dc20166	치안 예산이 추가되면서 정부의 통제력이 강화되고 범죄율이 낮아졌습니다. 사업가들이 사리사욕에만 신경쓰지 않기 떄문에 체제 전복 위험이 현저히 줄었습니다.
+EVTDESC1211	6f9f6d3b4793	검수	dc20166	치안 예산이 추가되면서 정부의 통제력이 강화되고 범죄율이 낮아졌습니다. 사업가들이 사리사욕에만 신경쓰지 않기 때문에 체제 전복 위험이 현저히 줄었습니다.
 EVTOPTA1211	61dedcf053ff	가져옴	dc20166	좋아
 EVTNAME1212	911231cfdd18	가져옴	dc20166	파벌 정책 - 문제해결
 EVTDESC1212	23dfcf2d97f1	가져옴	dc20166	범죄 퇴치에 더 많은 자금을 투자함으로써 정치 기계에 대응할 수 있는 능력이 향상되었습니다. 정치 기계란 본질적으로 정치인들이 자신의 영향력을 이용해 주로 소수 집단을 매수하는 행위를 말합니다. 이 체제 내에서는 정부 일자리 임명을 뇌물 수단으로 사용하는 것이 일반적이었습니다.
@@ -3070,7 +3070,7 @@ EVTOPTA3201	33e4ba4ab9ce	가져옴	dc20166	석달동안 물과 빵만!
 EVTOPTB3201	4e021efa576f	가져옴	dc20166	없애버려.
 EVTOPTC3201	bfb4a0d4af94	가져옴	dc20166	풀어줘.
 EVTNAME3202	aae00941365b	가져옴	dc20166	선거구 재조정
-EVTDESC3202	b97c2107246b	가져옴	dc20166	때떄로 ... 사람들이 진정으로 원하는 바에 맞게하기 위해서... 선거지역을 조정할 때가 있습니다. 만약 그래서는 안되는 잘못된 당이 인기를 끌고 있는 경우, 간단히 선거지역을 잘 조절해서... 더 합당한 정치를 할 수 있습니다. 최근 일부 지역에서 자유주의 정책에 대한 강한 지지세가 나타나고 있고 그 지역을 그대로 두어도 좋은 것인지 확실치 않은 상황이다. 그 지역에 보수주의를 지키기 위해서 보수색이 강한 주변 지역을 끌어올 필요가 있는데 그 댓가로 불만도는 증가할 것이다..
+EVTDESC3202	b97c2107246b	검수	dc20166	때때로 ... 사람들이 진정으로 원하는 바에 맞게하기 위해서... 선거지역을 조정할 때가 있습니다. 만약 그래서는 안되는 잘못된 당이 인기를 끌고 있는 경우, 간단히 선거지역을 잘 조절해서... 더 합당한 정치를 할 수 있습니다. 최근 일부 지역에서 자유주의 정책에 대한 강한 지지세가 나타나고 있고 그 지역을 그대로 두어도 좋은 것인지 확실치 않은 상황이다. 그 지역에 보수주의를 지키기 위해서 보수색이 강한 주변 지역을 끌어올 필요가 있는데 그 댓가로 불만도는 증가할 것이다..
 EVTOPTA3202	97fbefd352e4	가져옴	dc20166	선거구를 재조정해!
 EVTOPTB3202	734e393ff8c0	가져옴	dc20166	정정당당하게
 EVTNAME3203	d572722f5ca5	가져옴	dc20166	감시되는 투표
@@ -3092,7 +3092,7 @@ EVTOPTA3301	771516cc483a	가져옴	dc20166	연금증가에 찬성.
 EVTOPTB3301	fe31210212c7	가져옴	dc20166	연금증가에 반대
 EVTOPTC3301	aee349f71b06	가져옴	dc20166	연금을 받고 있었어?!
 EVTNAME3302	03d81180d142	가져옴	dc20166	연금논쟁
-EVTDESC3302	e2085de50a6b	가져옴	dc20166	'나는 정부정책을 미워하지 않으려 했습니다. 하지만 그렇게 하는 것은 멍청한 짓이었고 떄때로 버겨운 일이었습니다.'\n\n우리 연금정책은 여당 내에서 공격을 받았다. 여러 행정적인 불만사항들이 있었지만 가장 비판의 대상이 된것은 아주 단순하게 연금이 너무 짜다는 것이었다. 몇 가지 선택사항이 대기하고 있습니다.
+EVTDESC3302	e2085de50a6b	검수	dc20166	'나는 정부정책을 미워하지 않으려 했습니다. 하지만 그렇게 하는 것은 멍청한 짓이었고 때때로 버겨운 일이었습니다.'\n\n우리 연금정책은 여당 내에서 공격을 받았다. 여러 행정적인 불만사항들이 있었지만 가장 비판의 대상이 된것은 아주 단순하게 연금이 너무 짜다는 것이었다. 몇 가지 선택사항이 대기하고 있습니다.
 EVTOPTA3302	befae5c2805d	가져옴	dc20166	연금증가 입안에 동의합니다.
 EVTOPTB3302	687bce1f3764	가져옴	dc20166	좀 기다리는 것이 좋겠어.
 EVTOPTC3302	0be8bd5dcbf9	가져옴	dc20166	아니, 연금감소쪽으로 가겠어.
@@ -3178,7 +3178,7 @@ EVTOPTA3603	78bffd6379ee	가져옴	dc20166	왜 이런걸로 신경쓰게해?
 EVTOPTB3603	02a4b8ba633c	가져옴	dc20166	고용주 의견이 맞구먼.
 EVTOPTC3603	f2b6a1eff77d	가져옴	dc20166	노동자 의견이 맞구먼.
 EVTNAME3604	7eca59df4820	가져옴	dc20166	공장에 스파이
-EVTDESC3604	f99639a0a26c	가져옴	dc20166	공장에 스파이를 보내면 파업을 막고 노동조합의 힘을 분산시킬 수 있습니다. 반면 만약 노동자들이 스파이를 보냈다고 알아차리는 경우, 그들은 폭동을 일으킬 것이다. 다른 지역의 소문에 의하면 스파이는 때떄로 불법적이지만 효과적으로 선동자들의 활동을 미연에 대비합니다고 합니다.
+EVTDESC3604	f99639a0a26c	검수	dc20166	공장에 스파이를 보내면 파업을 막고 노동조합의 힘을 분산시킬 수 있습니다. 반면 만약 노동자들이 스파이를 보냈다고 알아차리는 경우, 그들은 폭동을 일으킬 것이다. 다른 지역의 소문에 의하면 스파이는 때때로 불법적이지만 효과적으로 선동자들의 활동을 미연에 대비합니다고 합니다.
 EVTOPTA3604	f5f0dc71b0b1	가져옴	dc20166	더 나은... 정보를 위해서라면.
 EVTOPTB3604	45647d39330f	가져옴	dc20166	개인적인 것들을 침해합니다. 의심스럽군.
 EVTNAME3605	78a3e3826810	가져옴	dc20166	경찰 파업
@@ -3356,7 +3356,7 @@ EVTDESC4403	3d6cc0fbf5d5	가져옴	dc20166	상인 한 명이 사업에 망해서
 EVTOPTA4403	f66f4b316fc1	가져옴	dc20166	그 사업을 지원해.
 EVTOPTB4403	d487c62bbfa1	가져옴	dc20166	상황을 무시해
 EVTNAME4404	19ee99fc1a5f	가져옴	dc20166	산업 실패
-EVTDESC4404	67403a074f76	가져옴	dc20166	'민간 부문에 관료 대장이 있습니다.'\n\n우리 산업계는 잠시동안 관성과 부패로 전염되어 있었다. 그런 나쁜 것들의 결과로 의류와 비누 때떄로 식량마저도 부족했다. 국민들의 생활생필품이 부족해지고 있으므로, 국민들의 불만족이 심각하게 드러나는 것은 단지 시간문제일 뿐이다. 점차 분명해지는 것은 이 문제들에 조치를 취할 필요가 있다는 것이다.
+EVTDESC4404	67403a074f76	검수	dc20166	'민간 부문에 관료 대장이 있습니다.'\n\n우리 산업계는 잠시동안 관성과 부패로 전염되어 있었다. 그런 나쁜 것들의 결과로 의류와 비누 때때로 식량마저도 부족했다. 국민들의 생활생필품이 부족해지고 있으므로, 국민들의 불만족이 심각하게 드러나는 것은 단지 시간문제일 뿐이다. 점차 분명해지는 것은 이 문제들에 조치를 취할 필요가 있다는 것이다.
 EVTOPTA4404	b7156c42ae48	가져옴	dc20166	행정 개혁을 시도해.
 EVTOPTB4404	00a9f9bc2098	가져옴	dc20166	개인 지원방법을 개선해
 EVTNAME4405	2da755fc8d3f	가져옴	dc20166	실적 과다 보고
@@ -8574,7 +8574,7 @@ PROV530	883437325daa	가져옴	dc20166	뤼베크
 PROV531	1a762e1c4843	가져옴	dc20166	슈타데
 PROV532	8a3ca170ba91	가져옴	dc20166	뤼네부르크
 PROV533	d6a16ed5a761	가져옴	dc20166	헬리골란트
-PROV535	c26e5ab65899	가져옴	dc20166	뉘른베르크
+PROV535	c26e5ab65899	기계	claude-opus	니엔부르크
 PROV537	97d9ef3866e6	가져옴	dc20166	괴팅겐
 PROV538	99bf9b2bc2fd	가져옴	dc20166	오스나브뤼크
 PROV539	20b942da0bdd	가져옴	dc20166	브레멘
@@ -8642,7 +8642,7 @@ PROV611	6c0da286ee83	가져옴	dc20166	쿠어
 PROV612	707c48f738e3	가져옴	dc20166	인스브루크
 PROV613	cbda9fb72503	가져옴	dc20166	잘츠부르크
 PROV614	6c4e3643d925	가져옴	dc20166	브레겐츠
-PROV615	84f8d1f2b9a4	가져옴	dc20166	린츠
+PROV615	84f8d1f2b9a4	기계	claude-opus	리엔츠
 PROV616	4e2352d9d6f3	가져옴	dc20166	그라츠
 PROV617	87957ca2aea6	가져옴	dc20166	유덴부르크
 PROV618	6db45aa5192b	가져옴	dc20166	클라겐푸르트
@@ -8833,7 +8833,7 @@ PROV985	40b53b060b1c	가져옴	dc20166	메젠
 PROV986	afa291a7c945	가져옴	dc20166	나랸마르
 PROV987	0e0bcebde031	가져옴	dc20166	우스트시솔스크
 PROV989	776450ca9459	가져옴	dc20166	볼로그다
-PROV990	95d3a8cd739f	가져옴	dc20166	코틸라스
+PROV990	95d3a8cd739f	기계	claude-opus	코틀라스
 PROV991	46a76f05e3a6	가져옴	dc20166	우글리치
 PROV992	5637f63d8632	가져옴	dc20166	벨로제르스크
 PROV994	ae7ffe50df80	가져옴	dc20166	상트페테르부르크
@@ -8862,7 +8862,7 @@ PROV1022	45f550c3cdc2	가져옴	dc20166	이바노보
 PROV1024	12aa9eed3017	가져옴	dc20166	갈리치
 PROV1025	b21736451959	가져옴	dc20166	탐보프
 PROV1026	327a2b8cad2b	가져옴	dc20166	페름
-PROV1027	fb6d4e1a84ef	가져옴	dc20166	베티루가
+PROV1027	fb6d4e1a84ef	기계	claude-opus	베틀루가
 PROV1029	3fc85dcbdcfd	가져옴	dc20166	글라소프
 PROV1031	8fd39ab708eb	가져옴	dc20166	사라풀
 PROV1033	23b498f3d453	가져옴	dc20166	심비르스크
@@ -8884,7 +8884,7 @@ PROV1056	ae48d34556c1	가져옴	dc20166	퍄티고르스크
 PROV1057	3fa216652e8e	가져옴	dc20166	키즐랴르
 PROV1058	7818edd771a6	가져옴	dc20166	예카테린부르크
 PROV1059	e7ed2fda8217	가져옴	dc20166	첼랴빈스크
-PROV1060	2af5c8feca56	가져옴	dc20166	오로스크
+PROV1060	2af5c8feca56	기계	claude-opus	오르스크
 PROV1061	4fa96d5949e6	가져옴	dc20166	튜멘
 PROV1062	15f51a3e8f89	가져옴	dc20166	베레조프
 PROV1063	c01a32b37065	가져옴	dc20166	톰스크
@@ -8900,7 +8900,7 @@ PROV1078	4841b0266e81	가져옴	dc20166	치타
 PROV1079	cb2f499af9ff	가져옴	dc20166	네르친스크
 PROV1083	65b21bfdba10	가져옴	dc20166	보리
 PROV1084	c9f99716260a	가져옴	dc20166	웃찬
-PROV1086	b312797b3d1d	가져옴	dc20166	사할린
+PROV1086	b312797b3d1d	기계	claude-opus	포고비
 PROV1088	468ef98e1cf5	가져옴	dc20166	슘슈
 PROV1089	d21108745aa7	가져옴	dc20166	에토로후
 PROV1093	4ac9a51bfb23	가져옴	dc20166	아칼트시케
@@ -8963,7 +8963,7 @@ PROV1174	daf69f959c4d	기계	claude-opus	두큼
 PROV1175	5c8358d6bc16	가져옴	dc20166	가이다
 PROV1176	6cd48226fc15	기계	claude-opus	알시흐르
 PROV1177	db8fc6eea873	가져옴	dc20166	소코트라
-PROV1183	ca04a63561f0	가져옴	dc20166	악퇴붸
+PROV1183	ca04a63561f0	기계	claude-opus	악토베
 PROV1184	166901052ee8	가져옴	dc20166	콕셰타우
 PROV1187	adea7993bf96	가져옴	dc20166	세미팔라틴스크
 PROV1209	ee5fcda5e80e	가져옴	dc20166	카불
@@ -8999,7 +8999,7 @@ PROV1245	c3d85935fb36	가져옴	dc20166	베나레스
 PROV1246	2d6307e014bc	가져옴	dc20166	고라크푸르
 PROV1247	9f6f5f5eb140	가져옴	dc20166	파트나
 PROV1248	d0a2b8720f8c	가져옴	dc20166	가야
-PROV1250	04e9a1cf6900	가져옴	dc20166	방갈푸르
+PROV1250	04e9a1cf6900	기계	claude-opus	바갈푸르
 PROV1251	881f13a3977c	가져옴	dc20166	캘커타
 PROV1252	ece7b5ec6e80	가져옴	dc20166	다르질링
 PROV1253	344acde5aa10	가져옴	dc20166	바르드완
@@ -9255,7 +9255,7 @@ PROV1580	f50e55ef22f5	가져옴	dc20166	쟈딩
 PROV1581	167021d197c2	기계	claude-opus	카이셴
 PROV1582	51c7f8f99cc1	기계	claude-opus	웨이저우
 PROV1583	bae69d39ec55	기계	claude-opus	난충
-PROV1584	39b5db84ad6e	기계	claude-opus	몐저우
+PROV1584	39b5db84ad6e	검수	claude-opus	미엔저우
 PROV1585	21b68d737595	기계	claude-opus	쉬푸
 PROV1586	a1701d66b422	기계	claude-opus	야안
 PROV1587	b3490b78cf65	가져옴	dc20166	라사
@@ -9435,9 +9435,9 @@ PROV1897	7445280e1095	가져옴	dc20166	아쿠페
 PROV1901	a3cc680ff084	가져옴	dc20166	와가두구
 PROV1904	5622dbec36e2	기계	claude-opus	눙구
 PROV1905	90b1745e8c68	가져옴	dc20166	보보디울라소
-PROV1906	334e79df4562	가져옴	dc20166	오로다로
+PROV1906	334e79df4562	기계	claude-opus	오로다라
 PROV1907	e04c070ca6f9	가져옴	dc20166	아크라
-PROV1908	aceedfa799b3	가져옴	dc20166	케이프비용
+PROV1908	aceedfa799b3	기계	claude-opus	케이프코스트
 PROV1909	58c66aeecc91	가져옴	dc20166	세콘디
 PROV1914	a9b452b2f104	가져옴	dc20166	로메
 PROV1915	bb90fc9b1e11	가져옴	dc20166	호
@@ -9487,7 +9487,7 @@ PROV1976	b5a57070f860	기계	claude-opus	오옘
 PROV1977	f94615ebe828	기계	claude-opus	무카자이
 PROV1978	99b959744330	가져옴	dc20166	마딩구
 PROV1979	bed1248be3c7	가져옴	dc20166	빌로카
-PROV1980	e60b5464b33e	가져옴	dc20166	잠발라
+PROV1980	e60b5464b33e	기계	claude-opus	얌발라
 PROV1982	8abf0e0f16a9	기계	claude-opus	킨코키
 PROV1983	c8b6130cdc36	가져옴	dc20166	보마
 PROV1988	68f02154bb0e	기계	claude-opus	카요요
@@ -9555,7 +9555,7 @@ PROV2099	9cf8e08c05da	가져옴	dc20166	마텔레
 PROV2100	a50911a9c8a7	가져옴	dc20166	움타타
 PROV2104	e49f1343f65b	가져옴	dc20166	타바보시우
 PROV2111	712755729da7	가져옴	dc20166	더반
-PROV2114	05dbdd03afcb	가져옴	dc20166	음바베네
+PROV2114	05dbdd03afcb	기계	claude-opus	음바바네
 PROV2123	e5bb59a27319	가져옴	dc20166	코모로
 PROV2125	26160d23fb07	가져옴	dc20166	모리셔스
 PROV2126	bbb429b862db	가져옴	dc20166	부르봉
@@ -9585,7 +9585,7 @@ PROV2156	44bcb35276cb	가져옴	dc20166	마사틀란
 PROV2157	5d58e92f18c9	가져옴	dc20166	쿨리아칸
 PROV2158	c41869a79c9e	가져옴	dc20166	사카테카스
 PROV2159	f3d6e5785e55	가져옴	dc20166	산루이스포토시
-PROV2160	b3f7a9789264	가져옴	dc20166	아과스칼리멘테스
+PROV2160	b3f7a9789264	기계	claude-opus	아과스칼리엔테스
 PROV2161	08374bef5a69	가져옴	dc20166	테픽
 PROV2162	6583e94d4a39	가져옴	dc20166	베라크루스
 PROV2163	40ae0ca4e96c	가져옴	dc20166	탐피코
@@ -9763,7 +9763,7 @@ PROV2362	51dbe72e8be7	기계	claude-opus	칼차키
 PROV2363	2874d3c966ce	가져옴	dc20166	로사리오
 PROV2364	dbfb2832fb7e	기계	claude-opus	산페르난도
 PROV2365	bf330902f49c	기계	claude-opus	아비아우크타다에크
-PROV2366	3c7e79a5c1dd	가져옴	dc20166	포르모사
+PROV2366	3c7e79a5c1dd	기계	claude-opus	피라네
 PROV2368	42805b15cc57	가져옴	dc20166	살타
 PROV2369	019aac45904a	가져옴	dc20166	후후이
 PROV2370	eff1840e191f	기계	claude-opus	수스키스
@@ -9982,14 +9982,14 @@ PROV2731	9fb3366f6fdf	가져옴	dc20166	칸타브리아해
 PROV2736	75b76a1bb495	가져옴	dc20166	노스해협
 PROV2737	d6d6c3c86d75	가져옴	dc20166	아일랜드해
 PROV2738	1c5232c977bb	가져옴	dc20166	세인트조지해협
-PROV2739	1d65de093bad	가져옴	dc20166	도니골만
-PROV2740	70990f6c6609	가져옴	dc20166	딩글만
+PROV2739	1d65de093bad	기계	claude-opus	로콜해곡
+PROV2740	70990f6c6609	기계	claude-opus	포큐파인뱅크
 PROV2741	272b5074e0ac	가져옴	dc20166	켈트해
 PROV2742	d11133caac86	가져옴	dc20166	웨스턴 어프로치스
 PROV2743	f284f310abf9	가져옴	dc20166	피니스테레만
 PROV2744	2f53ff7e5fc1	가져옴	dc20166	루시타니아해
 PROV2746	c6b03a98cbc1	가져옴	dc20166	지브롤터해협
-PROV2748	defab2e62722	가져옴	dc20166	발렌시아만
+PROV2748	defab2e62722	기계	claude-opus	그리말디해산
 PROV2771	c6633b2076b2	가져옴	dc20166	크레타해
 PROV2772	d88f02b367f4	가져옴	dc20166	에게해
 PROV2773	42cc71c45e4a	가져옴	dc20166	마르마라해
@@ -10021,19 +10021,19 @@ PROV2823	055c2401a6a3	가져옴	dc20166	통킹만
 PROV2824	360bb8fa4a2c	가져옴	dc20166	광저우만
 PROV2840	c456c781bde2	가져옴	dc20166	쓰가루해협
 PROV2841	3dcf6588b411	가져옴	dc20166	일본해
-PROV2842	bf20fd7d3687	가져옴	dc20166	남한국해
-PROV2844	f777014584cd	가져옴	dc20166	도카이해
+PROV2842	bf20fd7d3687	기계	claude-opus	아마쿠사해
+PROV2844	f777014584cd	기계	claude-opus	북동필리핀해
 PROV2846	4ebb56ac1f98	가져옴	dc20166	루손해협
 PROV2847	4c28198722a6	가져옴	dc20166	서사군도
 PROV2848	65d70efa1e8a	가져옴	dc20166	마닐라만
-PROV2849	13877dd5c2ce	가져옴	dc20166	루손해안
+PROV2849	13877dd5c2ce	기계	claude-opus	벤햄해팽
 PROV2850	6529cde32f4c	가져옴	dc20166	레이테만
-PROV2855	4383968f7acd	가져옴	dc20166	필리핀해
+PROV2855	4383968f7acd	기계	claude-opus	남필리핀해
 PROV2859	df27e2aa7150	가져옴	dc20166	트로브리안드군도
 PROV2860	a2aae399d194	가져옴	dc20166	토러스해협
 PROV2864	1c27e792ef9b	가져옴	dc20166	그레이트배리어리프
 PROV2870	b512b0dc3a04	가져옴	dc20166	루윈곶
-PROV2872	068c5195e04c	가져옴	dc20166	노스웨스트곶
+PROV2872	068c5195e04c	기계	claude-opus	에어캐니언
 PROV2873	d1d86c43055f	가져옴	dc20166	킹사운드
 PROV2879	7a89254598a2	가져옴	dc20166	뉴질랜드해안
 PROV2882	5b58d446adea	가져옴	dc20166	뉴칼레도니아해
@@ -10043,15 +10043,15 @@ PROV2885	a6a9eb593ea7	가져옴	dc20166	솔로몬해
 PROV2886	c91acc200c69	가져옴	dc20166	나우루제도
 PROV2887	5dd385e4afd8	가져옴	dc20166	멜라네시아해
 PROV2888	596d6bf8a5f6	가져옴	dc20166	미크로네시아해
-PROV2889	68e07ad33f77	가져옴	dc20166	필리핀해구
-PROV2890	20be94ca729a	가져옴	dc20166	필리핀해분
+PROV2889	68e07ad33f77	기계	claude-opus	파레세벨라해분
+PROV2890	20be94ca729a	기계	claude-opus	류큐해구
 PROV2891	d2b3fb35eef8	가져옴	dc20166	티니언해
-PROV2892	950efdcf8d17	가져옴	dc20166	이오지마해
+PROV2892	950efdcf8d17	기계	claude-opus	북서필리핀해
 PROV2893	903f7be2871f	가져옴	dc20166	타이헤이해
 PROV2894	b20531564529	가져옴	dc20166	쿠릴 열도
-PROV2895	2a57ca04a95d	가져옴	dc20166	유카만
+PROV2895	2a57ca04a95d	기계	claude-opus	우카만
 PROV2896	19b618c7adf0	가져옴	dc20166	올주트만
-PROV2897	872b3615c1d0	가져옴	dc20166	아나다르만
+PROV2897	872b3615c1d0	기계	claude-opus	아나디리만
 PROV2898	464fd24ed087	가져옴	dc20166	예카테리나 평원
 PROV2899	61fe69920ea3	가져옴	dc20166	아프리카의 뿔
 PROV2900	9ecd10c8a227	가져옴	dc20166	후추해안
@@ -10065,9 +10065,9 @@ PROV2907	a80a03b06a54	가져옴	dc20166	토아마시나해안
 PROV2908	4ddf06a3ca50	가져옴	dc20166	마스카렌제도
 PROV2909	ef08bf0deb56	가져옴	dc20166	잠베제만
 PROV2910	14aafc885e95	가져옴	dc20166	나탈해안
-PROV2911	e18c96e5def1	가져옴	dc20166	트란스케이해안
-PROV2912	76504dbfb030	가져옴	dc20166	시스케이해안
-PROV2913	a2044f0bcf31	가져옴	dc20166	희망봉
+PROV2911	e18c96e5def1	기계	claude-opus	모잠비크해대지
+PROV2912	76504dbfb030	기계	claude-opus	트란스케이해분
+PROV2913	a2044f0bcf31	기계	claude-opus	아굴라스뱅크
 PROV2914	aff75ec57ad6	가져옴	dc20166	나미비아해안
 PROV2915	033100684edc	가져옴	dc20166	앙골라해안
 PROV2916	d1280ac0cd6d	가져옴	dc20166	콩고만
@@ -10080,46 +10080,46 @@ REMOVE_PROV2922	643e5eb15f29	가져옴	dc20166	기니해안
 PROV2923	2da56d10a8c1	가져옴	dc20166	모리타니해안
 PROV2924	62cd8ecbd440	가져옴	dc20166	카나리아해
 PROV2925	5f2f9a80c221	가져옴	dc20166	모로코해안
-PROV2931	8d7737644163	가져옴	dc20166	북동대서양
+PROV2931	8d7737644163	기계	claude-opus	로콜해대지
 PROV2932	172b02d31c3c	기계	claude-opus	북동대서양
-PROV2942	287aba3a49ee	가져옴	dc20166	폭스해분
+PROV2942	287aba3a49ee	기계	claude-opus	구다
 PROV2943	0ad70b45a1b0	가져옴	dc20166	세인트로렌스만
 PROV2944	993cb91b88df	가져옴	dc20166	캐벗해협
-PROV2945	0936ccdf309c	가져옴	dc20166	펀디만
+PROV2945	0936ccdf309c	기계	claude-opus	메인만
 PROV2946	8677ed056b91	가져옴	dc20166	벨아일해협
-PROV2947	a08aedd1590e	가져옴	dc20166	포춘만
-PROV2948	ed02e14ea7a6	가져옴	dc20166	노트르담만
-PROV2949	aa316f73fc3f	가져옴	dc20166	래브라도해
-PROV2950	04e19619ed54	가져옴	dc20166	그린란드해
+PROV2947	a08aedd1590e	기계	claude-opus	그랜드뱅크스
+PROV2948	ed02e14ea7a6	기계	claude-opus	플레미시캡
+PROV2949	aa316f73fc3f	기계	claude-opus	래브라도해분
+PROV2950	04e19619ed54	기계	claude-opus	텔레그래프해대지
 PROV2951	212522098f0e	가져옴	dc20166	헤칼라해산
-PROV2952	4feb71429d98	가져옴	dc20166	메사추세츠만
+PROV2952	4feb71429d98	기계	claude-opus	조지스뱅크
 PROV2955	02b6b57921db	가져옴	dc20166	캐롤라이나해안
-PROV2956	c9f0c7e93d3f	가져옴	dc20166	플로리다해안
+PROV2956	c9f0c7e93d3f	기계	claude-opus	블레이크해대지
 PROV2957	b3c9d6b45e79	가져옴	dc20166	바하마해안
-PROV2966	0553c4c8f297	가져옴	dc20166	벨리즈만
-PROV2967	747ca6040be9	가져옴	dc20166	모스키토해안
-PROV2968	72fdfe5c6905	가져옴	dc20166	다리엔만
-PROV2969	3f29f083847d	가져옴	dc20166	자메이카해협
-PROV2970	8a78fea1d814	가져옴	dc20166	중앙카리브해
-PROV2971	3d968e11b128	가져옴	dc20166	북서카리브해
+PROV2966	0553c4c8f297	기계	claude-opus	온두라스만
+PROV2967	747ca6040be9	기계	claude-opus	니카라과해팽
+PROV2968	72fdfe5c6905	기계	claude-opus	클라크해분
+PROV2969	3f29f083847d	기계	claude-opus	케이맨해구
+PROV2970	8a78fea1d814	기계	claude-opus	콜롬비아해분
+PROV2971	3d968e11b128	기계	claude-opus	유카탄해분
 PROV2972	3d3922d6553a	가져옴	dc20166	베네수엘라만
-PROV2973	bf3dd2ea0ad5	가져옴	dc20166	베네수엘라해
-PROV2974	6508dddc1112	가져옴	dc20166	동카리브
-PROV2975	9d1fd7cd6d31	가져옴	dc20166	윈드워드제도
-PROV2976	ae3543ee07af	가져옴	dc20166	소앤틸리스제도
-PROV2977	f50ce9497500	가져옴	dc20166	터크스케이커스해
-PROV2978	5b5c61cc53aa	가져옴	dc20166	쿠바해안
-PROV2979	97c181e5a890	가져옴	dc20166	히스파니올라해안
+PROV2973	bf3dd2ea0ad5	기계	claude-opus	보네르해분
+PROV2974	6508dddc1112	기계	claude-opus	베타해령
+PROV2975	9d1fd7cd6d31	기계	claude-opus	토바고해분
+PROV2976	ae3543ee07af	기계	claude-opus	베네수엘라해분
+PROV2977	f50ce9497500	기계	claude-opus	케이커스뱅크
+PROV2978	5b5c61cc53aa	기계	claude-opus	그레이트바하마뱅크
+PROV2979	97c181e5a890	기계	claude-opus	푸에르토리코해구
 PROV2980	df021d10d65d	가져옴	dc20166	가이아나해안
 PROV2981	4655fb4b1560	가져옴	dc20166	아마파해안
 PROV2982	5201a3e5934e	가져옴	dc20166	아마존만
-PROV2983	1ec60ff4821b	가져옴	dc20166	브라질해안
+PROV2983	1ec60ff4821b	기계	claude-opus	세아라해안
 PROV2984	e73012d0747c	가져옴	dc20166	헤시피해안
 PROV2985	ed535b31ce5d	가져옴	dc20166	페르남부쿠해안
 PROV2987	7f9c217f0458	가져옴	dc20166	리우데자네이루
 PROV2989	8eccf5c31305	가져옴	dc20166	리오데라플라타
 PROV2990	c63fd9cd9663	기계	claude-opus	북아르헨티나해
-PROV2991	a227c767c107	가져옴	dc20166	파타고니아해안
+PROV2991	a227c767c107	기계	claude-opus	남아르헨티나해
 PROV2992	f15be4f8f6f4	가져옴	dc20166	마젤란해협
 PROV2993	e1528f31a8a3	가져옴	dc20166	남칠레해안
 PROV2994	4ca8dac225d5	가져옴	dc20166	칠레해안
@@ -10136,8 +10136,8 @@ PROV3004	570f8ec02d0a	가져옴	dc20166	만사니야만
 PROV3005	3e3f74f88e54	가져옴	dc20166	마사틀란만
 PROV3006	6c9ca28def95	가져옴	dc20166	캘리포니아만
 PROV3007	dadf3d3781ac	가져옴	dc20166	바하해안
-PROV3008	67b26003bb95	가져옴	dc20166	캘리포니아해안
-PROV3009	aac75221da12	가져옴	dc20166	산타카탈리나섬
+PROV3008	67b26003bb95	기계	claude-opus	산타카탈리나제도
+PROV3009	aac75221da12	기계	claude-opus	캘리포니아해안
 PROV3010	d9f4ec0e4db5	가져옴	dc20166	오리건해안
 PROV3011	dcb07f7c85c5	가져옴	dc20166	컬럼비아해안
 PROV3012	7ac02c11a808	가져옴	dc20166	헤커티해협
@@ -10159,33 +10159,33 @@ PROV3033	54e51975e35a	가져옴	dc20166	크루저해산
 PROV3034	5638349e8293	가져옴	dc20166	바라쿠다단열대
 PROV3035	bf730077935a	가져옴	dc20166	동사르가소해
 PROV3036	2f59e9b09a0a	가져옴	dc20166	중앙사르가소해
-PROV3037	49892682e995	가져옴	dc20166	로망슈해구
-PROV3038	c65fc55bee8a	가져옴	dc20166	동기니해분
-PROV3039	a61086d5440c	가져옴	dc20166	서기니해분
-PROV3040	eb7d22f3dc4a	가져옴	dc20166	포클랜드해안
+PROV3037	49892682e995	기계	claude-opus	페르난두지노로냐제도
+PROV3038	c65fc55bee8a	기계	claude-opus	동세인트헬레나해안
+PROV3039	a61086d5440c	기계	claude-opus	기니해산
+PROV3040	eb7d22f3dc4a	기계	claude-opus	포클랜드급사면
 REMOVE_PROV3041	3ed645daf263	가져옴	dc20166	뉴조지아섬
 PROV3042	507c1ba955fb	가져옴	dc20166	코넷뱅크
 PROV3043	1c4df1e60091	가져옴	dc20166	베마해협
 PROV3044	d87780c72154	가져옴	dc20166	남브라질해분
-PROV3045	75d412bae6a2	가져옴	dc20166	사피올라해저평원
+PROV3045	75d412bae6a2	기계	claude-opus	리우그란데심해평원
 PROV3046	d370a0275f26	가져옴	dc20166	아르헨티나해분
 PROV3047	51e8c0e75b94	가져옴	dc20166	포클랜드해저고원
-PROV3048	a782efe5a58a	가져옴	dc20166	동마젤란
-PROV3049	2fe1843e8971	가져옴	dc20166	페르난두지노로냐섬
+PROV3048	a782efe5a58a	기계	claude-opus	포클랜드해안
+PROV3049	2fe1843e8971	기계	claude-opus	페르남부쿠심해평원
 PROV3050	c1d206a29136	가져옴	dc20166	북브라질해분
-PROV3051	d1f06519078f	가져옴	dc20166	시에라리온해분
+PROV3051	d1f06519078f	기계	claude-opus	로망슈해구
 PROV3052	5ca9882a5bb7	가져옴	dc20166	마르팅바스해령
 PROV3053	2b4950be542a	가져옴	dc20166	서어센션해안
 PROV3054	d40c129c4449	가져옴	dc20166	동어센션해안
 PROV3055	9618db6f4650	가져옴	dc20166	월비스해령
-PROV3056	e1953a6ef3cd	가져옴	dc20166	플레인곶
+PROV3056	e1953a6ef3cd	기계	claude-opus	메테오르해팽
 PROV3057	72d178723026	가져옴	dc20166	고프섬
-PROV3058	869ad926a19c	가져옴	dc20166	트리스탄다쿠냐해안
+PROV3058	869ad926a19c	기계	claude-opus	사마린해산
 PROV3059	f2a7cd820825	가져옴	dc20166	산마린해구
 PROV3060	d291c7cebed7	가져옴	dc20166	사우스샌드위치제도
-PROV3061	c7717ae931bf	가져옴	dc20166	이넉세서블섬
-PROV3062	bea7ae915a2f	가져옴	dc20166	부베섬
-PROV3063	0e73aec9c1dd	가져옴	dc20166	폭풍의곶
+PROV3061	c7717ae931bf	기계	claude-opus	트리스탄다쿠냐해안
+PROV3062	bea7ae915a2f	기계	claude-opus	부베삼중점
+PROV3063	0e73aec9c1dd	기계	claude-opus	아굴라스해분
 PROV3064	2c9f3d7b6b35	가져옴	dc20166	벵골만
 PROV3065	018b17dd86bd	가져옴	dc20166	북벵골만
 PROV3066	3488e9413e28	가져옴	dc20166	남벵골만
@@ -10199,11 +10199,11 @@ PROV3073	d423e3573afc	가져옴	dc20166	차고스제도
 PROV3074	13af90140b6d	가져옴	dc20166	코코스해분
 PROV3075	32a7671195f3	가져옴	dc20166	남수마트라해구
 PROV3076	45748eaed339	가져옴	dc20166	킬링해안
-PROV3078	20105eb7c103	가져옴	dc20166	프린스에드워드섬
+PROV3078	20105eb7c103	기계	claude-opus	아굴라스해대지
 PROV3079	104667b35f47	가져옴	dc20166	델카노대륙붕
-PROV3080	d58d97c593f1	가져옴	dc20166	세인트마리곶
+PROV3080	d58d97c593f1	기계	claude-opus	마다가스카르해대지
 PROV3081	91175ed959c9	가져옴	dc20166	크로제제도
-PROV3082	289d8cba6456	가져옴	dc20166	마스카렌제도
+PROV3082	289d8cba6456	기계	claude-opus	마스카렌해저평원
 PROV3083	6eee9d12bb91	가져옴	dc20166	로드리게스섬
 PROV3084	82b4a036324b	가져옴	dc20166	서남인도해분
 PROV3085	faf20ca44cdf	가져옴	dc20166	케르겔랑제도
@@ -10280,7 +10280,7 @@ PROV3163	41e79e45da4e	가져옴	dc20166	바우어해분
 PROV3164	1465ade39c55	가져옴	dc20166	북동태평양해분
 PROV3165	a2e2265a07c3	가져옴	dc20166	디스커버러해산
 PROV3166	c5343330a25e	가져옴	dc20166	타사불루해저평원
-PROV3167	b2a9f15eeecc	가져옴	dc20166	하와이 치
+PROV3167	b2a9f15eeecc	기계	claude-opus	하와이아치
 PROV3168	be2ad0ba4efe	가져옴	dc20166	래드퍼드해분
 PROV3169	f094618cfc61	가져옴	dc20166	북라인제도
 PROV3170	66eb0eda2ba7	가져옴	dc20166	소시에테제도해안
@@ -10298,7 +10298,7 @@ PROV3181	206c59a9e9bf	가져옴	dc20166	레절루션해저평원
 PROV3182	f8e48617068b	가져옴	dc20166	투아모투해안
 PROV3183	3994ae1846e0	가져옴	dc20166	티투스해령
 PROV3184	2bdb9404787a	가져옴	dc20166	채텀제도
-PROV3185	aeab1ac69f0f	가져옴	dc20166	남태평양해분
+PROV3185	aeab1ac69f0f	기계	claude-opus	남서태평양해분
 PROV3186	bc2870cb53ef	가져옴	dc20166	루드비코협곡
 PROV3187	6e3eb32c693b	가져옴	dc20166	핏케언해안
 PROV3188	bd6d26cc596f	가져옴	dc20166	로헤베인해분
@@ -10315,9 +10315,9 @@ PROV3198	2012a9ac256d	가져옴	dc20166	훔볼트해저평원
 PROV3199	46305ae43e78	가져옴	dc20166	발디비아해저평원
 PROV3200	17f82189b6cc	가져옴	dc20166	사우스조지아해안
 PROV3201	c057e2dc7a65	가져옴	dc20166	아르헨티나분지
-PROV3202	67ede74603df	가져옴	dc20166	사피올라해산
+PROV3202	67ede74603df	기계	claude-opus	리우그란데레스테해팽
 PROV3203	163c4e6dcc28	가져옴	dc20166	서세인트헬레나해안
-PROV3204	23eda4af3402	가져옴	dc20166	무어단열대
+PROV3204	23eda4af3402	기계	claude-opus	해리스스튜어트해산
 PROV3205	80ee113a2ccc	가져옴	dc20166	서데메라라해저평원
 PROV3206	5ff821a0028a	가져옴	dc20166	동데메라라해저평원
 PROV3207	7a63058a8366	가져옴	dc20166	카보베르데해분
@@ -10348,11 +10348,11 @@ PROV3233	506f6e35f0b7	가져옴	dc20166	이식쿨호
 PROV3234	ef62aed1fd44	가져옴	dc20166	칭하이호
 PROV3235	00963f55fd51	가져옴	dc20166	포양호
 PROV3237	3e08bf82ec68	가져옴	dc20166	좀해저평원
-PROV3238	cdd205e972e6	가져옴	dc20166	음웨루호
+PROV3238	cdd205e972e6	기계	claude-opus	르위탄지게
 PROV3239	10b71dcb010e	가져옴	dc20166	챔플레인호
 PROV3240	0e36cb24a9d6	가져옴	dc20166	포포호
-PROV3242	45ea5a6527f7	가져옴	dc20166	모리해해협
-PROV3243	017c8820409f	가져옴	dc20166	남서태평양해분
+PROV3242	45ea5a6527f7	기계	claude-opus	키부호
+PROV3243	017c8820409f	기계	claude-opus	남동태평양해분
 PROV3244	bf651201189f	가져옴	dc20166	잘루이트통로
 PROV3245	754321a5ed27	가져옴	dc20166	마르코프해저평원
 PROVINCEVIEW_RGOOWNER	6ba7dbbfd0eb	가져옴	dc20166	농장 및 광산 소유자 수: ?$VALUE$% $TYPE$?

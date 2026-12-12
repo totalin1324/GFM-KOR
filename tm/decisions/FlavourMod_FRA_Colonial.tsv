@@ -1,0 +1,7 @@
+key	hash	status	source	ko
+organize_canada:state:1	8677084f27d2	기계	claude-opus	노르뒤케베크
+organize_canada:state:2	b4beca8b90e5	기계	claude-opus	아카디
+organize_canada:state:3	f9f742e1f653	기계	reuse	온타리오
+treaty_of_new_york:state:1	f9f742e1f653	기계	reuse	온타리오
+organize_new_zealand:state:1	7bafdb94d9e5	기계	claude-opus	북섬
+organize_new_zealand:state:2	b7acced048d3	기계	claude-opus	남섬

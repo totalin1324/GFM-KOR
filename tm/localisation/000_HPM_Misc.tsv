@@ -431,7 +431,7 @@ PROV3551	d6553267237f	가져옴	dc20166	음위탄지게 호
 PROV3552	bd052d9e9d8c	가져옴	dc20166	사리가미시 호
 PROV3553	d7fa5dd6375f	가져옴	dc20166	보덴 호
 PROV2745	18d1e7ddc9f8	가져옴	dc20166	카디스만
-PROV2807	6dd52b34fbb6	가져옴	dc20166	수라바야해안
+PROV2807	6dd52b34fbb6	기계	claude-opus	자바해구
 spa_constitution_1837_desc	4d6dbb19274a	가져옴	dc20166	$YEAR$ 헌법은 1812년 스페인 헌법의 가장 진보적인 특징들을 복원하고 스페인에 입헌주의, 의회주의, 권력 분립의 개념을 확립할 것입니다. \n\n이 헌법은 국왕과 장관이 행사하는 행정권, 의회가 행사하는 입법권, 법원이 행사하는 사법권의 분립을 공고히 할 것입니다. 군주의 불가침성은 핵심이 될 것입니다. 의회는 직접 제한 선거로 선출되며, 상원은 왕실이 임명하게 됩니다. \n\n가톨릭 교회와 그 권력은 자유주의자들의 몰수 요구에도 불구하고 유지될 것입니다.
 spa_constitution_1837_title	0a5988d612e0	가져옴	dc20166	$YEAR$ 헌법
 adopt_the_peseta_title	d4379f6fa1e5	가져옴	dc20166	페세타 도입
@@ -496,7 +496,7 @@ HALIFAXEXPLOSION	de6b70118a6c	가져옴	dc20166	오늘 아침, 고성능 폭발�
 PROV808	fe7a3702aed5	가져옴	dc20166	페트리치
 rename_rumelia_title	5e7b4c0175ba	가져옴	dc20166	루멜리아 이름 변경
 rename_rumelia_desc	0adc1f07f08b	가져옴	dc20166	루멜리아는 정당하게 $COUNTRY$의 영토이며, $COUNTRY$식 명칭을 사용해야 합니다.
-PROV3303	6ef8f89ab552	가져옴	dc20166	알라콜호
+PROV3303	6ef8f89ab552	기계	claude-opus	바실리코즈
 corse_rename_title	4bf15d03479b	가져옴	dc20166	코르시카와 사르데냐 이름 변경
 corse_rename_desc	9a595deab767	가져옴	dc20166	코르시카와 사르데냐는 정당하게 $COUNTRY$의 영토이며, $COUNTRY$식 명칭을 사용해야 합니다.
 eastern_thrace_rename_title	fa2798ba4960	가져옴	dc20166	동트라키아 이름 변경
@@ -921,7 +921,7 @@ STL_ADJ	d49d1cdec457	가져옴	dc20166	동주데텐란트령
 WTL	bc2b3516bbad	가져옴	dc20166	주데텐란트
 WTL_ADJ	897b8600f191	가져옴	dc20166	주데텐란트령
 LFD	38e23d153fa5	가져옴	dc20166	알?드
-LFD_ADJ	281af4f5178a	기계	claude-opus	알푈드령
+LFD_ADJ	281af4f5178a	검수	claude-opus	알펠드령
 TRD	2788df5fa7dd	가져옴	dc20166	트란스다누비아
 TRD_ADJ	39f6b59bd8bc	가져옴	dc20166	트란스다누비아령
 MNS	33b70b3446ec	가져옴	dc20166	민스크
@@ -1939,7 +1939,7 @@ PROV3678	964dee624822	가져옴	dc20166	펨바
 PROV3677	ee0305518bb7	가져옴	dc20166	폰홀롤로
 PROV2045	27f88ec874db	기계	claude-opus	부르가보
 PROV3679	bb4077554add	가져옴	dc20166	노시베
-PROV3281	ca38461a3d6b	가져옴	dc20166	타르타르호
+PROV3281	ca38461a3d6b	기계	claude-opus	일생트마리
 PROV2033	f8311acd0d90	기계	claude-opus	분다
 PROV2024	ce40948fa264	기계	claude-opus	나뉴키
 EMC_absolute_empire	3ad32c531e66	가져옴	dc20166	마케도니아 제국
@@ -2372,10 +2372,10 @@ SENIORZHUZ	b6bd082949c0	가져옴	dc20166	중주즈가 몰락하면서 카자흐
 PROV1594	5f99a63fd46c	가져옴	dc20166	카슈가르
 PROV1598	b5de32d9861d	기계	claude-opus	케리야
 PROV2607	4ed5010bf7ab	기계	claude-opus	차클리크
-PROV3322	6555ff3c41c6	가져옴	dc20166	피나키
-PROV3321	7155516e5f7d	가져옴	dc20166	누쿠타바케
+PROV3322	6555ff3c41c6	기계	claude-opus	카라셰헤르
+PROV3321	7155516e5f7d	기계	claude-opus	포트리플리
 PROV157	3604996aebf6	기계	claude-opus	포트펨비나
-PROV3297	f23c93bd1fd3	가져옴	dc20166	멜리르호
+PROV3297	f23c93bd1fd3	기계	claude-opus	산앙헬로
 PROV88	80c68f3c0fb6	기계	claude-opus	모하베델노르테
 PROV3451	dc87f2c0c2d1	가져옴	dc20166	모하베 델 수르
 PROV3566	33128f8c5f89	가져옴	dc20166	아르치피엘라고 델 노르테

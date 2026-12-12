@@ -180,6 +180,11 @@ if script_csv:
     back = {k: ko_decode(v) for k, v in entries(open(csv_path, 'rb').read())}
     assert back == {k: fold(v) for k, v in script_ko.items()}, '스크립트 CSV가 tm과 다름'
     assert not {k.lower() for k in back} & loc_keys, '새 키가 GFM 키와 겹침'
+# 화면 파일(province_interface.gui)이 키로 찾는데 GFM·바닐라 어디에도 없어 키 글자가 그대로 보이는 것 (세션 16 사용자 확정)
+UI_EXTRA = {'Culture': '문화'}
+assert not {k.lower() for k in UI_EXTRA} & loc_keys, 'UI_EXTRA 키가 GFM 키와 겹침'
+open(os.path.join(loc_dir, 'gfmkor_ui.csv'), 'wb').write(
+    b'\n'.join([b'#GFM_KOR ui;' + b';' * 13] + [k.encode() + b';' + enc(v) + b';' * 13 for k, v in UI_EXTRA.items()]) + b'\n')
 report.append(f'events·decisions: 다시 쓴 파일 {changed}개, ' + ', '.join(f'{k} {v}' for k, v in scount.most_common()))
 
 # 4. 폰트: 디시 폰트 전부 gfx/fonts/로, core.gfx는 bitmapfont 이름 기준으로 디시 폰트를 쓰는 것만 fontname 교체

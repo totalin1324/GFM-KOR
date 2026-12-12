@@ -3,7 +3,7 @@
 주 이름(`--states`, ABC_123 키)은 바닐라 한글부터 영어와 다른 이름이 있어(Bayern→오버바이에른) 전부를 지금 영어와 맞대어 판정.
 
 사용:
-  python3 tools/prov_names.py [--states] <제안.tsv>  # 판정 → 제안 파일 (저장소는 안 건드림)
+  python3 tools/prov_names.py [--states|--all] <제안.tsv>  # --all: 지방 전체에서 다른 이름이 들어간 줄만  # 판정 → 제안 파일 (저장소는 안 건드림)
   python3 tools/prov_names.py --apply <제안.tsv>    # 사용자 확인 후: 바뀐 줄만 저장소에 status `기계`로
 """
 import csv
@@ -38,6 +38,13 @@ For each key output a Korean name:
 - English direction words become a prefix: West Borneo -> 서보르네오. Upper/Lower become 상부/하부: Upper Guinea -> 상부 기니, Lower Elbe -> 하부 엘베.
 - Chinese, Korean and Japanese names: the Korean reading convention of the current Korean is fine (Shantung -> 산동, Chihli -> 직예); keep it when it is the same name.
 Output only the name, no notes."""
+# 지방 전체 검사(세션 16 사용자 결정): 디시 번역에 다른 이름이 들어간 것만 고침(Sochi→세고제로호). 익숙한 한국어 이름·철자 차이는 그대로
+RULES_WRONG = """You check Korean names of provinces in the Victoria II mod "Greater Flavor Mod".
+Input: JSON {key: "GFM: <current English name> | Korean: <current Korean name>"}. The Korean names come from an older translation that sometimes put a wrong name on a line.
+For each key output a Korean name:
+- Keep the current Korean when it names the same place: a transliteration, a spelling variant, an older or newer name of the same place, or the familiar Korean name (Halab/알레포, Wien/빈, Agades/아가데즈). When in doubt, keep it.
+- Replace it only when it is clearly a different place or name (Sochi/세고제로호), garbled, or not Korean. Then output a Korean transliteration of the English name following standard Korean loanword rules (외래어 표기법), from the language the name is in, written without spaces between words of a foreign name.
+Output only the name, no notes."""
 FIELDS = ['key', 'file', 'vanilla_en', 'gfm_en', 'old_ko', 'new_ko']
 
 
@@ -55,12 +62,12 @@ def stale():
     return out
 
 
-def all_states():
+def all_states(pattern=r'[A-Z][A-Z0-9]{2}_\d+'):
     loc = os.path.join(GFM, 'GFM', 'localisation')
     fr = first_read({n: open(os.path.join(loc, n), 'rb').read() for n in os.listdir(loc) if n.endswith('.csv')})
     tm = {(os.path.basename(p)[:-4] + '.csv', r['key']): r['ko'] for p in glob.glob(os.path.join(TM, 'localisation', '*.tsv')) for r in read_tm(p)}
     return [{'key': k, 'file': n, 'vanilla_en': '', 'gfm_en': english(v).strip(), 'old_ko': tm[(n, k)]}
-            for (n, k), v in sorted(fr.items(), key=lambda x: x[0][1]) if re.fullmatch(r'[A-Z][A-Z0-9]{2}_\d+', k) and (n, k) in tm]
+            for (n, k), v in sorted(fr.items(), key=lambda x: x[0][1]) if re.fullmatch(pattern, k) and (n, k) in tm]
 
 
 def apply(path):
@@ -80,13 +87,13 @@ def apply(path):
     print(f'저장소 반영 {len(rows)}줄')
 
 
-def main(out, states):
-    rows = all_states() if states else stale()
+def main(out, states, wrong=False):
+    rows = all_states(r'PROV\d+') if wrong else all_states() if states else stale()
     print(f'대상 {len(rows)}곳')
     for i in range(0, len(rows), 100):
         part = rows[i:i + 100]
-        ko, u = call(MODEL, {r['key']: (f"vanilla: {r['vanilla_en']} | " if not states else '') + f"GFM: {r['gfm_en']} | Korean: {r['old_ko']}"
-                             for r in part}, [], RULES_STATES if states else RULES)
+        ko, u = call(MODEL, {r['key']: (f"vanilla: {r['vanilla_en']} | " if not (states or wrong) else '') + f"GFM: {r['gfm_en']} | Korean: {r['old_ko']}"
+                             for r in part}, [], RULES_WRONG if wrong else RULES_STATES if states else RULES)
         for r in part:
             r['new_ko'] = ko.get(r['key'], r['old_ko']).strip()
         print(f'  {i + len(part)}/{len(rows)} {u}')
@@ -102,5 +109,7 @@ if __name__ == '__main__':
         apply(sys.argv[2])
     elif sys.argv[1] == '--states':
         main(sys.argv[2], True)
+    elif sys.argv[1] == '--all':
+        main(sys.argv[2], False, True)
     else:
         main(sys.argv[1], False)

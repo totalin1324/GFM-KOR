@@ -1,0 +1,10 @@
+key	hash	status	source	ko
+unite_the_daimyos:prov:1	963dd210cc93	기계	claude-opus	도쿄
+bonin_administration:prov:1	1c92395910b8	기계	claude-opus	이오지마
+bonin_administration:prov:2	544f48e216ed	기계	claude-opus	다이토
+bonin_administration:prov:3	8eb993894396	기계	claude-opus	미나미토리시마
+bonin_administration:state:1	5751b1361858	기계	claude-opus	오가사와라
+establish_the_kaitakushi:state:1	b7b6ba51cae3	기계	claude-opus	홋카이도
+establish_the_kaitakushi:state:2	b7b6ba51cae3	기계	claude-opus	홋카이도
+establish_the_kaitakushi:prov:1	45d86d00b961	기계	claude-opus	삿포로
+establish_the_kaitakushi:prov:2	5dd76ae8fd3d	기계	claude-opus	네무로

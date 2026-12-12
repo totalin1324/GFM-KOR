@@ -1,0 +1,7 @@
+key	hash	status	source	ko
+rhodesia_charter:prov:1	3e3b75444ea1	기계	reuse	솔즈베리
+rhodesia_charter:state:1	4b2d9251ec09	기계	reuse	마쇼나랜드
+rhodesia_charter:prov:2	7b9f2d92bf6d	기계	claude-opus	포트빅토리아
+rhodesia_charter:state:2	3f627b7aa7cf	기계	claude-opus	마타벨레랜드
+rhodesia_charter:prov:3	5639e07b2bb1	기계	claude-opus	웡키
+rhodesia_charter:prov:4	497baf441142	기계	claude-opus	포트로즈버리

@@ -1,5 +1,5 @@
 key	hash	status	source	ko
-big_sail_ships	048749461a52	가져옴	dc20166	대형돚 주력함
+big_sail_ships	048749461a52	검수	dc20166	대형돛 주력함
 big_sail_ships_desc	9664ac84e497	가져옴	dc20166	여러 갑판과 돛을 달고, 열마다 대포를 설치한 해상운항선들입니다.
 sail_ships_transport	f3c910a6744e	가져옴	dc20166	해양수송선
 sail_ships_transport_desc	b9654c6d72c0	가져옴	dc20166	기존에 수송부대로 쓰여온 소형 선박들은 장거리 운행을 견디지 못합니다. 진정한 해양선박은 그 자체로도 중요한 일입니다.

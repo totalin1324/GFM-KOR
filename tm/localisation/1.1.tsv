@@ -25,7 +25,7 @@ PAUSED_BY	1c5a9a46018b	가져옴	dc20166	§Y$PLAYER$§W이(가) 게임을 일시
 WARGOAL_OTHER_ACCEPT_SETUP	846a086afe16	가져옴	dc20166	한 국가가 다른 국가에 대해 전쟁목표를 추가했을 때
 WARGOAL_THEY_ACCEPT_SETUP	bfb914650b7e	가져옴	dc20166	우리나라가 전쟁목표를 추가했을 때
 WARGOAL_WE_ACCEPT_SETUP	b449bd801d62	가져옴	dc20166	다른 국가가 우리나라에 대해 전쟁목표를 추가했을 때
-PROV3041	8b4786ead027	가져옴	dc20166	아르헨티네 리세
+PROV3041	8b4786ead027	기계	claude-opus	아르헨티나해팽
 TUR_819	ea3f2d9d8db8	가져옴	dc20166	서마케도니아
 GUNBOAT_OTHER_ACCEPT_LOG	365a55ac9bd7	가져옴	dc20166	$ACTOR$이(가) $RECIPIENT$에게 포함 외교를 행했습니다!
 GUNBOAT_THEY_ACCEPT_LOG	9c178bb20dae	가져옴	dc20166	우리나라가 $RECIPIENT$에게 포함 외교를 행했습니다!

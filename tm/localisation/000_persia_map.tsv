@@ -46,10 +46,10 @@ PROV956	ab32b9278bbb	가져옴	dc20166	로브네
 PROV959	82374de58267	기계	claude-opus	지토미르
 PROV960	6fdf5696d4fc	기계	claude-opus	베르디체프
 PROV961	53e5c935f549	가져옴	dc20166	체르카시
-PROV975	7dda7e752668	기계	claude-opus	베르댠스크
+PROV975	7dda7e752668	검수	claude-opus	베르디안스크
 PROV981	cdd0525ea856	가져옴	dc20166	아르한겔스크
 PROV1020	59977d915295	가져옴	dc20166	니즈니노브고로드
-PROV1028	9b39352a25bb	가져옴	dc20166	뱟카
+PROV1028	9b39352a25bb	검수	dc20166	뱌트카
 PROV1068	6a2e65be558a	가져옴	dc20166	울랄라
 PROV1116	8e935cb8baec	기계	claude-opus	아스타라바드
 PROV1158	a0b81d083839	기계	claude-opus	알네푸드
@@ -118,7 +118,7 @@ PROV1441	ca9eec20d6d5	가져옴	dc20166	숨바
 PROV1442	9b4cecb52a20	가져옴	dc20166	롬복
 PROV1443	2543b99d5101	가져옴	dc20166	로티
 PROV1444	7148d91577ad	기계	claude-opus	라란투카
-PROV1445	460b20fc919a	가져옴	dc20166	카우펭
+PROV1445	460b20fc919a	기계	claude-opus	쿠팡
 PROV1446	dd9eaf909b32	가져옴	dc20166	딜리
 PROV1447	a07c97c8b55a	기계	claude-opus	탈리아부
 PROV1448	04dc70feab13	기계	claude-opus	티도레
@@ -167,9 +167,9 @@ PROV2667	1f4d0d2b2053	기계	claude-opus	나이바
 PROV2668	988e01839557	기계	claude-opus	쿠수르쿤드
 PROV2673	c96c758ff30b	기계	claude-opus	질린다
 PROV2680	0a6c4134a9fa	기계	claude-opus	우스트타레야
-PROV2803	33bb5bee9ec8	가져옴	dc20166	아체해안
-PROV2857	a01bd00f9926	가져옴	dc20166	비아크만
-PROV3077	efc7bf8c1159	가져옴	dc20166	자바해구
+PROV2803	33bb5bee9ec8	기계	claude-opus	빌리턴해협
+PROV2857	a01bd00f9926	기계	claude-opus	뉴기니해안
+PROV3077	efc7bf8c1159	기계	claude-opus	아라푸라해
 PROV979	732a4ba12470	기계	claude-opus	타간로크
 PROV1047	7d60ea56d622	기계	claude-opus	로스토프
 PROV1410	8b04924416a5	기계	claude-opus	벵쿨루

@@ -1,0 +1,7 @@
+key	hash	status	source	ko
+name_oslo:prov:1	bcc48172e05c	기계	claude-opus	오슬로
+budapest_united:prov:1	4b1167e976c7	기계	claude-opus	부다페스트
+budapest_united:prov:2	48fd0a7081d9	기계	claude-opus	오펜페스트
+heavenly_capital:prov:1	c6ae5d660ce6	기계	reuse	난징
+heavenly_capital:prov:2	3e76482eddc4	기계	claude-opus	톈징
+petrograd_renaming_act:prov:1	bafae4e71220	기계	claude-opus	페트로그라드

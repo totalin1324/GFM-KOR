@@ -17,7 +17,7 @@ PROV2532	567cd0653b57	기계	claude-opus	우라리코에라
 PROV2443	a1aa0bf49751	기계	claude-opus	디아만티나
 PROV2407	256db9217963	기계	claude-opus	일랴드브라간사
 PROV2415	ddc4b72e49f6	기계	claude-opus	포르트드타우레그
-PROV2986	e6c0124aab38	가져옴	dc20166	토두스산투스만
+PROV2986	e6c0124aab38	기계	claude-opus	아브롤류스제도
 PROV2988	28b9af829109	기계	claude-opus	리오그란덴세 해안
 RUS_968	a7346a2a7c53	기계	claude-opus	포돌리예
 PROV969	fa6fb9d67b96	기계	claude-opus	비르줄라
@@ -44,9 +44,9 @@ BRZ_2416	6620fe3b6e30	가져옴	dc20166	마투그로수
 BRZ_2421	2e292a6e3100	기계	claude-opus	고이아스
 BRZ_2446_1	e3c6ffeb9ed3	가져옴	dc20166	미나스제라이스
 PROV2428	23cdc13878cb	가져옴	dc20166	파라이바
-PROV3328	6a4a0e9aea27	가져옴	dc20166	창춘
-PROV3329	8a00c75fb97d	가져옴	dc20166	옌볜
-PROV3327	6c33c549bee1	가져옴	dc20166	묵던
+PROV3328	6a4a0e9aea27	기계	claude-opus	엘빙
+PROV3329	8a00c75fb97d	기계	claude-opus	오스테로데
+PROV3327	6c33c549bee1	기계	claude-opus	알렌슈타인
 PROV623	fded2885c7f5	기계	claude-opus	오버바르트
 PROV3376	180e740f7c22	가져옴	dc20166	아리아리
 PROV909	5d90ff016b12	기계	claude-opus	암만
