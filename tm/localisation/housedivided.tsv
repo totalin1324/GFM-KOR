@@ -149,8 +149,8 @@ SIEGETHEMREBEL_LOG	33eb9a3323eb	가져옴	dc20166	우리나라가 $PROV$에서 �
 SIEGETHEMREBEL_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
 SIEGETHEMREBEL_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
 SIEGETHEMREBEL_BTN3	0a9ffc4a328e	가져옴	dc20166	참조
-REMOVE_RANDOM_ECO_REFORMS_EFFECT	52f37517e523	가져옴	dc20166	 §R$VAL$?(을)를 철회합니다.\n
-REMOVE_RANDOM_MIL_REFORMS_EFFECT	14d000de4897	가져옴	dc20166	 §R$VAL$?(을)를 철회합니다.\n
+REMOVE_RANDOM_ECO_REFORMS_EFFECT	52f37517e523	검수	dc20166	 §R$VAL$§!(을)를 철회합니다.\n
+REMOVE_RANDOM_MIL_REFORMS_EFFECT	14d000de4897	검수	dc20166	 §R$VAL$§!(을)를 철회합니다.\n
 PRODUCTION_FACTORY_PURE_INCOME	92a7c9b6dbe6	가져옴	dc20166	어제의 순수입: $VALUE$
 PRODUCTION_FACTORY_MARKET_SPENDINGS	15beb8016e1d	가져옴	dc20166	시장 지출: $VALUE$
 PRODUCTION_FACTORY_POP_PAYCHECKS	8aef4053fd44	가져옴	dc20166	노동자/자본가 봉급: $VALUE$\n
@@ -228,7 +228,7 @@ conservative_focus	17c08e0513e0	가져옴	dc20166	§Y보수주의§W 정당 지�
 socialist_focus	7e13a8b9ad41	가져옴	dc20166	§Y사회주의§W 정당 지지도 
 communist_focus	78cc56447887	가져옴	dc20166	§Y공산주의§W 정당 지지도 
 liberal_focus	c949295ea07c	가져옴	dc20166	§Y자유주의§W 정당 지지도 
-radical_focus	0413a3831273	가져옴	dc20166	?급진주의? 정당에 대한 충성도
+radical_focus	0413a3831273	가져옴	dc20166	§Y급진주의§! 정당에 대한 충성도
 NATIONAL_FOCUS_PARTY_LOYALTY_DESC	ed3ba4c9d441	가져옴	dc20166	일일 지지도 변동: §Y$VAL$§W
 PARTY_WITH_IDEOLOGY_NOT_EXIST	92469635bf74	가져옴	dc20166	§Y$IDEOLOGY$§W 정당이 없습니다.
 NATIONAL_FOCUS_PARTY_LOYALTY_EFFECT	4a42b14e72a0	가져옴	dc20166	 $PARTY$ 지지도를 $VAL$ 변경합니다.

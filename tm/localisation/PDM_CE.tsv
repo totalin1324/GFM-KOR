@@ -417,11 +417,11 @@ AGRESSION_WAR_RESTORE_ORDER_NAME_BRZ_URU	00b2074fbc04	가져옴	dc20166	$ORDER$ 
 NORMAL_CUT_DOWN_TO_SIZE_WAR_NAME_ENG_BUR	3a7f490d3f65	가져옴	dc20166	$ORDER$ 영국-버마 전쟁
 AGRESSION_CUT_DOWN_TO_SIZE_WAR_NAME_ENG_BUR	3a7f490d3f65	가져옴	dc20166	$ORDER$ 영국-버마 전쟁
 east_indian_unification	9ff08ee0fe48	가져옴	dc20166	동인도 통합
-east_indian_unification_desc	9d25119c88d0	가져옴	dc20166	지역을 통합하기 위해 동인도 ?주?를 획득하십시오
+east_indian_unification_desc	9d25119c88d0	가져옴	dc20166	지역을 통합하기 위해 동인도 §Y주§W를 획득하십시오
 east_indian_unification_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
 east_indian_unification_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
 east_indian_unification_annex	9ff08ee0fe48	가져옴	dc20166	동인도 통합
-east_indian_unification_annex_desc	743183114c6b	가져옴	dc20166	지역을 통합하기 위해 동인도 ?국가?를 합병하십시오
+east_indian_unification_annex_desc	743183114c6b	가져옴	dc20166	지역을 통합하기 위해 동인도 §Y국가§W를 합병하십시오
 east_indian_unification_annex_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 east_indian_unification_annex_setup	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 EVTNAME11125	1bba58b7470b	가져옴	dc20166	안틸레스 연합

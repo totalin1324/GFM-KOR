@@ -703,7 +703,7 @@ liberal_rebels_desc	ce3a67f4dff5	가져옴	dc20166	자유주의자 모임인 자
 AGRESSION_WAR_CONQUEST_ANY_NAME	a4df1eaf23b5	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
 RANK_INDUSTRY_D	d917d887828e	가져옴	dc20166	산업력은 우리나라의 산업화 정도를 가늠할 수 있는 척도입니다. 국내의 공장 수와 공산품 총생산량을 합산해 계산합니다.
 take_puppet	bbb7647c4a4c	가져옴	dc20166	속국 강탈
-take_puppet_desc	d858c63cae92	가져옴	dc20166	주권 국가로부터 특정 ?국가?를 뺏어옵니다.
+take_puppet_desc	d858c63cae92	가져옴	dc20166	주권 국가로부터 특정 §Y국가§W를 뺏어옵니다.
 take_puppet_short	ef75ccc4ca4d	가져옴	dc20166	$THIRD$ 강탈
 take_puppet_setup	c6e35827dd4d	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$를 뺏어옴
 charcoal_factory	eddbe1cf6ec7	가져옴	dc20166	목탄 공장
@@ -711,8 +711,8 @@ charcoal_factory_desc	f1f8ec17c89c	가져옴	dc20166	목탄은 연소를 방지�
 charcoal_factory_i	eddbe1cf6ec7	가져옴	dc20166	목탄 공장
 charcoal_factory_i_desc	f1f8ec17c89c	가져옴	dc20166	목탄은 연소를 방지하기 위해 산소를 차단한 상태에서 나무를 가열할 때 얻어지는 결과물입니다. 광업보다 경제적 효율성은 떨어지지만, 목탄 연소는 자체 광산이 부족한 국가에 대체 석탄 공급원을 제공합니다.
 CHI_form_lan_title	49ec83d48243	가져옴	dc20166	중국 형성
-CHI_form_lan_desc	8bc40c8b84c3	가져옴	dc20166	?악명 10을 얻습니다? 수세기 동안 보르네오로 이주하며 고국을 떠나 있었으나, 이제 우리 조국에 다시 통일을 가져오기 위해 돌아왔습니다. 영광스러운 중국 국가를 부활시키고 수도를 본토로 다시 옮깁시다!
+CHI_form_lan_desc	8bc40c8b84c3	가져옴	dc20166	§R악명 10을 얻습니다§! 수세기 동안 보르네오로 이주하며 고국을 떠나 있었으나, 이제 우리 조국에 다시 통일을 가져오기 위해 돌아왔습니다. 영광스러운 중국 국가를 부활시키고 수도를 본토로 다시 옮깁시다!
 lunda_expansion_aka_trolling_title	bba8a9297ee6	가져옴	dc20166	북부 정복
 lunda_expansion_aka_trolling_desc	c58de2b322c9	가져옴	dc20166	유럽 기술로 북부 왕국들을 굴복시킨 지금, 우리는 저항 없이 루바와 쿠바를 합병할 수 있으며 현지 부족들에게 오래전 잃어버렸던 은솅의 영토를 다시 되찾을 수 있습니다.
 herat_campaign_afg_title	821b3d47ebc6	가져옴	dc20166	$YEAR$년 헤라트 원정
-herat_campaign_afg_desc	fd0a263143b7	가져옴	dc20166	?악명 2를 얻습니다? 헤라트는 1818년 이래 독립 공국이었으며 한동안 바라크자이와 카자르 사이의 분쟁 거리였습니다. 이란은 수차례 점령을 시도했으나 소용이 없었습니다. 현재 헤라트의 술탄 아흐마드 칸은 우리 국경에서 동요를 일으키고 있으며 그의 군대는 우리 군대와 소규모 교전을 벌이고 있습니다. 이를 전쟁 명분 삼아 마침내 '코라산의 진주'를 되찾을 때가 왔습니다.
+herat_campaign_afg_desc	fd0a263143b7	가져옴	dc20166	§R악명 2를 얻습니다§! 헤라트는 1818년 이래 독립 공국이었으며 한동안 바라크자이와 카자르 사이의 분쟁 거리였습니다. 이란은 수차례 점령을 시도했으나 소용이 없었습니다. 현재 헤라트의 술탄 아흐마드 칸은 우리 국경에서 동요를 일으키고 있으며 그의 군대는 우리 군대와 소규모 교전을 벌이고 있습니다. 이를 전쟁 명분 삼아 마침내 '코라산의 진주'를 되찾을 때가 왔습니다.

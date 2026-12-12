@@ -1,6 +1,6 @@
 key	hash	status	source	ko
 Explanation_Banner	f812a464795b	가져옴	dc20166	* 다음의 코어 지역 및 날짜는 대략적인 수치입니다. 통합으로 인한 코어 지역은 포함되지 않습니다. *
-Explanation_Banner_2	b8f815c133b5	가져옴	dc20166	?* 이 주에서는 다음 자원들을 개발할 수 있습니다: *?
+Explanation_Banner_2	b8f815c133b5	가져옴	dc20166	§Y* 이 주에서는 다음 자원들을 개발할 수 있습니다: *§!
 LSK_RELEASEABLE_CORE_STARTING	78f008610837	가져옴	dc20166	@LSK 알래스카 코어 지역 가능 (시작 시)
 RUS_EVENT_CORE_1867	f552a2c5d9f7	가져옴	dc20166	@RUS 러시아 코어 지역 가능 (이벤트, 1867)
 USA_EVENT_CORE_1867	8647a604a257	가져옴	dc20166	@USA 미국 코어 지역 가능 (이벤트, 1867, 역사적)

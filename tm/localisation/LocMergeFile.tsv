@@ -335,13 +335,13 @@ HND_hms_government2	5e6d6ce2a4cf	가져옴	dc20166	동인도 회사
 HND_hms_government3	0623eb817f35	가져옴	dc20166	인도 제국
 germans_of_the_east_title	2c9ea2b8afa6	가져옴	dc20166	동방의 독일인들
 germans_of_the_east_desc	aba93e4edad2	가져옴	dc20166	시간이 흐르며 운명은 우리 동료 독일인 중 일부를 동방에서 행운과 더 나은 삶을 찾도록 이끌었습니다. 이제 자각한 민족으로서 우리는 언젠가 동방의 형제들과 재결합할 수 있기를 희망할 수 있습니다.
-build_port_upto_level_1_title	676b3080a19f	가져옴	dc20166	?1단계 해군 기지 건설?
-build_port_upto_level_2_title	8f9933d53c13	가져옴	dc20166	?2단계 해군 기지 건설?
-build_port_upto_level_3_title	9cc740ce8d56	가져옴	dc20166	?3단계 해군 기지 건설?
-build_port_upto_level_4_title	1c2570ac6066	가져옴	dc20166	?4단계 해군 기지 건설?
-build_port_upto_level_5_title	16245ccb1fe5	가져옴	dc20166	?5단계 해군 기지 건설?
-build_port_upto_level_6_title	2aec6f307798	가져옴	dc20166	?6단계 해군 기지 건설?
-build_port_upto_level_7_title	4d1d2a4bf675	가져옴	dc20166	?7단계 해군 기지 건설?
+build_port_upto_level_1_title	676b3080a19f	가져옴	dc20166	§C1단계 해군 기지 건설§!
+build_port_upto_level_2_title	8f9933d53c13	가져옴	dc20166	§C2단계 해군 기지 건설§!
+build_port_upto_level_3_title	9cc740ce8d56	가져옴	dc20166	§C3단계 해군 기지 건설§!
+build_port_upto_level_4_title	1c2570ac6066	가져옴	dc20166	§C4단계 해군 기지 건설§!
+build_port_upto_level_5_title	16245ccb1fe5	가져옴	dc20166	§C5단계 해군 기지 건설§!
+build_port_upto_level_6_title	2aec6f307798	가져옴	dc20166	§C6단계 해군 기지 건설§!
+build_port_upto_level_7_title	4d1d2a4bf675	가져옴	dc20166	§C7단계 해군 기지 건설§!
 build_port_upto_level_1_desc	0662f11a6e47	가져옴	dc20166	해군 기지를 건설하는 것은 대국들에게는 악몽과도 같습니다. 이 결정은 기존의 모든 항구를 1단계로 업그레이드합니다. 귀하의 마우스 클릭 손이 감사해할 것입니다.\n\n참고: \n\n신사답게 행동하십시오! 저렴하고 즉각적인 식민지 포인트나 해군 보급을 위해 이를 남용하지 마십시오.
 build_port_upto_level_2_desc	22ea2b39044a	가져옴	dc20166	해군 기지를 건설하는 것은 대국들에게는 악몽과도 같습니다. 이 결정은 기존의 모든 항구를 2단계로 업그레이드합니다. 귀하의 마우스 클릭 손이 감사해할 것입니다.\n\n참고: \n\n신사답게 행동하십시오! 저렴하고 즉각적인 식민지 포인트나 해군 보급을 위해 이를 남용하지 마십시오.
 build_port_upto_level_3_desc	aa3c2bac8673	가져옴	dc20166	해군 기지를 건설하는 것은 대국들에게는 악몽과도 같습니다. 이 결정은 기존의 모든 항구를 3단계로 업그레이드합니다. 귀하의 마우스 클릭 손이 감사해할 것입니다.\n\n참고: \n\n신사답게 행동하십시오! 저렴하고 즉각적인 식민지 포인트나 해군 보급을 위해 이를 남용하지 마십시오.
@@ -349,12 +349,12 @@ build_port_upto_level_4_desc	913c317f33d8	가져옴	dc20166	해군 기지를 건
 build_port_upto_level_5_desc	9d48a4c5c215	가져옴	dc20166	해군 기지를 건설하는 것은 대국들에게는 악몽과도 같습니다. 이 결정은 기존의 모든 항구를 5단계로 업그레이드합니다. 귀하의 마우스 클릭 손이 감사해할 것입니다.\n\n참고: \n\n신사답게 행동하십시오! 저렴하고 즉각적인 식민지 포인트나 해군 보급을 위해 이를 남용하지 마십시오.
 build_port_upto_level_6_desc	87f7f5f1bc7a	가져옴	dc20166	해군 기지를 건설하는 것은 대국들에게는 악몽과도 같습니다. 이 결정은 기존의 모든 항구를 6단계로 업그레이드합니다. 귀하의 마우스 클릭 손이 감사해할 것입니다.\n\n참고: \n\n신사답게 행동하십시오! 저렴하고 즉각적인 식민지 포인트나 해군 보급을 위해 이를 남용하지 마십시오.
 build_port_upto_level_7_desc	1ad0a7f323af	가져옴	dc20166	해군 기지를 건설하는 것은 대국들에게는 악몽과도 같습니다. 이 결정은 기존의 모든 항구를 7단계로 업그레이드합니다. 귀하의 마우스 클릭 손이 감사해할 것입니다.\n\n참고: \n\n신사답게 행동하십시오! 저렴하고 즉각적인 식민지 포인트나 해군 보급을 위해 이를 남용하지 마십시오.
-build_fort_upto_level_1_title	1452166fc89a	가져옴	dc20166	?1단계 요새 건설?
-build_fort_upto_level_2_title	139a80e4860a	가져옴	dc20166	?2단계 요새 건설?
-build_fort_upto_level_3_title	9d59c82eaace	가져옴	dc20166	?3단계 요새 건설?
-build_fort_upto_level_4_title	fb077f954644	가져옴	dc20166	?4단계 요새 건설?
-build_fort_upto_level_5_title	80a492ddfd4c	가져옴	dc20166	?5단계 요새 건설?
-build_fort_upto_level_6_title	b4170368cc02	가져옴	dc20166	?6단계 요새 건설?
+build_fort_upto_level_1_title	1452166fc89a	가져옴	dc20166	§C1단계 요새 건설§!
+build_fort_upto_level_2_title	139a80e4860a	가져옴	dc20166	§C2단계 요새 건설§!
+build_fort_upto_level_3_title	9d59c82eaace	가져옴	dc20166	§C3단계 요새 건설§!
+build_fort_upto_level_4_title	fb077f954644	가져옴	dc20166	§C4단계 요새 건설§!
+build_fort_upto_level_5_title	80a492ddfd4c	가져옴	dc20166	§C5단계 요새 건설§!
+build_fort_upto_level_6_title	b4170368cc02	가져옴	dc20166	§C6단계 요새 건설§!
 build_fort_upto_level_1_desc	1f6c8bb9f1f1	가져옴	dc20166	요새가 없는 모든 주에 1단계 요새를 건설합니다.
 build_fort_upto_level_2_desc	5f3d255ea63d	가져옴	dc20166	기존의 모든 요새 레벨을 1씩 업그레이드하며, 현재 요새가 없는 주에는 2단계 요새를 건설합니다.\n\n참고: 게임 엔진이 건설된 요새의 레벨을 판별할 수 없으므로, 이 결정은 단 한 번만 사용할 수 있습니다.
 build_fort_upto_level_3_desc	877e16115610	가져옴	dc20166	기존의 모든 요새 레벨을 1씩 업그레이드하며, 현재 요새가 없는 주에는 3단계 요새를 건설합니다.\n\n참고: 게임 엔진이 건설된 요새의 레벨을 판별할 수 없으므로, 이 결정은 단 한 번만 사용할 수 있습니다.
@@ -477,7 +477,7 @@ conservative_focus_short	f5b5f44cc68b	가져옴	dc20166	§Y보수주의§W 충�
 socialist_focus_short	ae26f7a08d79	가져옴	dc20166	§Y사회주의§W 충성도
 communist_focus_short	c2642a745dfe	가져옴	dc20166	§Y공산주의§W 충성도
 liberal_focus_short	07cca4168daa	가져옴	dc20166	§Y자유주의§W 충성도
-radical_focus_short	22c035b9a410	가져옴	dc20166	?급진주의? 충성도
+radical_focus_short	22c035b9a410	가져옴	dc20166	§Y급진주의§! 충성도
 automation_focus_short	3a9bac40385f	가져옴	dc20166	자동차산업 육성
 electrical_focus_short	3aed059eb6bd	가져옴	dc20166	전기산업 육성
 chemical_focus_short	e146dc7b8e45	가져옴	dc20166	화학산업 육성
@@ -706,7 +706,7 @@ nepali_treaty_desc	03def93807ca	가져옴	dc20166	슈가울리 조약(Sugowlee, 
 embrace_nepali_title	f59541023464	가져옴	dc20166	네팔인 포용
 embrace_nepali_desc	7f77bbb6bc8c	가져옴	dc20166	소수 정부로 이토록 거대한 인구를 통치하는 것이 점점 더 어려워지고 있습니다. 우리가 지지를 구할 수 있는 한 민족 집단은 네팔인들로, 그들 중 다수가 우리 구르카 부대에서 충성스럽게 복무하고 있습니다. 우리는 네팔인들의 군 복무에 대해 보상하기 시작하고 그들이 우리 통치에 더 충성하도록 만들 수 있습니다.
 sarawak_treaty_title	005d46c66052	가져옴	dc20166	사라왁 조약
-sarawak_treaty_desc	b7fa2f4be803	가져옴	dc20166	?악명 2 증가? 백인 라자(White Rajahs)는 영국 브루크 가문의 세습 군주제로, 보르네오 섬에 위치하고 1841년에 건국된 사라왁 왕국을 세우고 통치했습니다. 첫 번째 통치자는 영국인 제임스 브루크였습니다. 브루나이 술탄국이 해적 행위 및 원주민들 사이의 반란과 싸우는 것을 도운 보상으로, 그는 1841년에 사라왁의 땅을 하사받았고 독립 왕국 지위를 인정받았습니다. \n\n지금까지는 명목상 영국의 영향력 하에 있었으나, 영국이 인도에서 철수함에 따라 왕국에 영향을 미칠 수 있는 능력이 심각하게 제한되었습니다. 네덜란드의 침입으로부터 사라왁을 보호하고 보르네오에서의 발판을 마련하기 위해, 우리는 브루크 정부가 $COUNTRY$ 의 신하가 되도록 압박해야 합니다.
+sarawak_treaty_desc	b7fa2f4be803	가져옴	dc20166	§R악명 2 증가§! 백인 라자(White Rajahs)는 영국 브루크 가문의 세습 군주제로, 보르네오 섬에 위치하고 1841년에 건국된 사라왁 왕국을 세우고 통치했습니다. 첫 번째 통치자는 영국인 제임스 브루크였습니다. 브루나이 술탄국이 해적 행위 및 원주민들 사이의 반란과 싸우는 것을 도운 보상으로, 그는 1841년에 사라왁의 땅을 하사받았고 독립 왕국 지위를 인정받았습니다. \n\n지금까지는 명목상 영국의 영향력 하에 있었으나, 영국이 인도에서 철수함에 따라 왕국에 영향을 미칠 수 있는 능력이 심각하게 제한되었습니다. 네덜란드의 침입으로부터 사라왁을 보호하고 보르네오에서의 발판을 마련하기 위해, 우리는 브루크 정부가 $COUNTRY$ 의 신하가 되도록 압박해야 합니다.
 attract_british_settlers_title	92b382c05b05	가져옴	dc20166	동양으로 정착민 유치
 attract_british_settlers_desc	880d7dd6c2ba	가져옴	dc20166	영국 왕실에 대한 성공적인 반란 이전부터, 극도로 한정된 영국인 정착민들과 전직 동인도 회사 직원들만으로 인도를 통치하는 것은 점점 더 어려워졌습니다. 지금까지 우리의 통치는 현지 귀족들의 지지를 통해 유지되어 왔으나, 우리가 현실적으로 인도에서 장기적인 소수 통치를 희망한다면 인도에 더 많은 백인 정착민을 유치할 방법을 찾는 것이 시급합니다.
 EVTNAME9990011	eacad8227716	가져옴	dc20166	$FROMCOUNTRY$ 가 $COUNTRY$ 의 종주권을 거부했습니다!
@@ -723,24 +723,24 @@ EIC_independent_fascist	ae86144c5391	가져옴	dc20166	통합 제국 동맹
 EVT9990001OPTA	0a7e4d1489fc	가져옴	dc20166	훌륭합니다.
 EVT9990002OPTA	fa5161c1b27f	가져옴	dc20166	어디 한번 해보라고 하죠!
 EVT9990002OPTB	0ff995d9c995	가져옴	dc20166	그들의 뜻에 따르겠습니다.
-EVT9990003OPTA	a6960e63c799	가져옴	dc20166	그렇게 되도록 하죠. ?악명 10 감소?
+EVT9990003OPTA	a6960e63c799	가져옴	dc20166	그렇게 되도록 하죠. §G악명 10 감소§W
 EVT9990004OPTA	0a7e4d1489fc	가져옴	dc20166	훌륭합니다.
 EVT9990005OPTA	3ff925b65842	가져옴	dc20166	영광스럽군요!
 EVT9990006OPTA	daa2441d077c	가져옴	dc20166	어두운 날이군요...
 EVT9990011OPTA	4f6ea8ff960d	가져옴	dc20166	무질서한 신하들은 제자리에 돌려놓아야 합니다!
 EVT9990006OPTB	16834539af7b	가져옴	dc20166	영국의 통치로부터 우리의 독립을 선언할 것입니다!
 shattering_the_world_title	5cc86c628ba0	가져옴	dc20166	세계의 파쇄
-shattering_the_world_desc	82460fdd506c	가져옴	dc20166	모든 종속국을 상전으로부터 해방시킵니다. 모든 국가가 가능한 한 많은 국가를 독립시키게 만듭니다.\n\n?이 결정을 활성화하여 당신의 국가에 대해 이를 거부할 기회를 가질 수 있습니다.?
+shattering_the_world_desc	82460fdd506c	가져옴	dc20166	모든 종속국을 상전으로부터 해방시킵니다. 모든 국가가 가능한 한 많은 국가를 독립시키게 만듭니다.\n\n§Y이 결정을 활성화하여 당신의 국가에 대해 이를 거부할 기회를 가질 수 있습니다.§!
 edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_title	5cc86c628ba0	가져옴	dc20166	세계의 파쇄
 edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_desc	c9396b2ba273	가져옴	dc20166	\n모든 종속국을 상전으로부터 해방시킵니다. 모든 국가가 가능한 한 많은 국가를 독립시키게 만듭니다.\n\n이것이 게임 내의 모든 국가를 해방시키지는 않는다는 점에 유의하십시오. 파쇄 과정은 기본 게임 규칙을 준수하려고 노력합니다.
-edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_opt0	1896930af1b7	가져옴	dc20166	진행하십시오. ?(세계를 파쇄합니다.)?
-edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_opt1	ee174e29b1c0	가져옴	dc20166	제한 없음! ?(파쇄하며, 특수한 경우까지 해방을 시도합니다.)?
-edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_opt2	2e8b44a9a48d	가져옴	dc20166	실수했습니다, 되돌려주세요. ?(세계를 파쇄하지 않습니다.)?
-edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_opt3	05c3909200dd	가져옴	dc20166	그만하면 됐습니다, 감사합니다. ?($COUNTRY$ 은(는) 더 이상 파쇄가 허용되지 않습니다.)?
+edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_opt0	1896930af1b7	가져옴	dc20166	진행하십시오. §R(세계를 파쇄합니다.)§!
+edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_opt1	ee174e29b1c0	가져옴	dc20166	제한 없음! §R(파쇄하며, 특수한 경우까지 해방을 시도합니다.)§!
+edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_opt2	2e8b44a9a48d	가져옴	dc20166	실수했습니다, 되돌려주세요. §B(세계를 파쇄하지 않습니다.)§!
+edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_event_opt3	05c3909200dd	가져옴	dc20166	그만하면 됐습니다, 감사합니다. §B($COUNTRY$ 은(는) 더 이상 파쇄가 허용되지 않습니다.)§!
 edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_break_event_title	47f97d6c9224	가져옴	dc20166	세계의 조각이 부서짐
 edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_break_event_desc	c460766d10f6	가져옴	dc20166	\n어느 국가가 세계를 파쇄하기로 선택했습니다. 모든 잔존하는 종주권의 결속이 깨졌으며, 많은 국가에 자치가 확대되고 있습니다.
 edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_break_event_opt0	b4324c99d72d	가져옴	dc20166	좋군요. 이제 조각들을 수습해 봅시다.
-edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_break_event_opt1	6bb0a3084823	가져옴	dc20166	뭐 어쩌겠습니까. ?($COUNTRY$ 은(는) 더 이상 파쇄가 허용되지 않습니다.)?
+edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_break_event_opt1	6bb0a3084823	가져옴	dc20166	뭐 어쩌겠습니까. §B($COUNTRY$ 은(는) 더 이상 파쇄가 허용되지 않습니다.)§!
 edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_petition_event_title	9ab39bb0f9b7	가져옴	dc20166	파쇄: $COUNTRY$ 이(가) 자치를 숙고함
 edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_petition_event_desc	49e717de668c	가져옴	dc20166	\n세상이 파쇄되었고, $COUNTRY$ 에서 자치는 매력적인 제안이 되었습니다.
 edb21cf5-942a-43e6-b418-106a875e9b0f.shatter_petition_event_opt0	9f3214be2cf5	가져옴	dc20166	중대한 뉴스군요.
@@ -759,8 +759,8 @@ SM_WINDOW	fdcffadf0916	가져옴	dc20166	창 모드
 SM_WINDOWED	7d22ecce0385	가져옴	dc20166	창 모드
 SM_FULLSCREEN	bb08d10b00a6	가져옴	dc20166	전체 화면
 SM_BORDERLESS	13c1d24fe3dc	가져옴	dc20166	테두리 없는 창 모드
-IGNORE_DECISION_ON	200b95d8f52e	가져옴	dc20166	이 결정은 실행 가능할 때 플레이어에게 알림을 보내지 않도록 설정되었습니다.\n\n?알림 상태를 변경하려면 클릭하십시오.?
-IGNORE_DECISION_OFF	f3a6ca44abd0	가져옴	dc20166	이 결정은 실행 가능할 때 플레이어에게 알림을 보내도록 설정되었습니다.\n\n?알림 상태를 변경하려면 클릭하십시오.?
+IGNORE_DECISION_ON	200b95d8f52e	가져옴	dc20166	이 결정은 실행 가능할 때 플레이어에게 알림을 보내지 않도록 설정되었습니다.\n\n§G알림 상태를 변경하려면 클릭하십시오.§!
+IGNORE_DECISION_OFF	f3a6ca44abd0	가져옴	dc20166	이 결정은 실행 가능할 때 플레이어에게 알림을 보내도록 설정되었습니다.\n\n§G알림 상태를 변경하려면 클릭하십시오.§!
 SPLITINHALF	8f6d74d60c0e	가져옴	dc20166	반으로 나누기
 SPLITINHALF_DRO	7bb3d7877b68	가져옴	dc20166	반으로 나누기는 현재 부대를 대략 비슷한 크기의 두 부대로 나누고 그중 더 큰 부대를 선택합니다.
 JAN_reactionary	4d261923a423	기계	claude-opus	투쟁당
@@ -1442,7 +1442,7 @@ poet	ccd76195dbaf	가져옴	dc20166	시인
 cartographer	ff40a034d9bd	가져옴	dc20166	지도 제작자
 professor	69390cc79b06	가져옴	dc20166	교수
 old_school	656b6798edae	가져옴	dc20166	구시대적인 교육을 받음
-eccentric_genious	d8b5c5bd7010	가져옴	dc20166	괴짜 천재: ?공격 +2
+eccentric_genious	d8b5c5bd7010	가져옴	dc20166	괴짜 천재: §R공격 +2
 gifted_administrator	ea96a846c527	가져옴	dc20166	타고난 행정가
 innovative_tactician	d53180d2af45	가져옴	dc20166	혁신적인 전술가
 expert_raider	413b51c78203	가져옴	dc20166	기병대전문가
@@ -1664,7 +1664,7 @@ MEX_2150	b41ac2f341ff	가져옴	dc20166	베라크루스 및 타마울리파스
 MEX_2179	84b55a403161	가져옴	dc20166	게레로 및 미초아칸
 MEX_2177	dc1f52442a34	가져옴	dc20166	오아하카 및 치아파스
 restore_byzantine_empire	e55922284d49	가져옴	dc20166	비잔티움 핵심 지역 확보
-restore_byzantine_empire_desc	bd6c44703281	가져옴	dc20166	비잔티움이 ?전통적으로 통치했던? 적의 ?주?를 확보합니다.
+restore_byzantine_empire_desc	bd6c44703281	가져옴	dc20166	비잔티움이 §Y전통적으로 통치했던§W 적의 §Y주§W를 확보합니다.
 restore_byzantine_empire_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
 restore_byzantine_empire_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 지역 $STATE$ 확보
 immigration_policy	512d416da1bc	가져옴	dc20166	이민정책
@@ -1897,23 +1897,23 @@ BUG_prussian_constitutionalism_ADJ	ed73b00f1673	가져옴	dc20166	바간다령
 NORMAL_WAR_LIBERATE_BALKANS_NAME	7cf31b3e79c4	가져옴	dc20166	제$ORDER$차 발칸 해방 전쟁($FIRST$-$SECOND$)
 AGRESSION_WAR_LIBERATE_BALKANS_NAME	7cf31b3e79c4	가져옴	dc20166	제$ORDER$차 발칸 해방 전쟁($FIRST$-$SECOND$)
 substate_acquire_state	cc4e32dc6079	가져옴	dc20166	하위 국가를 위한 주 확보
-substate_acquire_state_desc	2c6ba6e28db2	가져옴	dc20166	우리의 하위 국가, 종속국 또는 세력권 내 국가를 위해 적의 ?주?를 확보합니다.
+substate_acquire_state_desc	2c6ba6e28db2	가져옴	dc20166	우리의 하위 국가, 종속국 또는 세력권 내 국가를 위해 적의 §Y주§W를 확보합니다.
 substate_acquire_state_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ 가 $STATE$ 를 확보함
 substate_acquire_state_setup	418286cba2ba	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 를 $THIRD$ 에게 넘겨줌
 imperial_reconquest	381e2bb6df6a	가져옴	dc20166	제국 영토 재정복
-imperial_reconquest_desc	c4cc560f989d	가져옴	dc20166	우리 제국이 ?전통적으로 통치했던? 적의 ?주?를 확보합니다.
+imperial_reconquest_desc	c4cc560f989d	가져옴	dc20166	우리 제국이 §Y전통적으로 통치했던§W 적의 §Y주§W를 확보합니다.
 imperial_reconquest_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
 imperial_reconquest_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 지역 $STATE$ 확보
 reparations	2c8380699c04	가져옴	dc20166	배상금 지불
 reparations_short	6e252ff5dc23	가져옴	dc20166	$RECIPIENT$로부터 배상금 지불 강제
 reparations_setup	6e252ff5dc23	가져옴	dc20166	$RECIPIENT$로부터 배상금 지불 강제
-reparations_desc	faedd328c68c	가져옴	dc20166	?국가?가 배상금을 지불하도록 강제합니다.
+reparations_desc	faedd328c68c	가져옴	dc20166	§Y국가§W가 배상금을 지불하도록 강제합니다.
 demand_african_port_casus_belli	a3056fbb6904	가져옴	dc20166	아프리카 항구 요구
 demand_african_port_casus_belli_short	994307b7a4ec	가져옴	dc20166	$RECIPIENT$에게 항구 요구
 demand_african_port_casus_belli_setup	30a6978e80cb	가져옴	dc20166	$RECIPIENT$에게 항구 주를 우리에게 넘기고 우리의 통제 하에 둘 것을 요구합니다.
-demand_african_port_casus_belli_desc	38b1ced98217	가져옴	dc20166	아프리카의 ?비서구권 국가?가 우리에게 항구 주를 넘기고 우리의 통제 하에 있도록 강제합니다.
+demand_african_port_casus_belli_desc	38b1ced98217	가져옴	dc20166	아프리카의 §Y비서구권 국가§W가 우리에게 항구 주를 넘기고 우리의 통제 하에 있도록 강제합니다.
 liberate_balkans	8f27ad4aa35f	가져옴	dc20166	발칸 해방
-liberate_balkans_desc	0ac3ac48caf6	가져옴	dc20166	압제자로부터 ?발칸 전역?을 해방시킵니다.
+liberate_balkans_desc	0ac3ac48caf6	가져옴	dc20166	압제자로부터 §Y발칸 전역§W을 해방시킵니다.
 liberate_balkans_short	8f27ad4aa35f	가져옴	dc20166	발칸 해방
 liberate_balkans_setup	94084f86c9c8	가져옴	dc20166	$RECIPIENT$의 통제로부터 발칸을 해방시킵니다.
 WEGAINCB_3	95f0acf327f7	가져옴	dc20166	'$CASUS$' 전쟁 명분
@@ -1925,27 +1925,27 @@ AGRESSION_WAR_NAME_TUR_MON	582dc552fb13	가져옴	dc20166	제$ORDER$차 발칸 �
 NORMAL_WAR_NATURAL_BORDERS_NAME	575ac9facb33	가져옴	dc20166	제$ORDER$차 프랑스 수복 전쟁($FIRST$-$SECOND$)
 AGRESSION_WAR_NATURAL_BORDERS_NAME	575ac9facb33	가져옴	dc20166	제$ORDER$차 프랑스 수복 전쟁($FIRST$-$SECOND$)
 restore_natural_borders	e570cfd38fc4	가져옴	dc20166	자연 국경 회복
-restore_natural_borders_desc	d8d343cfe9f5	가져옴	dc20166	프랑스가 ?전통적으로 통치했던? 적의 ?주?를 확보합니다.
+restore_natural_borders_desc	d8d343cfe9f5	가져옴	dc20166	프랑스가 §Y전통적으로 통치했던§W 적의 §Y주§W를 확보합니다.
 restore_natural_borders_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
 restore_natural_borders_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 지역 $STATE$ 확보
 liberate_puppet	1da559379117	가져옴	dc20166	해방 및 괴뢰화
-liberate_puppet_desc	337137020e74	가져옴	dc20166	압제자로부터 ?국가 전체?를 해방시키고 괴뢰국으로 만듭니다\n\n?참고: ?존재하지 않는 다른 국가를 위한 일반적인 민족 해방이나 국가 해방 전쟁 명분과 함께 사용하지 마십시오.?
+liberate_puppet_desc	337137020e74	가져옴	dc20166	압제자로부터 §Y국가 전체§W를 해방시키고 괴뢰국으로 만듭니다\n\n§Y참고: §R존재하지 않는 다른 국가를 위한 일반적인 민족 해방이나 국가 해방 전쟁 명분과 함께 사용하지 마십시오.§W
 liberate_puppet_short	47df01b2cdde	가져옴	dc20166	$THIRD$ 가 $STATE$ 를 확보하고 괴뢰국이 됨
 liberate_puppet_setup	6cbc90ba21b8	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 를 $THIRD$ 에게 돌려주고 괴뢰국으로 만듭니다.
-dismantle_factories_desc	e68e42fc9846	가져옴	dc20166	공장을 해체하고 모든 건설 및 모집을 취소합니다.\n\n?참고: ?코드상의 한계로 인해 이 전쟁 명분은 한 번에 한 국가에만 적용되므로, 여러 국가에 추가하려는 경우 반드시 개별적으로 평화 협상을 하십시오.?
+dismantle_factories_desc	e68e42fc9846	가져옴	dc20166	공장을 해체하고 모든 건설 및 모집을 취소합니다.\n\n§Y참고: §R코드상의 한계로 인해 이 전쟁 명분은 한 번에 한 국가에만 적용되므로, 여러 국가에 추가하려는 경우 반드시 개별적으로 평화 협상을 하십시오.§W
 dismantle_factories	ad6c11150886	가져옴	dc20166	산업 해체
 dismantle_factories_short	bc268462850e	가져옴	dc20166	$STATE$ 의 산업 해체
 dismantle_factories_setup	9838fb1ea18e	가져옴	dc20166	$STATE$ 의 공장을 해체하고 모든 건설 및 모집을 취소합니다.
 take_colony	720f17cddeb3	가져옴	dc20166	식민지 탈취
 take_colony_short	38b70ec430f3	가져옴	dc20166	$THIRD$ 확보
 take_colony_setup	af80bb946648	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$ 식민지 확보
-take_colony_desc	91d1c99f88ea	가져옴	dc20166	적의 ?조직된 식민지?를 확보합니다.
+take_colony_desc	91d1c99f88ea	가져옴	dc20166	적의 §Y조직된 식민지§W를 확보합니다.
 NORMAL_WAR_COLONY_NAME	1610b581e1a9	가져옴	dc20166	$ORDER$차 $COUNTRY$ 식민지 정복 전쟁($FIRST$)
 AGRESSION_WAR_COLONY_NAME	eca3fd4f9253	가져옴	dc20166	제$ORDER$차 $COUNTRY$ 식민지 전쟁($FIRST$)
 substate_annex	54407566e26b	가져옴	dc20166	하위 국가로 합병
 substate_annex_setup	0aab4bb14dd7	가져옴	dc20166	$RECIPIENT$를 $THIRD$ 에 합병
 substate_annex_short	92e2d42151e6	가져옴	dc20166	$THIRD$ 가 $RECIPIENT$ 를 합병함
-substate_annex_desc	c369caa6ec43	가져옴	dc20166	우리의 하위 국가, 종속국 또는 세력권 내 국가를 위해 단일 주 ?국가?를 합병합니다.
+substate_annex_desc	c369caa6ec43	가져옴	dc20166	우리의 하위 국가, 종속국 또는 세력권 내 국가를 위해 단일 주 §Y국가§W를 합병합니다.
 NORMAL_WAR_SUBSTATE_ANNEX_NAME	51b0d89dbc53	가져옴	dc20166	제$ORDER$차 $COUNTRY$ 정복 전쟁($FIRST$)
 AGRESSION_WAR_SUBSTATE_ANNEX_NAME	51b0d89dbc53	가져옴	dc20166	제$ORDER$차 $COUNTRY$ 정복 전쟁($FIRST$)
 NORMAL_SUBSTATE_STATE_NAME	3997f7b39dab	가져옴	dc20166	제$ORDER$차 $COUNTRY$ $STATE$ 정복($FIRST$)
@@ -1999,11 +1999,11 @@ law_of_return_cyrenaica_desc	2fd79caac44b	가져옴	dc20166	"5710-$YEAR$ 귀환�
 law_of_return_angola_title	4106312ebe6b	가져옴	dc20166	귀환법 제정
 law_of_return_angola_desc	2fd79caac44b	가져옴	dc20166	"5710-$YEAR$ 귀환법은 $YEAR$년에 $COUNTRY$ 상원에 의해 제정되었습니다. 이 법은 """"모든 $COUNTRY$ 은(는) 디아스포라로부터 이민자로서 이 나라에 올 권리가 있다""""고 선언합니다. 새로운 법에는 다른 약속들과 함께 경제적, 사회적 인센티브를 포함하는 예산이 수립되었습니다. 이 모든 것은 잠재적 이민자들을 겨냥한 것이며, $COUNTRY$ 민족을 고국으로 돌려보내기 위해 가능한 모든 노력을 기울이고 있습니다."
 greater_minisrael_title	c30982e1835a	가져옴	dc20166	대 이스라엘 영유권 주장
-greater_minisrael_desc	6254b8b039bc	가져옴	dc20166	?악명 10 획득? 우리의 약속된 고향은 트랜스요르단을 포함한 팔레스타인 위임통치령이었으나, 아직 받지 못했습니다. 우리는 더 이상 열강의 보호가 필요하지 않습니다. 이제 정당하게 우리의 것인 영토와 그 이상의 영토를 차지할 때입니다...
+greater_minisrael_desc	6254b8b039bc	가져옴	dc20166	§R악명 10 획득§! 우리의 약속된 고향은 트랜스요르단을 포함한 팔레스타인 위임통치령이었으나, 아직 받지 못했습니다. 우리는 더 이상 열강의 보호가 필요하지 않습니다. 이제 정당하게 우리의 것인 영토와 그 이상의 영토를 차지할 때입니다...
 absolute_madman_israel_title	02af91069b00	가져옴	dc20166	약속의 땅
-absolute_madman_israel_desc	c45d50dd1d74	가져옴	dc20166	"?악명 25 획득? """"그날에 여호와께서 아브람과 더불어 언약을 세워 이르시되 내가 이 땅을 애굽 강에서부터 그 큰 강 유브라데까지 네 자손에게 주노라""""- (창세기 15:18)."
+absolute_madman_israel_desc	c45d50dd1d74	가져옴	dc20166	"§R악명 25 획득§! """"그날에 여호와께서 아브람과 더불어 언약을 세워 이르시되 내가 이 땅을 애굽 강에서부터 그 큰 강 유브라데까지 네 자손에게 주노라""""- (창세기 15:18)."
 greater_hokkaido_title	c30982e1835a	가져옴	dc20166	대 이스라엘 영유권 주장
-greater_hokkaido_desc	776c1e8efdab	가져옴	dc20166	?악명 5 획득? 저 아이누 야만인들에게 유일한 참된 신앙을 전하기 위해 사할린의 나머지 지역과 쿠릴 열도에 대한 영유권을 주장할 것입니다!
+greater_hokkaido_desc	776c1e8efdab	가져옴	dc20166	§R악명 5 획득§! 저 아이누 야만인들에게 유일한 참된 신앙을 전하기 위해 사할린의 나머지 지역과 쿠릴 열도에 대한 영유권을 주장할 것입니다!
 organize_central_asia_title	9dd4732fba5f	가져옴	dc20166	중앙아시아의 패권
 organize_central_asia_desc	8ca18df0fd58	가져옴	dc20166	대초원에 대한 지배권이 우리에게 있음은 이제 논쟁의 여지가 없습니다. 더 잘 써먹을 수 있도록 이 지역을 잘 편성해야 합니다.
 conquest_of_red_water_title	922a30ff7c5d	가져옴	dc20166	해안 정복
@@ -2272,7 +2272,7 @@ unciv_naval_academies_desc	769c6cc46123	가져옴	dc20166	용골 밑으로 끌�
 option_disable_colonial_railroading_title	5bade737b162	가져옴	dc20166	옵션: 식민지 강제성 비활성화
 option_disable_colonial_railroading_desc	245505bcd506	가져옴	dc20166	이 조정은 아프리카의 식민지 강제성 이벤트를 비활성화합니다.
 ported_hpm_dismantlement_canary_title	0458ac3c3fb1	가져옴	dc20166	이식된 HPM 해체 서브모드
-ported_hpm_dismantlement_canary_desc	feeb2a3cf91e	가져옴	dc20166	이 결정을 볼 수 있다면 이식된 HPM 해체 서브모드가 성공적으로 로드된 것입니다.\n\n?귀하의 국가에서 이 메시지를 지우고 싶다면 언제든지 이 결정을 활성화할 수 있습니다.?
+ported_hpm_dismantlement_canary_desc	feeb2a3cf91e	가져옴	dc20166	이 결정을 볼 수 있다면 이식된 HPM 해체 서브모드가 성공적으로 로드된 것입니다.\n\n§Y귀하의 국가에서 이 메시지를 지우고 싶다면 언제든지 이 결정을 활성화할 수 있습니다.§!
 turn_on_government_decisions_title	e8ca0df90940	가져옴	dc20166	'정부' 결정들 표시
 turn_on_government_decisions_desc	bf2ca0cb7e43	가져옴	dc20166	'정부'는 결정들 정부 형태에 따라 결정을 내릴 수 있게 해주며, 목록을 흐트러뜨리는 것을 원하지 않는다면 숨길 수 있습니다. 목록:\n-학회의 개혁\n-농노 노예화\n-속국의 의무 면제\n- '코어 반환' 표시\n-'속국 해방' 표시\n-식민지 군대 개혁\n-병역 기간 연장\n-지방 정부 개혁(존재하지 않는 국가 태그를 바꾸고 내 수도와 같은 개혁으로 바꿉니다.)\n-국경 정책 변경\n-무역 정책 선택\n-체계적 말살
 turn_off_government_decisions_title	826590d5673b	가져옴	dc20166	'정부' 결정들 숨기기
@@ -2296,7 +2296,7 @@ french_crusade_desc	1243963f723e	가져옴	dc20166	수 세기 전 십자군 전�
 treaty_of_lyon_title	9b60075ef1ee	가져옴	dc20166	리옹 조약
 treaty_of_lyon_desc	c2aafbd53599	가져옴	dc20166	마침내 오스만 제국이 패배했고 옛 영토에 대한 프랑스의 문화적 지배가 시작될 수 있습니다.
 russian_greek_plan_title	08c7a60d029c	가져옴	dc20166	그리스 계획
-russian_greek_plan_desc	0213e0b2ecce	가져옴	dc20166	?악명 10 획득? 1780년, 예카테리나 대제는 신성 로마 제국 황제 요제프 2세와 만나 오스만 제국의 분할과 예카테리나의 아들 콘스탄틴 파블로비치가 통치하는 재건된 비잔티움 제국 하에서의 기독교 시민들의 해방에 대해 논의했습니다. 오스만 제국이 열강의 지위를 잃어감에 따라, 우리가 타격을 가해 정교회 인구들을 단번에 해방시킬 때가 왔을지도 모릅니다.
+russian_greek_plan_desc	0213e0b2ecce	가져옴	dc20166	§R악명 10 획득§! 1780년, 예카테리나 대제는 신성 로마 제국 황제 요제프 2세와 만나 오스만 제국의 분할과 예카테리나의 아들 콘스탄틴 파블로비치가 통치하는 재건된 비잔티움 제국 하에서의 기독교 시민들의 해방에 대해 논의했습니다. 오스만 제국이 열강의 지위를 잃어감에 따라, 우리가 타격을 가해 정교회 인구들을 단번에 해방시킬 때가 왔을지도 모릅니다.
 treaty_of_kiev_title	2dabda53eae9	가져옴	dc20166	키예프 조약
 treaty_of_kiev_desc	de6bb3aa3beb	가져옴	dc20166	최근 오스만 제국을 상대로 승리함에 따라, 제2의 로마를 부활시키고 발칸의 정교회 민족들이 마침내 자유를 얻는 것을 볼 때입니다.
 five_year_plan_title	9dd00e61d070	가져옴	dc20166	5개년 계획 시행
@@ -2331,21 +2331,21 @@ EVTNAME6016826	87aae7c295f5	가져옴	dc20166	$COUNTRY$령 핵심 지역 복구
 EVTDESC6016826	add35a5e15a3	가져옴	dc20166	이것은 버그 발생을 방지하기 위한 정리 이벤트입니다. 귀하의 새로운 종속국 내에 있는 귀하의 핵심 지역(있는 경우)이 복구될 것입니다.
 EVT6016826OPTA	21536ceec565	가져옴	dc20166	좋군요!
 EVTNAME4778710	f75e80f5d1c3	가져옴	dc20166	항구 확보
-EVTDESC4778710	168860a0430e	가져옴	dc20166	권력자들이 콩고에 대한 우리의 통치에 투표했을지 모르나, 여전히 일부 국가들이 우리가 필요로 하는 항구를 통제하고 있다는 사실은 변함없습니다. 우리는 반드시 그것을 받아내야 합니다. 바콩고 없이는 콩고에 접근할 방법이 없습니다! ?어느 한 국가라도 거절하면 콩고 회담은 실패할 것입니다.?
+EVTDESC4778710	168860a0430e	가져옴	dc20166	권력자들이 콩고에 대한 우리의 통치에 투표했을지 모르나, 여전히 일부 국가들이 우리가 필요로 하는 항구를 통제하고 있다는 사실은 변함없습니다. 우리는 반드시 그것을 받아내야 합니다. 바콩고 없이는 콩고에 접근할 방법이 없습니다! §R어느 한 국가라도 거절하면 콩고 회담은 실패할 것입니다.§W
 EVTOPTA4778710	f907fc7baa92	가져옴	dc20166	요청을 보냅니다.
 EVTNAME4778711	1d70598261df	가져옴	dc20166	$FROMCOUNTRY$ 가 바콩고를 요청함
 EVTDESC4778711	d2c68dcb56db	가져옴	dc20166	$FROMCOUNTRY$ 가 콩고 통치의 유력한 후보가 됨에 따라, 그들은 바다로 나갈 통로를 확보하기 위해 우리에게 바콩고의 땅을 요청하며 좋은 가격을 제시했습니다. 우리의 답변은 무엇입니까?
-EVTOPTA4778711	6a591fb17335	가져옴	dc20166	물론 이 관대한 제안을 수락할 것입니다! ?악명 3 감소?
-EVTOPTB4778711	a7ef2d1b9d17	가져옴	dc20166	절대 안 된다, $FROMCOUNTRY$령 쓰레기들아! ?이것은 콩고의 생성을 막을 것입니다! 악명 3 획득?
+EVTOPTA4778711	6a591fb17335	가져옴	dc20166	물론 이 관대한 제안을 수락할 것입니다! §G악명 3 감소§W
+EVTOPTB4778711	a7ef2d1b9d17	가져옴	dc20166	절대 안 된다, $FROMCOUNTRY$령 쓰레기들아! §R이것은 콩고의 생성을 막을 것입니다! 악명 3 획득§W
 EVTNAME4778712	1d70598261df	가져옴	dc20166	$FROMCOUNTRY$ 가 바콩고를 요청함
-EVTDESC4778712	5dc833bd3d8b	가져옴	dc20166	$FROMCOUNTRY$ 가 콩고 통치의 유력한 후보가 됨에 따라, 그들은 바다로 나갈 통로를 확보하기 위해 우리에게 바콩고의 땅을 요청하며 좋은 가격을 제시했습니다. 하지만 그들은 국제적인 지지를 받고 있고 우리는 상대적으로 미미한 존재이기에 수락할 수밖에 없습니다. ?회담이 성공하면 바콩고를 잃게 될 것입니다!?
+EVTDESC4778712	5dc833bd3d8b	가져옴	dc20166	$FROMCOUNTRY$ 가 콩고 통치의 유력한 후보가 됨에 따라, 그들은 바다로 나갈 통로를 확보하기 위해 우리에게 바콩고의 땅을 요청하며 좋은 가격을 제시했습니다. 하지만 그들은 국제적인 지지를 받고 있고 우리는 상대적으로 미미한 존재이기에 수락할 수밖에 없습니다. §R회담이 성공하면 바콩고를 잃게 될 것입니다!§W
 EVTOPTA4778712	0e798716493a	가져옴	dc20166	선택의 여지가 없군요...
 treaty_port_casus_belli_no_infamy	d4e983e20258	가져옴	dc20166	징벌적 원정
-treaty_port_casus_belli_no_infamy_desc	18268fdb2d0c	가져옴	dc20166	?국가?가 가능한 경우 ?조차항?을 포함한 ?불평등 조약?을 맺도록 강제합니다.
+treaty_port_casus_belli_no_infamy_desc	18268fdb2d0c	가져옴	dc20166	§Y국가§W가 가능한 경우 §Y조차항§W을 포함한 §Y불평등 조약§W을 맺도록 강제합니다.
 treaty_port_casus_belli_no_infamy_short	20ff7f311914	가져옴	dc20166	불평등 조약 협상
-treaty_port_casus_belli_no_infamy_setup	8e318319f7de	가져옴	dc20166	?국가?가 가능한 경우 ?조차항?을 포함한 ?불평등 조약?을 맺도록 강제합니다.
+treaty_port_casus_belli_no_infamy_setup	8e318319f7de	가져옴	dc20166	§Y국가§W가 가능한 경우 §Y조차항§W을 포함한 §Y불평등 조약§W을 맺도록 강제합니다.
 great_game_cb_events	bfeb8eb1de19	가져옴	dc20166	그레이트 게임
-great_game_cb_events_desc	4b21a6ba6db5	가져옴	dc20166	러시아와 영국 제국 사이의 그레이트 게임은 상대방이 선점하는 것을 막기 위해 중앙아시아의 모든 ?비서구화 국가?들을 ?괴뢰국?으로 만들 것을 요구합니다.
+great_game_cb_events_desc	4b21a6ba6db5	가져옴	dc20166	러시아와 영국 제국 사이의 그레이트 게임은 상대방이 선점하는 것을 막기 위해 중앙아시아의 모든 §Y비서구화 국가§W들을 §Y괴뢰국§W으로 만들 것을 요구합니다.
 great_game_cb_events_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$ 가 $ACTOR$ 의 괴뢰국이 됨
 great_game_cb_events_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$ 가 $ACTOR$ 의 괴뢰국이 됨
 form_sonoran_republic_title	eef5215c901a	가져옴	dc20166	소노라 공화국 선포
@@ -2364,31 +2364,31 @@ annex_SAF_minors_title	810584b60fe0	가져옴	dc20166	행정부 중앙 집중화
 annex_SAF_minors_desc	60aae14d5c5f	가져옴	dc20166	우리는 남아프리카 정복을 통해 충성스러운 종속국들을 얻었습니다. 하지만 이제 그들을 우리의 직접 통치 하에 둘 때가 왔습니다.
 cut_down_to_size_no_add_wargoal	af14e86c567b	가져옴	dc20166	멕시코-미국 전쟁
 cut_down_to_size_no_add_wargoal_desc	b1ba5a7e6b30	가져옴	dc20166	$RECIPIENT$ 에게 스크립트된 평화 협정을 강요합니다.
-cut_down_to_size_no_add_wargoal_short	622dcb3cc36b	가져옴	dc20166	다른 ?국가?가 스크립트된 평화 협정을 수락하도록 강제
+cut_down_to_size_no_add_wargoal_short	622dcb3cc36b	가져옴	dc20166	다른 §Y국가§W가 스크립트된 평화 협정을 수락하도록 강제
 cut_down_to_size_no_add_wargoal_setup	1afce12d2099	가져옴	dc20166	$RECIPIENT$ 에게 평화 협정을 강요합니다.
 cut_down_to_size_no_add_wargoal_2	9da4216c3a1d	가져옴	dc20166	러일 전쟁
 cut_down_to_size_no_add_wargoal_2_desc	b1ba5a7e6b30	가져옴	dc20166	$RECIPIENT$ 에게 스크립트된 평화 협정을 강요합니다.
-cut_down_to_size_no_add_wargoal_2_short	622dcb3cc36b	가져옴	dc20166	다른 ?국가?가 스크립트된 평화 협정을 수락하도록 강제
+cut_down_to_size_no_add_wargoal_2_short	622dcb3cc36b	가져옴	dc20166	다른 §Y국가§W가 스크립트된 평화 협정을 수락하도록 강제
 cut_down_to_size_no_add_wargoal_2_setup	1afce12d2099	가져옴	dc20166	$RECIPIENT$ 에게 평화 협정을 강요합니다.
 egyptian_ottoman_war	70c54ed8e177	가져옴	dc20166	이집트-오스만 전쟁
 egyptian_ottoman_war_desc	b1ba5a7e6b30	가져옴	dc20166	$RECIPIENT$ 에게 스크립트된 평화 협정을 강요합니다.
-egyptian_ottoman_war_short	622dcb3cc36b	가져옴	dc20166	다른 ?국가?가 스크립트된 평화 협정을 수락하도록 강제
+egyptian_ottoman_war_short	622dcb3cc36b	가져옴	dc20166	다른 §Y국가§W가 스크립트된 평화 협정을 수락하도록 강제
 egyptian_ottoman_war_setup	1afce12d2099	가져옴	dc20166	$RECIPIENT$ 에게 평화 협정을 강요합니다.
 egyptian_british_war	e6be1436ed78	가져옴	dc20166	아라비아의 패권 확립
 egyptian_british_war_desc	51ca2753ba6b	가져옴	dc20166	$RECIPIENT$ 를 아라비아에서 축출합니다.
-egyptian_british_war_short	8696d56fc6b0	가져옴	dc20166	다른 ?국가?가 아라비아를 떠나도록 강제
+egyptian_british_war_short	8696d56fc6b0	가져옴	dc20166	다른 §Y국가§W가 아라비아를 떠나도록 강제
 egyptian_british_war_setup	174b7653c6a3	가져옴	dc20166	$RECIPIENT$ 를 아라비아에서 축출합니다.
 anglo_persian_cb	717f0464cb71	가져옴	dc20166	영국-페르시아 전쟁
 anglo_persian_cb_desc	b1ba5a7e6b30	가져옴	dc20166	$RECIPIENT$ 에게 스크립트된 평화 협정을 강요합니다.
-anglo_persian_cb_short	622dcb3cc36b	가져옴	dc20166	다른 ?국가?가 스크립트된 평화 협정을 수락하도록 강제
+anglo_persian_cb_short	622dcb3cc36b	가져옴	dc20166	다른 §Y국가§W가 스크립트된 평화 협정을 수락하도록 강제
 anglo_persian_cb_setup	1afce12d2099	가져옴	dc20166	$RECIPIENT$ 에게 평화 협정을 강요합니다.
 war_for_canada	9db1c2fa90c5	가져옴	dc20166	퀘벡 전쟁
 war_for_canada_desc	b1ba5a7e6b30	가져옴	dc20166	$RECIPIENT$ 에게 스크립트된 평화 협정을 강요합니다.
-war_for_canada_short	622dcb3cc36b	가져옴	dc20166	다른 ?국가?가 스크립트된 평화 협정을 수락하도록 강제
+war_for_canada_short	622dcb3cc36b	가져옴	dc20166	다른 §Y국가§W가 스크립트된 평화 협정을 수락하도록 강제
 war_for_canada_setup	1afce12d2099	가져옴	dc20166	$RECIPIENT$ 에게 평화 협정을 강요합니다.
 crusade_for_canada	43e2d3df7b5a	가져옴	dc20166	캐나다 전쟁
 crusade_for_canada_desc	b1ba5a7e6b30	가져옴	dc20166	$RECIPIENT$ 에게 스크립트된 평화 협정을 강요합니다.
-crusade_for_canada_short	622dcb3cc36b	가져옴	dc20166	다른 ?국가?가 스크립트된 평화 협정을 수락하도록 강제
+crusade_for_canada_short	622dcb3cc36b	가져옴	dc20166	다른 §Y국가§W가 스크립트된 평화 협정을 수락하도록 강제
 crusade_for_canada_setup	1afce12d2099	가져옴	dc20166	$RECIPIENT$ 에게 평화 협정을 강요합니다.
 expand_collectivisation_title	a1aeeea33830	가져옴	dc20166	집단화 확대
 expand_collectivisation_desc	4e277dc06e98	가져옴	dc20166	일부 주들이 아직 집단화를 받아들이지 않았습니다. 이를 바꿔야 합니다.
@@ -2435,7 +2435,7 @@ EVTNAME477733	9e6db5c34457	가져옴	dc20166	$COUNTRY$령 아비시니아의 자
 EVTNAME477734	1e6e0f64f7e5	가져옴	dc20166	적도 기니의 자원
 EVTNAME477735	7c6a64d732ed	가져옴	dc20166	라이베리아의 자원
 EVTDESC477700	a565f396e7d3	가져옴	dc20166	우리의 노력이 결실을 맺었습니다. 최근의 토지 조사를 통해 이 지역에서 지금까지 알려지지 않았던 경제 발전 잠재력이 발견되었습니다. 토양과 기후에 적합한 외래 작물의 재배부터 전혀 손대지 않은 자원의 채굴까지, 많은 기회가 열리고 있습니다. 우리의 결정이 향후 수십 년 동안 이 지역의 미래를 결정할 것이므로, 어떤 유형의 생산에 투자할지 신중하게 결정해야 합니다.
-EVTOPTB477700	c30260b75db8	가져옴	dc20166	광물 자원에 집중해야 합니다. ?(100,000? 일시 지불)?
+EVTOPTB477700	c30260b75db8	가져옴	dc20166	광물 자원에 집중해야 합니다. §R(100,000¤ 일시 지불)§W
 EVTOPTF477700	947ec794eb23	가져옴	dc20166	환금 작물에 집중해야 합니다.
 EVTOPTC477700	982255b3cccd	가져옴	dc20166	복합적인 접근이 최선입니다.
 EVTOPTD477700	d4ec1040f076	가져옴	dc20166	커피 생산에 집중합니다.
@@ -2457,11 +2457,11 @@ acquire_state_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$에서 $STATE$(을
 acquire_state_desc	3af9d1d3eae3	가져옴	dc20166	적국에 속한 §Y주§W를 획득합니다.
 acquire_state_mid	8f5b6a7b582d	가져옴	dc20166	주 확보(중기)
 acquire_state_mid_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
-acquire_state_mid_desc	3af9d1d3eae3	가져옴	dc20166	적의 ?주?를 확보합니다.
+acquire_state_mid_desc	3af9d1d3eae3	가져옴	dc20166	적의 §Y주§W를 확보합니다.
 acquire_state_mid_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$ 로부터 $STATE$ 확보
 acquire_state_late	90a60cc7c421	가져옴	dc20166	주 확보(후기)
 acquire_state_late_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
-acquire_state_late_desc	3af9d1d3eae3	가져옴	dc20166	적의 ?주?를 확보합니다.
+acquire_state_late_desc	3af9d1d3eae3	가져옴	dc20166	적의 §Y주§W를 확보합니다.
 acquire_state_late_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$ 로부터 $STATE$ 확보
 Executive_uh	d45bfa069742	가져옴	dc20166	내가 바로 의회다!
 ottoman_autonomy	59f10f315be0	가져옴	dc20166	오스만령 자치
@@ -2476,7 +2476,7 @@ EVT4888701OPTA	654201f8e559	가져옴	dc20166	타브리즈에 대한 우리의 �
 EVTNAME4888702	d4bb42b1d55c	가져옴	dc20166	루리스탄 편입
 EVTDESC4888702	bd4a27ccaf19	가져옴	dc20166	페르시아인들로부터 루리스탄을 재정복했으며 국가가 통합에 박차를 가하고 있습니다. 하지만 이 지역은 거의 전적으로 쿠르드족의 고향입니다. 우리가 이미 우리 영토 내의 쿠르드 지역들을 중앙 집중화했지만, 새로운 지역의 추가는 쿠르드 민족주의에 불을 지필 수 있습니다. 이를 방지하기 위한 조치를 취할 수 있지만, 쿠르드족에게 양보하는 것으로 비칠 것입니다.
 EVT4888702OPTA	92bb1c493027	가져옴	dc20166	평화를 유지하기 위해 그들에게 자치권을 줍니다.
-EVT4888702OPTB	ece50bbc7d61	가져옴	dc20166	그래서요? 쿠르드 민족주의는 위협이 되지 않습니다. ?악명 1 획득?
+EVT4888702OPTB	ece50bbc7d61	검수	dc20166	그래서요? 쿠르드 민족주의는 위협이 되지 않습니다. §R악명 1 증가§W
 EVTNAME4888703	69fc361ed006	가져옴	dc20166	아제르바이잔 편입
 EVTDESC4888703	07b903c90b8a	가져옴	dc20166	마침내 러시아인들로부터 아제르바이잔을 되찾았습니다. 아제르바이잔인들은 우리와 크게 다르지 않으며, 그들의 언어는 거의 튀르키예어의 방언이나 다름없습니다. 이에 따라 우리 국가는 그들에게 제국 내 동등한 권리를 부여할 것을 제안했습니다.
 EVT4888703OPTA	3ff925b65842	가져옴	dc20166	영광스럽군요!
@@ -2487,7 +2487,7 @@ EVTNAME4888705	68d390abeb46	가져옴	dc20166	조지아 편입
 EVTDESC4888705	1648fa76fb60	가져옴	dc20166	우리가 조지아에 대한 영유권을 가지고 있을지 모르나, 현지 인구는 우리의 통치를 전혀 수용하지 않고 있습니다. 러시아로부터 조지아를 정복한 이후 조지아 민족주의 운동의 세력이 커졌으며, 이 지역에 대한 우리의 장악력은 약해지고 있습니다.
 EVT4888705OPTA	85bcfb49ffc3	가져옴	dc20166	빌어먹을!
 revoke_trucial_autonomy_title	a766ba7710ee	가져옴	dc20166	트루셜 스테이트 자치권 박탈
-revoke_trucial_autonomy_desc	19487c5d4c7e	가져옴	dc20166	?악명 3 획득? 아라비아 해안을 따라 확장함에 따라 페르시아만에서 우리의 영향력을 공고히 했습니다. 트루셜 스테이트의 에미르들이 우리 행정부로 합류하는 것은 자연스러운 일입니다.
+revoke_trucial_autonomy_desc	19487c5d4c7e	가져옴	dc20166	§R악명 3 획득§! 아라비아 해안을 따라 확장함에 따라 페르시아만에서 우리의 영향력을 공고히 했습니다. 트루셜 스테이트의 에미르들이 우리 행정부로 합류하는 것은 자연스러운 일입니다.
 ossetian	17a467e53ea4	가져옴	dc20166	오세트
 kalmyk	3a793cbca2ec	가져옴	dc20166	칼미크
 cleanup_rio_rebellion_title	6f9a1b0db9de	가져옴	dc20166	리오그란데 질서 회복
@@ -2512,7 +2512,7 @@ EVTDESC146198	7af78888316f	가져옴	dc20166	옛 왈롱 땅을 정복함에 따�
 EVT146198OPTA	0a7e4d1489fc	가져옴	dc20166	훌륭합니다.
 PROV1180	e4c95b634034	기계	claude-opus	마리브
 EVTNAME6016856	a9ed2e1ff978	가져옴	dc20166	$FROMCOUNTRY$ 를 종속화하시겠습니까?
-EVTDESC6016856	33ad9347b151	가져옴	dc20166	어떤 국가를 종속화할지 선택하십시오.\n\n?참고: 여러 국가를 선택해도 가장 먼저 선택한 국가만 종속화됩니다. 시스템을 속이려 하지 마십시오!?
+EVTDESC6016856	33ad9347b151	가져옴	dc20166	어떤 국가를 종속화할지 선택하십시오.\n\n§R참고: 여러 국가를 선택해도 가장 먼저 선택한 국가만 종속화됩니다. 시스템을 속이려 하지 마십시오!§W
 EVT6016856OPTA	5397e0583f14	가져옴	dc20166	예
 EVT6016856OPTB	816c52fd2bdd	가져옴	dc20166	아니요
 EVTNAME6016855	90ef06f0b1cc	가져옴	dc20166	AI: 괴뢰국 탈취 확인
@@ -2534,7 +2534,7 @@ reform_bad_tech_school_desc	d4644ba9af4c	가져옴	dc20166	우리 국가가 명�
 vassal_interactions_title	89753ef1fefc	가져옴	dc20166	종속국 상호작용 메뉴 열기
 vassal_interactions_desc	fd72aedf712c	가져옴	dc20166	이 결정은 종속국을 해방하거나 핵심 지역을 반환할 수 있는 이벤트를 발생시킵니다.
 EVTDESC992022	aee405b4f423	가져옴	dc20166	영국군이 우리 땅에서 쫓겨나고 우리가 헤라트를 완전히 점령함에 따라, 영국은 협상 테이블로 끌려 나왔습니다. 페르시아와 영국의 외교관들이 테헤란에서 만났으며, 우리는 전쟁 배상금과 함께 우리나라에서 영국의 영향력을 제거하는 성과를 거두었습니다. 알라후 아크바르!
-EVTDESCDISMANTLEMENTDOLLARS	baeeecb34bda	가져옴	dc20166	 이것은 이어지는 해체 회담에서 합병, 괴뢰화, 식민지 탈취와 같은 고위험 선택지를 위해 사용될 수 있습니다. 이 수치는 ?[14]? 의 기본값을 가지며 다음 조건에 의해 변동될 수 있습니다: \n ?[+1]? - 대중 정치 연구 완료 \n ?[-4]? - 국가 채무 불이행 상태 (파산) \n ?[-1]? - 보유 함선 10척 미만 \n ?[+2]? - 보유 함선 100척 초과 \n ?[-1]? - 아직 전쟁 중 \n ?[-1]? - 아직 전쟁 중 \n ?[-4]? - 총 여단 수 10개 미만 \n ?[+1]? - 총 여단 수 100개 초과
+EVTDESCDISMANTLEMENTDOLLARS	baeeecb34bda	가져옴	dc20166	 이것은 이어지는 해체 회담에서 합병, 괴뢰화, 식민지 탈취와 같은 고위험 선택지를 위해 사용될 수 있습니다. 이 수치는 §B[14]§! 의 기본값을 가지며 다음 조건에 의해 변동될 수 있습니다: \n §B[+1]§! - 대중 정치 연구 완료 \n §B[-4]§! - 국가 채무 불이행 상태 (파산) \n §B[-1]§! - 보유 함선 10척 미만 \n §B[+2]§! - 보유 함선 100척 초과 \n §B[-1]§! - 아직 전쟁 중 \n §B[-1]§! - 아직 전쟁 중 \n §B[-4]§! - 총 여단 수 10개 미만 \n §B[+1]§! - 총 여단 수 100개 초과
 EVTDESC60168169	3830a1f38643	가져옴	dc20166	1860년대 이전의 일본은 다이묘라고 불리는 지도자들이 통치하는 수많은 번으로 나뉘어 있었고, 그들은 다시 쇼군이라 알려진 군사 독재자에게 복종했습니다. 이후 일본은 일본 천황의 권력 복고 요구에 맞서는 쇼군 사이의 지도력 위기로 인해 내전에 직면하게 됩니다. 누가 일본을 통일할지 미리 설정하시겠습니까?
 RUSSIAHELPIRAN	176c2b894830	가져옴	dc20166	헤라트는 중앙아시아나 이란에서 인도의 진정한 관문인 볼란 및 카이베르 고개로 가는 길목의 핵심적인 전략적 요충지이기에, 영국은 이전에 거의 독립 상태였던 헤라트 토후국으로 향하는 이란의 진격에 대해 큰 우려를 나타냈습니다. 만약 이란이 헤라트를 합병한다면, 샤와 동맹을 맺은 러시아군이 이를 인도를 정복하기 위한 발판으로 삼을 수 있기 때문입니다. 이에 따라 영국 정부는 조치를 취하여 헤라트를 대신해 개입했습니다. 아프가니스탄을 가로질러 군대를 보내는 것이 비현실적임을 깨달은 그들은 페르시아만으로 해군 원정대를 보내 카르그섬을 점령했으며, 샤가 물러나지 않을 경우 전면전을 벌이겠다고 위협했습니다. 그러나 샤는 우리가 영국의 위협에 맞서 그를 지원해 줄 것이라 믿고 최후통첩을 거부했습니다.
 PLC_liberal_2	896954be65e4	기계	claude-opus	자유당
