@@ -1,44 +1,43 @@
 # HANDOFF — GFM 한글화
 
-마지막 갱신: 2026-12-12 (세션 15). 상태 요약 `docs/status.md`, 계획·결정 `docs/plan.md`, 5단계 설계 `docs/step5-design.md`. 세션 1~3 상세 기록은 커밋 `da6104a`, 세션 5는 `beb2804`, 세션 6은 `75ebd6f`, 세션 7은 `b3cfc5c`, 세션 8은 `4f50006`, 세션 9는 `8fa33ea`, 세션 10은 `29ec15a`, 세션 11은 `1edbcbb`, 세션 12는 `a98a472`, 세션 13은 `3ee00f6`, 세션 14는 `d15c2e3`의 이 파일.
+마지막 갱신: 2026-12-12 (세션 16). 상태 요약 `docs/status.md`, 계획·결정 `docs/plan.md`, 5단계 설계 `docs/step5-design.md`, 6단계 설계 `docs/step6-design.md`. 세션 1~3 상세 기록은 커밋 `da6104a`, 세션 5는 `beb2804`, 세션 6은 `75ebd6f`, 세션 7은 `b3cfc5c`, 세션 8은 `4f50006`, 세션 9는 `8fa33ea`, 세션 10은 `29ec15a`, 세션 11은 `1edbcbb`, 세션 12는 `a98a472`, 세션 13은 `3ee00f6`, 세션 14는 `d15c2e3`, 세션 15는 `6241a92`의 이 파일.
 
 ## 작업 기준
-- GFM 원본 작업 기준 커밋: **`711c483e`** (세션 15 pull, 2026-12-11 fetch 기준 최신)
+- GFM 원본 작업 기준 커밋: **`711c483e`** (세션 16 시작 때 fetch, 새 커밋 없음)
 - "가져옴" 원문 해시 기준: `a18eb5f4` (2026-05-28)
 
-## 하던 일 (세션 15)
-- GFM `711c483e` 갱신 반영: 번역 4줄(루마니아 디시전 2, 러시아-튀르크 전쟁 이름 2 — 원본이 "Crimean War"를 "War of Byzantine Restoration"으로 되돌림 → "비잔티움 복원 전쟁"이라 "크림 전쟁 이름" 게임 확인은 없어짐), 지워진 `please_ask_pagaes_to_rework_the_greek_plan` 옛 줄 삭제. 커밋 `9cdf7c6`
-- **6단계 설계 확정** `docs/step6-design.md` (커밋 `fef3fb0`): 이벤트 문장(제목 4,372 / 설명 1,866 / 선택지 8,212곳, 고유 약 8,800) + 지방 이름 바꾸기 6,696 / 주 1,174곳을 한 번에. 결정 17(검수는 2차 검토 의심 줄만), 18(지방 번호는 저장 키에 안 넣음)
-- 구현 순서 1~2 진행:
-  - `tools/script.py`: 스크립트에서 대상 찾기(`python3 tools/script.py`로 개수 자기 검사 — 설계 표와 일치)
-  - `tools/build.py` 3번 단계: `tm/events|decisions/*.tsv` 번역이 있고 해시가 맞는 곳만 치환(문장 → `KOE_...` 키 + `localisation/gfmkor_script.csv`, 이름 → CP949 한글 직접). 자기 검사: 스크립트 구조 동일, CSV 되읽기 = 저장소, 새 키가 GFM 키와 안 겹침
-  - 저장소 비었을 때 빌드 결과가 이전 빌드와 바이트 같음 확인(report.txt 문구만 다름)
-  - 시험 번역 8줄: `tm/events/VillaOccidentalDispute.tsv`(46631: 제목·설명·선택지·지방 "비야아예스"), `tm/events/1830_GFM_ENG.tsv`(16059235: 제목·선택지·지방 "퍼스"·주 "웨스트레일리아"). status `기계`, source `claude-test`
-  - 빌드 → 게임 `mod/GFM_KOR` 덮어씀(내용 비교 일치, 쇼몽크 수정 포함). **사용자 게임 확인 전**
+## 하던 일 (세션 16) — 커밋 `b4280e1`
+- 세션 15 시험 빌드 게임 확인 통과: event 46631·16059235(문장 한글, "비야아예스"·"퍼스"·"웨스트레일리아"), 모데나-레조(1836), 조선 주 "평안-황해"
+- **지방 창 "Culture" → "문화"**: GFM 화면 파일이 키 `Culture`를 찾는데 GFM·바닐라 어디에도 없음 → `build.py`가 `gfmkor_ui.csv`(`UI_EXTRA`)로 추가
+- **지방 이름 전체 검사** (`prov_names.py --all`, 사용자 기준 "다른 이름이 든 줄만"): 4,000곳 중 307줄 반영. 대부분 디시 번역의 줄 밀림(바다 약 180곳, 3249~3330번대 약 80곳, 예: 소치→"세고제로호", 모나코→"우즈호"). 조선 8곳(경성·길주·의주·황주·상주·경주·전주·충주)은 사용자 결정으로 고을 이름 유지. 바다 이름은 기존 모양에 맞춤(방위 앞에, Central→중앙, Basin 해분·Plateau 해대지·Rise 해팽). Old Tientsin→올드톈진(`검수`, 기존 올드보포트와 같은 꼴)
+- **6단계 순서 3 이름 끝**: `tools/script_names.py`로 이름 바꾸기 7,867곳 전부 `tm/events|decisions/*.tsv`(75개 파일)에. 되돌리기 2,204 + 다른 지방·주와 같은 이름 122(저장소 한글) + 음역 5,541곳(고유 4,596, Opus, 결과 `sources/script_names_opus.json`). 전부 읽고 69개 손봄: 호수·섬·곶·바다의 외국어 일반 낱말은 번역으로 통일(사용자 결정, Lac Tchad→차드호, Mer Morte→사해), X호·X해안 붙여 씀, 키프로스·이집트사하라·세인트피에르 및 미클론·다마스쿠스
+- **드문 한글 글자**(KS X 1001 밖, 게임에서 "?"로 깨짐 — 게임 확인 "베르?쟀"): 이름 11개 바꿈(베르댠스크→베르디안스크, 뱟카→뱌트카, 몐저우→미엔저우, 포툠킨→포톰킨, 햘틀란→히알틀란, 알푈드령→알펠드령, 허버셜푈드→허버셜펠드, 가오슌→가오슝, 메슌→메순, 카녬바령→카넴바령, 프녱앗→페니엥앗) + 디시 오타 12줄(떄→때, 됬→됐, 밎→및·믿는, 외굑관, 대형돚, 걸어잠긂). 모두 `검수`
+- 빌드(이름 6,696+1,174곳 전부 치환, "?" 0) → 게임 `mod/GFM_KOR` 덮어씀, 24,150개 `cmp` 일치. event 32513: "노보로시스크" 정상
 
 ## 막힌 곳
-- 키 1만 개 이상 든 CSV 하나가 게임에서 괜찮은지 미확인(시험 키는 5개뿐) → 전체 번역 뒤 확인
-- 이전부터: 디시 키 대소문자 구분(43개 그룹), 세션 3 튕김 원인, 로비 `?플레이어?` 원인 미확인 / 디시 키 1,154개가 `a18eb5f4`에 없음 / `country_names.py --apply`는 손 수정 줄도 `기계`로 씀
-- 함정: CP949는 `ko_decode` 사용 / `import_dc.py` 재실행 시 손 수정·기계 번역 줄이 디시 값으로 돌아감 / 백그라운드 판정 결과 파일이 없으면 프로세스가 도는지 먼저 확인 / GFM 갱신 뒤 지워지거나 옮겨 간 키는 옛 저장소 줄 삭제
+- **툴팁에서 뒤 바이트 A3인 한글이 빠짐**(르 B8A3·간·랜 등): event 32513 툴팁 "예카테리노다 (공백)", 디시 지명 "파티고르스크"→"파티고 맒뾫". 지방 창에서는 "베르" 정상 → 툴팁 경로만. 글자를 피할 수 없어 대책 없음. 기존 디시 번역에도 있던 문제
+- `event 566777744`(V2ME 이름 바꾸기 AI용, 이름 약 6천 개)는 콘솔로 부르면 **원본 GFM에서도 튕김** → 이름 확인에 쓰지 말 것. 게임 시작 때 AI용으로는 정상 실행됨
+- 지난번 "봉?엘렜"(프랑스령 오리건의 한 지방): 저장소에 그런 이름 없음. 시작 때 AI 이름 바꾸기 결과로 추정, 드문 글자 수정 뒤에도 보이면 찾기
+- `script_names.py`는 저장소에 이미 들어간 곳을 건너뛰어, 반영 뒤 다시 돌리면 제안 파일이 빈 파일로 덮임(이번에 `sources/script_names.tsv` 잃음, 저장소엔 결과 다 있음). 반영 뒤 손볼 때는 저장소 TSV를 직접 고칠 것
+- 남은 드문 글자 7줄: 결정 15의 깨진 6줄 + `square_set_timbering_desc`("rock뾦n", 영어 원문 대조 필요)
+- 툴팁 "?25?%의 확률로"(event 32513) 깨짐 — 이름과 무관한 기존 문구, 원인 미확인
+- 이전부터: 키 1만 개 이상 든 CSV 게임 확인(문장 번역 뒤), 디시 키 대소문자(43개 그룹), 로비 `?플레이어?`
 
 ## 답 안 한 질문
-- **게임 확인(세션 15 빌드, 런처 "GFM_KOR")**: 콘솔 `event 46631` → 제목·설명·선택지 한글, 선택 후 파라과이·아르헨티나 경계 지방이 "비야아예스" / `event 16059235` → 선택 후 오스트레일리아 서쪽 주 "웨스트레일리아", 지방 "퍼스" 글자 안 깨짐
-- 게임 확인(이전): 모데나-레조(1836 지도), 조선 주 4개, 바이에른·실론, 체로키 "인디언령", 숌부르크 선 디시전
-- 바랴기야령 괜찮은지 / 새 서브모드 "GFM Unofficial Patch"(약 35줄) 7단계 포함 여부 / 지방 이름 약 4천 줄 주 이름 원칙 재판정 여부 / 외교 버튼 이름 통일("발언력 확대" vs "영향력 증가", "전시 보조금" vs "전쟁비용")
-- 검토 세션 분리 / 배포 방식(패처 vs 완성본) / 반자동 게임 확인(로그 읽기·스크린샷) — 선택 대기
-- 미확인 게임 화면: 원장(L 키 또는 미니맵 옆 버튼)
+- **게임 확인(세션 16 빌드, 런처 "GFM_KOR", 새 게임)**: 타브리카 주 지방이 "베르디안스크"로 나오는지, 지방 창 "문화", 지도 "소치"·"도버해협"·"올드톈진", event 44123(오리건 4곳 포틀랜드 등)
+- Swan River Settlement·Colony처럼 영어 일반 낱말(Settlement, Colony)은 지금 소리대로("스완리버세틀먼트") — 번역할지
+- 이전부터: 바이에른·실론, 체로키 "인디언령", 숌부르크 선 디시전, 원장 화면 게임 확인 / 바랴기야령 / "GFM Unofficial Patch" 7단계 포함 / 외교 버튼 이름 통일 / 검토 세션 분리·배포 방식·반자동 게임 확인
 
 ## 바로 다음 할 일
-- 세션 시작 때 게임 확인 결과 받기. 통과면 `docs/step6-design.md` 순서 3: 이름(되돌리기 1,780곳·기존 지방/주 한글 재사용 → 나머지 고유 약 4,900개 Opus 음역 → 전부 읽기). 실패면 원인부터
-- 그 뒤 순서 4: `translate.py`에 스크립트 입력 추가(이벤트 단위 묶음, 같은 영어 한 번만) → 파일 1개로 측정 → 전체(추정 Opus 약 40분·$7)
+- 게임 확인 결과 받기 → `docs/step6-design.md` 순서 4: `translate.py`에 스크립트 문장 입력 추가(이벤트 단위 묶음, 같은 영어 한 번만) → 파일 1개로 시간·비용 측정 → 전체(추정 Opus 약 40분·$7)
 - 추천 effort: **high**
-- 남은 양(감, 확인 아님): 분량 약 80%, 6단계 본작업 2~3세션 포함 5~8세션
+- 남은 양(감, 확인 아님): 6단계 문장 번역·검토 2세션 + 7~8단계, 4~7세션
 
 ## 참고
-- 폴더: 프로젝트 `~/projects/GFM-KOR`(`sources/` git 제외), GFM 원본 `~/projects/Greater-Flavor-Mod`, 게임 `/mnt/c/Program Files (x86)/Victotria II`(철자 그대로), 시험 모드 `mod/GFM_KO_TEST`(런처 이름 "GFM KO Test"), 한글판 `mod/GFM_KOR`(빌드 후 `rsync -a --delete --checksum build/GFM_KOR/`로 덮어씀 + `build/GFM_KOR.mod` 복사. 덮어쓴 뒤 `--dry-run`은 권한 차이 `.f...p` 때문에 전부 다르게 나옴 → `cmp`로 내용 확인)
-- 로그 `.../Paradox Interactive/Victoria II/<GFM_KO_TEST|GFM_KOR>/logs/`
-- 번역: `python3 tools/translate.py <CSV> --model opus` (저장소에 없는 줄·영어 바뀐 줄만 번역, status `기계`), 2차 검토 `python3 tools/review.py <CSV>`
-- 이름 판정: 지방 `tools/prov_names.py`, 주 `--states`, 나라·정당 `tools/country_names.py`. 모두 제안 파일 → 사용자 확인 → `--apply`
-- 손으로 고친 줄은 status `검수`(review.py·`--apply` 대상에서 빠짐)
+- 폴더: 프로젝트 `~/projects/GFM-KOR`(`sources/` git 제외), GFM 원본 `~/projects/Greater-Flavor-Mod`, 게임 `/mnt/c/Program Files (x86)/Victotria II`(철자 그대로), 시험 모드 `mod/GFM_KO_TEST`(런처 "GFM KO Test"), 한글판 `mod/GFM_KOR`(빌드 후 `rsync -a --delete --checksum build/GFM_KOR/`로 덮어씀 + `build/GFM_KOR.mod` 복사, 확인은 `cmp`)
+- 로그 `/mnt/c/Users/jh511/Documents/Paradox Interactive/Victoria II/<GFM_KO_TEST|GFM_KOR>/logs/` (game.log는 CP949)
+- 번역: `python3 tools/translate.py <CSV> --model opus`, 2차 검토 `python3 tools/review.py <CSV>`
+- 이름 판정: 지방 `tools/prov_names.py`(`--states` 주, `--all` 지방 전체 오류 검사), 나라·정당 `tools/country_names.py`, 스크립트 이름 바꾸기 `tools/script_names.py`. 모두 제안 파일 → 사용자 확인 → `--apply`
+- 손으로 고친 줄은 status `검수`
 - 용어집 다시 만들기: `glossary/vanilla.tsv` 지우고 `cd tools && python3 glossary.py` (손 검수 줄 미리 빼 두고 다시 적용)
-- 게임 `mod/GFM`(원본 사본)은 건드리지 않음. 게임 폴더에 쓰기 전 사용자 확인
+- 게임 `mod/GFM`은 건드리지 않음. 게임 폴더에 쓰기 전 사용자 확인
