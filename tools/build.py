@@ -33,9 +33,20 @@ LOADING_EN = {('text.csv', k) for k in (
 LOADING_EN.add(('darkness.csv', 'EXECUTING_HISTORY'))
 
 
+# 툴팁·지방 창은 바이트 A3를 지운다(지도는 정상). 뒤 바이트가 A3인 한글 25자는 안 쓰는 한자 자리(CA A1~)로 쓰고
+# 폰트에서 그 자리에 같은 그림을 잇는다 (세션 17 게임 확인: 툴팁·지방 창·지도 모두 정상)
+A3_CHARS = [bytes([lead, 0xA3]).decode('cp949') for lead in range(0xB0, 0xC9)]
+ALIAS = dict(zip(A3_CHARS, [bytes([0xCA, t]) for t in range(0xA1, 0xFF) if t != 0xA3]))
+UNALIAS = str.maketrans({b.decode('cp949'): ch for ch, b in ALIAS.items()})
+assert len(ALIAS) == 25 and all(0xA3 not in b for b in ALIAS.values())
+
+
 def enc(s):
     out = bytearray()
     for ch in s:
+        if ch in ALIAS:
+            out += ALIAS[ch]
+            continue
         try:
             out += ko_encode(ch)
         except UnicodeEncodeError:
@@ -115,7 +126,7 @@ report.append(f'변경됨 {stale}줄 (영어가 바뀌었는데 옛 한글 사�
 
 # 자기 검사: 빌드한 CSV를 다시 읽어 tm 한글과 같은지
 check = first_read({n: open(os.path.join(loc_dir, n), 'rb').read() for n in files})
-wrong = [k for k, ko in tm.items() if ko_decode(check[k]) != fold(ko)]
+wrong = [k for k, ko in tm.items() if ko_decode(check[k]).translate(UNALIAS) != fold(ko)]
 assert not wrong, f'빌드 결과가 tm과 다름: {wrong[:5]}'
 
 # 3. events·decisions (6단계, docs/step6-design.md): 저장소 번역이 있고 해시가 맞는 곳만 바꾼다
@@ -177,7 +188,7 @@ for (folder, name), (p, data, ts) in found.items():
 if script_csv:
     csv_path = os.path.join(loc_dir, 'gfmkor_script.csv')  # 첫 줄은 게임이 무시
     open(csv_path, 'wb').write(b'\n'.join([b'#GFM_KOR script text;' + b';' * 13] + script_csv) + b'\n')
-    back = {k: ko_decode(v) for k, v in entries(open(csv_path, 'rb').read())}
+    back = {k: ko_decode(v).translate(UNALIAS) for k, v in entries(open(csv_path, 'rb').read())}
     assert back == {k: fold(v) for k, v in script_ko.items()}, '스크립트 CSV가 tm과 다름'
     assert not {k.lower() for k in back} & loc_keys, '새 키가 GFM 키와 겹침'
 # 화면 파일(province_interface.gui)이 키로 찾는데 GFM·바닐라 어디에도 없어 키 글자가 그대로 보이는 것 (세션 16 사용자 확정)
@@ -194,6 +205,26 @@ with zipfile.ZipFile(DC_ZIP) as z:
         with z.open(n) as f, open(os.path.join(MOD, 'gfx', 'fonts', os.path.basename(n)), 'wb') as o:
             shutil.copyfileobj(f, o)
     dc_gfx = z.read('interface/core.gfx').decode('cp1252')
+# 한자 자리(ALIAS)에 원래 한글 글자 줄을 복사해 넣는다. 한글이 든 폰트는 전부 (지도 폰트 mapfont_56 포함)
+n_alias = 0
+for n in dc_fonts:
+    p = os.path.join(MOD, 'gfx', 'fonts', os.path.basename(n))
+    if not p.endswith('.fnt'):
+        continue
+    lines = open(p, 'rb').read().split(b'\n')
+    ids = {int(m[1]): i for i, line in enumerate(lines) if (m := re.match(rb'char id=(\d+) ', line))}
+    if ord('가') not in ids:
+        continue
+    adds = []
+    for ch, b in ALIAS.items():
+        dst = ord(b.decode('cp949'))
+        assert ord(ch) in ids and dst not in ids, (n, ch)
+        adds.append((dst, re.sub(rb'char id=\d+ ', b'char id=%d ' % dst, lines[ids[ord(ch)]], count=1)))
+    for dst, line in sorted(adds, reverse=True):  # id 순서 자리에 끼워 넣기 (뒤에서부터라 앞 위치가 안 밀림)
+        lines.insert(min(i for k, i in ids.items() if k > dst), line)
+    open(p, 'wb').write(b'\n'.join(lines))
+    n_alias += 1
+report.append(f'폰트 대체 글자: {n_alias}개 폰트에 {len(ALIAS)}자씩')
 font_names = {os.path.splitext(os.path.basename(n))[0] for n in dc_fonts}
 block = re.compile(r'(bitmapfont\s*=\s*\{\s*name\s*=\s*"([^"]+)"\s*fontname\s*=\s*")([^"]+)(")')
 dc_map = {m[2]: m[3] for m in block.finditer(dc_gfx) if m[3] in font_names}
