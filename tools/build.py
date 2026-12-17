@@ -235,6 +235,14 @@ open(gfx_path, 'wb').write(gfx_new.encode('cp1252'))
 n_changed = sum(a != b for a, b in zip(gfx.split('\n'), gfx_new.split('\n')))
 report.append(f'폰트: 디시 {len(dc_fonts)}개 파일 복사, core.gfx bitmapfont {n_font}개 중 {n_changed}개 fontname 교체 '
               f'(디시 매핑 {len(dc_map)}개, 현재 GFM에 없는 이름: {sorted(set(dc_map) - set(m[2] for m in block.finditer(gfx)))})')
+# 이벤트 창 본문: 디시 vic_18_kor는 12 크기(Arial12_kor와 같은 파일)라 작다 → 15 크기 vic_22_kor를 쓰는 vic_22_black (세션 18 사용자 확정)
+desc_font = re.compile(r'(name\s*=\s*"Description"(?:(?!name\s*=).)*?font\s*=\s*")vic_18_black(")', re.I | re.S)
+for g in ['event_country_window', 'event_election_window', 'event_major_window', 'event_province_window']:
+    p = os.path.join(MOD, 'interface', g + '.gui')
+    s, n = desc_font.subn(r'\1vic_22_black\2', open(p, 'rb').read().decode('cp1252'))
+    assert n == 1, (g, n)
+    open(p, 'wb').write(s.encode('cp1252'))
+report.append('이벤트 본문 폰트: 창 4개 vic_18_black → vic_22_black')
 
 # 보고
 report.append('\n악센트 → ASCII 대응 (원래 → 바뀐: 개수):')
