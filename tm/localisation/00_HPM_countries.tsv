@@ -4350,3 +4350,10 @@ MRV_constitutional_empire	5a51111e83ed	기계	claude-opus	대모라비아 제국
 PLR_fascist_dictatorship_ADJ	19ecfe918f58	기계	claude-opus	사르마티아령
 PLR_proletarian_dictatorship_ADJ	b369710bf7d8	기계	claude-opus	인테르마리움령
 PLR_radical_republic	513bd0e64591	기계	claude-opus	다민족 연방
+MLY_conservative	9d4953d51878	검수	claude-opus	카움 투아
+MLY_liberal	bde0df16a8e1	검수	claude-opus	카움 무다
+MLY_reactionary	cb03df31cde6	검수	claude-opus	이스타나
+MLY_radical	4bd6e11cf356	검수	claude-opus	골롱안 베바스
+MLY_socialist	7e3ef6e5c969	검수	claude-opus	말라야 말레이 국민당
+MLY_communist	47997bf90e20	검수	claude-opus	말라야 공산당
+MLY_fascist	ac7a8940129e	검수	claude-opus	청년 말레이 연합
