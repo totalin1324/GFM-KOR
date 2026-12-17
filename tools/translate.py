@@ -1,12 +1,17 @@
 """5단계 번역 도구: GFM CSV 하나의 번역 안 된 줄(저장소에 없음·영어 바뀜)을 `claude -p`로 번역 + 자동 검사.
 
-사용: python3 tools/translate.py <CSV 이름> [--model sonnet|opus] [--out 폴더]
-  --out 없으면 tm/localisation/<이름>.tsv에 status `기계`로 쓰고 의심 줄은 tm/flags.tsv에.
+사용: python3 tools/translate.py <CSV 이름 | events/<파일>.txt> [--model sonnet|opus] [--out 폴더]
+  --out 없으면 tm/localisation/<이름>.tsv(스크립트는 tm/events/<이름>.tsv)에 status `기계`로 쓰고 의심 줄은 tm/flags.tsv에.
   --out 있으면 저장소는 건드리지 않고 <폴더>/<이름>.tsv, flags.tsv, usage.txt에 쓴다 (모델 비교용).
-설계: docs/step5-design.md
+  events/<파일>.txt: 이벤트 제목·설명·선택지(6단계). 묶음은 이벤트 단위, 같은 영어는 한 번만 번역하고
+  다른 파일 저장소에 이미 있는 같은 영어는 그 번역을 씀(source `reuse`).
+설계: docs/step5-design.md, docs/step6-design.md
 """
 import argparse
+import collections
 import csv
+import glob
+import itertools
 import json
 import os
 import re
@@ -15,6 +20,7 @@ import sys
 import time
 
 from loc import GFM, TM, en_hash, first_read, is_blank, ko_encode, read_tm, write_tm
+from script import targets
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GLOSSARY = os.path.join(ROOT, 'glossary', 'vanilla.tsv')
@@ -29,7 +35,13 @@ Rules:
 - After a $VARIABLE$ whose final consonant is unknown, write particles as 이(가), 은(는), 을(를), 와(과), (으)로.
 - Spacing follows standard Korean orthography (표준 맞춤법).
 - The glossary comes from the vanilla Korean game UI. Use a term when the English is used as that game term; ignore it when the word is used in its ordinary sense. When a term lists several candidates, pick the one that fits how the word is used in that sentence (e.g. a party name vs an ideology).
-- Person and place names: standard Korean transliteration. Do not leave English words untranslated unless they are code tokens above."""
+- Person and place names: standard Korean transliteration. Do not leave English words untranslated unless they are code tokens above.
+- Chinese person names use the Sino-Korean reading of their characters: Liu Shan Bang (劉善邦) -> 유선방, Liu Asheng (劉阿生) -> 유아생."""
+
+RULES_SCRIPT = RULES + """
+- Keys are <event id>:<field>:<n>. title = event title, desc = event description, opt = a choice button the player clicks. Keys with the same event id belong to one event: read them together and keep names and terms consistent within it.
+- opt (choice buttons) uses the plain 해라체/반말 of the existing Korean translation, not 합니다/합시다: 좋아!, 매각하는 것이 좋겠다, 책을 금지하라!, 지금 참정권을 줄 생각은 없다.
+- Colored effect notes in a choice (e.g. §RDeclare war on Brunei§W, §RThis will end your game§W, §RGain 5 infamy§W) are short noun phrases: §R브루나이에 선전포고§W, §R게임 종료§W, §R악명 5 증가§W."""
 
 SCHEMA = json.dumps({'type': 'object', 'properties': {'t': {'type': 'object', 'additionalProperties': {'type': 'string'}}},
                      'required': ['t']})
@@ -111,35 +123,78 @@ def main():
     ap.add_argument('--out')
     a = ap.parse_args()
 
-    loc = os.path.join(GFM, 'GFM', 'localisation')
-    files = {n: open(os.path.join(loc, n), 'rb').read() for n in os.listdir(loc) if n.endswith('.csv')}
-    assert a.csv in files, a.csv
-    tm_path = os.path.join(TM, 'localisation', a.csv[:-4] + '.tsv')
-    tm = {r['key']: r for r in read_tm(tm_path)} if os.path.exists(tm_path) else {}
-    todo = {k: english(en) for (n, k), en in first_read(files).items()
-            if n == a.csv and not is_blank(en) and re.search(rb'[A-Za-z]', re.sub(rb'\$[^$]+\$', b'', en))  # 글자 없음·변수만 있는 줄은 영어 그대로
-            and (k not in tm or tm[k]['hash'] != en_hash(en))}
-    hashes = {k: en_hash(en) for (n, k), en in first_read(files).items() if n == a.csv}
-    print(f'{a.csv}: 번역 대상 {len(todo)}줄, 모델 {a.model}')
+    if a.csv.startswith('events/'):
+        name, rules = a.csv[len('events/'):], RULES_SCRIPT
+        src = os.path.join(GFM, 'GFM', 'events', name)
+        assert os.path.exists(src), a.csv
+        tm_path = os.path.join(TM, 'events', name[:-4] + '.tsv')
+        tm = {r['key']: r for r in read_tm(tm_path)} if os.path.exists(tm_path) else {}
+        loc = os.path.join(GFM, 'GFM', 'localisation')
+        loc_keys = {k.lower() for _, k in first_read({n: open(os.path.join(loc, n), 'rb').read()
+                                                      for n in os.listdir(loc) if n.endswith('.csv')})}
+        found = [(k, en) for k, en, _, _ in targets(open(src, 'rb').read(), 'events', loc_keys)
+                 if k.split(':')[1] in ('title', 'desc', 'opt')]
+        hashes = {k: en_hash(en) for k, en in found}
+        todo = {k: english(en) for k, en in found
+                if re.search(r'[A-Za-z]', VAR.sub('', english(en))) and (k not in tm or tm[k]['hash'] != hashes[k])}
+        # 다른 파일 저장소에 같은 영어(해시)의 문장 번역이 있으면 그대로 씀
+        known = {}
+        for p in glob.glob(os.path.join(TM, 'events', '*.tsv')):
+            for r in read_tm(p):
+                if r['key'].split(':')[1] in ('title', 'desc', 'opt') and r['status'] in ('기계', '검수'):
+                    known.setdefault(r['hash'], r['ko'])
+        reuse = {k: known[hashes[k]] for k in todo if hashes[k] in known}
+        # 같은 영어는 처음 나온 키 하나만 번역 → copies[처음 키] = 나머지 키들
+        first, copies = {}, collections.defaultdict(list)
+        for k in todo:
+            if k in reuse:
+                continue
+            if todo[k] in first:
+                copies[first[todo[k]]].append(k)
+            else:
+                first[todo[k]] = k
+        send = list(first.values())
+        units = [list(g) for _, g in itertools.groupby(send, key=lambda k: k.split(':')[0])]  # 이벤트 단위
+        print(f'{a.csv}: 번역 대상 {len(todo)}곳 (다른 파일 재사용 {len(reuse)}, 같은 영어 {len(todo) - len(reuse) - len(send)}곳 생략 → '
+              f'보낼 {len(send)}줄, 이벤트 {len(units)}개), 모델 {a.model}')
+    else:
+        name, rules = a.csv, RULES
+        loc = os.path.join(GFM, 'GFM', 'localisation')
+        files = {n: open(os.path.join(loc, n), 'rb').read() for n in os.listdir(loc) if n.endswith('.csv')}
+        assert a.csv in files, a.csv
+        tm_path = os.path.join(TM, 'localisation', a.csv[:-4] + '.tsv')
+        tm = {r['key']: r for r in read_tm(tm_path)} if os.path.exists(tm_path) else {}
+        todo = {k: english(en) for (n, k), en in first_read(files).items()
+                if n == a.csv and not is_blank(en) and re.search(rb'[A-Za-z]', re.sub(rb'\$[^$]+\$', b'', en))  # 글자 없음·변수만 있는 줄은 영어 그대로
+                and (k not in tm or tm[k]['hash'] != en_hash(en))}
+        hashes = {k: en_hash(en) for (n, k), en in first_read(files).items() if n == a.csv}
+        reuse, copies, units = {}, {}, [[k] for k in todo]
+        print(f'{a.csv}: 번역 대상 {len(todo)}줄, 모델 {a.model}')
 
     out_dir = a.out or None
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
-        res_path, flag_path = os.path.join(out_dir, a.csv[:-4] + '.tsv'), os.path.join(out_dir, 'flags.tsv')
+        res_path, flag_path = os.path.join(out_dir, name[:-4] + '.tsv'), os.path.join(out_dir, 'flags.tsv')
         results = {}
+    for k, t in reuse.items():
+        row = {'key': k, 'hash': hashes[k], 'status': '기계', 'source': 'reuse', 'ko': t}
+        if out_dir:
+            results[k] = row
+        else:
+            tm[k] = row
     glossary = load_glossary()
     flags, usage = [], []
 
-    keys = list(todo)
-    while keys:
+    while units:
         batch, size = {}, 0
-        while keys and len(batch) < BATCH_LINES and (not batch or size + len(todo[keys[0]]) <= BATCH_CHARS):
-            k = keys.pop(0)
-            batch[k] = todo[k]
-            size += len(todo[k])
+        while units and (not batch or (len(batch) + len(units[0]) <= BATCH_LINES
+                                       and size + sum(len(todo[k]) for k in units[0]) <= BATCH_CHARS)):
+            for k in units.pop(0):
+                batch[k] = todo[k]
+                size += len(todo[k])
         text = '\n'.join(batch.values())
         terms = terms_for(text, glossary)
-        ko, u = call(a.model, batch, terms)
+        ko, u = call(a.model, batch, terms, rules)
         usage.append(u)
         print(f'  묶음 {len(usage)}: {len(batch)}줄 {size}자, 용어 {len(terms)}개 → {u}')
         for k, en in batch.items():
@@ -149,11 +204,12 @@ def main():
                 continue
             hits = [r for pat, r in glossary if pat.search(en)]
             flags += [(a.csv, k, w) for w in check(en, t, hits)]
-            row = {'key': k, 'hash': hashes[k], 'status': '기계', 'source': f'claude-{a.model}', 'ko': t}
-            if out_dir:
-                results[k] = row
-            else:
-                tm[k] = row
+            for kk in [k] + copies.get(k, []):
+                row = {'key': kk, 'hash': hashes[kk], 'status': '기계', 'source': f'claude-{a.model}', 'ko': t}
+                if out_dir:
+                    results[kk] = row
+                else:
+                    tm[kk] = row
         # 묶음마다 저장 → 끊겨도 이어서 실행
         if out_dir:
             write_tm(res_path, list(results.values()))

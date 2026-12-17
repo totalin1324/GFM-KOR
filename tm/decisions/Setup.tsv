@@ -17,8 +17,8 @@ global_setup:prov:14	fb7711c2a778	기계	claude-opus	나먼
 global_setup:prov:15	318b0a1ef425	기계	claude-opus	라위크
 global_setup:prov:16	bf6bae76ebcc	기계	claude-opus	아를런
 global_setup:prov:17	e486a39af0ad	기계	claude-opus	룩셈부르크
-global_setup:prov:18	83befc1f0666	기계	claude-opus	스완리버세틀먼트
-global_setup:state:2	fd8423677570	기계	claude-opus	스완리버콜로니
+global_setup:prov:18	83befc1f0666	검수	claude-opus	스완 리버 정착지
+global_setup:state:2	fd8423677570	검수	claude-opus	스완 리버 식민지
 global_setup:prov:19	71e7836d42bf	기계	reuse	와흐란
 global_setup:prov:20	5b6c5621758a	기계	reuse	알자자이르
 global_setup:prov:21	59bb79878d31	기계	claude-opus	엔나브
