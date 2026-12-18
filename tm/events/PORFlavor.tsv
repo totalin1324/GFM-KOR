@@ -24,7 +24,7 @@ key	hash	status	source	ko
 83487232:title:1	277def8db43b	기계	claude-opus	$FROMCOUNTRY$, 금전 보상 시 수락할 의향
 83487232:desc:1	16c2b3de3032	기계	claude-opus	$FROMCOUNTRY$은(는) 정해지지 않은 액수의 돈을 대가로 자국의 영유권 주장을 맞바꾸는 데 동의하였습니다. 액수가 충분히 크다면 그들을 설득할 수 있을 것입니다.
 834872321:title:1	4f295fcb7479	기계	claude-opus	$FROMCOUNTRY$, 40000¤ 제안
-834872321:desc:1	9e79812f5cb8	기계	claude-opus	$FROMCOUNTRY$은(는) 장밋빛 지도에서 주장한 땅을 점령하는 대가로 40000¤를 지불하는 데 동의하였습니다.
+834872321:desc:1	9e79812f5cb8	검수	claude-opus	$FROMCOUNTRY$은(는) 장밋빛 지도에서 주장한 땅을 점령하는 대가로 ¤40000을 지불하는 데 동의하였습니다.
 834872321:opt:1	dc0c3f14b65a	기계	claude-opus	받아들이지 않겠다!
 834872322:opt:1	dc0c3f14b65a	기계	claude-opus	받아들이지 않겠다!
 834872323:opt:1	dc0c3f14b65a	기계	claude-opus	받아들이지 않겠다!
@@ -32,9 +32,9 @@ key	hash	status	source	ko
 834872322:opt:2	3f968cc54939	기계	claude-opus	잘 가라, 로디지아여...
 834872323:opt:2	3f968cc54939	기계	claude-opus	잘 가라, 로디지아여...
 834872322:title:1	406385043965	기계	claude-opus	$FROMCOUNTRY$, 60000¤ 제안
-834872322:desc:1	98eefbba558b	기계	claude-opus	$FROMCOUNTRY$은(는) 장밋빛 지도에서 주장한 땅을 점령하는 대가로 60000¤를 지불하는 데 동의하였습니다.
+834872322:desc:1	98eefbba558b	검수	claude-opus	$FROMCOUNTRY$은(는) 장밋빛 지도에서 주장한 땅을 점령하는 대가로 ¤60000을 지불하는 데 동의하였습니다.
 834872323:title:1	26ba07091c67	기계	claude-opus	$FROMCOUNTRY$, 80000¤ 제안
-834872323:desc:1	af0f5dc033ac	기계	claude-opus	$FROMCOUNTRY$은(는) 장밋빛 지도에서 주장한 땅을 점령하는 대가로 80000¤를 지불하는 데 동의하였습니다.
+834872323:desc:1	af0f5dc033ac	검수	claude-opus	$FROMCOUNTRY$은(는) 장밋빛 지도에서 주장한 땅을 점령하는 대가로 ¤80000을 지불하는 데 동의하였습니다.
 834872324:title:1	7292f04aac49	기계	claude-opus	$FROMCOUNTRY$, 금액 수락
 834872324:desc:1	d7f2e168c9d9	기계	claude-opus	$FROMCOUNTRY$은(는) 교환을 수락하고 장밋빛 지도에서 주장한 땅을 양도하기로 하였습니다.
 834872325:title:1	fdc964c8f969	기계	claude-opus	$FROMCOUNTRY$, 우리의 남로디지아 보유 수락
@@ -58,7 +58,7 @@ key	hash	status	source	ko
 83487234:opt:3	805740ff5820	기계	claude-opus	로디지아를 받는다면 교환할 수도 있겠지...
 83487231:opt:3	805740ff5820	기계	claude-opus	로디지아를 받는다면 교환할 수도 있겠지...
 83487234:opt:4	898da8560fd8	기계	claude-opus	로디지아와 기니비사우를 받는다면 교환할 수도 있겠지...
-18482312:title:1	5df7ad3bc4b8	기계	claude-opus	포루투갈의 침범
-184823121:title:1	5df7ad3bc4b8	기계	claude-opus	포루투갈의 침범
+18482312:title:1	5df7ad3bc4b8	검수	claude-opus	포르투갈의 침범
+184823121:title:1	5df7ad3bc4b8	검수	claude-opus	포르투갈의 침범
 18482312:opt:2	5fc3736b16eb	기계	claude-opus	이런 일이 일어나게 두지 않겠다!
 184823121:opt:2	5fc3736b16eb	기계	claude-opus	이런 일이 일어나게 두지 않겠다!

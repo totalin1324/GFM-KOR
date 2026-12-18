@@ -30,6 +30,7 @@ RULES = """You translate English text from the Victoria II mod "Greater Flavor M
 Input: JSON object {key: English}. Output: the same keys, each with its Korean translation.
 Rules:
 - Keep these exactly as they are: $VARIABLE$ tokens, the color codes § + one character (e.g. §Y, §W, §!), the literal two characters \\n, and ¤.
+- Never put a Korean letter right after ¤ (it breaks in the game). Put ¤ before the number: 50,000¤ to pay -> ¤50,000을 지불.
 - Event descriptions and longer sentences use the formal 합니다 style, like the existing Korean translation. Titles and short labels are noun phrases.
 - Country adjective variables ($X_ADJ$, e.g. $FROMCOUNTRY_ADJ$) render in Korean as "프랑스령" ("French territory"), which reads wrongly in most sentences. Keep $X_ADJ$ only when it names a colony or territory of that country (e.g. $COUNTRY_ADJ$ Burundi -> $COUNTRY_ADJ$ 부룬디 = 프랑스령 부룬디). Otherwise replace it with the country name variable without _ADJ (e.g. $FROMCOUNTRY_ADJ$ diplomats -> $FROMCOUNTRY$ 외교관들, $COUNTRY_ADJ$ government -> $COUNTRY$ 정부).
 - After a $VARIABLE$ whose final consonant is unknown, write particles as 이(가), 은(는), 을(를), 와(과), (으)로.

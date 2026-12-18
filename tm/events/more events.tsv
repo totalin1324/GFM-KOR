@@ -24,7 +24,7 @@ key	hash	status	source	ko
 72753:opt:1	118610eb4536	기계	claude-opus	뭐, 시도해 볼 만은 했다
 72751:title:1	cd0d0b68c0d4	기계	claude-opus	이베리아 통일
 72751:opt:1	0bebce5a5c0c	기계	claude-opus	당연히 에스파냐인이 다스려야지.
-72751:opt:2	eab0af9ec40a	기계	claude-opus	포루투갈인은 어떨까? 리스본 만세!
+72751:opt:2	eab0af9ec40a	검수	claude-opus	포르투갈인은 어떨까? 리스본 만세!
 72751:opt:3	50d0538172d2	기계	claude-opus	우리는 카탈루냐인을 선택한다!
 72751:opt:4	b3e21c1af4ad	기계	claude-opus	바스크인에게 바람이 그들 편으로 바뀌었다고 전하라.
 72751:opt:5	8823ea2553b0	기계	claude-opus	갈리시아인은 왜 안 되겠는가?

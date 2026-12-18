@@ -6,7 +6,7 @@ key	hash	status	source	ko
 16051944:title:1	8d475e6404a3	기계	claude-opus	프랑스의 승인 요구
 16051944:opt:1	5979dc1c66c2	기계	claude-opus	7월 왕정을 승인한다.
 16051944:opt:2	c8a4441abb0c	기계	claude-opus	싸움을 원한다면야...
-16051945:title:1	7fd2ff5884cc	기계	claude-opus	포루투갈의 동의
+16051945:title:1	7fd2ff5884cc	검수	claude-opus	포르투갈의 동의
 16051946:title:1	ab73a141472b	기계	claude-opus	테주강 전투
 16051947:title:1	ab73a141472b	기계	claude-opus	테주강 전투
 16051948:title:1	ab73a141472b	기계	claude-opus	테주강 전투
@@ -29,20 +29,20 @@ key	hash	status	source	ko
 16051958:title:1	c10c8dd3cae7	기계	claude-opus	코바 다 피에다드 전투
 16051959:title:1	2e8040f35ce7	기계	claude-opus	아세이세이라 전투
 184823113:title:1	fa5d082f1350	기계	claude-opus	로렌수 마르케스를 습격할까?
-184823113:desc:1	9639c96a0908	기계	claude-opus	로렌수 마르케스에는 소규모 포루투갈 수비대가 주둔하며 주변 지역을 어느 정도 장악하고 있습니다. 이렇게 약한 병력을 습격해야 하겠습니까?
-184823113:opt:1	1183c26c6ed9	기계	claude-opus	딩가네에게 영광을! 포루투갈인을 몰아내라!
+184823113:desc:1	9639c96a0908	검수	claude-opus	로렌수 마르케스에는 소규모 포르투갈 수비대가 주둔하며 주변 지역을 어느 정도 장악하고 있습니다. 이렇게 약한 병력을 습격해야 하겠습니까?
+184823113:opt:1	1183c26c6ed9	검수	claude-opus	딩가네에게 영광을! 포르투갈인을 몰아내라!
 184823113:opt:2	3f167931b846	기계	claude-opus	리스본과의 전쟁을 감수할 수는 없다...
 184823114:title:1	4f51ebb98916	기계	claude-opus	딩가네의 로렌수 마르케스 습격
 184823114:opt:1	b7bad36e054c	기계	claude-opus	줄루는 정말 이기기 힘든 상대로군.
 184823114:opt:2	dea2d9c23f82	기계	claude-opus	무슨 대가를 치르더라도 되찾아라. §R악명 3 증가§W
 184823115:title:1	e45632697a26	기계	claude-opus	딩가네의 습격 성공
 184823115:desc:1	8fcf87023705	기계	claude-opus	우리의 습격으로 델라고아만에서 정당한 몫을 차지하고 로렌수 마르케스를 약탈하였습니다.
-184823116:title:1	84b9ea985675	기계	claude-opus	포루투갈의 보복
-184823116:desc:1	8dd118fc4b12	기계	claude-opus	우리의 습격으로 델라고아만에서 정당한 몫을 차지하고 로렌수마르케스를 약탈하는 데 성공했지만, 포루투갈인들이 원정대를 보내 보복해 왔습니다.
+184823116:title:1	84b9ea985675	검수	claude-opus	포르투갈의 보복
+184823116:desc:1	8dd118fc4b12	검수	claude-opus	우리의 습격으로 델라고아만에서 정당한 몫을 차지하고 로렌수마르케스를 약탈하는 데 성공했지만, 포르투갈인들이 원정대를 보내 보복해 왔습니다.
 184823116:opt:1	6329e8a7c52b	기계	claude-opus	이런...
 18482311:title:1	acac872639dc	기계	claude-opus	소샹가네의 정복
 184823111:title:1	acac872639dc	기계	claude-opus	소샹가네의 정복
-18482311:opt:1	9e720135ad8f	기계	claude-opus	소샹가네에게 영광을! 포루투갈인들을 몰아내라!
+18482311:opt:1	9e720135ad8f	검수	claude-opus	소샹가네에게 영광을! 포르투갈인들을 몰아내라!
 18482311:opt:2	41ab9464edd0	기계	claude-opus	리스본을 화나게 하고 싶지는 않다...
 184823111:opt:1	5dda929fdc04	기계	claude-opus	우리가 정말 아프리카 세력에게 굴욕을 당한 것인가?
 184823111:opt:2	fe9f214f17b4	기계	claude-opus	무슨 대가를 치르더라도 되찾아라. §R악명 7 증가§W

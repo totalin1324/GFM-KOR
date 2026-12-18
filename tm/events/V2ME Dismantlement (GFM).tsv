@@ -1541,13 +1541,13 @@ key	hash	status	source	ko
 777770804:desc:1	798518fd4ffa	기계	claude-opus	패전국에 $FROMCOUNTRY$이(가) 영유권을 주장하는 영토가 있습니다. 이 영토의 반환을 요구해야 하겠습니까?
 777770807:desc:1	798518fd4ffa	기계	claude-opus	패전국에 $FROMCOUNTRY$이(가) 영유권을 주장하는 영토가 있습니다. 이 영토의 반환을 요구해야 하겠습니까?
 777770492:desc:1	798518fd4ffa	기계	claude-opus	패전국에 $FROMCOUNTRY$이(가) 영유권을 주장하는 영토가 있습니다. 이 영토의 반환을 요구해야 하겠습니까?
-777770422:opt:1	88144f1efe5f	기계	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 주 덮어쓰기)
-777770425:opt:1	88144f1efe5f	기계	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 주 덮어쓰기)
-777770428:opt:1	88144f1efe5f	기계	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 주 덮어쓰기)
-777770801:opt:1	88144f1efe5f	기계	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 주 덮어쓰기)
-777770804:opt:1	88144f1efe5f	기계	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 주 덮어쓰기)
-777770807:opt:1	88144f1efe5f	기계	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 주 덮어쓰기)
-777770492:opt:1	88144f1efe5f	기계	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 주 덮어쓰기)
+777770422:opt:1	88144f1efe5f	검수	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 국가 덮어쓰기)
+777770425:opt:1	88144f1efe5f	검수	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 국가 덮어쓰기)
+777770428:opt:1	88144f1efe5f	검수	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 국가 덮어쓰기)
+777770801:opt:1	88144f1efe5f	검수	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 국가 덮어쓰기)
+777770804:opt:1	88144f1efe5f	검수	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 국가 덮어쓰기)
+777770807:opt:1	88144f1efe5f	검수	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 국가 덮어쓰기)
+777770492:opt:1	88144f1efe5f	검수	claude-opus	$FROMCOUNTRY$의 코어를 우선한다 (새 국가 덮어쓰기)
 777770422:opt:2	af38b6cb08dc	기계	claude-opus	$FROMCOUNTRY$은(는) 남은 영토에서 코어를 가진다
 777770425:opt:2	af38b6cb08dc	기계	claude-opus	$FROMCOUNTRY$은(는) 남은 영토에서 코어를 가진다
 777770428:opt:2	af38b6cb08dc	기계	claude-opus	$FROMCOUNTRY$은(는) 남은 영토에서 코어를 가진다
@@ -1748,30 +1748,30 @@ key	hash	status	source	ko
 777771218:title:1	c7c735227759	기계	claude-opus	현재의 해체로 해방될 가능성
 777771219:title:1	c7c735227759	기계	claude-opus	현재의 해체로 해방될 가능성
 777771203:title:1	2c3fc51d7a4a	기계	claude-opus	현재의 해체로 해방되었을 가능성
-777771303:opt:7	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777771308:opt:7	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772003:opt:6	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772008:opt:6	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772203:opt:6	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772208:opt:6	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772403:opt:5	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772408:opt:5	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772603:opt:5	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772608:opt:5	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772803:opt:4	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777772808:opt:4	2da256b15d0b	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 주 덮어쓰기)
-777771303:opt:8	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777771309:opt:7	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772003:opt:7	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772009:opt:6	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772203:opt:7	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772209:opt:6	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772403:opt:6	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772409:opt:5	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772603:opt:6	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772609:opt:5	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772803:opt:5	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
-777772809:opt:4	ecd0272161fa	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 주 덮어쓰기)
+777771303:opt:7	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777771308:opt:7	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772003:opt:6	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772008:opt:6	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772203:opt:6	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772208:opt:6	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772403:opt:5	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772408:opt:5	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772603:opt:5	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772608:opt:5	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772803:opt:4	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772808:opt:4	2da256b15d0b	검수	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다 (새 국가 덮어쓰기)
+777771303:opt:8	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777771309:opt:7	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772003:opt:7	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772009:opt:6	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772203:opt:7	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772209:opt:6	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772403:opt:6	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772409:opt:5	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772603:opt:6	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772609:opt:5	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772803:opt:5	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
+777772809:opt:4	ecd0272161fa	검수	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다 (새 국가 덮어쓰기)
 777771403:opt:6	007fc0325a5f	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다
 777771408:opt:6	007fc0325a5f	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다
 777772103:opt:5	007fc0325a5f	기계	claude-opus	$FROMCOUNTRY$은(는) 불가리아-루마니아에 합류한다
@@ -1796,36 +1796,36 @@ key	hash	status	source	ko
 777772709:opt:4	85cce09a8a24	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다
 777772903:opt:4	85cce09a8a24	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다
 777772909:opt:3	85cce09a8a24	기계	claude-opus	$FROMCOUNTRY$은(는) 헝가리-루마니아에 합류한다
-777771305:opt:7	46aecf8f0c82	기계	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 주 덮어쓰기)
-777772005:opt:6	46aecf8f0c82	기계	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 주 덮어쓰기)
-777772205:opt:6	46aecf8f0c82	기계	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 주 덮어쓰기)
-777772405:opt:5	46aecf8f0c82	기계	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 주 덮어쓰기)
-777772605:opt:5	46aecf8f0c82	기계	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 주 덮어쓰기)
-777772805:opt:4	46aecf8f0c82	기계	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 주 덮어쓰기)
+777771305:opt:7	46aecf8f0c82	검수	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 국가 덮어쓰기)
+777772005:opt:6	46aecf8f0c82	검수	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 국가 덮어쓰기)
+777772205:opt:6	46aecf8f0c82	검수	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 국가 덮어쓰기)
+777772405:opt:5	46aecf8f0c82	검수	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 국가 덮어쓰기)
+777772605:opt:5	46aecf8f0c82	검수	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 국가 덮어쓰기)
+777772805:opt:4	46aecf8f0c82	검수	claude-opus	$FROMCOUNTRY$은(는) 체코슬로바키아에 합류한다 (새 국가 덮어쓰기)
 777771405:opt:6	6b83f6024794	기계	claude-opus	$FROMCOUNTRY$의 영토는 체코슬로바키아에 합류한다
 777772105:opt:5	6b83f6024794	기계	claude-opus	$FROMCOUNTRY$의 영토는 체코슬로바키아에 합류한다
 777772305:opt:5	6b83f6024794	기계	claude-opus	$FROMCOUNTRY$의 영토는 체코슬로바키아에 합류한다
 777772505:opt:4	6b83f6024794	기계	claude-opus	$FROMCOUNTRY$의 영토는 체코슬로바키아에 합류한다
 777772705:opt:4	6b83f6024794	기계	claude-opus	$FROMCOUNTRY$의 영토는 체코슬로바키아에 합류한다
 777772905:opt:3	6b83f6024794	기계	claude-opus	$FROMCOUNTRY$의 영토는 체코슬로바키아에 합류한다
-777771306:opt:7	3589c3c2b396	기계	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 주 덮어쓰기)
-777772006:opt:6	3589c3c2b396	기계	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 주 덮어쓰기)
-777772206:opt:6	3589c3c2b396	기계	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 주 덮어쓰기)
-777772406:opt:5	3589c3c2b396	기계	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 주 덮어쓰기)
-777772606:opt:5	3589c3c2b396	기계	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 주 덮어쓰기)
-777772806:opt:4	3589c3c2b396	기계	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 주 덮어쓰기)
-777771306:opt:8	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777771307:opt:7	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772006:opt:7	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772007:opt:6	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772206:opt:7	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772207:opt:6	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772406:opt:6	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772407:opt:5	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772606:opt:6	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772607:opt:5	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772806:opt:5	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
-777772807:opt:4	c10ff77ad235	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 주 덮어쓰기)
+777771306:opt:7	3589c3c2b396	검수	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 국가 덮어쓰기)
+777772006:opt:6	3589c3c2b396	검수	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 국가 덮어쓰기)
+777772206:opt:6	3589c3c2b396	검수	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 국가 덮어쓰기)
+777772406:opt:5	3589c3c2b396	검수	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 국가 덮어쓰기)
+777772606:opt:5	3589c3c2b396	검수	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 국가 덮어쓰기)
+777772806:opt:4	3589c3c2b396	검수	claude-opus	$FROMCOUNTRY$은(는) 발트해 연안 연합 지방에 합류한다 (새 국가 덮어쓰기)
+777771306:opt:8	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777771307:opt:7	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772006:opt:7	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772007:opt:6	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772206:opt:7	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772207:opt:6	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772406:opt:6	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772407:opt:5	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772606:opt:6	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772607:opt:5	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772806:opt:5	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
+777772807:opt:4	c10ff77ad235	검수	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다 (새 국가 덮어쓰기)
 777771406:opt:6	1a8b44277b6c	기계	claude-opus	$FROMCOUNTRY$의 영토는 발트해 연안 연합 지방에 합류한다
 777772106:opt:5	1a8b44277b6c	기계	claude-opus	$FROMCOUNTRY$의 영토는 발트해 연안 연합 지방에 합류한다
 777772306:opt:5	1a8b44277b6c	기계	claude-opus	$FROMCOUNTRY$의 영토는 발트해 연안 연합 지방에 합류한다
@@ -1844,18 +1844,18 @@ key	hash	status	source	ko
 777772707:opt:4	57175f7cdbb5	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다
 777772906:opt:4	57175f7cdbb5	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다
 777772907:opt:3	57175f7cdbb5	기계	claude-opus	$FROMCOUNTRY$은(는) 인테르마리움에 합류한다
-777771311:opt:7	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777771320:opt:7	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772011:opt:6	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772020:opt:6	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772211:opt:6	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772220:opt:6	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772411:opt:5	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772420:opt:5	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772611:opt:5	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772620:opt:5	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772811:opt:4	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
-777772820:opt:4	eb824256d6a7	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 주 덮어쓰기)
+777771311:opt:7	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777771320:opt:7	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772011:opt:6	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772020:opt:6	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772211:opt:6	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772220:opt:6	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772411:opt:5	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772420:opt:5	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772611:opt:5	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772620:opt:5	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772811:opt:4	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
+777772820:opt:4	eb824256d6a7	검수	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다 (새 국가 덮어쓰기)
 777771411:opt:6	8263820e6724	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다
 777771420:opt:6	8263820e6724	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다
 777772111:opt:5	8263820e6724	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다
@@ -1868,106 +1868,106 @@ key	hash	status	source	ko
 777772720:opt:4	8263820e6724	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다
 777772911:opt:3	8263820e6724	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다
 777772920:opt:3	8263820e6724	기계	claude-opus	$FROMCOUNTRY$은(는) 서부 합중국에 합류한다
-777771313:opt:7	fd683bd3646b	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 주 덮어쓰기)
-777772013:opt:6	fd683bd3646b	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 주 덮어쓰기)
-777772213:opt:6	fd683bd3646b	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 주 덮어쓰기)
-777772413:opt:5	fd683bd3646b	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 주 덮어쓰기)
-777772613:opt:5	fd683bd3646b	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 주 덮어쓰기)
-777772813:opt:4	fd683bd3646b	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 주 덮어쓰기)
+777771313:opt:7	fd683bd3646b	검수	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 국가 덮어쓰기)
+777772013:opt:6	fd683bd3646b	검수	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 국가 덮어쓰기)
+777772213:opt:6	fd683bd3646b	검수	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 국가 덮어쓰기)
+777772413:opt:5	fd683bd3646b	검수	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 국가 덮어쓰기)
+777772613:opt:5	fd683bd3646b	검수	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 국가 덮어쓰기)
+777772813:opt:4	fd683bd3646b	검수	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다 (새 국가 덮어쓰기)
 777771413:opt:6	caa250673eda	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다
 777772113:opt:5	caa250673eda	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다
 777772313:opt:5	caa250673eda	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다
 777772513:opt:4	caa250673eda	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다
 777772713:opt:4	caa250673eda	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다
 777772913:opt:3	caa250673eda	기계	claude-opus	$FROMCOUNTRY$은(는) 페루-볼리비아 연맹에 합류한다
-777771314:opt:7	d8da73ecc29d	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 주 덮어쓰기)
-777772014:opt:7	d8da73ecc29d	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 주 덮어쓰기)
-777772214:opt:6	d8da73ecc29d	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 주 덮어쓰기)
-777772414:opt:5	d8da73ecc29d	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 주 덮어쓰기)
-777772614:opt:5	d8da73ecc29d	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 주 덮어쓰기)
-777772814:opt:4	d8da73ecc29d	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 주 덮어쓰기)
+777771314:opt:7	d8da73ecc29d	검수	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772014:opt:7	d8da73ecc29d	검수	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772214:opt:6	d8da73ecc29d	검수	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772414:opt:5	d8da73ecc29d	검수	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772614:opt:5	d8da73ecc29d	검수	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772814:opt:4	d8da73ecc29d	검수	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다 (새 국가 덮어쓰기)
 777771414:opt:6	b280c54067f6	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다
 777772114:opt:5	b280c54067f6	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다
 777772314:opt:5	b280c54067f6	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다
 777772514:opt:4	b280c54067f6	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다
 777772714:opt:4	b280c54067f6	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다
 777772914:opt:3	b280c54067f6	기계	claude-opus	$FROMCOUNTRY$은(는) 북독일 연방에 합류한다
-777771315:opt:7	0d8d6282b6cc	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 주 덮어쓰기)
-777772015:opt:6	0d8d6282b6cc	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 주 덮어쓰기)
-777772215:opt:6	0d8d6282b6cc	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 주 덮어쓰기)
-777772415:opt:5	0d8d6282b6cc	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 주 덮어쓰기)
-777772615:opt:5	0d8d6282b6cc	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 주 덮어쓰기)
-777772815:opt:4	0d8d6282b6cc	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 주 덮어쓰기)
+777771315:opt:7	0d8d6282b6cc	검수	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772015:opt:6	0d8d6282b6cc	검수	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772215:opt:6	0d8d6282b6cc	검수	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772415:opt:5	0d8d6282b6cc	검수	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772615:opt:5	0d8d6282b6cc	검수	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 국가 덮어쓰기)
+777772815:opt:4	0d8d6282b6cc	검수	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다 (새 국가 덮어쓰기)
 777771415:opt:6	6fd41e75af67	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다
 777772115:opt:5	6fd41e75af67	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다
 777772315:opt:5	6fd41e75af67	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다
 777772515:opt:4	6fd41e75af67	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다
 777772715:opt:4	6fd41e75af67	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다
 777772915:opt:3	6fd41e75af67	기계	claude-opus	$FROMCOUNTRY$은(는) 남독일 연방에 합류한다
-777771316:opt:7	f11c606b161f	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 주 덮어쓰기)
-777772016:opt:6	f11c606b161f	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 주 덮어쓰기)
-777772216:opt:6	f11c606b161f	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 주 덮어쓰기)
-777772416:opt:5	f11c606b161f	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 주 덮어쓰기)
-777772616:opt:5	f11c606b161f	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 주 덮어쓰기)
-777772816:opt:4	f11c606b161f	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 주 덮어쓰기)
+777771316:opt:7	f11c606b161f	검수	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 국가 덮어쓰기)
+777772016:opt:6	f11c606b161f	검수	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 국가 덮어쓰기)
+777772216:opt:6	f11c606b161f	검수	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 국가 덮어쓰기)
+777772416:opt:5	f11c606b161f	검수	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 국가 덮어쓰기)
+777772616:opt:5	f11c606b161f	검수	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 국가 덮어쓰기)
+777772816:opt:4	f11c606b161f	검수	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다 (새 국가 덮어쓰기)
 777771416:opt:6	66b3c8e1982a	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다
 777772116:opt:5	66b3c8e1982a	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다
 777772316:opt:5	66b3c8e1982a	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다
 777772516:opt:4	66b3c8e1982a	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다
 777772716:opt:4	66b3c8e1982a	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다
 777772916:opt:3	66b3c8e1982a	기계	claude-opus	$FROMCOUNTRY$은(는) 이탈리아에 합류한다
-777771317:opt:7	95fa602e1641	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 주 덮어쓰기)
-777772017:opt:6	95fa602e1641	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 주 덮어쓰기)
-777772217:opt:6	95fa602e1641	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 주 덮어쓰기)
-777772417:opt:5	95fa602e1641	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 주 덮어쓰기)
-777772617:opt:5	95fa602e1641	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 주 덮어쓰기)
-777772817:opt:4	95fa602e1641	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 주 덮어쓰기)
+777771317:opt:7	95fa602e1641	검수	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 국가 덮어쓰기)
+777772017:opt:6	95fa602e1641	검수	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 국가 덮어쓰기)
+777772217:opt:6	95fa602e1641	검수	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 국가 덮어쓰기)
+777772417:opt:5	95fa602e1641	검수	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 국가 덮어쓰기)
+777772617:opt:5	95fa602e1641	검수	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 국가 덮어쓰기)
+777772817:opt:4	95fa602e1641	검수	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다 (새 국가 덮어쓰기)
 777771417:opt:6	7b83f1b3f8bb	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다
 777772117:opt:5	7b83f1b3f8bb	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다
 777772317:opt:5	7b83f1b3f8bb	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다
 777772517:opt:4	7b83f1b3f8bb	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다
 777772717:opt:4	7b83f1b3f8bb	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다
 777772917:opt:3	7b83f1b3f8bb	기계	claude-opus	$FROMCOUNTRY$은(는) 트랜스캅카스에 합류한다
-777771318:opt:7	fbbd4180b30e	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 주 덮어쓰기)
-777772018:opt:6	fbbd4180b30e	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 주 덮어쓰기)
-777772218:opt:6	fbbd4180b30e	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 주 덮어쓰기)
-777772418:opt:5	fbbd4180b30e	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 주 덮어쓰기)
-777772618:opt:5	fbbd4180b30e	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 주 덮어쓰기)
-777772818:opt:4	fbbd4180b30e	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 주 덮어쓰기)
+777771318:opt:7	fbbd4180b30e	검수	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 국가 덮어쓰기)
+777772018:opt:6	fbbd4180b30e	검수	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 국가 덮어쓰기)
+777772218:opt:6	fbbd4180b30e	검수	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 국가 덮어쓰기)
+777772418:opt:5	fbbd4180b30e	검수	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 국가 덮어쓰기)
+777772618:opt:5	fbbd4180b30e	검수	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 국가 덮어쓰기)
+777772818:opt:4	fbbd4180b30e	검수	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다 (새 국가 덮어쓰기)
 777771418:opt:6	52308d482526	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다
 777772118:opt:5	52308d482526	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다
 777772318:opt:5	52308d482526	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다
 777772518:opt:4	52308d482526	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다
 777772718:opt:4	52308d482526	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다
 777772918:opt:3	52308d482526	기계	claude-opus	$FROMCOUNTRY$은(는) 중앙아메리카 합중국에 합류한다
-777771319:opt:7	224240a30734	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 주 덮어쓰기)
-777772019:opt:6	224240a30734	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 주 덮어쓰기)
-777772219:opt:6	224240a30734	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 주 덮어쓰기)
-777772419:opt:5	224240a30734	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 주 덮어쓰기)
-777772619:opt:5	224240a30734	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 주 덮어쓰기)
-777772819:opt:4	224240a30734	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 주 덮어쓰기)
+777771319:opt:7	224240a30734	검수	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 국가 덮어쓰기)
+777772019:opt:6	224240a30734	검수	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 국가 덮어쓰기)
+777772219:opt:6	224240a30734	검수	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 국가 덮어쓰기)
+777772419:opt:5	224240a30734	검수	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 국가 덮어쓰기)
+777772619:opt:5	224240a30734	검수	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 국가 덮어쓰기)
+777772819:opt:4	224240a30734	검수	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다 (새 국가 덮어쓰기)
 777771419:opt:6	2074e5a78f9a	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다
 777772119:opt:5	2074e5a78f9a	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다
 777772319:opt:5	2074e5a78f9a	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다
 777772519:opt:4	2074e5a78f9a	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다
 777772719:opt:4	2074e5a78f9a	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다
 777772919:opt:3	2074e5a78f9a	기계	claude-opus	$FROMCOUNTRY$은(는) 중국에 합류한다
-777771322:opt:7	2fbd03a89f16	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 주 덮어쓰기)
-777772022:opt:6	2fbd03a89f16	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 주 덮어쓰기)
-777772222:opt:6	2fbd03a89f16	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 주 덮어쓰기)
-777772422:opt:5	2fbd03a89f16	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 주 덮어쓰기)
-777772622:opt:5	2fbd03a89f16	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 주 덮어쓰기)
-777772721:opt:5	2fbd03a89f16	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 주 덮어쓰기)
-777772822:opt:4	2fbd03a89f16	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 주 덮어쓰기)
-777772921:opt:4	2fbd03a89f16	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 주 덮어쓰기)
-777771321:opt:7	dbdb8602afbf	기계	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 주 덮어쓰기)
-777772021:opt:6	dbdb8602afbf	기계	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 주 덮어쓰기)
-777772221:opt:6	dbdb8602afbf	기계	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 주 덮어쓰기)
-777772421:opt:5	dbdb8602afbf	기계	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 주 덮어쓰기)
-777772621:opt:5	dbdb8602afbf	기계	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 주 덮어쓰기)
-777772722:opt:5	dbdb8602afbf	기계	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 주 덮어쓰기)
-777772821:opt:4	dbdb8602afbf	기계	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 주 덮어쓰기)
-777772922:opt:4	dbdb8602afbf	기계	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 주 덮어쓰기)
+777771322:opt:7	2fbd03a89f16	검수	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 국가 덮어쓰기)
+777772022:opt:6	2fbd03a89f16	검수	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 국가 덮어쓰기)
+777772222:opt:6	2fbd03a89f16	검수	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 국가 덮어쓰기)
+777772422:opt:5	2fbd03a89f16	검수	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 국가 덮어쓰기)
+777772622:opt:5	2fbd03a89f16	검수	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 국가 덮어쓰기)
+777772721:opt:5	2fbd03a89f16	검수	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 국가 덮어쓰기)
+777772822:opt:4	2fbd03a89f16	검수	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 국가 덮어쓰기)
+777772921:opt:4	2fbd03a89f16	검수	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다 (새 국가 덮어쓰기)
+777771321:opt:7	dbdb8602afbf	검수	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 국가 덮어쓰기)
+777772021:opt:6	dbdb8602afbf	검수	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 국가 덮어쓰기)
+777772221:opt:6	dbdb8602afbf	검수	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 국가 덮어쓰기)
+777772421:opt:5	dbdb8602afbf	검수	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 국가 덮어쓰기)
+777772621:opt:5	dbdb8602afbf	검수	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 국가 덮어쓰기)
+777772722:opt:5	dbdb8602afbf	검수	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 국가 덮어쓰기)
+777772821:opt:4	dbdb8602afbf	검수	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 국가 덮어쓰기)
+777772922:opt:4	dbdb8602afbf	검수	claude-opus	$FROMCOUNTRY$은(는) 인도에 합류한다 (새 국가 덮어쓰기)
 777771421:opt:6	aed2e5e080bd	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다
 777772121:opt:5	aed2e5e080bd	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다
 777772321:opt:5	aed2e5e080bd	기계	claude-opus	$FROMCOUNTRY$은(는) 남아프리카에 합류한다

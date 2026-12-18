@@ -111,8 +111,8 @@ key	hash	status	source	ko
 18482176:title:1	310c3d2c9d91	기계	claude-opus	마루디에 대한 사라왁의 영유권 주장
 18482176:opt:1	2525812a90dd	검수	claude-opus	마루디는 마땅히 사라왁의 땅이다!
 18482177:title:1	31bb01ab4026	기계	claude-opus	사라왁이 마루디를 요구하다
-18482177:opt:2	012371ec5216	기계	claude-opus	싫다면?
-18482188:opt:2	012371ec5216	기계	claude-opus	싫다면?
+18482177:opt:2	012371ec5216	검수	claude-opus	싫은데?
+18482188:opt:2	012371ec5216	검수	claude-opus	싫은데?
 18482178:title:1	28eb1530cef1	검수	claude-opus	브루나이가 마루디를 넘겨주다!
 18482179:title:1	d48e135c7163	검수	claude-opus	브루나이가 마루디 할양을 거부하다!
 18482183:title:1	c3517b698e60	기계	claude-opus	사라왁 문제
