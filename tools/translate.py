@@ -125,15 +125,9 @@ def main():
 
     if a.csv.startswith('events/'):
         name, rules = a.csv[len('events/'):], RULES_SCRIPT
-        src = os.path.join(GFM, 'GFM', 'events', name)
-        assert os.path.exists(src), a.csv
         tm_path = os.path.join(TM, 'events', name[:-4] + '.tsv')
         tm = {r['key']: r for r in read_tm(tm_path)} if os.path.exists(tm_path) else {}
-        loc = os.path.join(GFM, 'GFM', 'localisation')
-        loc_keys = {k.lower() for _, k in first_read({n: open(os.path.join(loc, n), 'rb').read()
-                                                      for n in os.listdir(loc) if n.endswith('.csv')})}
-        found = [(k, en) for k, en, _, _ in targets(open(src, 'rb').read(), 'events', loc_keys)
-                 if k.split(':')[1] in ('title', 'desc', 'opt')]
+        found = event_texts(name)
         hashes = {k: en_hash(en) for k, en in found}
         todo = {k: english(en) for k, en in found
                 if re.search(r'[A-Za-z]', VAR.sub('', english(en))) and (k not in tm or tm[k]['hash'] != hashes[k])}
@@ -233,6 +227,17 @@ def main():
     print(summary)
     if out_dir:
         open(os.path.join(out_dir, 'usage.txt'), 'w', encoding='utf-8').write(summary + '\n')
+
+
+def event_texts(name):
+    """events/<name>의 이벤트 제목·설명·선택지 [(키, 영어 바이트)] (파일 안 순서)."""
+    src = os.path.join(GFM, 'GFM', 'events', name)
+    assert os.path.exists(src), name
+    loc = os.path.join(GFM, 'GFM', 'localisation')
+    loc_keys = {k.lower() for _, k in first_read({n: open(os.path.join(loc, n), 'rb').read()
+                                                  for n in os.listdir(loc) if n.endswith('.csv')})}
+    return [(k, en) for k, en, _, _ in targets(open(src, 'rb').read(), 'events', loc_keys)
+            if k.split(':')[1] in ('title', 'desc', 'opt')]
 
 
 def _selftest():
