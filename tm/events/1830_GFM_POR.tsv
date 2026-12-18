@@ -1,0 +1,49 @@
+key	hash	status	source	ko
+16051945:opt:1	858f0b04cb91	기계	reuse	만세!
+16051948:opt:1	858f0b04cb91	기계	reuse	만세!
+184823115:opt:1	91bb266617e2	기계	reuse	좋아!
+16051951:opt:1	c73f9edc6c9f	기계	reuse	그를 그리워하게 될 것이다.
+16051944:title:1	8d475e6404a3	기계	claude-opus	프랑스의 승인 요구
+16051944:opt:1	5979dc1c66c2	기계	claude-opus	7월 왕정을 승인한다.
+16051944:opt:2	c8a4441abb0c	기계	claude-opus	싸움을 원한다면야...
+16051945:title:1	7fd2ff5884cc	기계	claude-opus	포루투갈의 동의
+16051946:title:1	ab73a141472b	기계	claude-opus	테주강 전투
+16051947:title:1	ab73a141472b	기계	claude-opus	테주강 전투
+16051948:title:1	ab73a141472b	기계	claude-opus	테주강 전투
+16051946:opt:1	07553e6782ab	기계	claude-opus	7월 왕정을 승인하겠다.
+16051946:opt:2	82d4cfedb929	기계	claude-opus	절대 안 된다!
+16051947:opt:1	03c616721ede	기계	claude-opus	그러기엔 좀 늦었다.
+16051947:opt:2	1aff27fab873	기계	claude-opus	동 주앙 6세호를 돌려줘라. 어차피 낡아 빠진 배다.
+16051947:opt:3	e2528340cc8e	기계	claude-opus	그들의 함선을 전부 돌려줘라.
+16051950:title:1	81c7f43bdb9b	기계	claude-opus	라데이라 다 벨랴 전투
+16051950:opt:1	e2ddfb2623de	기계	claude-opus	하지만 본토는 결코 함락되지 않는다!
+16051952:title:1	4bf2d1382885	기계	claude-opus	민델루 상륙
+16051953:title:1	ac493c3e980a	기계	claude-opus	폰트 페헤이라 전투
+16061953:title:1	ac493c3e980a	기계	claude-opus	폰트 페헤이라 전투
+16061953:opt:1	42374a754558	기계	claude-opus	놈들을 바다로 몰아내라!
+16051954:title:1	4b198b397b34	기계	claude-opus	포르투 공성
+16061954:title:1	4b198b397b34	기계	claude-opus	포르투 공성
+16051955:title:1	a0442445dac4	기계	claude-opus	상비센트곶 전투
+16051956:title:1	a0442445dac4	기계	claude-opus	상비센트곶 전투
+16051957:title:1	c10c8dd3cae7	기계	claude-opus	코바 다 피에다드 전투
+16051958:title:1	c10c8dd3cae7	기계	claude-opus	코바 다 피에다드 전투
+16051959:title:1	2e8040f35ce7	기계	claude-opus	아세이세이라 전투
+184823113:title:1	fa5d082f1350	기계	claude-opus	로렌수 마르케스를 습격할까?
+184823113:desc:1	9639c96a0908	기계	claude-opus	로렌수 마르케스에는 소규모 포루투갈 수비대가 주둔하며 주변 지역을 어느 정도 장악하고 있습니다. 이렇게 약한 병력을 습격해야 하겠습니까?
+184823113:opt:1	1183c26c6ed9	기계	claude-opus	딩가네에게 영광을! 포루투갈인을 몰아내라!
+184823113:opt:2	3f167931b846	기계	claude-opus	리스본과의 전쟁을 감수할 수는 없다...
+184823114:title:1	4f51ebb98916	기계	claude-opus	딩가네의 로렌수 마르케스 습격
+184823114:opt:1	b7bad36e054c	기계	claude-opus	줄루는 정말 이기기 힘든 상대로군.
+184823114:opt:2	dea2d9c23f82	기계	claude-opus	무슨 대가를 치르더라도 되찾아라. §R악명 3 증가§W
+184823115:title:1	e45632697a26	기계	claude-opus	딩가네의 습격 성공
+184823115:desc:1	8fcf87023705	기계	claude-opus	우리의 습격으로 델라고아만에서 정당한 몫을 차지하고 로렌수 마르케스를 약탈하였습니다.
+184823116:title:1	84b9ea985675	기계	claude-opus	포루투갈의 보복
+184823116:desc:1	8dd118fc4b12	기계	claude-opus	우리의 습격으로 델라고아만에서 정당한 몫을 차지하고 로렌수마르케스를 약탈하는 데 성공했지만, 포루투갈인들이 원정대를 보내 보복해 왔습니다.
+184823116:opt:1	6329e8a7c52b	기계	claude-opus	이런...
+18482311:title:1	acac872639dc	기계	claude-opus	소샹가네의 정복
+184823111:title:1	acac872639dc	기계	claude-opus	소샹가네의 정복
+18482311:opt:1	9e720135ad8f	기계	claude-opus	소샹가네에게 영광을! 포루투갈인들을 몰아내라!
+18482311:opt:2	41ab9464edd0	기계	claude-opus	리스본을 화나게 하고 싶지는 않다...
+184823111:opt:1	5dda929fdc04	기계	claude-opus	우리가 정말 아프리카 세력에게 굴욕을 당한 것인가?
+184823111:opt:2	fe9f214f17b4	기계	claude-opus	무슨 대가를 치르더라도 되찾아라. §R악명 7 증가§W
+16051951:title:1	ac0637c946ed	기계	claude-opus	동 페드루 4세의 죽음

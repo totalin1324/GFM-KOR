@@ -4,3 +4,84 @@ key	hash	status	source	ko
 16059235:prov:1	7bc1657d0a20	기계	claude-test	퍼스
 16059235:state:1	e8af2250055d	기계	claude-test	웨스트레일리아
 16051935:prov:1	b7e31fe1791f	기계	reuse	토론토
+189000:opt:1	8c907e555269	기계	reuse	참으로 미개하군...
+127961:opt:1	7a97934e1322	기계	reuse	완벽해!
+16051935:opt:1	5331306226c6	기계	reuse	만세!
+16051961:opt:2	c3c0cf6ea547	기계	reuse	거절한다.
+368793964:opt:1	91bb266617e2	기계	reuse	좋아!
+8573978:title:1	96bfd8684d0e	기계	claude-opus	로스의 제2차 북극 원정대 귀환
+8573978:opt:1	8a65d7b64593	기계	claude-opus	만세!
+189000:title:1	b614360c8dcb	기계	claude-opus	$YEAR$년 개혁 폭동
+189002:title:1	b29a3e78d62d	기계	claude-opus	$YEAR$년 구빈법 개정법
+189002:opt:1	be786a6b50f1	기계	claude-opus	개정법을 또 개정한다고?
+127845:title:1	67dffa2005fd	기계	claude-opus	머서 봉기
+127845:opt:1	efeff01f0ba0	기계	claude-opus	반란을 진압하라!
+127845:opt:2	35f70ce92f1b	기계	claude-opus	그들에게 더 많은 권리를 주어라.
+127857:title:1	38cfc6e811c4	기계	claude-opus	침례교 전쟁
+127858:title:1	38cfc6e811c4	기계	claude-opus	침례교 전쟁
+127859:title:1	38cfc6e811c4	기계	claude-opus	침례교 전쟁
+127857:opt:1	47374f52be51	기계	claude-opus	당장 그들을 막아라!
+127857:opt:2	7ec973a3ad47	기계	claude-opus	자메이카 만세. §B자메이카로 플레이§W
+127858:opt:1	bbf4b23a673a	기계	claude-opus	아무것도 하지 마라.
+127858:opt:2	1777cb402f73	기계	claude-opus	전폭적으로 지원하라 §B자메이카에서 반란을 일으키고 동맹 체결§!.
+127859:desc:1	c75a64065ed3	기계	claude-opus	아이티가 자메이카를 지원합니다!
+127859:opt:1	2af940837177	기계	claude-opus	그들과 싸워라.
+127961:title:1	8d7e73cea744	기계	claude-opus	침례교 전쟁의 승리
+127961:desc:1	7ef9b23b86d7	기계	claude-opus	자메이카 노예들과 싸운 끝에 마침내 우리는 전쟁에서 승리했습니다.
+18351836:title:1	917399bd1082	기계	claude-opus	그레이트 트렉
+183518367:title:1	917399bd1082	기계	claude-opus	그레이트 트렉
+183518362:title:1	917399bd1082	기계	claude-opus	그레이트 트렉
+18351836:opt:1	b6bf55dd437c	기계	claude-opus	그들의 손해다!
+183518367:desc:1	92ff95ce04c8	기계	claude-opus	보어인들이 보차벨로를 실질적으로 장악했습니다.
+183518362:desc:1	92ff95ce04c8	기계	claude-opus	보어인들이 보차벨로를 실질적으로 장악했습니다.
+183518367:opt:1	4a0a19218e08	기계	claude-opus	f
+183518362:opt:1	ca199d857473	기계	claude-opus	우리가 할 수 있는 일은 없다.
+183518362:opt:2	d38133cd79df	기계	claude-opus	포르트레커를 위하여! §B포르트레커로 플레이§W
+16051835:title:1	7f2b82d74b67	기계	claude-opus	영국-아샨티 평화 조약
+16051835:opt:1	ac04c17b0f5c	기계	claude-opus	이 무의미한 싸움과 죽음은 이제 충분하다. 받아들이겠다.
+16051835:opt:2	c54eaea6e47a	기계	claude-opus	흥미롭군. 그 대신 영국 장교들의 두개골로 술잔을 더 깎아 만드는 건 어떻겠나?
+16051836:title:1	65c982882d1e	기계	claude-opus	아샨티가 우리의 최후통첩을 수락하다
+16051836:opt:1	0a24869e69c5	기계	claude-opus	현명한 자들이군. 브리타니아에 맞서고 살아남은 자는 없다.
+16051837:title:1	d47707c3698b	기계	claude-opus	아샨티가 우리의 최후통첩을 거부하다
+16051837:opt:1	bab1474e5ac0	기계	claude-opus	영국의 군화가 놈들을 금세 짓밟아 버릴 것이다.
+16051837:opt:2	bfda41213762	기계	claude-opus	이런 일에 쓸 시간은 없다.
+16051839:title:1	e79db9157178	기계	claude-opus	국회의사당 화재
+16051839:opt:1	4c096577aa27	기계	claude-opus	화재 희생자들을 위해 기도하라.
+16051882:title:1	d5e20a3dad76	기계	claude-opus	카차리 합병
+16051882:opt:1	55f6f0dc8923	기계	claude-opus	브리타니아의 국경은 영원히 넓어진다!
+16051924:title:1	def9ead3308b	기계	claude-opus	뉴질랜드 독립 선언
+16051924:opt:1	ae2b76675448	기계	claude-opus	악당 놈들! 하나같이 다!
+17051922:title:1	c09b381fb216	기계	claude-opus	제6차 코사 전쟁
+17051922:opt:1	cb385439a0b6	기계	claude-opus	복수는 우리 것이 될 것이다!
+17051922:opt:2	b892cce80606	기계	claude-opus	후퇴하여 아프리카 영토를 최대한 지켜야 한다.
+160519379:title:1	d3c691ffb69b	기계	claude-opus	블랙 전쟁
+16051938:title:1	c40f64fa7c5c	기계	claude-opus	콜족 봉기
+16051940:title:1	288346a7f44e	기계	claude-opus	십일조 전쟁
+16051935:title:1	76ddbd464f03	기계	claude-opus	토론토 편입
+16051897:title:1	63f121fb4624	기계	claude-opus	페샤와르 전투
+16051897:opt:1	bab2df7b178a	기계	claude-opus	반드시 탈환해야 한다!
+16051897:opt:2	187a7714dd2a	기계	claude-opus	우리가 할 수 있는 일은 없다.
+16051961:title:1	aa3f7a45dd80	기계	claude-opus	영국이 소코트라 매입을 제안하다
+16051961:opt:1	fb28ccfce9b3	기계	claude-opus	거래 성립이다!
+16051962:title:1	9890edd001c3	기계	claude-opus	마흐라가 동의하다
+16051962:opt:1	858f0b04cb91	기계	claude-opus	만세!
+16051963:title:1	07e4768a399f	기계	claude-opus	마흐라가 거절하다
+16051963:opt:1	744c6604083a	기계	claude-opus	뭐, 어쩔 수 없지.
+368793961:opt:1	744c6604083a	기계	claude-opus	뭐, 어쩔 수 없지.
+16051963:opt:2	c81148ff9a85	기계	claude-opus	우리가 직접 차지하겠다. §R악명 1 증가§W
+16051977:title:1	4ce63defc103	기계	claude-opus	조지 4세의 서거
+16051977:opt:1	f81c505b751a	기계	claude-opus	국왕 폐하 만세!
+36879395:title:1	f6d459b7df17	기계	claude-opus	눙가족 학살
+36879396:title:1	76fe899cbf4f	기계	claude-opus	나가르에서 반란 시작
+36879396:opt:1	aae0c6992311	기계	claude-opus	이제 우리는 몰락하는구나.
+368793961:title:1	fe0ac12f76a7	기계	claude-opus	나가르 반란
+368793962:title:1	fe0ac12f76a7	기계	claude-opus	나가르 반란
+368793963:title:1	fe0ac12f76a7	기계	claude-opus	나가르 반란
+368793964:title:1	fe0ac12f76a7	기계	claude-opus	나가르 반란
+368793961:opt:2	bb3e2a5b233e	기계	claude-opus	우리는 영국과 싸우겠다!
+368793962:opt:1	461f4a64ca81	기계	claude-opus	좋아.
+368793963:opt:1	849a11c9343d	기계	claude-opus	전쟁이다!
+368793963:opt:2	34556be2f83a	기계	claude-opus	독립하게 내버려 둬라.
+368793964:desc:1	e0d3643cd8c5	기계	claude-opus	영국은 최근 우리의 반란에도 불구하고 우리의 독립을 승인했습니다.
+4207062:title:1	d68e2d87cf7d	기계	claude-opus	콜드배스 필즈 폭동
+4207062:opt:1	e5dd8fdce087	기계	claude-opus	급진주의자들에게 저주를!

@@ -1,0 +1,43 @@
+key	hash	status	source	ko
+127860:title:1	4a28fdc16699	기계	claude-opus	말레 노예 반란
+127860:opt:1	60a07cc3df78	기계	claude-opus	반란군을 타도하라!
+127860:opt:2	4f43b7bf152a	기계	claude-opus	자유를! §B말레로 플레이§W
+127861:title:1	0f939eb6a502	기계	claude-opus	말레의 승리
+127861:opt:1	25296a531b53	기계	claude-opus	승리!
+147098:title:1	d7437b18f341	기계	claude-opus	바이아의 우리 영토
+147098:opt:1	876f30c12fd4	기계	claude-opus	제국에 영광을!
+127862:title:1	2b100ee615b5	기계	claude-opus	아프리카 해안 해군 분함대
+127862:opt:1	3745b89f8521	기계	claude-opus	포기하자.
+127862:opt:2	61ff01c31f01	기계	claude-opus	카빈다에 대한 통제권을 유지한다. §R(50,000¤ 지불 또는 부채)§W
+127863:title:1	e6bdc885ada8	기계	claude-opus	상페드루의 소문
+127863:opt:1	56a23ae8d83e	기계	claude-opus	그들을 체포하라!
+127863:opt:2	988d1988d1c6	기계	claude-opus	내버려 둬라. 그들은 아무 짓도 하지 않았다.
+127864:title:1	cc2e5b9601ad	기계	claude-opus	1830년의 소요
+127864:opt:1	4805d8abeeeb	기계	claude-opus	이자들이 자기가 뭐라도 되는 줄 아는가? 전쟁이다!
+127864:opt:2	b06e3171ab59	기계	claude-opus	공화국이여, 전진하라! §B리우그란데 공화국으로 플레이§W
+127866:title:1	8f968193d100	기계	claude-opus	파호우필랴 혁명
+127866:opt:1	5288a001b0ea	기계	claude-opus	자유당 놈들은 대가를 치를 것이다!
+127866:opt:2	7a9aeedc3276	기계	claude-opus	보수파 놈들은 대가를 치를 것이다! §B리우그란데 공화국으로 플레이§W
+127867:title:1	a6f6f445ef96	기계	claude-opus	리우그란데 공화국?
+127867:opt:1	3c1990be4282	기계	claude-opus	피라치니 공화국 만세!
+127867:opt:2	b2bc8c83b718	기계	claude-opus	제발, 우리는 여전히 브라질인이다!
+127870:title:1	47bcdf54c12d	기계	claude-opus	리우그란데인들이 연방제 강화를 요구하다
+127870:opt:1	c0eb1de1b7b8	기계	claude-opus	연방 개혁을 지지한다!
+127870:opt:2	d91bb1602613	기계	claude-opus	대표권? 내 제국에서?
+47088:title:1	abb46a9e468b	기계	claude-opus	카바나젱
+47088:opt:1	c24d2566d321	기계	claude-opus	빌어먹을 반란군 놈들!
+147095:opt:1	c24d2566d321	기계	claude-opus	빌어먹을 반란군 놈들!
+47088:opt:2	28db334186ef	기계	claude-opus	파라 공화국 만세! §B카바누스로 플레이§W
+470093:title:1	a1f35eddda66	기계	claude-opus	병 던지기의 밤
+470093:opt:1	8c907e555269	기계	claude-opus	참으로 미개하군...
+147096:opt:1	8c907e555269	기계	claude-opus	참으로 미개하군...
+470941:title:1	6f998fe1edbb	기계	claude-opus	페드루 1세의 퇴위
+470941:opt:1	7848efafb2f3	기계	claude-opus	아마도 이렇게 되는 편이 더 나을 것이다.
+147095:title:1	3008df3a546b	기계	claude-opus	카바나다
+147095:opt:2	cb2c8fd80063	기계	claude-opus	황제 페드루 1세 만세! §B카바나다로 플레이§W
+147096:title:1	e39a37b840f2	기계	claude-opus	루스가
+147097:title:1	f3f99aa93f72	기계	claude-opus	아누 다 푸마사 반란
+147097:opt:1	b71220ca1a3a	기계	claude-opus	카라무루들은 대가를 치를 것이다!
+20041209:title:1	be601df25eea	기계	claude-opus	연구
+20041209:desc:1	089670a08519	기계	claude-opus	국가 간의 기술 균형을 맞추기 위해 시작 시점의 연구 점수를 절반으로 줄입니다.
+20041209:opt:1	4371ac3060a8	기계	claude-opus	알겠다.

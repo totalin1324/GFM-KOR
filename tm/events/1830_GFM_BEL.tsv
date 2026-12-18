@@ -1,0 +1,104 @@
+key	hash	status	source	ko
+16051876:desc:1	1c0e375f9dfa	기계	reuse	이벤트를 발생시키기 위한 정리 작업입니다.
+16051876:opt:1	e3f88602d26b	기계	reuse	확인.
+16051877:desc:1	1c0e375f9dfa	기계	reuse	이벤트를 발생시키기 위한 정리 작업입니다.
+16051877:opt:1	e3f88602d26b	기계	reuse	확인.
+16051878:opt:1	695591017437	기계	reuse	뭐, 어쩔 수 없지.
+42070101:title:1	d21865b7c112	기계	claude-opus	브뤼셀 폭동
+803:title:1	d21865b7c112	기계	claude-opus	브뤼셀 폭동
+42070101:opt:1	73a39d9fde8b	기계	claude-opus	질서를 회복하라!
+4207011:title:1	d88fd426f79a	기계	claude-opus	9월 사태
+804:title:1	d88fd426f79a	기계	claude-opus	9월 사태
+4207011:opt:1	f952848341d1	기계	claude-opus	이거 큰일이군...
+4207010:title:1	733d78ea9a4b	기계	claude-opus	벨기에의 독립 선언
+805:title:1	733d78ea9a4b	기계	claude-opus	벨기에의 독립 선언
+4207010:opt:1	434843c3c035	기계	claude-opus	이를 용납할 수는 없다!
+4207010:opt:2	d709db5d9d8a	기계	claude-opus	벨기에를 위하여! §B벨기에로 플레이§W
+803:opt:1	0d464b8a0ee1	기계	claude-opus	걱정스럽군...
+804:opt:1	e82521e0954b	기계	claude-opus	이거 큰일이군... 아니면 잘된 일인가?
+805:opt:1	8632ebf2c2b8	기계	claude-opus	할 수 있는 한 질서를 유지하라!
+805:opt:2	ac9df603a952	기계	claude-opus	브뤼셀 소식은 어떤가? §B벨기에로 플레이, 룩셈부르크 존속§W
+805:opt:3	ddf0b5677bad	기계	claude-opus	요새 수비대가 반란을 일으켰다! §B벨기에로 플레이, 룩셈부르크 병합§W
+805:opt:4	cd08d1ef5168	기계	claude-opus	으악! §R병합됨§W
+806:title:1	bde134eebc46	기계	claude-opus	룩셈부르크의 혁명 합류
+806:opt:1	b4341d9d2d88	기계	claude-opus	훌륭하다!
+4207012:title:1	2686b73d54d4	기계	claude-opus	라 브라방손
+4207012:opt:1	5331306226c6	기계	claude-opus	만세!
+16051857:title:1	1a49f9edf662	기계	claude-opus	국왕 없는 왕국
+16051857:opt:1	5c991e4e887f	기계	claude-opus	느무르 공작으로 하자.
+16051857:opt:2	380e0a459d85	기계	claude-opus	작센코부르크고타의 레오폴트로 하자.
+15051861:opt:1	380e0a459d85	기계	claude-opus	작센코부르크고타의 레오폴트로 하자.
+16051857:opt:3	eaaa21650a9f	기계	claude-opus	하급 귀족으로 하자.
+15051861:opt:2	eaaa21650a9f	기계	claude-opus	하급 귀족으로 하자.
+16051858:title:1	a95068384b17	기계	claude-opus	느무르 공작을 벨기에 국왕으로?
+16051872:title:1	a95068384b17	기계	claude-opus	느무르 공작을 벨기에 국왕으로?
+16051858:opt:1	f56cf2f7adce	기계	claude-opus	수락한다.
+16051872:opt:1	f56cf2f7adce	기계	claude-opus	수락한다.
+16051874:opt:1	f56cf2f7adce	기계	claude-opus	수락한다.
+16051875:opt:1	f56cf2f7adce	기계	claude-opus	수락한다.
+16051858:opt:2	c3c0cf6ea547	기계	claude-opus	거절한다.
+16051862:opt:3	c3c0cf6ea547	기계	claude-opus	거절한다.
+16051869:opt:3	c3c0cf6ea547	기계	claude-opus	거절한다.
+16051872:opt:2	c3c0cf6ea547	기계	claude-opus	거절한다.
+16051859:title:1	1d8e76804572	기계	claude-opus	프랑스의 수락
+16051859:opt:1	ac9d5050a430	기계	claude-opus	국왕 만세!
+16051865:opt:1	ac9d5050a430	기계	claude-opus	국왕 만세!
+16051860:title:1	2e8d3822f7fa	기계	claude-opus	느무르 공작, 벨기에 국왕으로 즉위
+16051860:opt:1	c36d2fe28a7f	기계	claude-opus	무언가 조치를 취해야 한다.
+16051861:title:1	b6283d2bee37	기계	claude-opus	프랑스의 거절
+16051873:title:1	b6283d2bee37	기계	claude-opus	프랑스의 거절
+16051861:opt:1	d1f04c0b24a5	기계	claude-opus	그렇다면 하급 귀족으로...
+16051863:opt:1	d1f04c0b24a5	기계	claude-opus	그렇다면 하급 귀족으로...
+16051870:opt:1	d1f04c0b24a5	기계	claude-opus	그렇다면 하급 귀족으로...
+16051873:opt:1	d1f04c0b24a5	기계	claude-opus	그렇다면 하급 귀족으로...
+16051861:opt:2	7e9dd9fefa54	기계	claude-opus	작센코부르크고타의 레오폴트를 선택하겠다.
+15051861:title:1	0bff57866a17	기계	claude-opus	국왕 없는 왕국
+16051862:title:1	42092d73918c	기계	claude-opus	작센코부르크고타의 레오폴트를 벨기에 국왕으로?
+16051869:title:1	42092d73918c	기계	claude-opus	작센코부르크고타의 레오폴트를 벨기에 국왕으로?
+16051862:opt:1	68c9325b2ce7	기계	claude-opus	동의한다.
+16051869:opt:1	68c9325b2ce7	기계	claude-opus	동의한다.
+16051862:opt:2	ba0cdb7313a9	기계	claude-opus	18개조 조약이 먼저다.
+16051869:opt:2	ba0cdb7313a9	기계	claude-opus	18개조 조약이 먼저다.
+16051863:title:1	a6fbf9b73d5e	기계	claude-opus	영국의 거절
+16051870:title:1	a6fbf9b73d5e	기계	claude-opus	영국의 거절
+16051865:title:1	4ec25ac0f111	기계	claude-opus	영국의 동의
+16051866:title:1	4871a43fb630	기계	claude-opus	18개조 조약
+16051871:title:1	4871a43fb630	기계	claude-opus	18개조 조약
+16051866:opt:1	d0b8c2c3ce26	기계	claude-opus	어서 서명하고 그를 즉위시키자!
+16051871:opt:1	d0b8c2c3ce26	기계	claude-opus	어서 서명하고 그를 즉위시키자!
+16051866:opt:2	888843cc1341	기계	claude-opus	절대 안 된다! 하급 귀족으로 하겠다.
+16051871:opt:2	888843cc1341	기계	claude-opus	절대 안 된다! 하급 귀족으로 하겠다.
+160518671:title:1	052c8b807698	기계	claude-opus	18개조 조약 실패
+160518671:desc:1	544b5e716617	기계	claude-opus	BELGIUMAKINGENGTROLLNO
+160518671:opt:1	ba405b8e82de	기계	claude-opus	현명한 결정은 아니다...
+16051868:title:1	3e03070e3401	기계	claude-opus	18개조 조약 성공
+16051868:opt:1	bc6370e98ae6	기계	claude-opus	완벽하다.
+16051870:opt:2	90997feec0d1	기계	claude-opus	대신 느무르 공작을 시도해 보자.
+16051871:opt:3	ed50ebbd44e4	기계	claude-opus	절대 안 된다! 느무르 공작은 어떤가?
+16051874:title:1	ff02ad5c7f2d	기계	claude-opus	플라오 계획
+16051875:title:1	ff02ad5c7f2d	기계	claude-opus	플라오 계획
+16051876:title:1	ff02ad5c7f2d	기계	claude-opus	플라오 계획
+16051877:title:1	ff02ad5c7f2d	기계	claude-opus	플라오 계획
+16051880:title:1	ff02ad5c7f2d	기계	claude-opus	플라오 계획
+16051881:title:1	ff02ad5c7f2d	기계	claude-opus	플라오 계획
+16051874:opt:2	d3fb1f52a817	기계	claude-opus	이는 우리의 이익에 맞지 않는다.
+16051875:opt:2	d3fb1f52a817	기계	claude-opus	이는 우리의 이익에 맞지 않는다.
+16051878:title:1	c5d76723c411	기계	claude-opus	플라오 계획 실패
+16051879:title:1	bb9efd6698a4	기계	claude-opus	플라오 계획 성공
+16051879:opt:1	8efda95dc601	기계	claude-opus	분할을 시작하라! §R악명 3 증가§W
+16051880:opt:1	523d621c8ea4	기계	claude-opus	이것으로 끝이다...
+16051881:opt:1	0a7e4d1489fc	기계	claude-opus	훌륭하다.
+16051883:title:1	fc4a17628763	기계	claude-opus	네덜란드의 침공
+16051883:opt:1	d5947f33fab7	기계	claude-opus	우리는 물러서지 않는다!
+16051884:title:1	3933acd4c58d	기계	claude-opus	네덜란드의 벨기에 침공
+16051884:opt:1	c5aa15f65aff	기계	claude-opus	군대를 보내 벨기에를 구하라!
+16051884:opt:2	b4df32c2b998	기계	claude-opus	벨기에인들은 스스로 살아남아야 할 것이다.
+16051885:title:1	581a177d1987	기계	claude-opus	프랑스의 개입
+16051886:title:1	581a177d1987	기계	claude-opus	프랑스의 개입
+16051885:opt:1	7134cfcb1a80	기계	claude-opus	우리는 프랑스에 맞설 것이다!
+16051885:opt:2	8f840fdd0748	기계	claude-opus	철수해야 한다.
+16051886:opt:1	e568c776b068	기계	claude-opus	평등! 자유! 박애!
+16051887:title:1	96d4e82e12b5	기계	claude-opus	네덜란드의 퇴각
+16051888:title:1	96d4e82e12b5	기계	claude-opus	네덜란드의 퇴각
+16051887:opt:1	878ce61c4df8	기계	claude-opus	혁명 만세! 혁명 만세!
+16051888:opt:1	3a445718eb72	기계	claude-opus	이걸로 놈들도 교훈을 얻겠지!

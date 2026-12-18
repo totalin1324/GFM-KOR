@@ -1,0 +1,29 @@
+key	hash	status	source	ko
+54543343:opt:2	d3fb1f52a817	기계	reuse	이는 우리의 이익에 맞지 않는다.
+54543350:opt:1	91bb266617e2	기계	reuse	좋아!
+64543345:opt:2	187a7714dd2a	기계	reuse	우리가 할 수 있는 일은 없다.
+64543347:opt:1	0a7e4d1489fc	기계	reuse	훌륭하다.
+54543342:title:1	eac54567d1ce	기계	claude-opus	모로코, 틸림산 점령
+54543342:desc:1	d4d10d92d584	기계	claude-opus	알제가 함락되고 권력 공백이 생기자 틸림산 주민들은 모로코에 보호를 요청하였고, 그 결과 술탄국의 군대가 도시를 장악하였습니다.
+54543342:opt:1	faba155a68bc	기계	claude-opus	감수할 만한 손실이다. 어쨌든 프랑스는 우리 공동의 적이니.
+54543342:opt:2	580537b83b7d	기계	claude-opus	이는 전쟁 행위다!
+54543343:title:1	d636c56d91f7	기계	claude-opus	틸림산의 보호 요청
+54543343:opt:1	1b283ce5b809	기계	claude-opus	어려움에 처한 형제들을 보호해야 한다.
+54543344:title:1	991a7ca14d3f	기계	claude-opus	틸림산의 분란
+54543344:opt:1	d6cfa0ef6b4a	기계	claude-opus	와디야를 철수시키고 새 총독을 보내라.
+54543349:title:1	c60d4c4ca18e	기계	claude-opus	와디야 반란
+54543349:opt:1	a47efbe0ba49	기계	claude-opus	술탄을 위하여!
+54543349:opt:2	e98c830ded48	기계	claude-opus	알타이브를 위하여! §B와디야로 플레이§W
+54543350:title:1	c7b2752588c1	기계	claude-opus	페즈에서의 승리!
+54543350:desc:1	6b37b869b584	기계	claude-opus	몇 차례의 피비린내 나는 전투 끝에 우리는 지방을 평정하고 통치를 회복하였습니다.
+64543344:title:1	8c4e840b6da2	기계	claude-opus	모로코의 틀렘센 점령
+64543344:opt:1	5e86148acbc1	기계	claude-opus	모로코에 최후통첩을 보낸다!
+64543344:opt:2	0e545c353e87	기계	claude-opus	지금은 또 다른 전쟁을 치를 여력이 없다.
+64543345:title:1	3b28f3a5f2fd	기계	claude-opus	프랑스의 최후통첩
+64543345:opt:1	c92095dc8929	기계	claude-opus	우리는 물러서지 않는다!
+64543346:title:1	174c035f7cb0	기계	claude-opus	모로코의 거부
+64543346:desc:1	9734fec64294	기계	claude-opus	술탄 압드 알라흐만은 우리의 최후통첩을 강경하게 거부하며 틀렘센을 영구히 통치하겠다고 고집하였고, 심지어 도시의 방비를 강화하기까지 하였습니다.
+64543346:opt:1	226b082dca02	기계	claude-opus	그가 전쟁을 원한다면...
+64543346:opt:2	50d51e081ea6	기계	claude-opus	물러설 수밖에 없다...
+64543347:title:1	01e63d395a07	기계	claude-opus	모로코의 굴복
+64543347:desc:1	9cfe8496e541	기계	claude-opus	술탄 압드 알라흐만은 마지못해 틀렘센을 포기하는 데 동의하였습니다. 그의 군대가 우즈다로 퇴각함에 따라 우리는 이 전략적 요충지를 성공적으로 장악하였습니다.
