@@ -5,3 +5,58 @@ key	hash	status	source	ko
 701:prov:4	3f5c66f5954f	기계	claude-opus	에콰가두비
 701:prov:5	f3898a20f034	기계	claude-opus	아옐리디갈라위스디
 701:prov:6	1e968b95ac3d	기계	claude-opus	아옐리
+1314529:opt:1	7a97934e1322	기계	reuse	완벽해!
+8916799:opt:1	7a97934e1322	기계	reuse	완벽해!
+5985065:title:1	156cbe1e1547	기계	claude-opus	새로운 연합 규약
+5985065:opt:1	f93666b8f12c	기계	claude-opus	남부 미국이 앞장선다!
+6051288:title:1	cadd8b55513a	기계	claude-opus	제국 남부 연합?
+6051288:opt:1	c8e15c92088d	기계	claude-opus	남부 연합은 민주주의 유산을 잊지 않을 것이다.
+6051288:opt:2	f78cd979bc70	기계	claude-opus	군주는 우리의 기사도와 전통적 가치를 반영할 것이다.
+8297686:title:1	a6f944170b47	기계	claude-opus	해양 주 매입
+8297686:opt:1	b464f321979a	기계	claude-opus	매각에 동의한다.
+9510843:opt:1	b464f321979a	기계	claude-opus	매각에 동의한다.
+8297686:opt:2	b6ffafbe75d7	기계	claude-opus	거절한다.
+9510843:opt:2	b6ffafbe75d7	기계	claude-opus	거절한다.
+1314529:title:1	3fd86d6deb51	기계	claude-opus	영국의 매각 동의
+6165914:title:1	ccb3a379aa28	기계	claude-opus	영국의 매각 거부
+6165914:opt:1	b16a5cf8d8fb	기계	claude-opus	시도해 볼 가치는 있었다.
+9652809:opt:1	b16a5cf8d8fb	기계	claude-opus	시도해 볼 가치는 있었다.
+9510843:title:1	639f680fe588	기계	claude-opus	셔브루크 매각
+8916799:title:1	02cc2df3d207	기계	claude-opus	$FROMCOUNTRY$, 매각에 동의
+9652809:title:1	a4cdbf16c2cb	기계	claude-opus	$FROMCOUNTRY$, 매각 거부
+7493599:title:1	0a7410e663be	기계	claude-opus	두 도시 이야기
+7493599:opt:1	b7279d9c5dfd	기계	claude-opus	저 야만인들은 문명화될 것이다.
+4489019:title:1	003fe9c1baea	기계	claude-opus	서부의 붕괴
+4489019:opt:1	a696bf830d95	기계	claude-opus	끔찍하군!
+1388079:title:1	eca923738d85	기계	claude-opus	제2차 루이지애나 매입
+1388079:opt:1	65de4d605edf	기계	claude-opus	구매 후회란 바로 이런 것이군.
+1793144:title:1	8edca89e19e1	기계	claude-opus	세인트루이스 조약
+1793144:opt:1	f8dff6791eb9	기계	claude-opus	남부의 연대! §G악명 10 감소§W
+1793144:opt:2	143b9d64cbb0	기계	claude-opus	조약을 거부한다.
+9149119:title:1	a6720bf82093	기계	claude-opus	세인트루이스에서의 성공
+9149119:opt:1	604654bce8f0	기계	claude-opus	남부의 연대!
+8224916:title:1	82d93c7e8418	기계	claude-opus	세인트루이스에서의 실패
+8224916:opt:1	3cfc70d8a83b	기계	claude-opus	감히 어떻게 그럴 수가!
+8629614:title:1	5885f0b342fd	기계	claude-opus	불법 노예 수입
+8629614:opt:1	4ecbe9ef44b9	기계	claude-opus	단속을 강화하라.
+8629614:opt:2	e5a4a520480c	기계	claude-opus	아무것도 하지 않는다. §R악명 2 증가§W
+700:title:1	9db557690ed6	기계	claude-opus	새로운 수도
+700:opt:1	9f81cab834b5	기계	claude-opus	미주리 강 옆 평원에 있는 우마하.
+700:opt:2	bad1ba6d0302	기계	claude-opus	미시건의 교역 중심지 시카아크와.
+700:opt:3	d5c13bb91ee7	기계	claude-opus	고대 둔덕 근처의 페양키시온키.
+700:opt:4	273912501837	기계	claude-opus	치카소족과 체로키족의 항구 티쇼밍고.
+700:opt:5	e25c3f33b57b	기계	claude-opus	미시시피 강이 바다와 만나는 피아키민.
+700:opt:6	184bd6dcafbe	기계	claude-opus	오하이오 강 옛 땅에 있는 킥타웨눈드.
+700:opt:7	659736c549ac	기계	claude-opus	강 건너편 탁 트인 들판에 있는 텐스콰타와.
+700:opt:8	f53047690352	기계	claude-opus	오대호 중 세 호수 사이에 있는 와위야타농.
+700:opt:9	ce653d2c74e2	기계	claude-opus	성스러운 블랙 언덕, 헤 사파.
+701:title:1	451743fa012e	기계	claude-opus	수도 이름 짓기
+701:opt:1	a2a8a53dc7f3	기계	claude-opus	뛰어난 쇼니족 통일자의 이름을 딴 테쿰세.
+701:opt:2	3fc2e33db90e	기계	claude-opus	위대한 오다와족 전쟁 추장의 이름을 딴 폰티악.
+701:opt:3	31751daf5956	기계	claude-opus	이름 높은 모호크족 영웅의 이름을 딴 타옌다네게아.
+701:opt:4	6f6768af7be9	기계	claude-opus	우리의 공용어인 체로키어로 위대한 도시를 뜻하는 에콰가두비.
+701:opt:5	f0f00f088663	기계	claude-opus	체로키어로 수도를 뜻하는 아옐리 디갈라위스디.
+701:opt:6	3a3b306fd23e	기계	claude-opus	체로키어로 중심을 뜻하는 아옐리.
+701:opt:7	6e606e3e3356	기계	claude-opus	지금 이름 그대로 두어라.
+620255:title:1	e2b316a049d5	기계	claude-opus	덤불 속의 제국!
+620255:opt:1	2f3bf943d71b	기계	claude-opus	적은 수로도 위협적이다. 하지만 수가 많아지면 막을 수 없다.

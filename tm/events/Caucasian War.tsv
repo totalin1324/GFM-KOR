@@ -1,3 +1,70 @@
 key	hash	status	source	ko
 32513:prov:1	dc9cb7121741	기계	claude-opus	노보로시스크
 32513:state:1	9512d3d3d4fa	기계	reuse	예카테리노다르
+800917:title:1	3f404dd77e7f	기계	claude-opus	대등한 자들의 연방
+800917:opt:1	c60c91ac7572	기계	claude-opus	조지아인들 쪽으로 결정되었다!
+800917:opt:2	4f201c99a9a7	기계	claude-opus	아르메니아인들 쪽으로 결정되었다!
+800917:opt:3	2b5436debeab	기계	claude-opus	아제르인들 쪽으로 결정되었다!
+800922:title:1	24273d890b9e	기계	claude-opus	김리 전투와 가지 무함마드의 죽음
+800922:opt:1	73b6087619b2	기계	claude-opus	가지 무함마드는 기억될 것이다! 함자트 베크가 우리를 영광으로 이끌기를!
+800923:title:1	05eb1d16b103	기계	claude-opus	이맘 함자트 베크 암살
+800923:opt:1	7a2d213b8a3d	기계	claude-opus	함자트 베크여, 편히 잠들라. 이맘 샤밀의 통치가 오래 이어지기를!
+800924:title:1	923a2372729a	기계	claude-opus	이맘 샤밀의 선출
+800924:opt:1	d6494b72f7a3	기계	claude-opus	참으로 패배를 인정할 줄 모르는 자로군...
+800925:title:1	3ccb210eb17e	기계	claude-opus	샤밀과의 회담
+800925:opt:1	ee69960ebd73	기계	claude-opus	뭉치면 산다! 샤밀을 믿고 따르겠다!
+800958:opt:1	ee69960ebd73	기계	claude-opus	뭉치면 산다! 샤밀을 믿고 따르겠다!
+800925:opt:2	70a1af845348	기계	claude-opus	샤밀은 믿을 수 없다!
+800958:opt:2	70a1af845348	기계	claude-opus	샤밀은 믿을 수 없다!
+800926:title:1	46b6db8e160e	기계	claude-opus	체첸의 이맘
+800926:opt:1	9a0056407a27	기계	claude-opus	이맘국이 다시 하나가 되었다.
+800927:title:1	598658187f1e	기계	claude-opus	분열된 이맘국
+800927:opt:1	27594b965e3d	기계	claude-opus	어떻게 해서든 이맘국을 통일할 것이다
+800928:title:1	8b2eb7385739	기계	claude-opus	분열된 지도부
+800928:opt:1	335153cffa0a	기계	claude-opus	우리 백성을 인도하려면 이맘 타샤우하지가 필요하다!
+800928:opt:2	734938ddcf21	기계	claude-opus	우리 백성을 이끌려면 겐다르겐의 이사가 필요하다!
+800929:title:1	74becc1f63c7	기계	claude-opus	폰 클루게나우와의 회담
+800929:opt:1	2b57b67e5440	기계	claude-opus	막연한 약속 따위에 우리의 자존심을 내버리지 않겠다!
+800929:opt:2	b4f49fdb52f2	기계	claude-opus	항복하는 것이 가장 많은 목숨을 구하는 길일지도 모른다...
+800930:title:1	712e001f046c	기계	claude-opus	샤밀이 사면을 탄원하다
+800930:opt:1	33cb86898f34	기계	claude-opus	테레크 코사크를 보내 이 지역을 평정하라!
+800931:title:1	8e4bf6918ea2	기계	claude-opus	체르케스 연방
+800931:opt:1	10674eb4540f	기계	claude-opus	샤밀의 나이브 중 한 명이 우리의 통치자로 제격이겠다
+800931:opt:2	e188f0739649	기계	claude-opus	현 대통령을 체르케스 대공으로 즉위시키겠다
+800931:opt:3	db9198914916	기계	claude-opus	늘 그래왔듯이 계속 투표로 대통령을 뽑겠다!
+800932:title:1	6af7ebbd3596	기계	claude-opus	빅슨호의 임무
+800932:opt:1	73bd2e73eb66	기계	claude-opus	런던이 인정하든 말든 체르케스는 살아남을 것이다.
+800956:title:1	c0c8ed1f5c62	기계	claude-opus	아브하조프의 오세티야 원정
+800956:opt:1	afaf4543d621	기계	claude-opus	그들이 그루지아 군사 도로를 확보할 것이다
+800957:title:1	9c181d4dc49a	기계	claude-opus	폰 렌넨캄프의 오세티야 원정
+800957:opt:1	924e055faebe	기계	claude-opus	북쪽에서 문제가 일어나고 있다. 대비하는 것이 좋겠다...
+800958:title:1	0248cd417b6b	기계	claude-opus	샤밀의 후퇴
+800959:title:1	fc6106c969ef	기계	claude-opus	무함마드 아민의 도착
+800959:opt:1	fbb596de3b80	기계	claude-opus	마즐리스는 그에게 연맹의 의장직을 줄 것이다! §R샤밀의 괴뢰국이 될 수도 있음!§W
+800959:opt:2	e07359707ca2	기계	claude-opus	무함마드 아민이 우리가 이슬람을 올바르게 믿도록 도와줄 것이다!
+800959:opt:3	43f0787665ae	기계	claude-opus	샤밀과 그의 부하들은 믿을 수 없다!
+800960:title:1	55441dca0b50	기계	claude-opus	캅카스 전역으로 영향력을 넓히는 샤밀
+800960:opt:1	522ae94a8868	기계	claude-opus	이번에는 샤밀에게 운이 따르지 않을 것이다. §R다게스탄에 선전포고!§W
+800960:opt:2	786022b39831	기계	claude-opus	우리가 왜 갑자기 산덩어리 따위에 신경을 써야 하지?
+800961:title:1	dfefe64aee14	기계	claude-opus	캅카스를 떠나는 미르 파타 아가
+800961:opt:1	93762de077ee	기계	claude-opus	그가 없는 편이 우리에게 더 낫다... 그렇지?
+800991:title:1	ae70628f6a3b	기계	claude-opus	압하스 원정대
+800991:opt:1	bbd1691a739d	기계	claude-opus	보라, 캅카스의 테르모필레를!
+800993:title:1	371ce7e9ee2b	기계	claude-opus	연맹과 이맘
+800995:title:1	371ce7e9ee2b	기계	claude-opus	연맹과 이맘
+800993:opt:1	0336d6c4b98e	기계	claude-opus	연맹은 이맘국에 합류할 것이다!
+800993:opt:2	8be9bb2ad407	기계	claude-opus	한 외세 통치자를 다른 외세 통치자로 바꾸지는 않겠다!
+800994:title:1	3c965a4fc691	기계	claude-opus	이치케리아에서의 회담
+800994:opt:1	959d028a6b18	기계	claude-opus	이맘의 니잠은 준비가 되었지만, 뭔가 이상하지 않은가?
+800995:opt:1	bf8defa77ef7	기계	claude-opus	연맹에 합류하는 것이 우리 백성에게 가장 좋다...
+800995:opt:2	62df3d09265c	기계	claude-opus	이맘은 그렇게 쉽게 물러서지 않을 것이다!
+800996:title:1	e6549a765abf	기계	claude-opus	이맘 샤밀의 죽음
+800996:opt:1	39b3e167e521	기계	claude-opus	샤밀은 죽었지만, 이맘국은 살아남는다!
+800996:opt:2	b31671e9a018	기계	claude-opus	이제 현실을 인정하고 이맘 대신 에미르 칭호를 받아들일 때다...
+800997:title:1	bb02e27ea302	기계	claude-opus	캅카스의 대실패
+800997:opt:1	df3f2df62cb4	기계	claude-opus	우리는 이것을 기억할 것이다! 언젠가 돌아올 것이다!
+801037:title:1	8d4b39875709	기계	claude-opus	분열된 공국
+801037:opt:1	5bccd510b019	기계	claude-opus	아마도 밍그렐리아 공의 말이 옳을지도 모른다... 우리는 러시아인이 필요하다!
+801037:opt:2	23fe9ad78e69	기계	claude-opus	우리는 차라리 우리의 관습과 자유를 지키겠다, 사양하지!
+801038:title:1	3b30f9ab6b29	기계	claude-opus	스바네티의 다데시켈리아니 공들
+801038:opt:1	5a240874af86	기계	claude-opus	적어도 우리에게 합류할 만큼 현명한 자들이 있기는 하군.

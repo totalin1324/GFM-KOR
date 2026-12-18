@@ -1,2 +1,12 @@
 key	hash	status	source	ko
 600078:state:1	b8d4d21843f1	기계	claude-opus	반다오리엔탈
+97067:title:1	633fe4e254aa	기계	claude-opus	창 혁명
+97067:opt:1	d5e03cc907f9	기계	claude-opus	저 빌어먹을 백색당 놈들!
+600077:title:1	c052cc1e3aa9	기계	claude-opus	우루과이 반란
+600077:desc:1	236aca8ad5f7	기계	claude-opus	우르키사 장군이 이끄는 반란에 고무된 우루과이인들이 우리에 대한 충성을 저버리고 $COUNTRY$에 맞선 봉기에 가담하기로 결정했습니다.
+600077:opt:1	8b278cb0eb6a	기계	claude-opus	이 배신의 대가를 치르게 될 것이다!
+600078:title:1	51f37663e103	기계	claude-opus	우루과이 평정
+600078:opt:1	6963a05d3052	기계	claude-opus	우루과이를 공식적으로 $COUNTRY$에 편입한다
+600078:opt:2	c81676432b79	기계	claude-opus	자치를 계속 허용한다. 굳이 수고할 가치가 없다
+600079:title:1	579cc877cc5f	기계	claude-opus	우루과이 봉기 성공
+600079:opt:1	189a59a79aae	기계	claude-opus	우루과이가 마침내 자유를 얻었다!

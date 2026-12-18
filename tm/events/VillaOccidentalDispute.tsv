@@ -4,3 +4,30 @@ key	hash	status	source	ko
 46631:opt:1	6d5a0d103cb9	기계	claude-test	훌륭합니다! 헤이스 대통령을 기려 도시 이름을 바꿉시다.
 46631:prov:1	2ca1f8bb6b5f	기계	claude-test	비야아예스
 46633:prov:1	987dff8d8168	기계	claude-opus	프레시덴테아베야네다
+46627:opt:1	7e5cd0d3c8a1	기계	reuse	받아들이는 수밖에 없다.
+46629:opt:2	4050ac8c7f83	기계	reuse	영토를 아르헨티나에 귀속시킨다.
+46630:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+46632:opt:1	5eed3ca0e844	기계	reuse	젠장!
+46633:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+46634:opt:1	5eed3ca0e844	기계	reuse	젠장!
+46626:title:1	d5b5d162e0fc	기계	claude-opus	차코 보레알에 대한 우리의 영유권 주장
+46626:desc:1	363d67005075	기계	claude-opus	파라과이 전쟁이 끝나면서 $COUNTRY$와(과) 파라과이 사이에 남은 유일한 분쟁은 차코 보레알의 소유권 문제이며, 이제 이 분쟁을 해결할 때입니다.
+46626:opt:1	f441a40bd6ac	기계	claude-opus	베르데강 이남의 모든 영토를 요구하라. §R악명 1 증가§W
+46626:opt:2	b0943ab2b34a	기계	claude-opus	더 많은 땅을 얻을 이유는 없다. §G악명 1 감소§W
+46627:title:1	6313bce1949b	기계	claude-opus	아르헨티나의 영유권 주장
+46627:desc:1	6a2f35e13d4f	기계	claude-opus	아르헨티나는 양국 간 마지막 국경 분쟁을 해결하기 위한 제안으로 베르데강 이남의 모든 땅을 우리에게 요구하고 있습니다.
+46627:opt:2	846cb383dfe3	기계	claude-opus	더 이상 땅을 내줄 수는 없다! 미국의 중재로 분쟁을 해결하겠다.
+46628:title:1	537959a7685b	기계	claude-opus	헤이스 중재
+46629:title:1	537959a7685b	기계	claude-opus	헤이스 중재
+46628:desc:1	63a2a8fc6960	기계	claude-opus	파라과이 정부는 비야 옥시덴탈 분쟁을 중재해 달라고 미국 대통령 러더퍼드 B. 헤이스에게 요청했습니다.
+46628:opt:1	e49fb8b5c65f	기계	claude-opus	결과를 기다리겠다.
+46629:desc:1	6129aee91669	기계	claude-opus	베르데강과 필코마요강 사이의 땅을 두고 아르헨티나와 파라과이 사이에 분쟁이 일어나자, 파라과이 정부는 미국 대통령 러더퍼드 B. 헤이스에게 분쟁 중재를 요청했습니다.
+46629:opt:1	2434bfd3dad3	기계	claude-opus	파라과이에 땅을 귀속시킨다.
+46630:title:1	b026f7fa3c5a	기계	claude-opus	파라과이의 수락
+46630:desc:1	eae5b7f397f4	기계	claude-opus	파라과이 정부는 아무런 저항 없이 베르데강 이남의 땅을 우리에게 넘겨주기로 결정했습니다.
+46632:title:1	82827feec22d	기계	claude-opus	파라과이에 유리한 중재 판정
+46632:desc:1	540b6206a100	기계	claude-opus	미국 대통령 러더퍼드 B. 헤이스가 분쟁 지역을 파라과이에 귀속시키는 판정을 내려, 우리는 영유권 주장을 포기할 수밖에 없게 되었습니다.
+46633:title:1	229b0d3e3ae1	기계	claude-opus	아르헨티나에 유리한 중재 판정!
+46633:desc:1	956aac3ac1d0	기계	claude-opus	미국 대통령 러더퍼드 B. 헤이스가 분쟁 지역을 우리에게 귀속시키는 판정을 내려, 파라과이는 영유권 주장을 포기할 수밖에 없게 되었습니다.
+46634:title:1	ae3f8dc7e0b0	기계	claude-opus	아르헨티나에 유리한 중재 판정
+46634:desc:1	71ea2e60d9d1	기계	claude-opus	미국 대통령 러더퍼드 B. 헤이스가 분쟁 지역을 아르헨티나에 귀속시키는 판정을 내려, 우리는 영유권 주장을 포기할 수밖에 없게 되었습니다.

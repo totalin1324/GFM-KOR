@@ -1,0 +1,16 @@
+key	hash	status	source	ko
+100002:opt:1	91bb266617e2	기계	reuse	좋아!
+100004:opt:1	91bb266617e2	기계	reuse	좋아!
+100006:opt:1	91bb266617e2	기계	reuse	좋아!
+100008:opt:1	91bb266617e2	기계	reuse	좋아!
+100000:title:1	e7407cd2fbe2	기계	claude-opus	원조 요청
+100000:desc:1	cbe0cf408e9f	기계	claude-opus	우리는 외국 열강에 원조를 요청했습니다. 그들이 호의적으로 응답하기를 바랄 뿐입니다.
+100000:opt:1	2d875f6fb800	기계	claude-opus	이제 우리 손을 떠났다.
+100002:title:1	c98f9e9ccd7e	기계	claude-opus	$FROMCOUNTRY$, 원조 제공
+100004:title:1	c98f9e9ccd7e	기계	claude-opus	$FROMCOUNTRY$, 원조 제공
+100006:title:1	c98f9e9ccd7e	기계	claude-opus	$FROMCOUNTRY$, 원조 제공
+100008:title:1	c98f9e9ccd7e	기계	claude-opus	$FROMCOUNTRY$, 원조 제공
+100002:desc:1	b5f2c577d46c	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게 수천 파운드 규모의 원조를 제공하기로 결정했습니다.
+100004:desc:1	9bb0017126e7	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게 수만 파운드 규모의 원조를 제공하기로 결정했습니다.
+100006:desc:1	f68ed8d392ba	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게 수십만 파운드 규모의 원조를 제공하기로 결정했습니다.
+100008:desc:1	2e47b898aabd	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게 수백만 파운드 규모의 원조를 제공하기로 결정했습니다.

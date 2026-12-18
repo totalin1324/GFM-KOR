@@ -72,3 +72,25 @@ key	hash	status	source	ko
 199063:prov:3	ef003afb29c7	기계	claude-opus	주구
 199063:prov:4	9f3d1759bd4a	기계	claude-opus	차우루
 199063:prov:5	e21aef1f1408	기계	claude-opus	케투
+43646423:opt:1	112b6acd9162	기계	claude-opus	푸른 낮은 언제나 검은 밤으로 저무는 법이다.
+123423424:opt:1	112b6acd9162	기계	claude-opus	푸른 낮은 언제나 검은 밤으로 저무는 법이다.
+123423425:opt:1	112b6acd9162	기계	claude-opus	푸른 낮은 언제나 검은 밤으로 저무는 법이다.
+123423426:opt:1	112b6acd9162	기계	claude-opus	푸른 낮은 언제나 검은 밤으로 저무는 법이다.
+123423427:opt:1	112b6acd9162	기계	claude-opus	푸른 낮은 언제나 검은 밤으로 저무는 법이다.
+43646424:opt:1	112b6acd9162	기계	claude-opus	푸른 낮은 언제나 검은 밤으로 저무는 법이다.
+199071:opt:1	112b6acd9162	기계	claude-opus	푸른 낮은 언제나 검은 밤으로 저무는 법이다.
+43646424:opt:2	ff09baa54d60	기계	claude-opus	광산을 폐쇄하지 않겠다.
+189039:title:1	c87c6fd56b40	기계	claude-opus	$COUNTRY_ADJ$ 사모아의 생산
+189039:opt:1	29d999bba81c	기계	claude-opus	우리 방직기에 쓸 면화가 필요하다.
+199069:opt:1	29d999bba81c	기계	claude-opus	우리 방직기에 쓸 면화가 필요하다.
+189039:opt:2	e87f1a45f4ce	기계	claude-opus	담배 생산에 집중하라.
+199069:opt:2	e87f1a45f4ce	기계	claude-opus	담배 생산에 집중하라.
+189039:opt:3	d523f2936abf	기계	claude-opus	커피는 우리 국민이 즐길 귀한 상품이다.
+199069:opt:3	d523f2936abf	기계	claude-opus	커피는 우리 국민이 즐길 귀한 상품이다.
+189039:opt:4	0f5f571aaaed	기계	claude-opus	고무 생산이 있으면 좋겠다.
+199069:opt:4	0f5f571aaaed	기계	claude-opus	고무 생산이 있으면 좋겠다.
+199069:title:1	e4bfe62cb4b1	기계	claude-opus	$COUNTRY_ADJ$ 피지의 생산
+199069:opt:5	0b029d84e367	기계	claude-opus	현지 과일 산업은 수익성이 매우 높다.
+199070:title:1	0b7164fe9098	기계	claude-opus	카슈미르의 사파이어 채굴 열풍
+199070:opt:1	44ca4fe11c9b	기계	claude-opus	하늘보다 푸르고 바다보다 빛나니, 돈이 굴러들어온다!
+199071:title:1	0c599c97ad40	기계	claude-opus	카슈미르의 사파이어 채굴 열풍 종식

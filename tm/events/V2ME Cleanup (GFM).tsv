@@ -82,3 +82,35 @@ key	hash	status	source	ko
 47787792:prov:77	f4d96d516c2a	기계	claude-opus	가보로네
 47787792:prov:78	087eec175027	기계	claude-opus	포르토노보
 47787792:prov:79	c8978348403a	기계	claude-opus	디에고수아레스
+477877788:title:1	51833174746e	기계	reuse	자유
+477877787:title:1	a679bccf7e59	기계	claude-opus	AI: DC
+477877787:desc:1	937488c9115d	기계	claude-opus	AI: 일일 정리 점검
+477877787:opt:1	494d0f681c44	기계	claude-opus	점검 중...
+453564754:opt:1	494d0f681c44	기계	claude-opus	점검 중...
+84393532:opt:1	494d0f681c44	기계	claude-opus	점검 중...
+477877790:opt:1	494d0f681c44	기계	claude-opus	점검 중...
+47787792:opt:1	494d0f681c44	기계	claude-opus	점검 중...
+477877791:opt:1	494d0f681c44	기계	claude-opus	점검 중...
+453564754:title:1	415210751d87	기계	claude-opus	AI: FDC
+453564754:desc:1	a04a7653b8cb	기계	claude-opus	AI: 3개월 정리 점검
+84393532:title:1	e967d420a554	기계	claude-opus	AI: 2MC
+84393532:desc:1	fff542b3c4f6	기계	claude-opus	AI: 두 번째 매달 정리 점검
+477877790:title:1	942412215691	기계	claude-opus	AI: MC
+477877790:desc:1	4df15bb67192	기계	claude-opus	AI: 매달 정리 점검
+47787792:title:1	552f280adb11	기계	claude-opus	AI: 2YAC
+47787792:desc:1	e28a17f542d7	기계	claude-opus	AI: 반년 아프리카 정리
+477877791:title:1	a299fc2ba979	기계	claude-opus	AI: YC
+477877791:desc:1	f71942d60126	기계	claude-opus	AI: 매년 정리 점검
+477877788:desc:1	d5ccd31b1851	기계	claude-opus	우리는 독립을 쟁취했습니다!
+477877788:opt:1	ff25203a6530	기계	claude-opus	좋아.
+477877789:title:1	bb4956bc4b27	기계	claude-opus	AI: 정리 설정
+477877789:desc:1	bb4956bc4b27	기계	claude-opus	AI: 정리 설정
+477877789:opt:1	93cc76efe40c	기계	claude-opus	정리 설정
+477877792:title:1	0b2a050ff5cc	기계	claude-opus	속국 상호작용: $FROMCOUNTRY$
+477877792:desc:1	9c22b9f243af	기계	claude-opus	$FROMCOUNTRY$이(가) 상호작용하려는 국가라면 선택지를 고르십시오. 그렇지 않다면 '다음 국가'를 선택해 차례로 넘기거나 '선택지 종료'를 선택해 게임으로 돌아가십시오.
+477877792:opt:1	82eacd098f42	기계	claude-opus	이 국가를 독립시킨다
+477877792:opt:2	4258ebeb969a	기계	claude-opus	이 국가에 코어를 반환한다
+477877792:opt:3	81802a457d42	기계	claude-opus	다음 국가
+477877792:opt:4	26aadf1a20d6	기계	claude-opus	선택지 종료
+477877793:title:1	0558102cf40d	기계	claude-opus	AI: 속국 상호작용
+477877793:desc:1	286e343ce6aa	기계	claude-opus	이 이벤트는 종주국이 귀국과 상호작용할 수 있게 합니다. 플레이어라면 그냥 닫으십시오.

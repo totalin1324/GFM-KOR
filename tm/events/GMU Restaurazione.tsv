@@ -1,0 +1,89 @@
+key	hash	status	source	ko
+202008:opt:1	64f5b4f89d90	기계	claude-opus	우리는 이탈리아인이다. 병합을 고려하겠다.
+202008:opt:2	b648d7f53c9c	기계	claude-opus	우리는 베네치아인이다!
+202038:opt:1	ad7f8cf77fb8	기계	claude-opus	포스콜로를 내놓아라!
+202038:opt:2	dac8fa193bac	기계	claude-opus	여왕 폐하께서 언짢아하실지도 모르겠군...
+202004:opt:1	9a5920fcff5c	기계	claude-opus	이 조약은 우리에게 이롭다.
+202023:opt:1	9a5920fcff5c	기계	claude-opus	이 조약은 우리에게 이롭다.
+202004:opt:2	b2fdb0f07872	기계	claude-opus	만족할 수 없다. 이탈리아 침략자들을 응징하겠다. §R악명 5 증가§W
+202005:opt:1	27777b20df90	기계	claude-opus	이것은 대역죄다!
+202005:opt:2	6dba1ba3528a	기계	claude-opus	롬바르디아-베네치아 왕국을 해체한다. §G악명 10 감소§W
+202006:opt:1	820bedcc5915	기계	claude-opus	폰 하이나우를 데려와라!
+202006:opt:2	ee0d146f1688	기계	claude-opus	더 중요한 문제가 있다.
+202006:opt:3	fed170ae8762	기계	claude-opus	산 마르코 만세! §B베네치아로 플레이§W
+202007:opt:1	c3f5959dac1c	기계	claude-opus	날개를 펼쳐라, 나의 사랑하는 사자여!
+202009:opt:1	3a04d8ec50df	기계	claude-opus	마치니는 전통 질서를 위협하는 자이니 체포해야 한다.
+202009:opt:2	ff0e407a6af1	기계	claude-opus	이런 일로 스위스를 성가시게 해서는 안 된다.
+202010:opt:1	0a09b8a78dd6	기계	claude-opus	마치니는 우리의 손님이다. 누구도 자랑스러운 우리나라를 협박할 권리는 없다! §R악명 1 증가§W
+202010:opt:2	1336249cbf97	기계	claude-opus	체포하는 척하되, 마치니가 달아날 시간을 주어라.
+202010:opt:3	3e1f804fff35	기계	claude-opus	좋다, 그를 체포해 인도하라. §G악명 1 감소§W
+202011:opt:1	985fda8eb874	기계	claude-opus	마치니, 어서 오시오. 차 한잔하겠소?
+202011:opt:2	69b66546da50	기계	claude-opus	우리 영광스러운 나라에는 이미 말썽꾼이 넘쳐난다.
+202012:opt:1	f30e1d377817	기계	claude-opus	그 범죄자를 잡았다!
+202013:opt:1	2cba74fa5554	기계	claude-opus	자유주의자들이 이 승리를 축하하겠군...
+202014:opt:1	9cf1b28551b0	기계	claude-opus	개혁할 때가 되었다.
+202014:opt:2	128990d11724	기계	claude-opus	누구에게도 양보는 없다. 나는 교황이다!
+202015:opt:1	e2dcdc7f48dc	기계	claude-opus	로마 공화국 만세!
+202015:opt:2	cc233743ff55	기계	claude-opus	스위스 근위대가 이 문제를 해결할 것이다! §R악명 3 증가§W
+202016:opt:1	e8cd03a9a2eb	기계	claude-opus	교황을 다시 옥좌에 앉혀야 한다!
+202016:opt:2	052c161895a9	기계	claude-opus	더 시급한 문제가 있다.
+202017:opt:1	6aaaae40bbee	기계	claude-opus	프랑스는 로마의 수호자다.
+202018:opt:1	6b45297741f3	기계	claude-opus	만족스럽다.
+202019:opt:1	1b53481f7664	기계	claude-opus	우리는 이탈리아 민족의 영웅적 기상을 세계에 보여주었다!
+202020:opt:1	4ff0d9ead482	기계	claude-opus	밀라노에 대한 영유권을 주장하라!
+202021:opt:1	05117b4d2e06	기계	claude-opus	밀라노는 오스트리아의 영토다. §G악명 1 감소§W
+202021:opt:2	b6edc84f19f1	기계	claude-opus	밀라노는 사르데냐의 영토다. §R악명 5 증가§W
+202022:opt:1	fe1902ca63e2	기계	claude-opus	사르데냐인들은 확실히 미쳤군!
+202024:opt:1	b652a90a1c62	기계	claude-opus	우리 정치에 변화가 필요하다.
+202024:opt:2	8c6e6e67eb27	기계	claude-opus	왕관은 결코 실패한 적이 없으며 앞으로도 실패하지 않을 것이다.
+202025:title:1	8e0ac25eb0a5	기계	claude-opus	수도가 밀라노로 돌아오다
+202025:desc:1	9e4626be3600	기계	claude-opus	밀라노를 롬바르디아-베네치아 왕국의 수도로 다시 정해야 합니다.
+202025:opt:1	b2cadce05a65	기계	claude-opus	베르가모가 더 좋았는데.
+202026:title:1	ccfe85d89f3d	기계	claude-opus	토스카나가 지원군을 보내다
+202026:desc:1	792aa2d74f9d	기계	claude-opus	토스카나의 동포들이 우리에게 의용군 부대를 보냈습니다.
+202026:opt:1	ec2a3e7c73ee	기계	claude-opus	함께 싸우고, 함께 쓰러지리라!
+202027:opt:1	ec2a3e7c73ee	기계	claude-opus	함께 싸우고, 함께 쓰러지리라!
+202028:opt:1	ec2a3e7c73ee	기계	claude-opus	함께 싸우고, 함께 쓰러지리라!
+202027:title:1	f0a2c6e513bc	기계	claude-opus	로마가 지원군을 보내다
+202027:desc:1	348fedb74bb6	기계	claude-opus	로마의 동포들이 우리에게 의용군 부대를 보냈습니다.
+202028:title:1	d6bd47c649d4	기계	claude-opus	양시칠리아가 지원군을 보내다
+202028:desc:1	fef5ba122cde	기계	claude-opus	나폴리의 동포들이 우리에게 의용군 부대를 보냈습니다.
+202029:title:1	0c8f4bd719c5	기계	claude-opus	굴리엘모 페페
+202029:desc:1	d323f778a45b	기계	claude-opus	한 애국적인 장군이 적진을 뚫고 우리에게 왔습니다. 그의 이름은 굴리엘모 페페이며, 시칠리아 의용군 부대의 지휘관입니다.
+202029:opt:1	116acd16195d	기계	claude-opus	우리는 오늘을 결코 잊지 않을 것이다!
+202030:opt:1	a58f7fa58c54	기계	claude-opus	오 이탈리아, 나의 조국이여!
+202031:opt:1	009660218962	기계	claude-opus	'신이여 여왕을 지켜주소서' 부분이 꽤 익숙하게 들린다 싶었지...
+202032:opt:1	cd4074715cab	기계	claude-opus	아, 라 마르세예즈!
+202033:opt:1	e4460c505e33	기계	claude-opus	독일어로 썼다면 더 좋았을 텐데. 하찮은 이탈리아 소설 따위 누가 신경 쓰겠나?
+202034:opt:1	f6792726657b	기계	claude-opus	꽤 재미없군, 그렇지 않나?
+202034:opt:2	f334234f98cc	기계	claude-opus	이것이야말로 이탈리아 문화의 정점이다.
+202034:opt:3	f3796b6bd2ef	기계	claude-opus	하나의 언어, 하나의 문화, 하나의 민족!
+202035:opt:1	139adef3e296	기계	claude-opus	이탈리아의 형제들이여, 이탈리아가 깨어났다!
+202036:opt:1	139adef3e296	기계	claude-opus	이탈리아의 형제들이여, 이탈리아가 깨어났다!
+202035:opt:2	7b2f14150e9e	기계	claude-opus	이런 건 법으로 금지해야 한다...
+202037:opt:1	2161e3982544	기계	claude-opus	이런 건 법으로 금지해야 한다...!
+202039:opt:1	d7aef1377c3b	기계	claude-opus	그들에게 그 하찮은 시인을 돌려주어야겠다. 이름이 뭐였더라?
+202039:opt:2	4f2d7f1dff61	기계	claude-opus	포스코라는 녀석은 모르겠지만, 여기 남게 될 것이다. §R악명 1 증가§W
+202040:opt:1	2f3727b9e217	기계	claude-opus	추문이다!
+202041:opt:1	b4102c3a5b6d	기계	claude-opus	고향에 온 것을 환영한다.
+202042:opt:1	41435a59cc68	기계	claude-opus	음, 전화를 한 통 걸어 봐야겠군.
+202043:opt:1	7150822335b2	기계	claude-opus	'여보세요, 테디입니다!'
+202044:opt:1	6f9ffa99641d	기계	claude-opus	마르코니는 이탈리아가 배출한 가장 위대한 과학자 중 한 명이다!
+202045:opt:1	b6e8ff630393	기계	claude-opus	이 뛰어난 사업은 국가가 자금을 대야 한다.
+202045:opt:2	d85d2c0d3f7f	기계	claude-opus	그 문제는 다른 방법으로 해결해야 할 것이다...
+202046:opt:1	a816e586d35b	기계	claude-opus	이탈리아 항공은 차원이 다르다.
+202047:opt:1	8e50e80ef05a	기계	claude-opus	매력적이군.
+202048:opt:1	600b8841d783	기계	claude-opus	종탑을 재건하라. 있던 자리에, 있던 모습 그대로.
+202048:opt:2	8954306f472b	기계	claude-opus	새로운 것을 건설하라.
+202048:opt:3	3456773fdfd2	기계	claude-opus	지루하군!
+202049:opt:1	de89d3e01534	기계	claude-opus	적어도 그의 무덤은 얻었군...
+202050:opt:1	538f40dab161	기계	claude-opus	사탄의 시라. 이런 게 마음에 든다!
+202051:opt:1	504bcc6bd5a1	기계	claude-opus	책을 더 읽어야겠군. 이 신사의 말에는 분명 일리가 있다!
+202052:opt:1	26b8f813f759	기계	claude-opus	인간의 의지와 미학 그 자체를 능가하는 것은 없다.
+202053:opt:1	ea26a6c9d9b4	기계	claude-opus	마지막으로, 그래도 그는 관심을 좀 받았군.
+202054:opt:1	d1c9f894d8e6	기계	claude-opus	뭐, 그래도 로시니는 로시니다.
+202055:opt:1	c9dd32cd3b95	기계	claude-opus	그 참사에 검열은 아무 책임이 없다고 확신한다.
+202056:opt:1	1ab7b3a3655a	기계	claude-opus	간주곡이 마음에 든다.
+202057:opt:1	9bb7f4854195	기계	claude-opus	트레비 분수는 다른 것들과 확연히 구별된다.
+202058:opt:1	50ff69f7afc3	기계	claude-opus	그런데... 그런데 결말이 어떻게 되는 거지?
+202059:opt:1	21d358360e4a	기계	claude-opus	이집트 문화를 위한 개선 행진곡이다!

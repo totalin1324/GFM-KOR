@@ -1,0 +1,25 @@
+key	hash	status	source	ko
+97126:opt:1	c84888589655	기계	reuse	그들의 제안을 수락한다.
+97126:opt:2	82d4cfedb929	기계	reuse	절대 안 된다!
+97127:title:1	d1da94a0221b	기계	reuse	$FROMCOUNTRY$이(가) 동의하다
+97127:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+97128:opt:1	996bec456eca	기계	reuse	그들의 무례함에 대가를 치르게 하겠다!
+46650:opt:2	d4480da5740f	기계	reuse	절대 안 된다! §R악명 1 증가§W
+46651:title:1	d1da94a0221b	기계	reuse	$FROMCOUNTRY$이(가) 동의하다
+46651:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+46652:opt:1	996bec456eca	기계	reuse	그들의 무례함에 대가를 치르게 하겠다!
+97126:title:1	f84d61460905	기계	claude-opus	데르키-바렐라 조약
+97126:desc:1	73b58c761bc9	기계	claude-opus	$FROMCOUNTRY$에서 우리와의 국경 분쟁 일부를 해결하기 위해 국경 및 항행 조약을 제안하고 있습니다.
+97127:desc:1	943558ca021e	기계	claude-opus	$FROMCOUNTRY$ 정부가 조약에 서명하는 데 동의했습니다!
+97128:title:1	1dc1463fdc66	기계	claude-opus	$FROMCOUNTRY$, 조약 거부
+97128:desc:1	9b7bde42e1ee	기계	claude-opus	$FROMCOUNTRY$이(가) 데르키-바렐라 조약을 거부하고 미시오네스에 대한 영유권 주장을 고수하고 있습니다.
+97172:title:1	cebd11fe1c0a	기계	claude-opus	뉴오스트레일리아
+97172:opt:1	450b8e276ceb	기계	claude-opus	적어도 그곳에 정착하는 대가로 돈은 냈으니...
+97173:title:1	a1ec5912c0df	기계	claude-opus	누에바 헤르마니아 식민지
+97173:opt:1	1b3415b1e91d	기계	claude-opus	말썽만 일으키지 않는다면야...
+46650:title:1	969eb42bdb2c	기계	claude-opus	데쿠드-키하로 조약
+46650:desc:1	cafa7fcf4e34	기계	claude-opus	$FROMCOUNTRY$이(가) 차코 분쟁에 관한 국경 조약을 제안하며, 양측 주장 사이의 타협안을 내놓았습니다.
+46650:opt:1	0abd49cbe60a	기계	claude-opus	그들의 제안을 수락한다
+46651:desc:1	afe15620aec4	기계	claude-opus	$FROMCOUNTRY$ 정부가 데쿠드-키하로 조약에 서명하는 데 동의하여 차코의 국경 분쟁이 해결되었습니다.
+46652:title:1	74fd265010b7	기계	claude-opus	$FROMCOUNTRY$, 조약 거부
+46652:desc:1	5b7ff06b2412	기계	claude-opus	$FROMCOUNTRY$이(가) 데쿠드-키하로 조약을 거부하고 차코에 대한 영유권 주장을 고수하고 있습니다!

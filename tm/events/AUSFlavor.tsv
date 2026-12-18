@@ -1,0 +1,49 @@
+key	hash	status	source	ko
+637:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+315021:title:1	7f4d769b8f36	기계	claude-opus	페르디난트 1세의 치세 시작
+315021:opt:1	199d6d0d66b9	기계	claude-opus	아무도 모를 것이다...
+618:opt:1	cd0bdc8f5cb8	기계	claude-opus	배신자들!
+619:opt:1	aa74765c28d7	기계	claude-opus	나즈다르!
+620:opt:1	5d0f59751d62	기계	claude-opus	만족스러운 쐐기다!
+627:title:1	9335e7a4165e	기계	claude-opus	슬로바키아 민족 각서
+627:opt:1	ec59bdee18f8	기계	claude-opus	모호한 약속을 한다.
+627:opt:2	22a872bf914e	기계	claude-opus	지금은 봉기를 유발할 여유가 없다. §G악명 5 감소§W
+627:opt:3	e8ee1e986c0e	기계	claude-opus	지금은 봉기를 유발할 여유가 없다. §B슬로바키아로 플레이§W
+628:title:1	cade264144b6	기계	claude-opus	슬로바키아 문제
+628:opt:1	8e968fd9e4aa	기계	claude-opus	그들의 제안을 일축하고 해산시켜라.
+628:opt:2	e71fc4c47f1b	기계	claude-opus	슬로바키아를 독자적인 왕령지로 삼는다.
+628:opt:3	f0cda1e52822	기계	claude-opus	그들에게 자치를 주어 헝가리의 영유권 주장을 약화시킨다. §G악명 2.5 감소§W
+628:opt:4	54796f878690	기계	claude-opus	그들에게 자치를 주어 헝가리의 영유권 주장을 약화시킨다. §B슬로바키아로 플레이§W
+629:title:1	8559f922dec8	기계	claude-opus	의용군 해산
+629:desc:1	a1a07642d71c	기계	claude-opus	빈이 우리 군대의 해산을 명령하였으며, 이로써 민족 평의회는 사실상 막을 내렸습니다.
+629:opt:1	b359594f43c9	기계	claude-opus	우리는 충분히 봉사했다.
+629:opt:2	0f84fc019438	기계	claude-opus	빈이든 페슈트든 모두 저주받아라! 무기를 들어라!
+641:opt:2	0f84fc019438	기계	claude-opus	빈이든 페슈트든 모두 저주받아라! 무기를 들어라!
+630:title:1	8a1de6add888	기계	claude-opus	슬로바키아 자치 승인
+630:desc:1	e45ac252349e	기계	claude-opus	빈은 우리의 자치를 유지하기로 결정했습니다... 당분간은 말입니다.
+630:opt:1	d33ab0cd9611	기계	claude-opus	그들이 우리 말을 들었다고?
+635:title:1	b74643548091	기계	claude-opus	프라하에서의 실패
+635:opt:1	36bcd4a4af46	기계	claude-opus	끔찍한 타격이다!
+636:title:1	9bc87a438f44	기계	claude-opus	프라하의 승리!
+636:opt:1	f7d852f5e9b5	기계	claude-opus	아트 지예 스보보다!
+637:title:1	dfabf131bd52	기계	claude-opus	프라하 봉기의 확산
+637:desc:1	5a0cb779ab44	기계	claude-opus	체코 반군이 프라하 시를 벗어나 인근 농촌 지역 일부를 장악하고, 현지 주민들을 끌어들여 세력을 키우고 있습니다.
+638:title:1	7ba26c4f1287	기계	claude-opus	프라하 봉기 진압
+638:opt:1	67d00580aab3	기계	claude-opus	빈디슈그레츠에게 애도를 보낸다.
+640:title:1	d08016ded150	기계	claude-opus	보이보디나의 세르비아인
+640:opt:1	1e3108ba5818	기계	claude-opus	세르비아 보이보디나와 테메시 바나트?
+641:title:1	bfa273d624f5	기계	claude-opus	봉기의 종결
+641:opt:1	bca3354c89cd	기계	claude-opus	우리의 노력에 대한 보답으로 왕관령을?
+801095:title:1	f8f7713a3ffe	기계	claude-opus	집안 정리
+801095:opt:1	f59196c79879	기계	claude-opus	새 시대에는 새 국경이 필요하다. 착수하자.
+801095:opt:2	b0a9778d2841	기계	claude-opus	좀 서두를 수 없겠나? 혁명은 끝났다!
+801096:title:1	e8ace3de07f9	기계	claude-opus	슬로베니아인들은 무엇을 요구하는가?
+801096:opt:1	de4043e6e58d	기계	claude-opus	일리리아는 폐지하되 그들의 상징은 허용하라
+801096:opt:2	1c36b9e4d396	기계	claude-opus	그들을 독일 제국에 편입하지 않겠다고 약속한다
+801096:opt:3	cf89fca25871	기계	claude-opus	그들이 그토록 원하는 통일 슬로베니아를 허락하라
+801096:opt:4	90886cdf09ab	기계	claude-opus	크로아티아와의 연합을 허락하라
+801096:opt:5	cf5e8387f53a	기계	claude-opus	슬로베니아를 확대하고 크로아티아와도 통합시켜라
+801097:title:1	ab3cbd50c1ea	기계	claude-opus	갈리시아, 로도메리아, 부코비나
+801097:opt:1	5022de5e470b	기계	claude-opus	갈리시아-로도메리아를 하나로 유지하라
+801097:opt:2	3ca8d5e27913	기계	claude-opus	부코비나를 독자적인 왕관령으로 승격하라
+801097:opt:3	b14fbf8273d7	기계	claude-opus	갈리시아와 로도메리아를 더 분리하라

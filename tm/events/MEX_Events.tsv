@@ -1,2 +1,143 @@
 key	hash	status	source	ko
 4206999:prov:1	de2d8069ffaf	기계	claude-opus	시우다드후아레스
+4207043:opt:1	bdc919c5862d	기계	reuse	좋다.
+44820:opt:1	434843c3c035	기계	reuse	이를 용납할 수는 없다!
+4207047:opt:1	5331306226c6	기계	reuse	만세!
+44821:opt:1	434843c3c035	기계	reuse	이를 용납할 수는 없다!
+4207104:opt:1	8a65d7b64593	기계	reuse	만세!
+8573973:opt:1	78e1c4a1b4cd	기계	reuse	우리는 절대 항복하지 않는다!
+4207093:opt:1	91bb266617e2	기계	reuse	좋아!
+4206998:opt:1	28e642c5dcf2	기계	reuse	후회하게 될 거다.
+4207014:opt:1	ca199d857473	기계	reuse	우리가 할 수 있는 일은 없다.
+4207014:opt:2	9cc39d5e15af	기계	reuse	이것은 전쟁이다!
+4207052:opt:1	6ba37de34f6c	기계	reuse	우리는 받아들일 수밖에 없다.
+4207052:opt:2	82d4cfedb929	기계	reuse	절대 안 된다!
+4207054:opt:1	28e642c5dcf2	기계	reuse	후회하게 될 거다.
+4207024:opt:1	461f4a64ca81	기계	reuse	좋아.
+4206989:title:1	6cec2a6d6c2b	기계	claude-opus	골리아드 학살
+4206989:opt:1	073e8fb99610	기계	claude-opus	그들은 당해도 싼 놈들이었다.
+4206990:opt:1	073e8fb99610	기계	claude-opus	그들은 당해도 싼 놈들이었다.
+4206990:title:1	3703c450f80c	기계	claude-opus	알라모 전투
+4206991:title:1	3703c450f80c	기계	claude-opus	알라모 전투
+4206991:opt:1	8e95be63d117	기계	claude-opus	우리는 결코 잊지 않을 것이다.
+4207043:title:1	e6ad99d12ecf	기계	claude-opus	부스타만테의 대통령 취임
+4207044:title:1	f338caa3c689	기계	claude-opus	소노라 반란
+4207044:opt:1	7575da3a41fd	기계	claude-opus	반란군을 격퇴하라.
+4207044:opt:2	9dd372eb9433	기계	claude-opus	연방주의가 아니면 죽음을! §B반란군으로 플레이§!
+44820:opt:2	94229bf3f654	기계	claude-opus	리우그란데인에게 자유를! §B리우그란데로 플레이§W
+960691:title:1	6386ca4bf1d4	기계	claude-opus	타바스코 연방당 혁명
+960691:opt:1	a9016b8e87cf	기계	claude-opus	질서는 회복될 것이다!
+960691:opt:2	eef5ef7dfd48	기계	claude-opus	연방이 아니면 죽음을! §B반란을 이끈다§W
+4207047:title:1	2db9cd1d7986	기계	claude-opus	타쿠바야 강령
+44821:opt:2	aabf8a3e56b6	기계	claude-opus	유카탄인에게 영광을! §B유카탄으로 플레이§W
+4207051:title:1	b9a3e753a6a7	기계	claude-opus	니콜라스 브라보의 의회 해산
+4207051:opt:1	45d63829a7b7	기계	claude-opus	산타 안나가 또 자유주의자들을 배신했다고? 이거 참 놀랍군.
+42070493:title:1	2799899d489f	기계	claude-opus	기본 조직법
+42070493:opt:1	286c901f4ffd	기계	claude-opus	멕시코 만세!
+42070492:title:1	5476c7360cea	기계	claude-opus	산타 안나 장군의 국외 도피
+42070492:opt:1	9891e122a615	기계	claude-opus	산타 안나를 보는 것도 이번이 마지막이겠지. 그렇지?
+4207049:title:1	e88115b74d55	기계	claude-opus	시우다델라 계획
+4207049:opt:1	9accbdbd3214	기계	claude-opus	이 작자에게 정말 질려 버렸다...
+4207004:title:1	7948d546ea05	기계	claude-opus	폴코스 반란
+4207004:opt:1	3a7cb3cb8366	기계	claude-opus	산타 안나가 파리아스를 배신했다고? 또? 이거 참 놀랍군.
+42070491:title:1	d443d561dc86	기계	claude-opus	산타 안나의 불명예스러운 도피
+42070491:opt:1	474db0bb9710	기계	claude-opus	속이 다 시원하다!
+42070494:title:1	ced1d4d8717c	기계	claude-opus	산타 안나의 위대한 승리
+42070494:opt:1	026edad54d3d	기계	claude-opus	그렇게 나쁜 사람은 아니었나 보군!
+4207050:title:1	7dc0e53e2a03	기계	claude-opus	오스피시오 계획
+4207050:opt:1	83b4c8845bf3	기계	claude-opus	어떻게 매번 이럴 수가 있지?
+111010:title:1	58b1ce7561ef	기계	claude-opus	아유틀라 혁명
+42070891:title:1	96540d95857f	기계	claude-opus	중앙 정부와의 타협
+42070891:opt:1	a6213b8a3936	기계	claude-opus	우리가 원하던 것은 아니지만, 적어도 우리의 요구에 한 걸음 더 다가섰다.
+4207090:title:1	9f579eab89ab	기계	claude-opus	연방주의자 반란 붕괴
+4207090:opt:1	8232b08e771b	기계	claude-opus	약한 연방 정부는 정부가 없는 것이나 다름없다.
+4207104:title:1	59134ce65063	기계	claude-opus	중앙 정부가 항복하다!
+4207091:title:1	cbd99a981ce7	기계	claude-opus	중앙 정부에 대한 승리!
+4207091:opt:1	3308f892d09e	기계	claude-opus	멕시코 연방 공화국 만세!
+4207094:title:1	7d057dd0c212	기계	claude-opus	리오그란데인이 이끄는 멕시코
+4207094:opt:1	8d1b69823ba5	기계	claude-opus	멕시코의 정체성은 바로 리오그란데다.
+4207095:title:1	66bcf6da1a5d	기계	claude-opus	우리는 독립을 쟁취했다!
+4207099:title:1	66bcf6da1a5d	기계	claude-opus	우리는 독립을 쟁취했다!
+4207095:opt:1	9c114d374c43	기계	claude-opus	연방제를 향한 리오그란데인의 투쟁은 끝나지 않았다.
+4207100:title:1	0cdc74179e57	기계	claude-opus	멕시코를 이끄는 유카탄의 리더쉽!
+4207100:opt:1	ca2632d86abb	기계	claude-opus	이제 마야인이 다스릴 때다!
+4207099:opt:1	65d54ad0b901	기계	claude-opus	멕시코인과 마야인은 당분간 안심할 수 있다.
+4207096:opt:1	c6f4b16bebec	기계	claude-opus	우리의 연방주의 동지들을 환영하자!
+4207001:title:1	b520f9649dd9	기계	claude-opus	로스 루랄레스
+4207001:opt:1	3fd1a00eac41	기계	claude-opus	고결한 민병대로군.
+111026:title:1	2de9db25bca0	기계	claude-opus	크리스테로 전쟁
+111026:opt:1	cb3283f19a6f	기계	claude-opus	보수주의자들에게 권력을 넘겨라.
+111026:opt:2	5c215f71dfe4	기계	claude-opus	정책은 그대로 유지한다!
+4207025:title:1	d1ec82dfd836	기계	claude-opus	렐리히오네로스
+4207025:opt:1	23f8f0837713	기계	claude-opus	놈들을 분쇄하라.
+123616:title:1	8618da33ccf7	기계	claude-opus	치마요 반란
+123616:opt:1	65ec58d6c7b4	기계	claude-opus	지역의 질서를 회복하라.
+8573973:title:1	c8dea7af1ca0	기계	claude-opus	멕시코시티 함락
+8573973:opt:2	d61e536e5ffb	기계	claude-opus	항복할 수밖에 없다...
+4207002:title:1	f72d770c3375	기계	claude-opus	차티나 반란
+4207002:opt:1	7dd3ac6a7bfa	기계	claude-opus	법원 문서를 불태워라.
+4207005:title:1	341ee9dc3433	기계	claude-opus	캘리포니아 독립 선언!
+4207005:opt:1	bcd864445179	기계	claude-opus	용납하지 않겠다!
+4207005:opt:2	3a737330566d	기계	claude-opus	그들과 협상해야 한다.
+4207005:opt:3	589717001ca4	기계	claude-opus	캘리포니아 만세! §B캘리포니아로 플레이
+4207092:title:1	adfafca00ce0	기계	claude-opus	멕시코계 오리건인 정체성
+4207092:opt:1	59871fa4743f	기계	claude-opus	좋은 소식이군.
+4207093:title:1	83ee4f3610f8	기계	claude-opus	브리티시컬럼비아의 야망 소멸
+4207006:title:1	5ed4b2361c0c	기계	claude-opus	칼리포르니오 정서 소멸
+4207006:opt:1	df3d0c1cac88	기계	claude-opus	정말 좋은 소식이군.
+4207038:title:1	82c940a3dd73	기계	claude-opus	테하노 정서 소멸
+4207038:opt:1	5348b8626800	기계	claude-opus	멕시코 북부에 평화가 찾아왔다!
+111027:title:1	45f70a37310f	기계	claude-opus	리오그란데 분리 정서 소멸
+111027:opt:1	d78b13223297	기계	claude-opus	$COUNTRY$에 반란이 설 자리는 없다.
+4206996:title:1	c2f4b5191aef	기계	claude-opus	$FROMCOUNTRY$, 우호 및 평화 조약 제안
+4206996:opt:1	bffffe4ee758	기계	claude-opus	조약에 동의한다.
+4206996:opt:2	68f0af97fdeb	기계	claude-opus	스페인은 이런 '국가'들을 용서하지 않을 것이다.
+4206997:title:1	46410a14ca58	기계	claude-opus	$FROMCOUNTRY$, 조약 수락
+4206997:opt:1	5c8357026f55	기계	claude-opus	아주 좋은 소식이다.
+4206998:title:1	c5046a4119e3	기계	claude-opus	$FROMCOUNTRY$, 조약 거부
+4207014:title:1	4a52f49dadc3	기계	claude-opus	멕시코의 소코누스코 침공
+4207016:title:1	58c1fffb1e39	기계	claude-opus	멕시코로 가는 지하 철도
+4207016:opt:1	979ddb0f2027	기계	claude-opus	자유를 위한 영웅적인 대의다.
+4207015:title:1	8be453c2346f	기계	claude-opus	최종 복고 계획
+4207015:opt:1	a16b1c7647bc	기계	claude-opus	이게 무슨 헛소리인가?!
+4207015:opt:2	a0b122305fee	기계	claude-opus	멕시코 황제께 영광을!
+111011:title:1	bbb2bf52f1aa	기계	claude-opus	개혁 전쟁
+111011:desc:1	c483312a3514	기계	claude-opus	최근의 개혁으로 보수적이고 신앙심 깊은 민중이 크게 분노하였으며, 교황은 헌법을 받아들이는 자는 누구든 파문하겠다고 선언하였습니다. 이로 인해 보수파의 봉기가 일어났습니다.
+111011:opt:1	2f714bc0b63c	기계	claude-opus	헌법을 수호하라!
+111011:opt:2	7e4d632a377f	기계	claude-opus	이 이교도들을 몰아내라! §B보수당으로 플레이§W
+111025:title:1	2259baa82908	기계	claude-opus	베니토 후아레스
+4207052:title:1	2adbb1876d45	기계	claude-opus	멕시코의 제안
+4207054:title:1	a5e52e667a12	기계	claude-opus	미국의 거절
+4207035:title:1	7a2b18053cb8	기계	claude-opus	카스트 전쟁
+4207035:opt:1	f35cf78628a6	기계	claude-opus	빌어먹을 반란군 놈들.
+4207039:title:1	11862a16e4ae	기계	claude-opus	카스트 전쟁의 종결
+4207039:opt:1	f0ea3b4b47d3	기계	claude-opus	마야인들과 평화와 형제애를!
+4207041:title:1	ef3cba94c305	기계	claude-opus	영국과 영토를 교환할까?
+4207041:opt:1	cdef2c035d6d	기계	claude-opus	제안을 보낸다.
+4207041:opt:2	027bf9c880ca	기계	claude-opus	우리는 지금 이대로 있겠다.
+4207042:title:1	e8475613f66b	기계	claude-opus	멕시코의 영토 교환 제안
+4207042:opt:1	b222f5247e24	기계	claude-opus	제안을 수락한다.
+4207042:opt:2	e6728f3d1eb3	기계	claude-opus	제안을 거절한다.
+4206993:title:1	ed24be3f00be	기계	claude-opus	수 세기에 걸친 멕시코
+4206993:opt:1	4908a23b2edf	기계	claude-opus	풍요롭고 독특한 우리의 유산이다.
+4206994:title:1	e4d6aacc68f8	기계	claude-opus	클레멘시아
+4206994:opt:1	6981085544ca	기계	claude-opus	확실히 흥미롭군.
+4207003:title:1	c7f78da91081	기계	claude-opus	테킬라 에라두라
+4207003:opt:1	89410791afb9	기계	claude-opus	멕시코 산업을 최우선으로 삼아야 한다.
+4207000:title:1	5137f69d0fa4	기계	claude-opus	판사콜라 다리
+4207000:opt:1	fd39f48d0afb	기계	claude-opus	참으로 아름다운 예술 작품이로군.
+4206999:title:1	de2d8069ffaf	기계	claude-opus	시우다드후아레스
+4206999:opt:1	7fdebf583073	기계	claude-opus	진정 영웅적인 도시로다.
+4207021:title:1	18086e3145f0	기계	claude-opus	산파트리시오 대대
+4207021:opt:1	178e11c3d250	기계	claude-opus	아일랜드여 영원하라!
+4207022:title:1	6787501e1a7f	기계	claude-opus	멕시코어 어휘집
+4207022:opt:1	20b48a76c2cb	기계	claude-opus	끝내주는군.
+4207023:title:1	daf77232164b	기계	claude-opus	산안드레스 폭발 사고
+4207023:opt:1	480f3c10318f	기계	claude-opus	이 무슨 비극인가...
+4207024:title:1	5c43f07fd470	기계	claude-opus	멕시코-베라크루스 철도
+4207026:title:1	6ebbdf72bc5f	기계	claude-opus	국립 교향악단
+4207026:opt:1	a8c542e8c595	기계	claude-opus	도레미...
+4207009:title:1	74bbbc0705c9	기계	claude-opus	라 푼디도라
+4207009:opt:1	21754a61f31d	기계	claude-opus	분명 흥미롭겠지.
+4207108:opt:1	21754a61f31d	기계	claude-opus	분명 흥미롭겠지.
+4207108:title:1	b00f9bbb0ee2	기계	claude-opus	라 콘스탄시아 멕시카나

@@ -1,0 +1,24 @@
+key	hash	status	source	ko
+801130:opt:1	689f1069f423	기계	reuse	드디어!
+801121:title:1	803bacc0e987	기계	claude-opus	도나우 공국과 러시아의 발칸 원정
+801121:opt:1	533c63a5a408	기계	claude-opus	러시아의 발칸 원정을 저지해야 한다... §R악명 2 증가§W
+801121:opt:2	e577c87fcd6f	기계	claude-opus	러시아의 분노를 사지 않는 편이 좋겠다...
+801122:title:1	ea03156d8259	기계	claude-opus	$FROMCOUNTRY$의 도나우 공국 점령
+801123:title:1	ea03156d8259	기계	claude-opus	$FROMCOUNTRY$의 도나우 공국 점령
+801124:title:1	ea03156d8259	기계	claude-opus	$FROMCOUNTRY$의 도나우 공국 점령
+801122:opt:1	a2fe951d212a	기계	claude-opus	놈들이 좋지 않은 일을 꾸미고 있군
+801123:opt:1	f780d47b168d	기계	claude-opus	아마도 그들을 믿어도 되겠지?
+801124:opt:1	3320f187065b	기계	claude-opus	머지않아 공국으로 돌아갈 것이다...
+801125:title:1	87bc55d74050	기계	claude-opus	도나우 공국에서의 철수
+801125:opt:1	280226b6566f	기계	claude-opus	왈라키아와 몰다비아 때문에 우리의 평판을 망칠 수는 없다. §G악명 5 감소§W
+801125:opt:2	a320ecab8b26	기계	claude-opus	공국은 우리의 것이다. 받아들여라. §R전쟁 발발 가능! 악명 10 증가§W
+801126:title:1	7809a2307c5e	기계	claude-opus	$FROMCOUNTRY_ADJ$ 공국
+801126:opt:1	606699be077e	기계	claude-opus	언젠가 공국으로 돌아갈 것이다...
+801126:opt:2	82b2cee70977	기계	claude-opus	놈들은 대가를 치를 것이다 §R그들에게 선전포고§W
+801127:title:1	766a0ff9f406	기계	claude-opus	점령된 공국
+801127:opt:1	8a0943c47db6	기계	claude-opus	그들이 합리적이기를 바란다...
+801128:title:1	c01bb9515152	기계	claude-opus	파리 조약 속의 왈라키아와 몰다비아
+801128:opt:1	af94abdb2708	기계	claude-opus	이 정도 합의라면 받아들일 수 있다...
+801129:title:1	23f1edb19e4a	기계	claude-opus	전쟁에서 패배하다
+801129:opt:1	a24fe98407f2	기계	claude-opus	러시아 제국의 암흑의 날이다.
+801130:title:1	54c05cce2fc8	기계	claude-opus	$FROMCOUNTRY$의 항복

@@ -1,2 +1,48 @@
 key	hash	status	source	ko
 97051:prov:1	1ef82e4693be	기계	claude-opus	수크레
+974830:opt:1	fb28ccfce9b3	기계	reuse	거래 성립이다!
+974831:opt:1	fb28ccfce9b3	기계	reuse	거래 성립이다!
+974832:opt:1	fb28ccfce9b3	기계	reuse	거래 성립이다!
+97490:opt:1	5331306226c6	기계	reuse	만세!
+97491:opt:1	5331306226c6	기계	reuse	만세!
+97492:opt:1	5331306226c6	기계	reuse	만세!
+9748321:opt:1	fb28ccfce9b3	기계	reuse	거래 성립이다!
+974901:opt:1	5331306226c6	기계	reuse	만세!
+4872004:title:1	25aef03386f8	기계	claude-opus	수도 이전
+4872004:opt:1	5fdc12085862	기계	claude-opus	보고타야말로 그란콜롬비아의 유일하고 진정한 수도다!
+4872004:opt:2	d03126ef36d8	기계	claude-opus	수도는 지금 있는 곳에 그대로 둔다.
+974830:title:1	c4a88c3eb753	기계	claude-opus	에스퀴보 매입
+974830:desc:1	3c122fcf364a	기계	claude-opus	$FROMCOUNTRY$이(가) 에스퀴보강까지 이르는 기아나 내 우리 영토를 매입하여 이 지역의 분쟁을 해결하자고 제안했습니다. 이 제안을 받아들여야 하겠습니까?
+974830:opt:2	4b74d3a1ecce	기계	claude-opus	그곳은 계속 우리 땅으로 남을 것이다.
+974831:opt:2	4b74d3a1ecce	기계	claude-opus	그곳은 계속 우리 땅으로 남을 것이다.
+974832:opt:2	4b74d3a1ecce	기계	claude-opus	그곳은 계속 우리 땅으로 남을 것이다.
+9748321:opt:2	4b74d3a1ecce	기계	claude-opus	그곳은 계속 우리 땅으로 남을 것이다.
+974831:title:1	68e242cfb06d	기계	claude-opus	트리니다드 토바고 매입
+974831:desc:1	fe640c43f77e	기계	claude-opus	$FROMCOUNTRY$이(가) 트리니다드섬과 토바고섬을 매입하여 이 지역의 분쟁을 해결하자고 제안했습니다. 이 제안을 받아들여야 하겠습니까?
+974832:title:1	c9c99c7a1e03	기계	claude-opus	ABC 제도 매입
+9748321:title:1	c9c99c7a1e03	기계	claude-opus	ABC 제도 매입
+974832:desc:1	3bc6818362d4	기계	claude-opus	$FROMCOUNTRY$이(가) 아루바, 보네르, 퀴라소로 이루어진 ABC 제도를 매입하여 이 지역의 분쟁을 해결하자고 제안했습니다. 이 제안을 받아들여야 하겠습니까?
+97490:title:1	820276aa75f3	기계	claude-opus	$FROMCOUNTRY$, 매입 수락
+97491:title:1	820276aa75f3	기계	claude-opus	$FROMCOUNTRY$, 매입 수락
+97492:title:1	820276aa75f3	기계	claude-opus	$FROMCOUNTRY$, 매입 수락
+974901:title:1	820276aa75f3	기계	claude-opus	$FROMCOUNTRY$, 매입 수락
+97490:desc:1	c6731878c48d	기계	claude-opus	너그러운 $FROMCOUNTRY$ 외교관들이 그들의 영토에 대한 우리의 제안을 받아들였습니다. 이 합의로 양국 사이에 전례 없는 우호의 시기가 시작되었습니다.
+97491:desc:1	c6731878c48d	기계	claude-opus	너그러운 $FROMCOUNTRY$ 외교관들이 그들의 영토에 대한 우리의 제안을 받아들였습니다. 이 합의로 양국 사이에 전례 없는 우호의 시기가 시작되었습니다.
+97492:desc:1	c6731878c48d	기계	claude-opus	너그러운 $FROMCOUNTRY$ 외교관들이 그들의 영토에 대한 우리의 제안을 받아들였습니다. 이 합의로 양국 사이에 전례 없는 우호의 시기가 시작되었습니다.
+974864:title:1	d952b0029cb5	기계	claude-opus	$FROMCOUNTRY$, 매입 거부
+9748641:title:1	d952b0029cb5	기계	claude-opus	$FROMCOUNTRY$, 매입 거부
+974864:desc:1	0c27b1a76b7a	기계	claude-opus	비열한 $FROMCOUNTRY$ 외교관들이 그들의 영토에 대한 우리의 제안을 거절했습니다. 이 모욕으로 양국 관계가 심각하게 손상되었습니다.
+974864:opt:1	75b92ab4489c	기계	claude-opus	흥!
+9748641:opt:1	75b92ab4489c	기계	claude-opus	흥!
+4874211:title:1	546b8638f332	기계	claude-opus	연합 내의 민족주의
+4874211:opt:1	bb8d737b4c92	기계	claude-opus	그란콜롬비아 만세! 만세! 만세!
+4661009:opt:1	82e637130c17	기계	claude-opus	지금의 수도로 충분하다
+97095:title:1	6ac5bf82e552	기계	claude-opus	프랑스의 봉쇄
+97095:desc:1	1c9b9c317c74	기계	claude-opus	현재 우리가 페루-볼리비아 연합과 전쟁 중인 탓에 프랑스가 우리에 대한 봉쇄를 개시했습니다. 프랑스는 여러 다른 요구와 더불어 우리의 항복과 자국에 대한 '최혜국' 대우를 요구하고 있습니다.
+97095:opt:1	331269964457	기계	claude-opus	어리석은 놈들! 그런다고 우리가 멈출 것 같으냐!
+97095:opt:2	b142ac91aa63	기계	claude-opus	그들의 요구에 동의할 수밖에 없다.
+97096:title:1	278ecd98104e	기계	claude-opus	프랑스 봉쇄의 종료
+97096:desc:1	061998e598e9	기계	claude-opus	프랑스는 온갖 노력을 기울였지만 우리가 목표를 달성하는 것을 막지 못했고, 이제 우리 해안에서 물러나고 있습니다.
+97096:opt:1	12c5ab0075d6	기계	claude-opus	아르헨티나 연합에 영광을!
+4874202:title:1	64499209b06d	기계	claude-opus	연합에 대한 위협
+4874202:opt:1	c761bc1cac4a	기계	claude-opus	이것은 볼리바르의 꿈에 대한 모욕이다.

@@ -1,3 +1,37 @@
 key	hash	status	source	ko
 110011:prov:1	1bf38b8c037e	기계	claude-opus	카스레시린
 900020:prov:1	b4598f544efe	기계	claude-opus	나세리
+110084:opt:1	91bb266617e2	기계	reuse	좋아!
+123684:opt:1	849a11c9343d	기계	reuse	전쟁이다!
+123686:opt:1	5331306226c6	기계	reuse	만세!
+123684:title:1	72afb212016c	기계	claude-opus	영국의 제안
+123684:desc:1	a3cae20da1b4	기계	claude-opus	영국이 영국-아프가니스탄 전쟁에서 우리가 지원하는 대가로 잘랄라바드를 주겠다고 제안했습니다. 수락하시겠습니까?
+123684:opt:2	194cc400136d	기계	claude-opus	영국 놈들과는 손잡지 않겠다.
+123685:title:1	d5e2f9f4e1d9	기계	claude-opus	시크교도들의 거절
+123685:desc:1	108730d57f5e	기계	claude-opus	아프간인들과의 전쟁에서 시크교도들이 지원하는 대가로 잘랄라바드를 주겠다는 우리의 제안이 단호하게 거절당했습니다.
+123685:opt:1	398451e2db12	기계	claude-opus	유감이군.
+123686:title:1	fac9b81d3b5b	기계	claude-opus	시크교도들의 수락
+123686:desc:1	2838c4b69b36	기계	claude-opus	아프간인들과의 전쟁에서 시크교도들이 지원하는 대가로 잘랄라바드를 주겠다는 우리의 제안을 그들이 기꺼이 받아들였습니다.
+123687:title:1	8305aafd2bd0	기계	claude-opus	잘랄라바드 할양
+123687:desc:1	6bb24f2ff892	기계	claude-opus	영국과 합의한 대로, 우리는 도스트 무함마드 칸에 맞선 전쟁에 참여한 대가로 시크교도들에게 잘랄라바드를 할양해야 합니다.
+123687:opt:1	853801ba6ff4	기계	claude-opus	반드시 되찾겠다!
+123688:title:1	e02a92b3ea87	기계	claude-opus	카불 원정?
+123688:desc:1	7b3eec5af0bf	기계	claude-opus	샤 슈자 두라니를 아프가니스탄의 에미르로 앉힌 후, 퇴각하던 우리 군대는 무참히 학살당했고, 이는 지금까지 브리타니아가 겪은 최악의 굴욕이었습니다. 이제 복수할 기회가 찾아왔습니다.
+123688:opt:1	55a403cc8b36	기계	claude-opus	복수하겠다! §R악명 2 증가§W
+123688:opt:2	c47371b7a339	기계	claude-opus	그냥 넘어가자.
+25646456:title:1	ae85b52b93fa	기계	claude-opus	'알라다드'
+25646456:opt:1	b85ee86f09c5	기계	claude-opus	비극이지만, 그들이 이슬람에 귀의했다면 막을 수 있었을 것이다.
+800869:title:1	fd3a5b983963	기계	claude-opus	후세인 칸이 반다르압바스 장악을 시도하다!
+800869:opt:1	ade1f05ccdd3	기계	claude-opus	그의 행동을 규탄하고 잘되기를 바라자!
+800870:title:1	fbb98d9cfb2a	기계	claude-opus	페르시아 총독이 반다르압바스 장악을 시도하다!
+800870:opt:1	e6ff53df10ff	기계	claude-opus	반다르압바스에서 부셰르까지 모든 항구에 포격하겠다고 위협하라!
+800870:opt:2	1b6f7fd4e0f2	기계	claude-opus	반다르압바스에서 부셰르까지 모든 항구에 포격하라! §R악명 2 증가§W
+800871:title:1	f963083a25bd	기계	claude-opus	반다르압바스는 우리 것이다!
+800872:title:1	f963083a25bd	기계	claude-opus	반다르압바스는 우리 것이다!
+800871:opt:1	b73c29762a94	기계	claude-opus	무스카트는 다시는 페르시아를 위협하지 못할 것이다!
+800872:opt:1	2ecb405ffa49	기계	claude-opus	이걸로 따끔한 교훈을 얻었겠지!
+800873:title:1	fe4de007b189	기계	claude-opus	반다르압바스를 잃다!
+800873:opt:1	94ba744e7bde	기계	claude-opus	후세인 칸, 이 무모한 바보 같으니!
+800889:title:1	0b256b5cff1a	기계	claude-opus	부셰르 포격
+800889:opt:1	01685254eee7	기계	claude-opus	이번에는 그들이 도를 넘었다!
+800889:opt:2	86dc84f5cf44	기계	claude-opus	가망이 없다! 반다르압바스에 대한 무스카트의 소유권을 공식 인정하라

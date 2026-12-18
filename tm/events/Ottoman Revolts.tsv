@@ -1,0 +1,97 @@
+key	hash	status	source	ko
+123465:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123466:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123469:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123469:opt:2	747a0b67a539	기계	reuse	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+123469:opt:3	473e3605e3a0	기계	reuse	파샤들을 그 자리에서 쫓아내라.
+123469:opt:4	f08d03eb26d9	기계	reuse	유혈 사태를 피하기 위해 자치권을 부여하라.
+123470:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123470:opt:2	747a0b67a539	기계	reuse	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+123471:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123471:opt:2	747a0b67a539	기계	reuse	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+123472:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123472:opt:2	747a0b67a539	기계	reuse	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+123473:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+1234651:opt:2	d0721216e775	기계	reuse	내버려 둬라.
+123474:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+1234752:opt:1	5331306226c6	기계	reuse	만세!
+123475:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123476:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123477:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123478:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123480:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123481:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123482:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123483:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123484:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123485:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123486:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123487:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123487:opt:2	747a0b67a539	기계	reuse	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+123539:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123539:opt:2	747a0b67a539	기계	reuse	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+123540:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123540:opt:2	747a0b67a539	기계	reuse	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+123541:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123541:opt:2	747a0b67a539	기계	reuse	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+123465:title:1	5d348b94f325	기계	claude-opus	피로트 반란
+123465:opt:2	5e906cf81811	기계	claude-opus	불가리아는 자유를 얻으리라! §B반란군으로 플레이§W
+123475:opt:2	5e906cf81811	기계	claude-opus	불가리아는 자유를 얻으리라! §B반란군으로 플레이§W
+123476:opt:2	5e906cf81811	기계	claude-opus	불가리아는 자유를 얻으리라! §B반란군으로 플레이§W
+123466:title:1	1c2df10b9565	기계	claude-opus	포사비나 반란
+123466:opt:2	db4ee5a92687	기계	claude-opus	보스니아는 자유를 얻으리라! §B반란군으로 플레이§W
+123473:opt:2	db4ee5a92687	기계	claude-opus	보스니아는 자유를 얻으리라! §B반란군으로 플레이§W
+123469:title:1	57bde3b8b1b7	기계	claude-opus	$YEAR$년 알바니아 반란
+123539:title:1	57bde3b8b1b7	기계	claude-opus	$YEAR$년 알바니아 반란
+123540:title:1	57bde3b8b1b7	기계	claude-opus	$YEAR$년 알바니아 반란
+123469:desc:1	0a12d45bfb4b	기계	claude-opus	알바니아인들이 우리의 통치에 맞서 반란을 일으키고 있습니다.
+123539:desc:1	0a12d45bfb4b	기계	claude-opus	알바니아인들이 우리의 통치에 맞서 반란을 일으키고 있습니다.
+123540:desc:1	0a12d45bfb4b	기계	claude-opus	알바니아인들이 우리의 통치에 맞서 반란을 일으키고 있습니다.
+123470:title:1	278879496477	기계	claude-opus	데르비시 차라의 봉기
+123470:opt:3	1fd9206e6ab2	기계	claude-opus	그들의 요구를 들어준다.
+123471:title:1	a4d00fda295d	기계	claude-opus	1845년 반란
+123472:title:1	c60beaa81798	기계	claude-opus	$YEAR$년 알바니아 반란
+123541:title:1	c60beaa81798	기계	claude-opus	$YEAR$년 알바니아 반란
+123473:title:1	a22d3b121298	기계	claude-opus	부칼로비치의 봉기
+1234651:title:1	322b5a750f7e	기계	claude-opus	몬테네그로의 배신
+1234651:desc:1	90ad510db8c8	기계	claude-opus	명목상 우리의 속국인 몬테네그로는 이름만 남았을 뿐 사실상 완전히 독립했습니다. 그리고 이제 우리는 그들이 최근 헤르체고비나에서 일어난 반란을 선동했다는 사실을 알아냈습니다. 어떻게 대응해야 하겠습니까?
+1234651:opt:1	6a06fd9e59d2	기계	claude-opus	주제를 알게 해 주어라.
+1234652:title:1	5562afef8972	기계	claude-opus	몬테네그로-오스만 전쟁
+1234652:desc:1	5c9eca2b42ba	기계	claude-opus	오스만이 헤르체고비나 반란에 우리가 개입했다는 사실을 밝혀내고, 이를 응징하기 위해 침공을 개시했습니다.
+1234652:opt:1	c2c9aa049f18	기계	claude-opus	죽을힘을 다해 싸우겠다!
+123474:title:1	7f58eeba5802	기계	claude-opus	$YEAR$년 마케도니아 반란
+123474:opt:2	5ad3e563f175	기계	claude-opus	마케도니아는 자유를 얻으리라! §B반란군으로 플레이§W
+1234753:title:1	b3cb95e1fbc7	기계	claude-opus	바타크 학살
+1234753:opt:1	e2725cf977a4	기계	claude-opus	이런...
+1234751:opt:1	e2725cf977a4	기계	claude-opus	이런...
+1234752:title:1	aca638a4bb66	기계	claude-opus	4월 봉기의 성공
+1234752:desc:1	87a161e955c4	기계	claude-opus	우리는 온갖 역경을 딛고 오스만 압제자들을 물리쳤습니다. 불가리아는 자유입니다!
+1234751:title:1	756bded4b557	기계	claude-opus	피의 편지
+123475:title:1	07a17b4cbbd9	기계	claude-opus	4월 봉기
+123476:title:1	5fa6f14ab7ca	기계	claude-opus	크레스나-라즐로그 봉기
+123476:desc:1	81841476f18d	기계	claude-opus	불가리아인들이 우리의 통치에 맞서 반란을 일으키고 있습니다.
+123477:title:1	51044d5ce556	기계	claude-opus	브르스야크 반란
+123477:opt:2	b1f697715f27	기계	claude-opus	세르비아는 자유를 얻으리라! §B반란군으로 플레이§W
+123480:opt:2	b1f697715f27	기계	claude-opus	세르비아는 자유를 얻으리라! §B반란군으로 플레이§W
+123484:opt:2	b1f697715f27	기계	claude-opus	세르비아는 자유를 얻으리라! §B반란군으로 플레이§W
+123485:opt:2	b1f697715f27	기계	claude-opus	세르비아는 자유를 얻으리라! §B반란군으로 플레이§W
+123486:opt:2	b1f697715f27	기계	claude-opus	세르비아는 자유를 얻으리라! §B반란군으로 플레이§W
+123478:title:1	3aede6028f3b	기계	claude-opus	사순 반란
+123478:opt:2	fc0227989de3	기계	claude-opus	아르메니아는 자유를 얻을 것이다! §B반란군으로 플레이§W
+123479:title:1	a9e4f08364ee	기계	claude-opus	제2차 제이툰 항쟁
+123479:opt:1	6dbb0a548b2e	기계	claude-opus	이런 실책이 있나.
+1234791:title:1	6428ade41040	기계	claude-opus	제1차 제이툰 항쟁
+1234791:opt:1	0dabd9ae4fa6	기계	claude-opus	하찮은 촌뜨기들!
+123480:title:1	8c56d7ef9941	기계	claude-opus	쿠마노보 봉기
+123481:title:1	fa8f0ae33f22	기계	claude-opus	마케도니아 반란
+123481:opt:2	eda0ab62e41a	기계	claude-opus	그리스는 자유를 얻을 것이다! §B반란군으로 플레이§W
+123482:opt:2	eda0ab62e41a	기계	claude-opus	그리스는 자유를 얻을 것이다! §B반란군으로 플레이§W
+123483:opt:2	eda0ab62e41a	기계	claude-opus	그리스는 자유를 얻을 것이다! §B반란군으로 플레이§W
+123482:title:1	8058394a75a1	기계	claude-opus	$YEAR$년 그리스계 마케도니아인 반란
+123483:title:1	561c1d3ef964	기계	claude-opus	$YEAR$년 에피루스 반란
+123484:title:1	fb2e71563b6d	기계	claude-opus	니시 반란
+123485:title:1	a6de041092f7	기계	claude-opus	돌랴니 반란
+123486:title:1	077e2613fdad	기계	claude-opus	헤르체고비나 봉기
+123487:title:1	f9d9c7e63c10	기계	claude-opus	프리즈렌 동맹
+123487:desc:1	3fa5c942a07a	기계	claude-opus	알바니아인들이 프리즈렌 동맹의 지도 아래 우리의 통치에 맞서 반란을 일으키고 있습니다.
+123541:desc:1	2330aa6e8e6b	기계	claude-opus	알바니아인들이 독립을 향한 마지막 시도로 사상 최대 규모의 알바니아 반란을 일으키며 독립을 선언했습니다.

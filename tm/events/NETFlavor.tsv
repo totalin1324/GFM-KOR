@@ -2,3 +2,82 @@ key	hash	status	source	ko
 952514:prov:1	9ffa9d2ebcb7	기계	claude-opus	마스트리흐트
 952515:prov:1	9ffa9d2ebcb7	기계	claude-opus	마스트리흐트
 952516:prov:1	9ffa9d2ebcb7	기계	claude-opus	마스트리흐트
+800838:opt:1	b4341d9d2d88	기계	reuse	훌륭하다!
+993516:opt:1	bdc919c5862d	기계	reuse	좋다.
+211481:opt:1	91bb266617e2	기계	reuse	좋아!
+211592:opt:1	8a65d7b64593	기계	reuse	만세!
+211593:opt:1	8a65d7b64593	기계	reuse	만세!
+211544:opt:1	97dc0e7bba42	기계	claude-opus	은행업이 더 수익성이 있어 보이긴 한다
+211545:opt:1	97dc0e7bba42	기계	claude-opus	은행업이 더 수익성이 있어 보이긴 한다
+211544:opt:2	57f0f321a85e	기계	claude-opus	무역 회사의 구조를 유지하라
+211545:opt:2	3f653e94b8a6	기계	claude-opus	그들의 은행 활동을 제한하라
+211546:opt:1	b343f4e2a701	기계	claude-opus	이를 악물고 견뎌라
+211546:opt:2	ce193462623b	기계	claude-opus	회사를 구제하라
+801113:title:1	685c44c88d91	기계	claude-opus	잠비의 팔렘방 침공
+801113:opt:1	3a2ac6146cef	기계	claude-opus	잠비 술탄들을 우리 앞에 무릎 꿇릴 완벽한 구실이다 §R잠비에 선전포고§W
+801113:opt:2	06ae6ea0ea2e	기계	claude-opus	우리는 팔렘방에 별 관심이 없다. 그들이 가지게 두어라.§G악명 1 감소§W
+952508:opt:1	ae88b0936706	기계	claude-opus	보르네오를 그들에게 넘겨주지 않겠다.
+952509:opt:1	6c657be5e993	기계	claude-opus	공정한 거래군...
+952510:opt:1	6c657be5e993	기계	claude-opus	공정한 거래군...
+952509:opt:2	cccff32bf274	기계	claude-opus	그건 안 된다. 협상을 끝내라!
+952510:opt:2	cccff32bf274	기계	claude-opus	그건 안 된다. 협상을 끝내라!
+800836:title:1	d466d0d769ef	기계	claude-opus	$FROMCOUNTRY$이(가) 거절하다!
+211609:title:1	d466d0d769ef	기계	claude-opus	$FROMCOUNTRY$이(가) 거절하다!
+800836:opt:1	6e7eeaf8a876	기계	claude-opus	어쩔 수 없지...
+800837:title:1	ab648ec5a01d	기계	claude-opus	$YEAR$년 영국-네덜란드 조약
+800837:opt:1	d9501dcc4619	기계	claude-opus	백인 라자에게 싱가포르로 돌아가라고 전하라. 보르네오는 네덜란드의 땅이다.
+800837:opt:2	82d611a8917d	기계	claude-opus	글쎄... 거절한다면?
+800838:title:1	40d2f4c2178f	기계	claude-opus	영국의 보르네오 철수
+952515:opt:1	e4e36d4ce8dd	기계	claude-opus	빌어먹을 독일인들!
+952515:opt:2	3b5f91efe8b0	기계	claude-opus	물러서야 한다.
+993516:title:1	7d8e3a8829bb	기계	claude-opus	벨기에 민족
+993516:desc:1	f4cb98d2bedb	기계	claude-opus	벨기에는 수년간 국가로서 존재하지 않았으며, 한때 지녔던 정통성도 이미 오래전에 사라졌습니다.
+993517:title:1	b02ea9f98ac2	기계	claude-opus	룩셈부르크의 운명
+9935171:title:1	b02ea9f98ac2	기계	claude-opus	룩셈부르크의 운명
+993517:desc:1	ac3f4cbfe240	기계	claude-opus	룩셈부르크는 1815년 이래로 네덜란드와 동군연합 관계에 있었습니다. 이제 우리가 로랜즈를 되찾았으니, 대공국을 재건해야 하겠습니까?
+993517:opt:1	7b7fde21ffb3	기계	claude-opus	사양하겠다. 그들의 수익성 좋은 영토가 꽤 마음에 든다. §R악명 6.5 증가§!
+993517:opt:2	ccfbe3ff3db4	기계	claude-opus	룩셈부르크시만 돌려주어라. 그들에게는 그 이상이 필요 없다.
+993517:opt:3	7ee33789b4f8	기계	claude-opus	이전 영토를 모두 돌려주어라.
+993517:opt:4	ba444bd3e9a4	기계	claude-opus	이전 영토를 모두 돌려주고 리에주도 넘겨주어라.
+9935171:opt:4	ba444bd3e9a4	기계	claude-opus	이전 영토를 모두 돌려주고 리에주도 넘겨주어라.
+9935171:desc:1	4c467b154d0e	기계	claude-opus	룩셈부르크는 1815년부터 네덜란드와 동군연합 관계에 있었습니다. 이제 저지대 지역을 되찾았으니, 대공국을 병합해야 하겠습니까?
+9935171:opt:1	8f09f5f4b6e9	기계	claude-opus	더 이상의 기회는 없다! 룩셈부르크를 병합하라. §R악명 6.5 증가§!
+9935171:opt:2	979f20b60b86	기계	claude-opus	아니, 현 상태를 유지한다.
+9935171:opt:3	2a9dcbdbbd3e	기계	claude-opus	아니, 대공국을 완전히 복원한다.
+211490:opt:1	e70385af3a4a	기계	claude-opus	아름다운 선물이군.
+211488:opt:1	653e00fa4e31	기계	claude-opus	매우 흥미롭군.
+211475:opt:1	653e00fa4e31	기계	claude-opus	매우 흥미롭군.
+211474:opt:1	cb8f0e83a259	기계	claude-opus	그래도 최신 지도 몇 장은 얻었군.
+211509:opt:1	39708de4c600	기계	claude-opus	위대한 화가다.
+211497:opt:1	b4af3c79f5ff	기계	claude-opus	정말 그렇다!
+211498:opt:1	40bc4c3d7c07	기계	claude-opus	실제로 두 달도 채 안 되어 10만 명이 이곳을 찾게 된다.
+211499:opt:1	38467c090649	기계	claude-opus	두 달도 채 안 되어 10만 명이 이곳을 찾게 된다.
+211590:opt:1	e3ad8eb7bda4	기계	claude-opus	화해와 화합을 잇는 정신적 다리다.
+211591:opt:1	ff00c11b87d7	기계	claude-opus	그래, 우리에게는 새 사전이 필요하다.
+211602:opt:1	774caa237216	기계	claude-opus	여기는 자유 국가다.
+211602:opt:2	2f8ad6c0d4cd	기계	claude-opus	조치를 취하라.
+807:title:1	514db8505df9	기계	claude-opus	빌럼 3세의 서거
+808:title:1	514db8505df9	기계	claude-opus	빌럼 3세의 서거
+809:title:1	514db8505df9	기계	claude-opus	빌럼 3세의 서거
+807:opt:1	f906ad44467c	기계	claude-opus	애석하도다.
+807:opt:2	59d249e10ec4	기계	claude-opus	안 된다! 그 계승은 무효다! 당장 룩셈부르크를 짓밟아라! §R악명 4 증가§!
+808:opt:1	c31915d475c1	기계	claude-opus	우리는 지금 그대로의 우리로 남기를 원한다.
+809:opt:1	bffba25d6c81	기계	claude-opus	그러나 네덜란드는 우리를 놓아주기를 거부하고 침공을 계획하고 있다!
+211607:title:1	aab350a755de	기계	claude-opus	$FROMCOUNTRY$이(가) 헬리골란트 매입을 원합니다!
+211607:opt:1	6882e1dfe4ce	기계	claude-opus	어차피 휴양지일 뿐이지...
+211607:opt:2	ea144a7544e0	기계	claude-opus	하지만 총리가 그 섬을 꽤 아끼는데...
+211608:title:1	1c8b3f483cd6	기계	claude-opus	$FROMCOUNTRY$이(가) 수락했습니다!
+211608:opt:1	f9f623c0b6a7	기계	claude-opus	헬리골란트는 우리 것이다!
+211609:opt:1	75ce97816fe6	기계	claude-opus	쓸모없는 작은 섬에 대한 애착이 대단하군...
+800839:title:1	642449be414a	기계	claude-opus	네덜란드의 남아프리카 귀환
+800839:opt:1	b8da5d84147e	기계	claude-opus	아마도 한 번 더 기회를 줘 볼 수 있겠지...
+800839:opt:2	11afbfea25e2	기계	claude-opus	우리가 케이프를 떠난 데는 이유가 있었다...
+800840:title:1	a5040be96cf4	기계	claude-opus	$FROMCOUNTRY$, 네덜란드와의 연합 제안
+800840:opt:1	6d46f30d6cf2	기계	claude-opus	이번에는 다를 것이다...
+800840:opt:2	78de09dbe279	기계	claude-opus	VOC가 우리에게 한 짓을 잊었단 말인가?
+800841:title:1	10e68cfa4a04	기계	claude-opus	보어인들이 우리에게 돌아오기를 원합니다!
+800841:opt:1	694b6ae11d56	기계	claude-opus	아버지와 아들이 다시 만났다!
+800841:opt:2	fb58999acc7c	기계	claude-opus	우리는 그들을 원하지 않는다고 전하라!
+801039:title:1	41bbdfb18efb	기계	claude-opus	네덜란드어인가, 저지 독일어인가?
+801039:opt:1	362d6d2600af	기계	claude-opus	그 점에서 한자인들은 틀렸다. 네덜란드어는 타락한 것이 아니라 진화한 것이다.
+801039:opt:2	29f50c19e88c	기계	claude-opus	네덜란드는 우리의 저지 독일인 정체성을 반영하도록 변화해야 한다.

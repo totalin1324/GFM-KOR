@@ -1,0 +1,32 @@
+key	hash	status	source	ko
+100040120:opt:1	cd5430885c83	기계	reuse	비극이로다!
+100050120:opt:1	cd5430885c83	기계	reuse	비극이로다!
+100040001:title:1	41dd46fa9ff5	기계	claude-opus	수석 장관 임명
+100060001:title:1	41dd46fa9ff5	기계	claude-opus	수석 장관 임명
+100070001:title:1	41dd46fa9ff5	기계	claude-opus	수석 장관 임명
+100080001:title:1	41dd46fa9ff5	기계	claude-opus	수석 장관 임명
+100040001:desc:1	6b5de5fa358a	기계	claude-opus	새로운 수석 장관이 임명되었습니다.
+100060001:desc:1	6b5de5fa358a	기계	claude-opus	새로운 수석 장관이 임명되었습니다.
+100070001:desc:1	6b5de5fa358a	기계	claude-opus	새로운 수석 장관이 임명되었습니다.
+100080001:desc:1	6b5de5fa358a	기계	claude-opus	새로운 수석 장관이 임명되었습니다.
+100040001:opt:1	55e271e21da2	기계	claude-opus	괜찮은 사람이면 좋겠군...
+100050001:opt:1	55e271e21da2	기계	claude-opus	괜찮은 사람이면 좋겠군...
+100060001:opt:1	55e271e21da2	기계	claude-opus	괜찮은 사람이면 좋겠군...
+100070001:opt:1	55e271e21da2	기계	claude-opus	괜찮은 사람이면 좋겠군...
+100080001:opt:1	55e271e21da2	기계	claude-opus	괜찮은 사람이면 좋겠군...
+100040120:title:1	089138fb7e43	기계	claude-opus	수석 장관 암살
+100040120:desc:1	1c9277ec89d3	기계	claude-opus	우리의 수석 장관이 살해당했습니다!
+100050001:title:1	0e44f2665a8a	기계	claude-opus	위대한 지도자의 등장
+100050001:desc:1	dfa68454c199	기계	claude-opus	새로운 위대한 지도자께서 취임하셨습니다.
+100050120:title:1	b9a450bc4d64	기계	claude-opus	위대한 지도자 암살
+100050120:desc:1	eebd475c06a5	기계	claude-opus	우리의 위대한 지도자께서 살해당하셨습니다!
+100080123:title:1	716cfa9dc58a	기계	claude-opus	수석 장관 재임 중 사망
+100080123:desc:1	dfa1a698781e	기계	claude-opus	오늘 아침, 근면했던 우리의 수석 장관이 자신의 책상에서 숨진 채 발견되었습니다.
+100080123:opt:1	54f7802e49c3	기계	claude-opus	그가 몹시 그리울 것이다.
+100080124:opt:1	54f7802e49c3	기계	claude-opus	그가 몹시 그리울 것이다.
+100080125:opt:2	54f7802e49c3	기계	claude-opus	그가 몹시 그리울 것이다.
+100080124:title:1	91e01e428d08	기계	claude-opus	수석 장관 축출
+100080124:desc:1	bad59699c0bd	기계	claude-opus	매주 목요일을 파이 착용 의무의 날로 선포한 뒤, 우리의 수석 장관은 직무에서 '은퇴'당했습니다.
+100080125:title:1	b2520782fb4e	기계	claude-opus	위대한 지도자 재임 중 사망
+100080125:desc:1	f054f118b6ee	기계	claude-opus	오늘 아침, 근면했던 우리의 위대한 지도자께서 자신의 성에서 숨진 채 발견되셨습니다. 발견한 것은 그분이 돌보시던 젊은 여인 여섯 명이었습니다...
+100080125:opt:1	d78b03d07048	기계	claude-opus	대중이 알 필요는 없다.

@@ -1,0 +1,51 @@
+key	hash	status	source	ko
+201034:opt:1	600bda5c7017	기계	reuse	놀랍다!
+201032:opt:1	a36a40edc026	기계	claude-opus	집으로 돌아가자!
+201033:opt:1	566cc0a45bd0	기계	claude-opus	그건 박물관에 있어야 해!
+201035:opt:1	8f4545865c3a	기계	claude-opus	처음부터 다시 시작해야 한다!
+201040:opt:1	ab47938f3e06	기계	claude-opus	비축할 시간이다!
+201041:opt:1	c7dae32b35f7	기계	claude-opus	차를 타고 간다.
+201041:opt:2	8bc3e3e9c43d	기계	claude-opus	비행기를 타는 것이 현대 고고학의 표준이다.
+201041:opt:3	d8eb0a71ed5d	기계	claude-opus	라마는 어때?
+201042:opt:1	1c95fe561f05	기계	claude-opus	차는 두고 이 다리를 건너자.
+201042:opt:2	ac0be4c24595	기계	claude-opus	너무 위험하다. 다른 길을 찾아보자.
+201043:opt:1	8cd47bd1bcfc	기계	claude-opus	빌어먹을 배신자 같은 잉카 다리 놈!
+201044:opt:1	8ede822b5ddd	기계	claude-opus	포기하고 집으로 돌아가야 한다.
+201045:opt:1	37aa15d9af19	기계	claude-opus	더 높이 날아라.
+201045:opt:2	d5bf590c71fc	기계	claude-opus	더 낮게 날아라.
+201046:opt:1	91820f0af60d	기계	claude-opus	적어도 우리는 살아 있다.
+201047:opt:1	926efefdad7c	기계	claude-opus	당장 착륙해!
+201047:opt:2	173169887531	기계	claude-opus	더 나은 곳을 찾아라.
+201048:opt:1	f25342d1029f	기계	claude-opus	이 신전이 멀리 있을 리 없다고 확신한다...
+201049:opt:1	d78052a6426e	기계	claude-opus	고고학의 이름으로, 잉카의 비밀을 밝혀내겠다...
+201054:opt:1	d78052a6426e	기계	claude-opus	고고학의 이름으로, 잉카의 비밀을 밝혀내겠다...
+201050:opt:1	f16af4525ce4	기계	claude-opus	그를 믿어야 한다. 어쨌든 그는 원주민이니까.
+201050:opt:2	8234e3eaac81	기계	claude-opus	그가 망코 카팍을 알고 있다면 믿어서는 안 된다.
+201051:opt:1	86f7fae88559	기계	claude-opus	아마도 그는 벨로크에게 매수당했겠지...
+201052:opt:1	387317135e1b	기계	claude-opus	북쪽으로 간다.
+201052:opt:2	e4ab002d1eb4	기계	claude-opus	남쪽으로 간다.
+201052:opt:3	7098b7b60aa1	기계	claude-opus	동쪽으로 간다.
+201052:opt:4	eeee6da6dac8	기계	claude-opus	서쪽으로 간다.
+201053:opt:1	8721a2894852	기계	claude-opus	원주민 지도자를 믿었어야 했는데...
+201055:opt:1	be9f0b94dd4a	기계	claude-opus	전쟁이 끝나면 계속하겠다.
+201056:opt:1	c7ec524e6d3a	기계	claude-opus	모험은 계속된다.
+201058:opt:1	8581b1d86aa7	기계	claude-opus	진심으로, 이게 뭐야? 어드벤처 게임이야?
+201059:opt:1	76f45328ff1c	기계	claude-opus	우리는 위층으로 간다.
+201059:opt:2	3d63813f840f	기계	claude-opus	우리는 아래층으로 간다.
+201059:opt:3	55931eba2383	기계	claude-opus	우리는 복도로 간다.
+201060:opt:1	84644dbeadf1	기계	claude-opus	뱀?! 뱀은 질색이야!
+201061:opt:1	1dc0d922fe59	기계	claude-opus	저게 무슨 소리지...?
+201062:opt:1	28aecad9601c	기계	claude-opus	어디서 본 것 같은 느낌인데!
+201063:opt:1	fbc63d4038f6	기계	claude-opus	오른쪽.
+201063:opt:2	b4b6b9fa824c	기계	claude-opus	가운데 길.
+201063:opt:3	3bbcc0b01cf2	기계	claude-opus	왼쪽.
+201063:opt:4	f6d8728e8ad5	기계	claude-opus	위층.
+201063:opt:5	d9206afab99e	기계	claude-opus	아래층.
+201064:opt:1	838f6e1b95a9	기계	claude-opus	우리는 끝장이다!
+201065:opt:1	1e6be55b4562	기계	claude-opus	저 이상한 사람은 누구지?
+201066:opt:1	c7c93605ec69	기계	claude-opus	그의 뒤에 있는 방의 유물을 가져간다. §R악명 0.5 증가§W
+201066:opt:2	8d8e36bb33a0	기계	claude-opus	이곳을 출입 제한 고고학 구역으로 지정한다. §R악명 0.25 증가§W
+201066:opt:3	45bb8e2c61c6	기계	claude-opus	이곳은 당신과 당신의 민족의 것이라고 결정했다. §G악명 1 감소§W
+201067:opt:1	120f737eab4e	기계	claude-opus	우리나라에 위대한 날이다.
+201068:opt:1	aacdc733ac2d	기계	claude-opus	고고학에 위대한 날이다.
+201069:opt:1	909f1655c7e4	기계	claude-opus	인류에게 위대한 날이다.

@@ -1,3 +1,85 @@
 key	hash	status	source	ko
 62018:prov:1	fd53514ca04a	기계	claude-opus	카르바할
 62018:prov:2	77f2fe0bc506	기계	claude-opus	카르데나스
+4206978:opt:1	187a7714dd2a	기계	reuse	우리가 할 수 있는 일은 없다.
+4207018:opt:1	5331306226c6	기계	reuse	만세!
+4207059:opt:1	5331306226c6	기계	reuse	만세!
+4207065:opt:1	2d72c4c01930	기계	reuse	그들이 원하는 것이 전쟁이라면...
+42070712:opt:1	7a97934e1322	기계	reuse	완벽해!
+4207076:opt:1	bc6370e98ae6	기계	reuse	완벽하다.
+4207097:opt:1	7a97934e1322	기계	reuse	완벽해!
+4206978:title:1	eb3e1f5940d9	기계	claude-opus	$YEAR$년 쌀 폭동
+4206987:title:1	38636683b50f	기계	claude-opus	바르샤바 학살
+4207008:title:1	807c385c6303	기계	claude-opus	명칭 변경
+4207008:opt:1	0df4ef46d2e9	기계	claude-opus	12개월마다 명칭 변경 (기본)
+4207008:opt:2	cc4bc1b8a169	기계	claude-opus	6개월마다 명칭 변경
+4207008:opt:3	3762b0711486	기계	claude-opus	4개월마다 명칭 변경
+4207008:opt:4	bb06770b77fa	기계	claude-opus	2개월마다 명칭 변경
+4207008:opt:5	9232fc211893	기계	claude-opus	30일마다 명칭 변경
+4207018:title:1	0add6b8c3d4d	기계	claude-opus	식민화를 위한 더 많은 땅
+4207019:title:1	7053f5510a13	기계	claude-opus	미에르 원정대
+4207020:title:1	7053f5510a13	기계	claude-opus	미에르 원정대
+4207019:opt:1	94c88baa0b6e	기계	claude-opus	원정대를 보낸다.
+4207019:opt:2	d4722e1b5bd8	기계	claude-opus	신경 쓸 것 없다.
+4207020:opt:1	25865dd916ad	기계	claude-opus	그들을 격퇴하라!
+4207020:opt:2	9cc39d5e15af	기계	claude-opus	이것은 전쟁이다!
+4207055:title:1	db032579e44c	기계	claude-opus	텍사스, 오 텍사스...
+4207055:opt:1	ac1dc90244d5	기계	claude-opus	이랴, 카우보이!
+4207057:title:1	1b981357ce46	기계	claude-opus	유해의 귀환?
+4207057:opt:1	c569e6b373db	기계	claude-opus	황제는 프랑스에서 잠들어야 한다.
+4207057:opt:2	2dc67eb68d11	기계	claude-opus	이 문제는 더 이상 추진하지 말자.
+4207058:title:1	97ac1b5940b2	기계	claude-opus	나폴레옹의 송환
+4207059:title:1	97ac1b5940b2	기계	claude-opus	나폴레옹의 송환
+4207058:opt:1	b73c0bdb040f	기계	claude-opus	그를 프랑스로 돌려보낸다.
+4207058:opt:2	dd3cbfaafc69	기계	claude-opus	그는 세인트헬레나에 남을 것이다.
+4207060:title:1	55258cd4311e	기계	claude-opus	영국의 거절
+4207078:title:1	55258cd4311e	기계	claude-opus	영국의 거절
+4207060:opt:1	125b15f66c8e	기계	claude-opus	불충한 앨비언 같으니.
+4207064:title:1	35fcd92281c9	기계	claude-opus	튀니스의 따귀
+4207064:opt:1	4fb0dc99ad42	기계	claude-opus	마지못해 튀니스에 대한 프랑스의 지배를 받아들일 수밖에 없다.
+4207064:opt:2	f7dd59f288ea	기계	claude-opus	튀니스는 마땅히 이탈리아의 것이다! 프랑스에 최후통첩을 보내라! §R악명 3 증가§W
+4207065:title:1	bf0568950ccb	기계	claude-opus	이탈리아의 최후통첩
+4207065:opt:2	5247a9dd5758	기계	claude-opus	튀니지는 이탈리아와 전쟁을 벌일 만한 가치가 없다.
+4207066:title:1	29a501235bfe	기계	claude-opus	바나나 학살
+4207066:opt:1	4c981d1b9152	기계	claude-opus	모든 것은 바나나를 위하여...
+4207070:title:1	032941e30d0e	기계	claude-opus	북부 알타 캘리포니아 매입
+4207070:opt:1	46f78455152d	기계	claude-opus	제안을 수락한다.
+4207070:opt:2	be24305b11b5	기계	claude-opus	제안을 거절한다.
+42070712:title:1	710a4b63749e	기계	claude-opus	멕시코의 수락
+4207072:title:1	3c2098137e6f	기계	claude-opus	멕시코의 거절
+4207072:opt:1	d2085e79fada	기계	claude-opus	시도는 해 봤다.
+4207073:title:1	b884b888abaa	기계	claude-opus	1837-38년 캐나다 반란
+4207074:title:1	8e97a7e47617	기계	claude-opus	캐롤라인 사건
+4207075:title:1	8e97a7e47617	기계	claude-opus	캐롤라인 사건
+4207074:opt:1	27fb94a874f7	기계	claude-opus	입 다물고 그들을 건드리지 마라.
+4207074:opt:2	a8968748a610	기계	claude-opus	배상을 요구하라.
+4207074:opt:3	90a1f188f179	기계	claude-opus	어퍼캐나다를 점령하라! §R악명 5 증가§W
+4207078:opt:3	90a1f188f179	기계	claude-opus	어퍼캐나다를 점령하라! §R악명 5 증가§W
+4207075:opt:1	d9607eba50a1	기계	claude-opus	배상금을 지불하는 것이 공정하다.
+4207075:opt:2	6bcd5b827b70	기계	claude-opus	헛소리! 우리는 미국에 빚진 것이 없다.
+4207076:title:1	eeec06277598	기계	claude-opus	영국의 배상
+4207078:opt:1	d15de74eef83	기계	claude-opus	전쟁을 무릅쓰지 마라.
+4207078:opt:2	32f4312575f9	기계	claude-opus	그렇다면 우리가 직접 빼앗을 수밖에!
+4207079:title:1	00978b7f52a8	기계	claude-opus	미국이 물러서다
+4207079:opt:1	53820ac61ee4	기계	claude-opus	그들에게 배짱이 없을 줄 알았다.
+4207081:title:1	4c45f837b13a	기계	claude-opus	미국과의 전쟁
+4207080:title:1	4c45f837b13a	기계	claude-opus	미국과의 전쟁
+4207081:opt:1	03b9fe115fa4	기계	claude-opus	자존심을 둘러싼 무의미한 분쟁이지, 안 그래?
+4207080:opt:1	eb441dd3827a	기계	claude-opus	가져가고 싶으면 와서 가져가라고 해!
+4207082:title:1	b56be73200f5	기계	claude-opus	$FROMCOUNTRY$ 항복
+4207082:opt:1	d0c59c5fee41	기계	claude-opus	GG!
+4207082:opt:2	26039bc05b47	기계	claude-opus	그들의 항복을 받아들이지 않는다.
+4207097:title:1	c95527ae7bf1	기계	claude-opus	리오그란데가 라레도를 할양하다!
+4207098:title:1	6689b87f1f84	기계	claude-opus	리오그란데의 거절!
+4207098:opt:1	5a7f46902b2c	기계	claude-opus	그렇다면 칼로 결판을 내겠다.
+4207098:opt:2	dd9d74b99ef8	기계	claude-opus	라레도를 포기해야 한다.
+62025:title:1	961921be6457	기계	claude-opus	미국인들이 라레도를 요구합니다!
+62025:opt:1	4042b2725a92	기계	claude-opus	다른 선택지가 없다.
+62025:opt:2	1d7f0e4b7611	기계	claude-opus	라레도는 우리 것이다!
+62018:title:1	9029fd53b33e	기계	claude-opus	리오그란데 정체성
+62018:opt:1	8df36b1d6b96	기계	claude-opus	우리는 세월의 시험을 견뎌낼 것이다.
+62011:title:1	e68fd87ab88d	기계	claude-opus	텍사스의 원조!
+62011:opt:1	0bf9900f7b13	기계	claude-opus	테하노들은 우리의 형제자매다!
+62017:title:1	58a4066a2583	기계	claude-opus	라레도 분쟁의 해결
+62017:opt:1	0fd4ca65684c	기계	claude-opus	라레도는 리오그란데에 남겠지만, 텍사스에 보상할 용의는 있다.
+62017:opt:2	0d9e6e63ef97	기계	claude-opus	텍사스인들이 라레도를 원한다면 값을 치러야 할 것이다.

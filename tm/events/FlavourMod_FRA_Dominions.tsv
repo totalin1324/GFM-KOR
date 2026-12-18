@@ -1,0 +1,24 @@
+key	hash	status	source	ko
+99862:opt:1	d64c2846fa57	기계	reuse	이런.
+99856:title:1	31bbda4bf9ab	기계	claude-opus	수리남에 관한 프랑스-네덜란드 위원회
+99856:opt:1	e8df2ca681c6	기계	claude-opus	분명 오래갈 것이다.
+99857:title:1	3ab114b0a607	기계	claude-opus	프랑스가 타파나호니의 영유권을 주장하다
+99857:opt:1	717bd7daf253	기계	claude-opus	중재를 제안한다.
+99857:opt:2	b142a8960482	기계	claude-opus	프랑스의 요구를 수락한다.
+99858:title:1	ceaad8a6264e	기계	claude-opus	네덜란드가 중재를 제안하다
+99858:opt:1	dd3c2175c348	기계	claude-opus	타파나호니의 운명은 러시아가 결정하게 하자.
+99858:opt:2	329446bfd60a	기계	claude-opus	정당한 프랑스 땅을 외세가 중재하게 둘 수는 없다.
+998581:title:1	1e20c0fe2aa2	기계	claude-opus	네덜란드가 타파나호니를 할양하다
+998581:opt:1	caf5f5677e1d	기계	claude-opus	현명한 선택이다.
+998591:title:1	8a432ca614a8	기계	claude-opus	타파나호니 문제
+99860:title:1	8a432ca614a8	기계	claude-opus	타파나호니 문제
+99861:title:1	8a432ca614a8	기계	claude-opus	타파나호니 문제
+998591:opt:1	e5d3815150e9	기계	claude-opus	타파나호니를 프랑스에 넘긴다
+998591:opt:2	053b9acbfe35	기계	claude-opus	타파나호니를 네덜란드에 넘긴다
+99860:opt:1	a250ae11b857	기계	claude-opus	유감이지만 받아들일 수밖에 없다.
+99861:opt:1	a250ae11b857	기계	claude-opus	유감이지만 받아들일 수밖에 없다.
+99860:opt:2	e789ecdab590	기계	claude-opus	용납할 수 없다! 타파나호니는 수리남의 땅이다! §R악명 0.2 증가§!
+99861:opt:2	0c9d4c819b17	기계	claude-opus	용납할 수 없다! 타파나호니는 기아나의 땅이다! §R악명 0.2 증가§!
+99862:title:1	8772c9518e9e	기계	claude-opus	프랑스가 거부하다
+99863:title:1	4645e00f73b6	기계	claude-opus	네덜란드가 거부하다
+99863:opt:1	189b1fb2a436	기계	claude-opus	그들이 원하는 것이 전쟁이라면...

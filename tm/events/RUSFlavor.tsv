@@ -18,3 +18,54 @@ key	hash	status	source	ko
 32536:prov:10	9adafc87e7ab	기계	claude-opus	사리카미시호
 32536:state:1	70ded149df89	기계	claude-opus	세미레치예
 84205831:prov:1	7f71148e3486	기계	claude-opus	알렉산드로폴
+4207061:title:1	67cfc66ef57e	기계	claude-opus	콜레라 폭동
+4207061:opt:1	45c6479ef11b	기계	claude-opus	여러분, 제발! 사회적 거리두기라는 게 있단 말이다!
+32521:opt:1	1c3d52934353	기계	claude-opus	흥! 돌려보내라!
+800806:title:1	49b577466ce3	기계	claude-opus	젤토로시야 문제
+800806:opt:1	9fae1c161808	기계	claude-opus	이건 러시아에 좋은 일일 수밖에 없다! §G악명 2.5 감소§W
+800806:opt:2	8b25d33ca36a	기계	claude-opus	그런 일에 시간 낭비하지 마라! 만주를 통합하라!
+743340:opt:1	7d32cdbb4e15	기계	claude-opus	흥! 천한 농민들이 우리 정치에 끼어든다고?!
+743341:opt:1	2ccc3439834a	기계	claude-opus	맙소사! 이게 차르의 안위에 무슨 의미란 말인가?
+743342:opt:1	34b0daab02fe	기계	claude-opus	폴란드는 우리가 적합하다고 여기는 대로 통치할 것이다!
+743343:opt:1	23173e457493	기계	claude-opus	민중이 뜻을 밝혔다. 우리는 행동할 것이다.
+743343:opt:2	fe4aedc51bfb	기계	claude-opus	차르의 통치는 절대적인 것으로 남을 것이다.
+743344:opt:1	e57058e8eb81	기계	claude-opus	시 정부를 대피시키고 이 배은망덕한 자들을 짓밟아라!
+743345:opt:1	910963590bd5	기계	claude-opus	이 재앙은 날이 갈수록 심해지고 있다!
+743346:opt:1	0d94c142936c	기계	claude-opus	왜... 내가 떨고 있는 거지?
+743347:opt:1	5c17e151d980	기계	claude-opus	*꿀꺽*
+743348:opt:1	1e919dea3e0b	기계	claude-opus	귀엽군, 마을 하나가 분리 독립이라니.
+743349:opt:1	fdafead2533e	기계	claude-opus	혁명을 잿더미로 만들어라.
+743350:title:1	0118ec6f529f	기계	claude-opus	소치 공화국
+743350:opt:1	34c2481bc289	기계	claude-opus	그들에게 자비는 없을 것이다.
+743351:opt:1	2a4d0af98b17	기계	claude-opus	무기를 들어라... 부디 올해는 이번이 마지막이길.
+7433532:opt:1	57e3a2559467	기계	claude-opus	그 반란선은 대체 어디로 간 것인가?
+7433533:opt:1	bc759a41d848	기계	claude-opus	수병들은 이곳에서 민간인으로 머물러도 좋다.
+7433533:opt:2	a70c688c774b	기계	claude-opus	뭐, 우리 해군 전력이 늘어나는 셈이지!
+7433533:opt:3	fe1dbadde8e0	기계	claude-opus	수병들은 러시아로 돌아가 죗값을 치를 것이다.
+7433534:opt:1	92ea5637fb52	기계	claude-opus	배 한 척을 쫓을 시간은 없다.
+7433534:opt:2	d4ee64044e1f	기계	claude-opus	무력을 써서라도 그 수병들을 돌려받을 것이다.
+7433535:opt:1	e3cc74481552	기계	claude-opus	현명한 선택이다.
+7433537:opt:1	3608f4d117c9	기계	claude-opus	더 무슨 말이 필요하겠는가? 혼란이 이 나라를 집어삼키고 있다.
+84205828:title:1	aa5342b97900	기계	claude-opus	알렉산드르 2세 암살
+84205828:opt:1	0b486343cba6	기계	claude-opus	우리의 차르가!
+84205829:title:1	1aa475a3e45c	기계	claude-opus	극동에 정착하는 우크라이나인들
+84205829:opt:1	bd846adf3430	기계	claude-opus	훌륭하다
+84205831:opt:1	33255c7d8122	기계	claude-opus	니콜라이 차르와 알렉산드라 황후께 영광을!
+29885055:title:1	2964251649eb	기계	claude-opus	바그라트 왕을 따르겠습니까?
+29885055:desc:1	73dc2197b493	기계	claude-opus	카르틀리-카헤티로 플레이하시겠습니까? (시작 이벤트를 모두 클릭해 넘겼는지 확인하십시오)
+29885055:opt:1	500be0e6c87e	기계	claude-opus	예. §B카르틀리-카헤티로 플레이§W
+29885055:opt:2	b8b9f1367ad6	기계	claude-opus	아니오.
+29885056:title:1	5f54175aae8f	기계	claude-opus	보상금 폐지
+29885056:desc:1	f942d15c8cff	기계	claude-opus	우리는 더 이상 군주국이 아니므로 바토니시빌리 보상금이 폐지되었습니다.
+29885056:opt:1	49f9fb166fa4	기계	claude-opus	가난한 이들이 안도의 한숨을 쉰다.
+84205832:title:1	af5fc93bdac5	기계	claude-opus	캅카스 나메스트니크를 폐지하겠습니까?
+84205832:opt:1	df3f56d97cdb	기계	claude-opus	나메스트니크에 대한 통제를 강화하라!
+84205832:opt:2	45540430489b	기계	claude-opus	총독은 잘하고 있다. 그에게 더 많은 자치권을 주어라!
+800805:title:1	6e0c068bc252	기계	claude-opus	백파, 적파, 그리고 비엘로폴스키
+800805:opt:1	f2f431e95f41	기계	claude-opus	자치에 관한 모든 협상을 지연시키고 비엘로폴스키가 폴란드 사회를 안정시키게 하라.
+800805:opt:2	aa059c1af75c	기계	claude-opus	폴란드를 1815년의 지위로 회복시키면 그들을 달랠 수 있을 것이다. §G악명 2.5 감소§W
+800805:opt:3	81971bb8f8ed	기계	claude-opus	차르께서 슐라흐타의 기대에 부응하실 것이다! §G악명 7.5 감소§W
+801040:title:1	074e6ff4b4aa	기계	claude-opus	남부 카자크 군단 연합
+801040:opt:1	daf5308a3560	기계	claude-opus	차르께서 연합을 후원하실 것이다! §G악명 2 감소§W
+801040:opt:2	cab7187008d9	기계	claude-opus	그들은 자치권을 누리며 대담해졌다. §R악명 2 증가, 카자크에 선전포고!§W
+801075:opt:1	336914bb7930	기계	claude-opus	그들을 사냥하라! 마을을 불태워라! 그들의 생활 방식을 끝장내라! §R악명 2 증가

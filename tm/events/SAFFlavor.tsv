@@ -3,3 +3,18 @@ key	hash	status	source	ko
 6022:prov:1	a112d83a21ce	기계	claude-opus	자우트판스베르흐
 6022:prov:2	a112d83a21ce	기계	claude-opus	자우트판스베르흐
 6022:prov:3	a112d83a21ce	기계	claude-opus	자우트판스베르흐
+456343745:opt:1	91bb266617e2	기계	reuse	좋아!
+120000:opt:1	2468fac80527	기계	reuse	무기를 들어라!
+6013:opt:1	27f558112c5f	기계	claude-opus	흐리카스타트
+6022:opt:1	b615c725b436	기계	claude-opus	드라켄스버그 너머의 땅을 자우트판스버그에 할양한다.
+6022:opt:2	7a6b309ca944	기계	claude-opus	자우트판스버그를 위하여! §B자우트판스버그로 플레이§W
+456343745:opt:2	7a6b309ca944	기계	claude-opus	자우트판스버그를 위하여! §B자우트판스버그로 플레이§W
+6022:opt:3	a9e7a56270de	기계	claude-opus	우리의 심장부에서 이런 일이 일어나게 둘 수는 없다. §R자우트판스버그에 선전포고§W
+995444:title:1	caae6cfbb4fb	기계	claude-opus	식민지 병합
+995444:desc:1	f0b3b2f6a6a3	기계	claude-opus	우리의 아프리카 괴뢰국을 통제하기가 다소 어려워지고 있습니다. 그러나 다소 공격적인 협상을 통해 여전히 상황을 반전시킬 수 있습니다.
+995444:opt:1	cd2ec865d44c	기계	claude-opus	협상을 시작하라. §R악명 4 증가§W
+995444:opt:2	d7fe66e04d98	기계	claude-opus	하고 싶은 대로 하게 둬라. 그들은 괜찮다.
+120000:title:1	67db749e33d5	기계	claude-opus	남아프리카와의 전쟁
+120000:desc:1	e271b76c946d	기계	claude-opus	남아프리카-코사 전쟁을 시작하기 위한 설정 이벤트입니다.
+801044:title:1	81514a13976f	기계	claude-opus	스웰렌담과 흐라프레이넷 100주년
+801044:opt:1	5b2718f9d5d3	기계	claude-opus	폭군들의 뜻에 맞서 온 100년이다! 앞으로의 100년을 위하여 건배!

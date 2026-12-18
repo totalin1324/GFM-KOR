@@ -1,0 +1,25 @@
+key	hash	status	source	ko
+167010:title:1	4f42d1d5123c	기계	claude-opus	레바논산 분쟁과 다마스쿠스 학살
+167010:opt:1	9713439e1f28	기계	claude-opus	유럽인들이 이걸 좋아하지 않을 텐데...
+167020:title:1	8ac11480c0c1	기계	claude-opus	레바논산과 다마스쿠스에 대한 프랑스의 개입?
+801098:title:1	57b11ed813aa	기계	claude-opus	베이올루 의정서
+801098:opt:1	49057ca199c6	기계	claude-opus	아흐메트 파샤를 처형하고 기본 규약을 수용한다
+801098:opt:2	e74d970627d4	기계	claude-opus	아흐메트 파샤와 드루즈 지도자들의 행동을 지지한다 §R악명 3.5 증가§W
+801099:title:1	35c6c3e8e4c2	기계	claude-opus	성공적인 인도주의 원정대
+801099:opt:1	d761437a1114	기계	claude-opus	이제 마론파는 안전하다! §G악명 2 감소§W
+801100:title:1	b69ee343a5a7	기계	claude-opus	오스만이 드루즈의 만행을 지지하다
+801100:opt:1	404eab00bb5c	기계	claude-opus	그 지역을 점령하라! 그들은 이를 후회하게 될 것이다! §R오스만에 선전포고§W
+801100:opt:2	ec5763a4d8cf	기계	claude-opus	그냥 오스만이 원하는 대로 하게 두자.
+801101:title:1	1d598251a778	기계	claude-opus	프랑스의 레바논산 점령
+801101:opt:1	566ab500ed7b	기계	claude-opus	이건 전쟁이다! §R프랑스가 선전포고§W
+801102:title:1	64191f0c5674	기계	claude-opus	시하브 왕조의 복위
+801102:opt:1	8395474e0866	기계	claude-opus	자치는 신선한 공기처럼 찾아오는구나...
+801103:title:1	5b47dd7933ee	기계	claude-opus	시하브 공국
+801103:opt:1	d34dbb9e5786	기계	claude-opus	이건 1842년 이전의 체제보다도 못하다...
+801104:title:1	1de61715deed	기계	claude-opus	성공적인 인도주의 원정대 - 시하브 공국
+801104:opt:1	d7267a3d792e	기계	claude-opus	이제 마론파는 안전하다... §G악명 2 감소§W
+801104:opt:2	0a0557443a8a	기계	claude-opus	아마도 레바논에서의 삶이 내 운명인가 보다... §B레바논으로 플레이§W
+801105:title:1	7cec14147aa5	기계	claude-opus	프랑스 원정대의 패배
+801106:title:1	7cec14147aa5	기계	claude-opus	프랑스 원정대의 패배
+801105:opt:1	8ed79a10b143	기계	claude-opus	프랑스인들은 우리 일에 간섭하지 말아야 한다는 걸 알게 될 것이다...
+801106:opt:1	25a0ebad613f	기계	claude-opus	이 얼마나 굴욕적인 패배인가...

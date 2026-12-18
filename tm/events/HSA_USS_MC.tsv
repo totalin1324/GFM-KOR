@@ -1,0 +1,33 @@
+key	hash	status	source	ko
+4206973:title:1	ad9833f0affb	기계	claude-opus	중앙 아메리카의 수도를 어디로 할 것인가?
+4206973:desc:1	17e8e6cf31fe	기계	claude-opus	다음 중 어느 곳을 우리의 수도로 삼아야 하겠습니까?
+42069751:desc:1	17e8e6cf31fe	기계	claude-opus	다음 중 어느 곳을 우리의 수도로 삼아야 하겠습니까?
+4206974:desc:1	17e8e6cf31fe	기계	claude-opus	다음 중 어느 곳을 우리의 수도로 삼아야 하겠습니까?
+4206972:desc:1	17e8e6cf31fe	기계	claude-opus	다음 중 어느 곳을 우리의 수도로 삼아야 하겠습니까?
+4206975:desc:1	17e8e6cf31fe	기계	claude-opus	다음 중 어느 곳을 우리의 수도로 삼아야 하겠습니까?
+4206973:opt:1	1afd6649dd4c	기계	claude-opus	수도는 멕시코시티로 한다!
+4206973:opt:2	88e092cfb47c	기계	claude-opus	수도는 파나마시티로 한다!
+4206973:opt:3	e1107c0049e3	기계	claude-opus	수도는 산호세로 한다!
+4206973:opt:4	58cf464d15ae	기계	claude-opus	수도는 코마야과로 한다!
+4206973:opt:5	56bee9d5e4ea	기계	claude-opus	수도는 마나과로 한다!
+4206973:opt:6	54b114c4225e	기계	claude-opus	수도는 산살바도르로 한다!
+4206973:opt:7	07eb2da67862	기계	claude-opus	수도는 과테말라시티로 한다!
+42069751:title:1	f73a925baad0	기계	claude-opus	카리브의 수도를 어디로 할 것인가?
+42069751:opt:1	89fa10e9cebc	기계	claude-opus	수도는 아바나로 한다!
+42069751:opt:2	ea4ce4b04fb4	기계	claude-opus	수도는 산토도밍고로 한다!
+42069751:opt:3	f707a24d87a7	기계	claude-opus	수도는 산후안으로 한다!
+4206974:title:1	66a281306fa4	기계	claude-opus	남미 남부의 수도를 어디로 할 것인가?
+4206974:opt:1	3ab8889e96ba	기계	claude-opus	수도는 몬테비데오로 한다!
+4206974:opt:2	2edd0916f773	기계	claude-opus	수도는 아순시온으로 한다!
+4206974:opt:3	743584e67f71	기계	claude-opus	수도는 부에노스아이레스로 한다!
+4206972:title:1	ba433eb9ece1	기계	claude-opus	북 안데스의 수도를 어디로 할 것인가?
+4206972:opt:1	57388519a72f	기계	claude-opus	수도는 키토로 한다!
+4206972:opt:2	d02621d5e12f	기계	claude-opus	수도는 카라카스로 한다!
+4206972:opt:3	7ad1efead5a0	기계	claude-opus	수도는 보고타로 한다!
+4206975:title:1	99fd49758326	기계	claude-opus	남 안데스의 수도를 어디로 할 것인가?
+4206975:opt:1	6ec286ab8de0	기계	claude-opus	수도는 산타크루스로 한다!
+4206975:opt:2	c302617560dc	기계	claude-opus	수도는 산티아고로 한다!
+4206975:opt:3	eadd0905ee9d	기계	claude-opus	수도는 리마로 한다!
+1900885:title:1	244b1b4dba9c	기계	claude-opus	브라질 연회
+1900885:opt:1	1688f401a180	기계	claude-opus	협상을 거부한다.
+1900885:opt:2	71ab585c52f1	기계	claude-opus	요구를 수락한다.

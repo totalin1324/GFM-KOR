@@ -1,0 +1,10 @@
+key	hash	status	source	ko
+5582701:opt:1	0729c635ba0a	기계	reuse	확인.
+9705979:title:1	1a69353770b8	기계	claude-opus	평화적 합병
+9705979:opt:1	ad54aeeefb8e	기계	claude-opus	외교적 합병을 시작하라!
+9705979:opt:2	0bf6d51c7142	기계	claude-opus	지금은 때가 아니다.
+9705979:opt:3	c303147cedb9	기계	claude-opus	이 선택지를 비활성화한다.
+5582701:title:1	61f50758a4e4	기계	claude-opus	종주국에 의한 합병
+9972733:title:1	958665531cd3	기계	claude-opus	$FROMCOUNTRY$의 영토를 빼앗을 것인가?
+9972733:opt:1	6a461637eb7b	기계	claude-opus	현 상태를 유지하자.
+9972733:opt:2	fa208f6f67d7	기계	claude-opus	우리의 정당한 영토는 반환되어야 한다. §R악명 3.5 증가§W

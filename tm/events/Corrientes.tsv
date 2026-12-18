@@ -1,0 +1,18 @@
+key	hash	status	source	ko
+97134:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+97135:opt:1	912bd312e18b	기계	reuse	젠장...
+4661019:title:1	6c60c3d5d71a	기계	claude-opus	엔트레리오스 점령
+4661019:opt:1	0ce3a2ff30ef	기계	claude-opus	승리를 향해 전진하라!
+4661020:title:1	e32cff50280a	기계	claude-opus	코리엔테스의 승리
+4661020:opt:1	d6feb7dacc76	기계	claude-opus	아르헨티나에 새로운 번영의 시대가 열렸다.
+97133:title:1	ca097f253776	기계	claude-opus	코리엔테스와의 동맹?
+97133:desc:1	2fb73e80f293	기계	claude-opus	후안 마누엘 데 로사스 정권에 맞서 곧 반란을 일으킬 계획인 아르헨티나 코리엔테스주의 주지사가 우리에게 동맹을 제안했습니다.
+97133:opt:1	42872f154ec0	기계	claude-opus	제안을 수락한다.
+97133:opt:2	da5c45940a01	기계	claude-opus	더 이상 동맹은 필요 없다.
+97134:title:1	bce44895abe9	기계	claude-opus	히우그란지두술이 동의하다!
+97134:desc:1	7726e95c42ae	기계	claude-opus	파하푸스가 우리와 비밀리에 동맹 및 상호 원조 조약을 체결하는 데 동의했습니다. 이로써 우리의 관계와 교역이 크게 개선될 것입니다.
+97135:title:1	93e936b12190	기계	claude-opus	히우그란지두술이 거절하다
+97135:desc:1	890000a42e77	기계	claude-opus	파하푸스가 우리와의 동맹 및 상호 원조 조약 체결을 거부했습니다!
+97136:title:1	b936bb6701f9	기계	claude-opus	파하푸스의 패배
+97136:desc:1	d5250a4bf51e	기계	claude-opus	히우그란지두술의 반란이 진압된 후, 많은 반군이 담배와 종이, 의복을 가지고 우루과이강 건너편으로 이주했습니다.
+97136:opt:1	218acfdf03da	기계	claude-opus	그들은 용감하게 싸웠다.

@@ -1,2 +1,9 @@
 key	hash	status	source	ko
 47096:prov:1	8ede75702b54	기계	claude-opus	산에우헤니오
+47095:opt:1	304d5a176cba	기계	reuse	조약을 비준한다.
+47096:opt:1	5331306226c6	기계	reuse	만세!
+47095:title:1	6420d2c017a1	기계	claude-opus	$YEAR$년 브라질-우루과이 국경 조약
+47095:opt:2	231cc02d90d7	기계	claude-opus	절대 안 된다! 우루과이 만세! §R악명 0.5 증가§!
+47096:title:1	f1c50ddf5957	기계	claude-opus	$FROMCOUNTRY$, 우리의 제안을 수락
+47097:title:1	e64a73f5892e	기계	claude-opus	우루과이, 우리의 제안을 거부
+47097:opt:1	fb4263456a5b	기계	claude-opus	그렇다면 반역이로군.

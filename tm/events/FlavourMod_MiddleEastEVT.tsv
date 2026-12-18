@@ -1,0 +1,17 @@
+key	hash	status	source	ko
+4778799:title:1	9a79d6f5e0c7	기계	claude-opus	에르주룸 조약 거부
+4778800:title:1	9a79d6f5e0c7	기계	claude-opus	에르주룸 조약 거부
+4778799:desc:1	c3d1730835f3	기계	claude-opus	오스만 제국이 우리의 국경을 공식화하기 위해 영국과 러시아가 제안한 조약에 서명하기를 거부했습니다. 이는 전쟁으로 이어질 가능성이 높습니다...
+4778799:opt:1	5cde9253a423	기계	claude-opus	불길한 징조다.
+4778800:opt:1	5cde9253a423	기계	claude-opus	불길한 징조다.
+4778800:desc:1	c6b4209eb2ed	기계	claude-opus	페르시아가 우리의 국경을 공식화하기 위해 영국과 러시아가 제안한 조약에 서명하기를 거부했습니다. 이는 전쟁으로 이어질 가능성이 높습니다...
+999456:title:1	d51f45250711	기계	claude-opus	다우드 파샤의 요구
+999456:desc:1	32d0e4d98438	기계	claude-opus	알리 파샤가 우리를 물리쳐 레반트를 잃게 되자, 이라크 사람들이 독립을 쟁취하기 위해 다우드 파샤를 중심으로 결집하고 있습니다.
+999456:opt:1	d57565638ade	기계	claude-opus	총구 앞에서 협상하지는 않겠다.
+999456:opt:2	1601eed2863e	기계	claude-opus	그들에게 독립을 허락하라.
+999457:title:1	80a8d3d0ce77	기계	claude-opus	다우드 파샤의 승리
+999457:desc:1	2cc813b0d2fc	기계	claude-opus	이라크 사람들이 우리를 물리쳤고, 우리는 그들의 주에 대한 영유권을 잃었습니다.
+999457:opt:1	f8d14f067301	기계	claude-opus	끝났다. 우리의 이라크 통치는 막을 내렸다.
+800907:title:1	61104f0602cf	기계	claude-opus	비공식 보호령
+800907:opt:1	80e28054b12b	기계	claude-opus	현재의 관계로 충분하다.
+800907:opt:2	0010ff81184c	기계	claude-opus	더 깊은 관계가 필요하다.

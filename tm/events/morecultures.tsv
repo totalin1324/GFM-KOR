@@ -144,3 +144,74 @@ key	hash	status	source	ko
 232000000:prov:143	f2e7c59c7e79	기계	claude-opus	베르너호
 232000000:prov:144	79e302c6118d	기계	claude-opus	사우바도르호
 31502007:prov:1	d726887ad8b3	기계	claude-opus	드빈스크
+123934:title:1	63717e898ec5	기계	reuse	과테말라 총독령
+123934:opt:1	3a7af4d2e1e4	기계	reuse	재설치한다.
+123934:opt:2	7d64dde5abaf	기계	reuse	부왕령의 중앙 집권을 유지한다.
+123942:title:1	10ea70b58b36	기계	reuse	베네수엘라 총독령
+123942:opt:1	fe4d97fa1724	기계	reuse	젠장.
+72757:title:1	a2b0dbc709e1	기계	reuse	사르데냐의 국경 실수
+31750:opt:1	d64c2846fa57	기계	reuse	이런.
+621:opt:1	7d6b194ff0fa	기계	reuse	물론이지!
+18482116:title:1	a8140f08e397	기계	reuse	중국인 이주
+4207101:title:1	92ed780c88e8	기계	claude-opus	루이지애나 준주
+4207101:desc:1	6272be7c1dce	기계	claude-opus	미국을 물리친 뒤 루이지애나 준주는 이제 우리의 통제하에 있습니다. 이 땅을 어떻게 해야 하겠습니까?
+4207101:opt:1	f50b49b80c70	기계	claude-opus	직접 통치해야 한다.
+4207101:opt:2	d35029ee3c36	기계	claude-opus	완충국을 세워야 한다.
+123934:desc:1	fd5ebe645965	기계	claude-opus	1542년에 설치된 과테말라 총독령은 밀림 양편을 통치하는 어려움을 피하기 위해 누에바에스파냐로부터 자치권을 부여받았습니다. 이를 재건하시겠습니까?
+18531887:opt:1	47aaa802eca5	기계	claude-opus	비백인의 투표권을 박탈하라!
+18531887:opt:2	dff8c5eb3f14	기계	claude-opus	케이프 제한 선거권을 지킬 것이다!
+718171:title:1	04b3b52f94ea	기계	claude-opus	수도 문제
+718171:desc:1	0b2398629aab	기계	claude-opus	수도를 어디로 옮겨야 하겠습니까?
+718171:opt:1	70eb0f8fb476	기계	claude-opus	옛 포르투갈의 대도시 리스본에 그대로 둔다!
+718171:opt:2	65dca6bb6f82	기계	claude-opus	포르투갈 북부의 유서 깊고 이름난 도시 포르투로 옮긴다!
+718171:opt:3	169ad381f51c	기계	claude-opus	위대한 리우데자네이루로 옮긴다. 미래는 신세계에 있다!
+123942:desc:1	aeaa632c4614	기계	claude-opus	에스파냐가 베네수엘라 총독령에 자치권을 부여하기로 결정했습니다.
+18482243:title:1	20e1172c7b16	기계	claude-opus	오키나와인의 하와이 이민
+18482243:opt:1	a15672586bd4	기계	claude-opus	농장 노동자가 좀 더 있으면 좋겠군.
+18482257:title:1	4454edfebdee	기계	claude-opus	지나친 역할극, 이건 FF를 사용할 것
+18482257:opt:1	5b0fbe5a34f5	기계	claude-opus	다시는 이러지 마라...
+72757:opt:1	d40db5a106bc	기계	claude-opus	즉시 사과하라!
+72757:opt:2	3b1d745f2626	기계	claude-opus	사르데냐의 주장은 정당하다.
+123525:title:1	19d8bfb0602a	기계	claude-opus	나바호족의 긴 행군
+123525:desc:1	275037f2bfe2	기계	claude-opus	애리조나의 정착지를 자주 습격하던 나바호 약탈자들을 섬멸하기 위해 나바호족은 새 보호구역이 있는 뉴멕시코로 강제 행군을 당했다가 다시 되돌아오게 되었습니다. 이로 인해 수백 명이 목숨을 잃었고, 나바호족은 영원히 쇠약해졌습니다.
+123525:opt:1	28809beda518	기계	claude-opus	또 하나의 적을 무찔렀다.
+31750:title:1	2b60a8a40014	기계	claude-opus	카비테 반란
+18482113:title:1	97ec837f1201	기계	claude-opus	홍역 대유행
+18482113:opt:1	9d1ff6d52f38	기계	claude-opus	신이여, 하와이를 지켜 주소서.
+621:opt:2	208da7b4a231	기계	claude-opus	분쟁을 감당할 여유가 없다.
+18482116:opt:1	cc539686cfc3	기계	claude-opus	이민자라고? 경제에 아주 좋지!
+800855:title:1	3051ffd82548	기계	claude-opus	$COUNTRY$의 성장!
+800855:opt:1	e9cd1d4c3ed9	기계	claude-opus	더욱 완벽한 연방을 위하여!
+31501001:opt:1	a6910b1cc515	기계	claude-opus	발트해 연안 사람들은 스스로 통치할 수 있다
+31501001:opt:2	bed8b49d84a5	기계	claude-opus	독일인 귀족들이 계속 권력을 쥘 것이다
+31502001:opt:1	a5133c882ba1	기계	claude-opus	독일인들은 우리의 친구다!
+31502001:opt:2	aa0ad6a7bfa5	기계	claude-opus	독일인들은 믿을 수 없다...
+31502007:title:1	fb099b28d37d	기계	claude-opus	발트해 연안의 복종
+31502007:desc:1	25ad06688c07	기계	claude-opus	발트해 연안 지방들이 우리의 통합에 복종하였습니다.
+31502007:opt:1	2d28e78ca304	기계	claude-opus	그들의 충성을 환영한다.
+800843:title:1	b0d12a4f109b	기계	claude-opus	리가 매물로 나오다!
+800843:opt:1	685caa170b39	기계	claude-opus	이런 제안을 거절할 수는 없지 않겠나?
+800843:opt:2	3dfbf6fd5d9d	기계	claude-opus	우리는 절대 그런 식으로 동맹을 배신하지 않는다!
+800843:opt:3	a41c1d0c7002	기계	claude-opus	대신 그들에게 구호품을 보내자!
+800844:title:1	e2010080f5bf	기계	claude-opus	리가가 $FROMCOUNTRY$에 스스로를 매각하려 하다!
+800844:opt:1	c4a5e79de22c	기계	claude-opus	우리가 할 수 있는 일은 없다...
+800844:opt:2	52f1cc3595aa	기계	claude-opus	이런 일을 두고 볼 수는 없다!
+800847:title:1	3333e0ff60e6	기계	claude-opus	독일의 구제?
+800847:opt:1	a5a76bed91d4	기계	claude-opus	우리가 자치권을 유지할 수만 있다면...
+800847:opt:2	9d160fb486dc	기계	claude-opus	불명예를 당하느니 차라리 죽음을 택하겠다.
+800851:title:1	0398c8594056	기계	claude-opus	서방에서 온 이주민들
+800851:opt:1	32eb4db4d51b	기계	claude-opus	말썽만 일으키지 않는다면야...
+800852:title:1	37f5dc3a2f72	기계	claude-opus	메클렌부르크 귀족들이 발트해 연안에 정착하다
+800852:opt:1	5f07f40f772f	기계	claude-opus	어서 오게, 오랜 친구들이여!
+800853:title:1	27eecc94d792	기계	claude-opus	한자 동맹의 연결고리
+800853:opt:1	6914a22c399b	기계	claude-opus	좋았던 옛 시절을 떠올리는 것만큼 좋은 건 없지...
+800915:title:1	d890142445ae	기계	claude-opus	크림에서의 우리의 이익
+800915:opt:1	2d797168f9ce	기계	claude-opus	크림은 현 상태를 유지한다
+800915:opt:2	8d2e12d53062	기계	claude-opus	타타르인들에게 크림의 완전한 통제권을 넘겨라
+800915:opt:3	5d0ecf9a5148	기계	claude-opus	세바스토폴은 우리가 직접 통제한다
+800915:opt:4	c3cc23efd303	기계	claude-opus	크림은 우리가 직접 통제해야 한다
+4888700:opt:1	1c3c40016e36	기계	claude-opus	그들의 충성에 보답해야 한다. 자치를 허락하라! §G악명 2 감소§W
+4888700:opt:2	716d13b958ee	기계	claude-opus	그들의 충성에 보답해야 한다. 크림 칸국을 부활시켜라! §R악명 5 증가§W
+800962:title:1	2e80695021cf	기계	claude-opus	네 번째 러시아
+800962:opt:1	353a5519d6fa	기계	claude-opus	대러시아, 소러시아, 백러시아, 그리고 붉은 러시아가 모두 하나가 되었다!
+800962:opt:2	34f41f6594aa	기계	claude-opus	우리는 그들을 원하지 않는다...

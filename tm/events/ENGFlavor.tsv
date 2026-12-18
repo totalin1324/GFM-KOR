@@ -8,3 +8,51 @@ key	hash	status	source	ko
 113901:prov:7	0603e66348d6	기계	claude-opus	에어호
 113901:prov:8	437363389a7a	기계	claude-opus	프롬호
 113901:prov:9	737491380b67	기계	claude-opus	토렌스호
+21370002:opt:1	91bb266617e2	기계	reuse	좋아!
+4778721:opt:1	0a7e4d1489fc	기계	reuse	훌륭하다.
+3698009:title:1	901f0eabfd02	기계	claude-opus	프랑스령 알래스카
+21370001:title:1	d10fa7c52e3d	기계	claude-opus	연방이 트리니다드 토바고 매입을 원하다
+21370001:desc:1	4930f1067b8a	기계	claude-opus	오늘 폴란드 외교관들이 우리 정부를 찾아와, 한때 그들의 식민지였던 카리브해의 트리니다드 토바고 제도를 되찾기 위해 좋은 가격에 매입하겠다고 제안했습니다. 우리는 어떻게 답해야 하겠습니까?
+21370001:opt:1	f55fd8b34e89	기계	claude-opus	$FROMCOUNTRY$에 섬들을 매각하겠다.
+21370001:opt:2	7e04c045c6db	기계	claude-opus	섬들을 팔고 싶지 않다.
+21370002:title:1	e2319f8f02b5	기계	claude-opus	영국이 수락하다
+21370002:desc:1	407fb7739833	기계	claude-opus	영국이 트리니다드 토바고 제도를 매입하겠다는 우리의 제안을 수락했습니다!
+21370003:title:1	ea66e8a194a7	기계	claude-opus	영국이 우리의 제안을 거절했습니다...
+21370003:desc:1	2c12c6f9acd4	기계	claude-opus	영국 정부가 트리니다드 토바고를 매입하겠다는 우리의 제안을 거절했습니다.
+21370003:opt:1	cfea238215cc	기계	claude-opus	참으로 유감이군...
+21371001:title:1	380cc4da5233	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게서 감비아 매입을 원하다
+21371001:desc:1	0ebf243dd828	기계	claude-opus	$FROMCOUNTRY$ 외교관들이 감비아 식민지를 좋은 가격에 매입하겠다는 제안을 보내왔습니다. 이 식민지는 한때 그들의 것이었으며, 그들은 이를 사들이고자 합니다.
+21371001:opt:1	cdaf1009f3a3	기계	claude-opus	좋다, $FROMCOUNTRY$에 식민지를 매각하겠다.
+21371001:opt:2	f1edd8eb1085	기계	claude-opus	$FROMCOUNTRY$에 식민지를 팔고 싶지 않다.
+21371002:title:1	d3bd114f119d	기계	claude-opus	영국이 동의하다
+21371002:desc:1	f41dc5098f61	기계	claude-opus	영국 정부가 감비아 식민지를 매입하겠다는 우리의 제안을 수락했습니다!
+21371002:opt:1	44d1ae309fd3	기계	claude-opus	참 고맙군!
+21371003:title:1	26d1e057fea3	기계	claude-opus	영국이 제안을 거절하다
+21371003:desc:1	5943ea7194b6	기계	claude-opus	영국 정부가 우리에게 감비아 식민지를 매각하기를 거부했습니다.
+21371003:opt:1	9779023801cd	기계	claude-opus	괘씸하군!
+4778719:title:1	f91a3b2e776f	기계	claude-opus	남아프리카의 상실
+4778719:desc:1	3e59cc190d59	기계	claude-opus	남아프리카를 잃었습니다. 이와 함께 이 지역 국가들에 대한 우리의 영향력도 사라졌습니다.
+4778719:opt:1	3540be175a24	기계	claude-opus	이는 심각한 타격이다.
+4778720:title:1	24b7a0872106	기계	claude-opus	영국의 남아프리카 상실
+4778721:title:1	24b7a0872106	기계	claude-opus	영국의 남아프리카 상실
+4778720:desc:1	dc320cb9cee3	기계	claude-opus	영국이 남아프리카에서 쫓겨났습니다. 우리는 더 이상 그들의 영향을 받지 않습니다.
+4778720:opt:1	fe4eb8d6501a	기계	claude-opus	앞날이 불확실하다...
+4778721:desc:1	acd5eb8ab2a6	기계	claude-opus	영국이 남아프리카에서 쫓겨났습니다. 우리는 그들의 땅을 차지해야 합니다!
+16121915:title:1	131c50ce6e88	기계	claude-opus	케이프타운 철도 건설
+16121915:opt:1	d69348beab8d	기계	claude-opus	철도와 도로와 바다로 온 세상이 연결되리라!
+800842:title:1	a824998378ef	기계	claude-opus	마침내 자유를!
+800842:opt:1	4111ed6907f3	기계	claude-opus	당연히 왕실이다.
+800842:opt:2	ce007a030f30	기계	claude-opus	당연히 국민이다.
+800842:opt:3	375661c39277	기계	claude-opus	당연히 교회다.
+800883:title:1	bcd883f35c8c	기계	claude-opus	모래 위의 선
+800883:opt:1	5f3bce2cc589	기계	claude-opus	아라비아를 더 나눌 필요는 없다...
+800883:opt:2	f1ce119dab5b	기계	claude-opus	샤리프에게는 좀 더 많은 자치권을 줄 만하다...
+800888:title:1	1e58b06452bc	기계	claude-opus	츠와나인의 탄원
+800888:opt:1	8743aab734eb	기계	claude-opus	케메의 백성이 로즈 같은 악당에게 위협받아서는 안 된다! §G악명 3 감소§W
+800888:opt:2	dfb9b036309f	기계	claude-opus	로즈의 말이 옳다, 베추아날란드는 손에 넣을 때가 무르익었다!
+801052:title:1	bf70f2a862b4	기계	claude-opus	오타와 조약
+801052:opt:1	1b535fa4f036	기계	claude-opus	전쟁 이전의 상태가 우리에게 가장 알맞다 §G악명 3 감소§W
+801052:opt:2	5a7c0ac1cb34	기계	claude-opus	컬럼비아는 당연히 이 전쟁의 전리품이 되어야 한다
+801052:opt:3	13a5611b5052	기계	claude-opus	뉴아일랜드라는 우리의 오랜 꿈을 다시 꺼낼 때다 §R악명 2.5 증가§!
+801052:opt:4	e2e8e7e39cf6	기계	claude-opus	오대호 지역을 합병하고 1818년 조약을 되돌린다 §R악명 12.5 증가§!
+801052:opt:5	cd7ef74ecb89	기계	claude-opus	뉴잉글랜드와 뉴욕이 우리의 최종 목표다 §R악명 25 증가§!

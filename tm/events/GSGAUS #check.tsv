@@ -1,0 +1,123 @@
+key	hash	status	source	ko
+203983:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+188148:opt:1	8c31eb925332	기계	reuse	조약에 서명하라.
+188149:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188155:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188157:opt:1	f3efa2df299b	기계	reuse	이 대가를 치르게 해 주마!
+188171:opt:1	8c31eb925332	기계	reuse	조약에 서명하라.
+188172:opt:1	8c31eb925332	기계	reuse	조약에 서명하라.
+188204:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188206:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188212:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188214:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188220:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188222:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188228:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188230:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188236:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+188238:opt:1	e65e8c750455	기계	reuse	훌륭하다!
+203977:title:1	5d0fb022924b	기계	claude-opus	아이젠슈타트
+203978:title:1	5d0fb022924b	기계	claude-opus	아이젠슈타트
+203980:title:1	5d0fb022924b	기계	claude-opus	아이젠슈타트
+203981:title:1	5d0fb022924b	기계	claude-opus	아이젠슈타트
+203979:title:1	5d0fb022924b	기계	claude-opus	아이젠슈타트
+203982:title:1	5d0fb022924b	기계	claude-opus	아이젠슈타트
+203983:title:1	5d0fb022924b	기계	claude-opus	아이젠슈타트
+203977:desc:1	59a9d463eb68	기계	claude-opus	헝가리 왕국은 자치권을 얻으면서 독일인 지역인 아이젠슈타트도 함께 차지했습니다. 협상을 잘하면 이 지역을 되찾을 수 있을 것입니다.
+203977:opt:1	82ae33f093c6	기계	claude-opus	그 지역을 받는 대가로 리예카를 제안한다.
+203977:opt:2	9dc03bbad48b	기계	claude-opus	반환을 요구한다.
+203977:opt:3	ae18432fffb3	기계	claude-opus	그 지역은 그들이 가지게 둔다.
+203978:desc:1	361d44e6ed79	기계	claude-opus	오스트리아가 아이젠슈타트를 되찾으려고 우리를 찾아왔습니다. 그 대가로 리예카를 내주겠다고 합니다. 받아들이겠습니까?
+203978:opt:1	9c58bf77e2bd	기계	claude-opus	항구가 하나 더 있으면 좋지.
+203978:opt:2	d2ca34afedaa	기계	claude-opus	어림없다. 그곳은 정당한 헝가리 땅이다.
+203980:desc:1	0dda6ab0f758	기계	claude-opus	헝가리가 우리의 제안을 받아들였습니다.
+203980:opt:1	834a875f9d74	기계	claude-opus	아주 좋군
+203981:desc:1	55864b8baaae	기계	claude-opus	마자르인들이 우리를 거절했습니다!
+203981:opt:1	3466a48962ed	기계	claude-opus	젠장
+203981:opt:2	28fec22bab8f	기계	claude-opus	이제 좀 공격적으로 협상할 때다. §R악명 8 증가§W
+203979:desc:1	695a04d7f113	기계	claude-opus	오스트리아가 우리에게 아이젠슈타트를 요구했습니다. 어떻게 대응하겠습니까?
+203979:opt:1	1a8289c0f6c2	기계	claude-opus	거절하라!
+203979:opt:2	22f298115b2e	기계	claude-opus	다른 선택의 여지가 없다.
+203982:desc:1	77e6b33d516c	기계	claude-opus	마자르인들이 우리의 요구를 거절했습니다!
+203982:opt:1	4bfa4e67bc2e	기계	claude-opus	외교가 실패하면 전쟁이 시작되는 법이다. §R악명 12 증가§W
+203982:opt:2	323919326587	기계	claude-opus	그렇게 하라지.
+203989:title:1	75e59cf377c7	기계	claude-opus	마자르 내전
+203989:desc:1	1cb040fe6b9f	기계	claude-opus	마자르인들이 우리에게 완전 항복을 제안했습니다.
+203989:opt:1	fe447ddca8f8	기계	claude-opus	헝가리를 분할한다. §R악명 6 증가§W
+203989:opt:2	6a721420c9dd	기계	claude-opus	원상 회복하되, 아이젠슈타트와 쇼프론은 우리가 가진다. §G악명 2 감소§W
+203989:opt:3	10479cde6343	기계	claude-opus	그들을 합병한다. §R악명 12 증가§W
+203983:desc:1	8fa12e443c5b	기계	claude-opus	헝가리가 우리의 요구를 받아들였습니다.
+201432:title:1	c63c742bfb9c	기계	claude-opus	루마니아인들의 집권
+201432:desc:1	ab75ab9b8428	기계	claude-opus	루마니아인들이 대규모 반란을 일으켰습니다. 우리는 특권을 누리던 생활을 포기할 수밖에 없습니다.
+201432:opt:1	750c0990a360	기계	claude-opus	인생이 다 그런 법이지.
+201432:opt:2	c76308e8e55a	기계	claude-opus	거부한다. 끝까지 싸우겠다!
+201437:title:1	95f8a26fd0cd	기계	claude-opus	헝가리 자치?
+201437:desc:1	27da7d2fc22a	기계	claude-opus	헝가리에서 자유주의가 확산되면서 우리나라에 심각한 문제가 생겼습니다. 그들에게 자치권을 부여한다면 그들을 달래는 데 크게 도움이 될 것입니다.
+201437:opt:1	7329b6d8d12c	기계	claude-opus	자치권을 부여하라.
+201437:opt:2	1c0830a6c05a	기계	claude-opus	어떠한 양보도 하지 않겠다.
+201499:title:1	0328a8388613	기계	claude-opus	롬바르디아-베네치아와 이탈리아 왕국의 통합
+201499:desc:1	31d68018b732	기계	claude-opus	이탈리아 왕국이 롬바르디아-베네치아 왕국을 이탈리아에 통합하는 문제로 우리에게 접근해 왔습니다. 어떻게 대응해야 하겠습니까?
+201499:opt:1	810d67bb2b83	기계	claude-opus	두 왕국이 통합되면 열강이 되어 우리에게서 벗어날 수도 있다. 너무 위험하다.
+201499:opt:2	e84d355b03e6	기계	claude-opus	두 왕국을 통합하라.
+188143:opt:1	b27b4a5746e2	기계	claude-opus	그들을 처벌하라. §R악명 1 증가§!
+188144:opt:1	b43f82e3f697	기계	claude-opus	전쟁 계획을 준비하라! §R악명 4 증가§W
+188144:opt:2	13eba33e81aa	기계	claude-opus	좋은 생각이 아니다.
+188168:opt:2	13eba33e81aa	기계	claude-opus	좋은 생각이 아니다.
+188169:opt:2	13eba33e81aa	기계	claude-opus	좋은 생각이 아니다.
+188146:opt:1	73e2c0fb39b2	기계	claude-opus	방어 동맹을 제안하라.
+188146:opt:2	ce54a8369f42	기계	claude-opus	우리끼리도 괜찮다. 고맙지만 사양하겠다.
+188147:opt:1	782f131c5e61	기계	claude-opus	전쟁을 시작하라!
+188170:opt:1	782f131c5e61	기계	claude-opus	전쟁을 시작하라!
+188155:title:1	1973642e475e	기계	claude-opus	발칸 전쟁
+188155:desc:1	4507b433d6ad	기계	claude-opus	우리는 세르비아군을 격파하고 마케도니아를 장악했습니다. 불가리아 만세!
+188157:desc:1	4507b433d6ad	기계	claude-opus	우리는 세르비아군을 격파하고 마케도니아를 장악했습니다. 불가리아 만세!
+188157:title:1	f31c941d7ea2	기계	claude-opus	불가리아의 요구
+188168:opt:1	01017b35cc8b	기계	claude-opus	동맹을 제안하라.
+188169:opt:1	631f212a146a	기계	claude-opus	발칸 동맹에 참여하라.
+188171:opt:2	78e1c4a1b4cd	기계	claude-opus	우리는 절대 항복하지 않는다!
+188173:opt:1	c61f3ec60cd4	기계	claude-opus	걱정스러운 소식이군.
+188201:opt:1	a82e16750c23	기계	claude-opus	$FROMCOUNTRY$에 중재를 요청하라. §G악명 1 감소§W
+188209:opt:1	a82e16750c23	기계	claude-opus	$FROMCOUNTRY$에 중재를 요청하라. §G악명 1 감소§W
+188217:opt:1	a82e16750c23	기계	claude-opus	$FROMCOUNTRY$에 중재를 요청하라. §G악명 1 감소§W
+188225:opt:1	a82e16750c23	기계	claude-opus	$FROMCOUNTRY$에 중재를 요청하라. §G악명 1 감소§W
+188233:opt:1	a82e16750c23	기계	claude-opus	$FROMCOUNTRY$에 중재를 요청하라. §G악명 1 감소§W
+188201:opt:2	d4480da5740f	기계	claude-opus	절대 안 된다! §R악명 1 증가§W
+188209:opt:2	d4480da5740f	기계	claude-opus	절대 안 된다! §R악명 1 증가§W
+188217:opt:2	d4480da5740f	기계	claude-opus	절대 안 된다! §R악명 1 증가§W
+188225:opt:2	d4480da5740f	기계	claude-opus	절대 안 된다! §R악명 1 증가§W
+188233:opt:2	d4480da5740f	기계	claude-opus	절대 안 된다! §R악명 1 증가§W
+188202:opt:1	444b329ea4b2	기계	claude-opus	코소보는 세르비아의 것이다.
+188202:opt:2	cddd342436f8	기계	claude-opus	코소보는 알바니아의 것이다.
+188202:opt:3	82baf62916a2	기계	claude-opus	코소보를 세르비아와 알바니아가 나누어 가져라.
+188203:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188205:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188211:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188213:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188219:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188221:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188227:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188229:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188235:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188237:opt:1	eeaa9f661853	기계	claude-opus	우리가 왜 이 중재에 동의했단 말인가?
+188207:opt:1	7d828d2627e5	기계	claude-opus	언젠가 코소보 전체가 우리 것이 될 것이다.
+188208:opt:1	7d828d2627e5	기계	claude-opus	언젠가 코소보 전체가 우리 것이 될 것이다.
+188210:opt:1	b293064c5ba4	기계	claude-opus	슬로바키아는 헝가리의 것이다.
+188210:opt:2	a36bc3269ca7	기계	claude-opus	슬로바키아는 체코슬로바키아의 것이다.
+188210:opt:3	326f5862d9fb	기계	claude-opus	슬로바키아를 헝가리와 체코슬로바키아가 나눠 갖는다.
+188215:opt:1	46fba51cab5b	기계	claude-opus	언젠가 슬로바키아 전체가 우리 것이 될 것이다.
+188216:opt:1	46fba51cab5b	기계	claude-opus	언젠가 슬로바키아 전체가 우리 것이 될 것이다.
+188218:opt:1	687cd1e63146	기계	claude-opus	보이보디나는 헝가리의 것이다.
+188218:opt:2	a42845a3f2ef	기계	claude-opus	보이보디나는 세르비아의 것이다.
+188218:opt:3	4457d06fab9d	기계	claude-opus	보이보디나를 헝가리와 세르비아가 나눠 갖는다.
+188223:opt:1	83f608252da2	기계	claude-opus	언젠가 보이보디나 전체가 우리 것이 될 것이다.
+188224:opt:1	83f608252da2	기계	claude-opus	언젠가 보이보디나 전체가 우리 것이 될 것이다.
+188226:opt:1	28192b6ba250	기계	claude-opus	도브루자는 불가리아의 것이다.
+188226:opt:2	b77b16f2ec8d	기계	claude-opus	도브루자는 루마니아의 것이다.
+188226:opt:3	e1f481020649	기계	claude-opus	도브루자를 불가리아와 루마니아가 나눠 갖는다.
+188231:opt:1	5250911ca94d	기계	claude-opus	언젠가 도브루자 전체가 우리 것이 될 것이다.
+188232:opt:1	5250911ca94d	기계	claude-opus	언젠가 도브루자 전체가 우리 것이 될 것이다.
+188234:opt:1	2030f309fdb5	기계	claude-opus	동마케도니아는 불가리아의 것이다.
+188234:opt:2	04b812f0479d	기계	claude-opus	동마케도니아는 그리스의 것이다.
+188234:opt:3	c200fd4c1c3d	기계	claude-opus	동마케도니아를 불가리아와 그리스가 나눠 갖는다.
+188239:opt:1	837ca696261e	기계	claude-opus	언젠가 동마케도니아 전체가 우리 것이 될 것이다.
+188240:opt:1	837ca696261e	기계	claude-opus	언젠가 동마케도니아 전체가 우리 것이 될 것이다.

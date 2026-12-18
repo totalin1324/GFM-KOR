@@ -1,0 +1,73 @@
+key	hash	status	source	ko
+80105:opt:1	8a65d7b64593	기계	reuse	만세!
+123457:opt:2	4f6c6befada0	기계	reuse	이 일은 우리와 상관없다.
+123459:opt:1	685577885452	기계	reuse	참으로 친절하군!
+123460:title:1	c20b8d506747	기계	reuse	절충안?
+123463:opt:1	5eed3ca0e844	기계	reuse	젠장!
+123464:opt:1	91bb266617e2	기계	reuse	좋아!
+16121930:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+130672:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+80105:title:1	51833174746e	기계	claude-opus	자유
+80105:desc:1	9915ae709072	기계	claude-opus	$FROMCOUNTRY$이(가) 영국에 승리하면서 영국은 인도에서 쫓겨났고, 우리는 자유를 얻게 되었습니다.
+123457:title:1	823299b914dc	기계	claude-opus	신장 개입
+123457:desc:1	04a365c56355	기계	claude-opus	청나라가 타이핑 반란에 정신이 팔린 틈을 타 둥간인들이 독립을 얻고자 신장에서 봉기했습니다. 우리는 이 기회를 이용해 그곳의 러시아 이권을 보호한다는 명분으로 신장 서부의 영토를 합병할 수 있습니다.
+123457:opt:1	586ab1b70bf5	기계	claude-opus	즉시 쿨자와 신장 서부를 점령하라! §R악명 2 증가§W
+123458:title:1	01f9fe0eb84d	기계	claude-opus	청나라의 요구
+123458:desc:1	cc37bd7ea00b	기계	claude-opus	둥간인 봉기 당시 우리는 러시아 이권을 보호한다는 명분으로 청나라로부터 신장 서부의 영토를 빼앗았습니다. 이제 평화가 회복되자 청나라는 우리에게 그 영토를 반환하라고 요구하고 있습니다.
+123458:opt:1	7a27fb551e8b	기계	claude-opus	영토를 모두 돌려줘라. 지금은 전쟁을 할 여유가 없다.
+123458:opt:2	56d8462c7fc1	기계	claude-opus	쿨자는 돌려주되 나머지 영토는 지킨다.
+123458:opt:3	5a648337a4f4	기계	claude-opus	청나라에 한 뼘의 땅도 내줄 수 없다. 필요하다면 전쟁도 불사한다!
+123459:title:1	e3178cbbe914	기계	claude-opus	러시아의 수락
+123459:desc:1	66e0647b0a26	기계	claude-opus	러시아가 우리의 요구에 따라 정당한 우리 영토를 돌려주었습니다.
+123460:desc:1	722456128f2e	기계	claude-opus	우리가 신장의 정당한 영토를 반환하라고 요구하자, 러시아는 쿨자는 돌려주되 나머지 지역은 돌려주지 않기로 결정했습니다.
+123460:opt:1	edbed0635396	기계	claude-opus	받아들일 만하다.
+123460:opt:2	8a943d7b0a11	기계	claude-opus	신장 전체가 우리 것이다! 당장 러시아를 침공하라!
+123461:opt:2	8a943d7b0a11	기계	claude-opus	신장 전체가 우리 것이다! 당장 러시아를 침공하라!
+123461:title:1	817cb0259750	기계	claude-opus	러시아의 거부
+123461:desc:1	24279a1fd98c	기계	claude-opus	우리가 신장의 정당한 영토를 반환하라고 요구했으나, 러시아는 그 지역 전체를 돌려주기를 거부했습니다.
+123461:opt:1	ea05bbc9ef7f	기계	claude-opus	물러설 수밖에 없다. 러시아는 군사적으로 우리보다 월등히 우세하다.
+123462:title:1	30b232c9ae2d	기계	claude-opus	청나라가 마지못해 우리의 결정을 받아들이다
+123462:desc:1	6184bd1e4c05	기계	claude-opus	청나라가 신장의 우리 영토를 반환하라고 요구했고 우리가 그 전체를 돌려주기를 거부하자, 청나라는 분쟁을 확대하지 않고 국경을 현 상태로 두기로 결정했습니다.
+123462:opt:1	bdc919c5862d	기계	claude-opus	좋다.
+123463:title:1	8d69a308ffa4	기계	claude-opus	청나라의 침공
+123463:desc:1	efa5d0da8f6a	기계	claude-opus	우리가 신장의 점령 지역을 청나라에 반환하기를 거부하자, 청나라는 그 지역을 무력으로 되찾기로 결정했습니다. 이는 곧 전쟁입니다!
+123464:title:1	ab6593c3b606	기계	claude-opus	신장 수복
+123464:desc:1	22de52047ac5	기계	claude-opus	러시아 압제자들에 맞선 투쟁 끝에 마침내 신장이 다시 한번 우리의 손에 들어왔습니다.
+1316087:title:1	22c720270d49	기계	claude-opus	랴오둥, 일본에 영구 할양되다!
+1316087:opt:1	4f5f88bd35ac	기계	claude-opus	일본이 만주에서 우리의 이권을 위협하고 있다! 베를린과 파리를 끌어들여 랴오둥 조차를 되돌릴 수 있을지도 모른다!
+1316087:opt:2	628b8e3f5ee8	기계	claude-opus	일본을 적으로 돌리는 것보다 우리의 이권을 지킬 더 좋은 방법이 있다. §G악명 2 감소§!
+1316088:title:1	96a5b3f64b37	기계	claude-opus	삼국간섭 참가국들이 랴오둥에서의 철수를 요구하다!
+1316088:opt:1	68cabfac73ed	기계	claude-opus	다른 열강들을 화나게 하지 않는 게 좋겠다. 랴오둥에서 철수하라!
+1316088:opt:2	7f8dec762b5c	기계	claude-opus	랴오둥은 우리 땅이다. 러시아가 이 일에 참견할 권리는 없다! §R악명 5 증가§!
+1316187:title:1	8e2ed8dd6e83	기계	claude-opus	러시아가 극동 문제에 대한 간섭을 촉구하다!
+1316187:opt:1	21ac251d38f7	기계	claude-opus	러시아를 전폭적으로 지지한다! 일본은 물러나야 한다!
+1316187:opt:2	141ebd0433e3	기계	claude-opus	차라리 일본과 좋은 관계를 유지하겠다! 우리는 이 일에 끼지 않겠다!
+1316188:title:1	ea7f4380dd68	기계	claude-opus	일본이 랴오둥에서 철수하다!
+1316188:opt:1	4d94a5aeeac1	기계	claude-opus	만주에서 우리의 이권이 확보되었다. 당분간은...
+1316287:title:1	2e437c086c34	기계	claude-opus	일본이 랴오둥을 계속 점유하다!
+1316287:opt:1	248a69029f8d	기계	claude-opus	전군은 동쪽으로! 놈들에게 본때를 보여 주겠다!
+1316287:opt:2	7c15f499f99c	기계	claude-opus	우리 땅도 아닌 곳을 두고 피를 흘릴 필요는 없을지도 모르겠다.
+1316288:title:1	0a3e92591348	기계	claude-opus	일본이 랴오둥을 반환하다!
+1316288:opt:1	e0c0ee2dc573	기계	claude-opus	드디어! 좋은 소식이군!
+1316289:title:1	9d8fc08ec49a	기계	claude-opus	일본이 삼국간섭에 저항하다!
+1316289:desc:1	55d85994dc87	기계	claude-opus	일본이 러시아의 요구를 거부했습니다. 이제 우리는 일본이 아시아의 진정한 주인이 아니라는 것을 가르쳐 줄 것입니다!
+1316289:opt:1	b65c0353deeb	기계	claude-opus	일본에게 분수를 깨닫게 해 주겠다!
+80121:opt:1	f6d23341bc79	기계	claude-opus	회족을 위하여! §B다리로 플레이§W
+16121930:title:1	90c90410aac3	기계	claude-opus	일곱 호자의 성전
+16121930:opt:2	c547a36b7bd9	기계	claude-opus	카슈가리아를 호자들에게 되돌려라! §B침공 세력으로 플레이§W
+130671:title:1	cb60a7e131e1	기계	claude-opus	저우산 군도 반환
+130671:opt:1	53142b968e24	기계	claude-opus	조약을 준수한다.
+130671:opt:2	65fb73db7084	기계	claude-opus	섬들은 우리가 계속 차지하겠다! §R악명 1.5 증가§!
+130672:title:1	6f90fa322129	기계	claude-opus	저우산 군도 인도
+130673:title:1	7b5b98fb673c	기계	claude-opus	$FROMCOUNTRY$이(가) 저우산 군도 인도를 거부하다
+130673:opt:1	f92467cbd5ca	기계	claude-opus	이는 곧 전쟁이다! §R$FROMCOUNTRY$에 선전포고§W
+130673:opt:2	9c9abf6847bf	기계	claude-opus	뼈아프지만 우리가 할 수 있는 일은 없다.
+203922:title:1	997aec3168fd	기계	claude-opus	유조변
+203922:desc:1	b7e8a24767c7	기계	claude-opus	유조변은 여러 세대에 걸쳐 한족이 만주로 이주하는 것을 막아 왔으며, 낡고 허물어져 가고 있음에도 여전히 배들을 막아 내고 있습니다.
+203922:opt:1	0aba32970d9c	기계	claude-opus	대단한 업적이군.
+1931001:opt:1	a77709fcb70e	기계	claude-opus	예. 우리 두 나라는 함께 번영할 것이다!
+1931001:opt:2	de9db5243776	기계	claude-opus	중국은 홀로 설 것이다.
+1931002:opt:1	d0504cf297de	기계	claude-opus	우리 문화의 대부분을 빚진 나라와 이제는 사이좋게 지낼 때가 되었다.
+1931003:opt:1	b7eccf4042ea	기계	claude-opus	그렇다면 그들이 외세를 잘 막아내기를 바랄 뿐이다.
+4206982:title:1	67758ba72a64	기계	claude-opus	흥중회
+4206982:opt:1	88b654f5b407	기계	claude-opus	주시하고 있겠다.

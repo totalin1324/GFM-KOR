@@ -1,2 +1,168 @@
 key	hash	status	source	ko
 7686768:state:1	8542f6e726e9	기계	claude-opus	엘자스로렌
+72665:opt:1	f1562189b696	기계	reuse	세력권 국가의 삶이란 원래 이런 것이지.
+71429735:opt:1	7a97934e1322	기계	reuse	완벽해!
+71429738:opt:1	7a97934e1322	기계	reuse	완벽해!
+97552461:opt:1	cd5430885c83	기계	reuse	비극이로다!
+97552471:opt:1	cd5430885c83	기계	reuse	비극이로다!
+97552491:opt:1	cd5430885c83	기계	reuse	비극이로다!
+97552410:opt:1	cd5430885c83	기계	reuse	비극이로다!
+2159212:opt:1	f1562189b696	기계	reuse	세력권 국가의 삶이란 원래 이런 것이지.
+18300584:opt:1	5331306226c6	기계	reuse	만세!
+72758:title:1	a2b0dbc709e1	기계	claude-opus	사르데냐의 국경 실수
+72758:opt:1	8e7eec0637fd	기계	claude-opus	말도 안 된다! 오스트리아에 해명을 요구하라!
+72756:title:1	3ec6fec3a4c1	기계	claude-opus	오스트리아의 사과
+72756:desc:1	c78b71dc1d0a	기계	claude-opus	오스트리아가 사르데냐의 어리석은 실수에 대해 사과하고 지도의 국경을 바로잡았습니다.
+72756:opt:1	32c1c2aff664	기계	claude-opus	지중해에 다시 상식이 돌아왔다.
+72755:title:1	4eca4e1c7bb9	기계	claude-opus	오스트리아, 사르데냐를 지지하다
+72755:desc:1	49a275d6d2a8	기계	claude-opus	오스트리아가 실수를 바로잡기를 거부했습니다! 그들은 코르시카가 사르데냐의 영토라고 선언했습니다.
+72755:opt:1	18614c70279a	기계	claude-opus	오스트리아 놈들에게 지도 읽는 법을 가르쳐 주자!
+9318716:title:1	ef9d1c2b8901	기계	claude-opus	이탈리아, 베네치아 조약을 무효화하다
+9318716:opt:1	49c6ddcbf6a1	기계	claude-opus	배은망덕하기 짝이 없군!
+72753:title:1	1fc731c8a63e	기계	claude-opus	사르데냐의 영유권 주장 철회
+72753:desc:1	7b1bf5ed8b27	기계	claude-opus	최근 전쟁에서 프랑스가 승리하자 사르데냐는 코르시카섬에 대한 영유권 주장을 철회했습니다. $COUNTRY$에게는 분명 굴욕적인 일입니다.
+72753:opt:1	118610eb4536	기계	claude-opus	뭐, 시도해 볼 만은 했다
+72751:title:1	cd0d0b68c0d4	기계	claude-opus	이베리아 통일
+72751:opt:1	0bebce5a5c0c	기계	claude-opus	당연히 에스파냐인이 다스려야지.
+72751:opt:2	eab0af9ec40a	기계	claude-opus	포루투갈인은 어떨까? 리스본 만세!
+72751:opt:3	50d0538172d2	기계	claude-opus	우리는 카탈루냐인을 선택한다!
+72751:opt:4	b3e21c1af4ad	기계	claude-opus	바스크인에게 바람이 그들 편으로 바뀌었다고 전하라.
+72751:opt:5	8823ea2553b0	기계	claude-opus	갈리시아인은 왜 안 되겠는가?
+72665:title:1	8f2c3449bb6d	기계	claude-opus	이베리아 핵심 영토
+72665:desc:1	fb3b8e682f34	기계	claude-opus	이베리아의 핵심 영토를 반환해야 합니다.
+72750:title:1	d87b275b40e4	기계	claude-opus	스칸디나비아 통일
+72750:opt:1	f0b69c9f225c	기계	claude-opus	덴마크인이 다스려야 한다. 어쨌든 경험이 있으니까.
+72750:opt:2	9521be187d19	기계	claude-opus	스웨덴인에게는 어딘가 성공의 기운이 느껴진다.
+72750:opt:3	9c13ba155158	기계	claude-opus	노르웨이인은 훌륭한 속국이 되는 법을 안다.
+72664:title:1	17eba0fe3f99	기계	claude-opus	스칸디나비아 핵심 영토
+72664:desc:1	4b625808b6c3	기계	claude-opus	스칸디나비아의 핵심 영토를 반환해야 합니다.
+72664:opt:1	1b2891c4ae48	기계	claude-opus	세력권 국가의 삶이란 원래 이런 것이다.
+72739:title:1	3de54d930034	기계	claude-opus	$COUNTRY$의 레콘키스타
+72739:desc:1	e5fdd511d1f6	기계	claude-opus	$FROMCOUNTRY$ 정부가 과달루페이달고 조약의 무효를 선언했으며, 멕시코-미국 전쟁에서 잃은 모든 영토를 되찾으려 하고 있습니다.
+72739:opt:1	659e9fcadbe1	기계	claude-opus	올 테면 와 보라고 해라! 다시 한번 몰아내 주겠다!
+72739:opt:2	7e771ab0970e	기계	claude-opus	지금은 전쟁을 감당할 여력이 없다.
+72881:title:1	b59307ff9372	기계	claude-opus	쿠바가 연합국에 가담하다
+72881:desc:1	ba00d1890664	기계	claude-opus	쿠바의 플랜테이션 엘리트들이 연합국의 대의에 가담했습니다.
+72881:opt:1	ac1e2417538c	기계	claude-opus	그들 역시 굴복시키겠다.
+56278:title:1	86f9eca616da	기계	claude-opus	연합국 겁쟁이들이 쿠바로 도주하다
+56278:opt:1	951a77b0e13a	기계	claude-opus	아바나에도 그들이 숨을 곳은 없다!
+56278:opt:2	88664c2dfb86	기계	claude-opus	그들이 상처를 핥도록 내버려 두고, 우리도 우리의 상처를 치유하자.
+56277:title:1	ff9e22dc3ecb	기계	claude-opus	쿠바의 질서가 회복되다
+56277:opt:1	1af36db5e01b	기계	claude-opus	쿠바에 민주주의의 기회를 주어야 한다
+56277:opt:2	204fbfbb6e07	기계	claude-opus	재건이 순조롭게 진행되도록 쿠바는 연방의 통치하에 남아야 한다.
+6542984:title:1	d03d47760b1f	기계	claude-opus	알자스로렌 조약
+6542984:opt:1	3478dcb9e9b8	기계	claude-opus	거부한다! 알자스로렌은 아직 잃지 않았다!
+6542984:opt:2	1292d38ee75e	기계	claude-opus	평화만이 유일한 길이다. §G악명 5 감소§W
+7184127:title:1	6ceaaeb1b0ec	기계	claude-opus	프랑스가 엘자스로트링겐 협상을 거부하다
+7184127:opt:1	4c29bf97070a	기계	claude-opus	누구도 독일이 평화를 바라지 않는다고 말하지 못하게 하라.
+7686768:title:1	8fb74ac48680	기계	claude-opus	엘자스로렌 조약이 비준되다
+7686768:opt:1	fdb3ed75fbb9	기계	claude-opus	우리 시대에 평화가 있을 것이다!
+2317187:title:1	98fac03aab22	기계	claude-opus	$FROMCOUNTRY$, 엘자스로렌 조약을 파기하다
+2317187:opt:1	4531e2e6fbda	기계	claude-opus	프랑스-독일 국경에 다시 전화가 타오른다.
+7142973:title:1	3544a13afab9	기계	claude-opus	모나코 약탈
+71429731:title:1	3544a13afab9	기계	claude-opus	모나코 약탈
+7142973:opt:1	1ec5263bafc3	기계	claude-opus	부르주아 돼지들은 당해도 싸다. §R악명 2 증가§W
+71429731:opt:1	dd5aebcead65	기계	claude-opus	빌어먹을 공산주의자 놈들!
+71429732:title:1	b12afc94a0d8	기계	claude-opus	트란실바니아 조약
+71429733:title:1	b12afc94a0d8	기계	claude-opus	트란실바니아 조약
+71429732:opt:1	0bce9e97fa3b	기계	claude-opus	의례적인 우호 조약으로 한다. §G악명 5 감소§W
+71429732:opt:2	fabb81545d45	기계	claude-opus	실질적인 국경 조약 체결을 시도한다.
+71429733:opt:1	d13a081b2411	기계	claude-opus	트란실바니아는 헝가리의 땅이다
+71429733:opt:2	654a62cfc785	기계	claude-opus	트란실바니아는 루마니아의 땅이다.
+71429733:opt:3	48bf3c48a27f	기계	claude-opus	트란실바니아 분할을 제안한다.
+71429734:title:1	280ced200a6b	기계	claude-opus	$FROMCOUNTRY$ 정부, 트란실바니아에 관한 조약 제안
+71429734:opt:1	608960866ded	기계	claude-opus	일이 우리에게 유리하게 풀리기를 바랄 뿐이다.
+71429735:title:1	70c6bfc7b768	기계	claude-opus	$FROMCOUNTRY$ 정부, 헝가리의 영유권 주장 지지
+71429736:title:1	70c6bfc7b768	기계	claude-opus	$FROMCOUNTRY$ 정부, 헝가리의 영유권 주장 지지
+71429736:opt:1	f523221dc701	기계	claude-opus	말도 안 된다! 협상에서 철수하라.
+71429737:opt:1	f523221dc701	기계	claude-opus	말도 안 된다! 협상에서 철수하라.
+71429736:opt:2	5955f3be5291	기계	claude-opus	수락하기 전에 금전적 보상을 요구하라.
+71429737:opt:2	5955f3be5291	기계	claude-opus	수락하기 전에 금전적 보상을 요구하라.
+71429736:opt:3	788a8a6ff151	기계	claude-opus	조약을 수락한다. §G악명 4 감소§W
+71429737:opt:3	788a8a6ff151	기계	claude-opus	조약을 수락한다. §G악명 4 감소§W
+71429741:title:1	761a6a13017d	기계	claude-opus	루마니아, 협상에서 철수
+71429742:title:1	761a6a13017d	기계	claude-opus	루마니아, 협상에서 철수
+71429741:opt:1	8103a5ae4191	기계	claude-opus	조약을 포기하고 관계를 회복한다.
+714297411:opt:1	8103a5ae4191	기계	claude-opus	조약을 포기하고 관계를 회복한다.
+714297391:opt:1	8103a5ae4191	기계	claude-opus	조약을 포기하고 관계를 회복한다.
+74839234:opt:1	8103a5ae4191	기계	claude-opus	조약을 포기하고 관계를 회복한다.
+714297399:opt:1	8103a5ae4191	기계	claude-opus	조약을 포기하고 관계를 회복한다.
+71429741:opt:2	22667ded90d7	기계	claude-opus	조약은 강제로라도 이행될 것이다! §R악명 3 증가§W
+714297411:opt:2	22667ded90d7	기계	claude-opus	조약은 강제로라도 이행될 것이다! §R악명 3 증가§W
+714297391:opt:2	22667ded90d7	기계	claude-opus	조약은 강제로라도 이행될 것이다! §R악명 3 증가§W
+74839234:opt:2	22667ded90d7	기계	claude-opus	조약은 강제로라도 이행될 것이다! §R악명 3 증가§W
+71429742:opt:1	90db201a4f4c	기계	claude-opus	솔직히 말해 그리 놀라운 소식은 아니다.
+714297421:opt:1	90db201a4f4c	기계	claude-opus	솔직히 말해 그리 놀라운 소식은 아니다.
+71429743:title:1	4e6d23f7ded5	기계	claude-opus	루마니아, 조약 수락 전 금전적 보상 요구
+71429743:opt:1	7c3b96386318	기계	claude-opus	충분히 정당한 요구다.
+714297431:opt:1	7c3b96386318	기계	claude-opus	충분히 정당한 요구다.
+71429743:opt:2	c47f0cbb5892	기계	claude-opus	거래는 없다.
+714297431:opt:2	c47f0cbb5892	기계	claude-opus	거래는 없다.
+71429748:title:1	95227bc1592d	기계	claude-opus	$FROMCOUNTRY$ 정부, 우리의 요구 거부
+714297481:title:1	95227bc1592d	기계	claude-opus	$FROMCOUNTRY$ 정부, 우리의 요구 거부
+71429748:opt:1	b4d84150d402	기계	claude-opus	그렇다면 협상에서 철수하겠다.
+714297481:opt:1	b4d84150d402	기계	claude-opus	그렇다면 협상에서 철수하겠다.
+71429747:title:1	4a522d6c76d1	기계	claude-opus	$FROMCOUNTRY$ 정부, 보상에 동의
+714297471:title:1	4a522d6c76d1	기계	claude-opus	$FROMCOUNTRY$ 정부, 보상에 동의
+71429747:opt:1	62661e1bb3ee	기계	claude-opus	조약에 서명하라. §G악명 2 감소§W
+714297471:opt:1	62661e1bb3ee	기계	claude-opus	조약에 서명하라. §G악명 2 감소§W
+71429745:title:1	dec528dc4401	기계	claude-opus	트란실바니아 조약 체결
+71429746:title:1	dec528dc4401	기계	claude-opus	트란실바니아 조약 체결
+714297451:title:1	dec528dc4401	기계	claude-opus	트란실바니아 조약 체결
+714297461:title:1	dec528dc4401	기계	claude-opus	트란실바니아 조약 체결
+71429745:opt:1	1b7c3cd9f5af	기계	claude-opus	$COUNTRY$ 외교의 진수로다.
+714297451:opt:1	1b7c3cd9f5af	기계	claude-opus	$COUNTRY$ 외교의 진수로다.
+714297392:opt:1	1b7c3cd9f5af	기계	claude-opus	$COUNTRY$ 외교의 진수로다.
+71429746:opt:1	ec7cc2bd4c6f	기계	claude-opus	마땅히 얻어야 할 승리다.
+714297461:opt:1	ec7cc2bd4c6f	기계	claude-opus	마땅히 얻어야 할 승리다.
+71429737:title:1	b883357cfa3c	기계	claude-opus	$FROMCOUNTRY$ 정부, 루마니아의 영유권 주장 지지
+71429738:title:1	b883357cfa3c	기계	claude-opus	$FROMCOUNTRY$ 정부, 루마니아의 영유권 주장 지지
+714297411:title:1	54983767dc87	기계	claude-opus	헝가리, 협상에서 철수
+714297421:title:1	54983767dc87	기계	claude-opus	헝가리, 협상에서 철수
+714297431:title:1	ceb10cb45275	기계	claude-opus	헝가리, 조약 수락 전 금전적 보상 요구
+71429739:title:1	fb8ca8d99469	기계	claude-opus	$FROMCOUNTRY$ 정부, 분할 제안
+71429739:opt:1	65547f094358	기계	claude-opus	평화를 위해 동의한다. §G악명 2 감소§W
+71429739:opt:2	33ca79fa78d9	기계	claude-opus	민족의 자존심을 걸고 거부한다!
+714297391:title:1	9f8f91bdfc51	기계	claude-opus	헝가리의 반대로 조약 결렬
+74839234:title:1	8e9b0aa63f7c	기계	claude-opus	루마니아의 반대로 조약 무산
+714297399:title:1	a472c2c09d66	기계	claude-opus	루마니아와 헝가리의 반대로 조약 무산
+714297393:title:1	a472c2c09d66	기계	claude-opus	루마니아와 헝가리의 반대로 조약 무산
+714297399:opt:2	560adc44da76	기계	claude-opus	그들은 우리의 도움을 받아들일 것이다! §R악명 3 증가§W
+714297393:opt:1	a50680f1e70c	기계	claude-opus	열강이라고 모든 것을 해결할 수는 없다.
+714297392:title:1	2c488cd375b8	기계	claude-opus	트란실바니아 조약 성공
+714297394:title:1	d01014dad83c	기계	claude-opus	트란실바니아 조약 준수
+714297395:title:1	d01014dad83c	기계	claude-opus	트란실바니아 조약 준수
+714297396:title:1	d01014dad83c	기계	claude-opus	트란실바니아 조약 준수
+714297397:title:1	d01014dad83c	기계	claude-opus	트란실바니아 조약 준수
+714297394:opt:1	4f74f26201fd	기계	claude-opus	평화의 가능성을 위하여.
+714297395:opt:1	4f74f26201fd	기계	claude-opus	평화의 가능성을 위하여.
+714297396:opt:1	4f74f26201fd	기계	claude-opus	평화의 가능성을 위하여.
+714297397:opt:1	4f74f26201fd	기계	claude-opus	평화의 가능성을 위하여.
+97552451:title:1	caa675836393	기계	claude-opus	$FROMCOUNTRY$ 정부, 트란실바니아 조약 이행 강제
+97552461:title:1	caa675836393	기계	claude-opus	$FROMCOUNTRY$ 정부, 트란실바니아 조약 이행 강제
+97552471:title:1	caa675836393	기계	claude-opus	$FROMCOUNTRY$ 정부, 트란실바니아 조약 이행 강제
+97552481:title:1	caa675836393	기계	claude-opus	$FROMCOUNTRY$ 정부, 트란실바니아 조약 이행 강제
+97552491:title:1	caa675836393	기계	claude-opus	$FROMCOUNTRY$ 정부, 트란실바니아 조약 이행 강제
+97552410:title:1	caa675836393	기계	claude-opus	$FROMCOUNTRY$ 정부, 트란실바니아 조약 이행 강제
+97552451:opt:1	010633d168d7	기계	claude-opus	트란실바니아는 루마니아의 것이다!
+97552481:opt:1	7233ff809038	기계	claude-opus	트란실바니아는 헝가리의 것이다!
+3432423:opt:1	6b835860cb81	기계	claude-opus	§B가우데 마테르 폴로니아!§!
+801000:title:1	8c8412964a4d	기계	claude-opus	헝가리인 정착 1000주년
+801000:opt:1	4ab4cd8b38a8	기계	claude-opus	만세! 또 다른 천 년을 위하여!
+2159212:title:1	5d1e95ad547b	기계	claude-opus	서슬라브 핵심 영토
+2159212:desc:1	fb93ebbd4490	기계	claude-opus	우리는 서슬라브의 핵심 영토를 되찾아야 합니다.
+18300584:title:1	3ae45b541737	기계	claude-opus	서슬라브인의 통합
+18300584:desc:1	b0679aa1acb8	기계	claude-opus	모든 서슬라브인은 우리 새 국가의 불가분한 일부이며 동등한 권리를 누립니다.
+72754:title:1	8586ef7c38b3	기계	claude-opus	이탈리아 왕관 문제
+800906:title:1	8586ef7c38b3	기계	claude-opus	이탈리아 왕관 문제
+72754:opt:1	7356ee062e25	기계	claude-opus	롬바르디아인에게!
+72754:opt:2	ad620b919820	기계	claude-opus	시칠리아인에게!
+800906:opt:2	ad620b919820	기계	claude-opus	시칠리아인에게!
+72754:opt:3	1c3776e1150e	기계	claude-opus	교황 성하께!
+800906:opt:3	1c3776e1150e	기계	claude-opus	교황 성하께!
+72754:opt:4	4d559aa0c19a	기계	claude-opus	메테르니히를 위해서라도! 현상을 유지하라!
+800906:opt:1	606b79abb292	기계	claude-opus	사보이아인에게!
+800906:opt:4	189c58f074b9	기계	claude-opus	이탈리아의 운명은 프랑스의 군화 아래 사는 것이다 §R악명 1 증가§W
+5329627:title:1	f11488968405	기계	claude-opus	이탈리아 형성
+5329627:opt:1	fb8620464de7	기계	claude-opus	북부 이탈리아인
+5329627:opt:2	402d4fdff615	기계	claude-opus	남부 이탈리아인

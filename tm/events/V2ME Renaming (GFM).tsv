@@ -7120,3 +7120,9 @@ key	hash	status	source	ko
 566777744:prov:5977	e5f4fb3b7489	기계	reuse	타주라
 566777744:prov:5978	f4296f22a604	기계	claude-opus	지부티
 566777744:prov:5979	97bd7d1156dc	기계	reuse	지부티
+566777744:opt:1	494d0f681c44	기계	reuse	점검 중...
+566777743:opt:1	494d0f681c44	기계	reuse	점검 중...
+566777744:title:1	f8dc9e45ffe9	기계	claude-opus	AI: RCE
+566777744:desc:1	5c81e18e56f0	기계	claude-opus	AI: 명칭 변경 확인 효과.
+566777743:title:1	4fa80a01f890	기계	claude-opus	AI: RC
+566777743:desc:1	89dd3684e365	기계	claude-opus	AI: 명칭 변경 확인.

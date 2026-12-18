@@ -1,0 +1,52 @@
+key	hash	status	source	ko
+97144:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+97145:title:1	3c3231a7199c	기계	reuse	$FROMCOUNTRY$의 거절
+97148:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+971551:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
+971561:title:1	3c3231a7199c	기계	reuse	$FROMCOUNTRY$의 거절
+971601:opt:1	5331306226c6	기계	reuse	만세!
+971611:opt:1	e2b98266bad8	기계	reuse	비극적이군!
+97143:title:1	e842ed7af489	기계	claude-opus	뷰캐넌 중재
+97146:title:1	e842ed7af489	기계	claude-opus	뷰캐넌 중재
+97143:opt:1	98defd2a1783	기계	claude-opus	받아들이겠다
+97143:opt:2	641904a90fb4	기계	claude-opus	그런 협정은 필요 없다
+97144:title:1	23217830009d	기계	claude-opus	$FROMCOUNTRY$이(가) 수락하다
+97144:desc:1	f04ffa398805	기계	claude-opus	$FROMCOUNTRY$ 정부가 우리의 제안에 동의하였으므로, 이제 중재를 진행할 수 있습니다.
+97145:desc:1	0296d08f3965	기계	claude-opus	$FROMCOUNTRY$ 정부가 푸나데아타카마 분쟁을 중재하자는 우리의 제안을 거부하였습니다. 이제 우리의 갈등을 해결할 유일한 방법은 전쟁뿐입니다.
+97145:opt:1	018292fe5404	기계	claude-opus	대가를 치르게 해 주겠다!
+97146:desc:1	f54add20cd0d	기계	claude-opus	푸나데아타카마를 둘러싸고 칠레와 아르헨티나 사이에 분쟁이 이어지고 있어, 미국 공사 윌리엄 뷰캐넌이 이 영토 분쟁을 중재하고 해결하도록 요청받았습니다.
+97146:opt:1	5e157ea13891	기계	claude-opus	아르헨티나의 손을 들어 준다
+97146:opt:2	2bb78c0618a1	기계	claude-opus	칠레의 손을 들어 준다
+97146:opt:3	f915e81a14cb	기계	claude-opus	절충안을 정한다
+97147:title:1	ea635fed9d47	기계	claude-opus	우리에게 불리한 판정
+97147:desc:1	dbcbc5a98194	기계	claude-opus	뷰캐넌 중재가 우리의 영유권 주장에 불리한 판정을 내렸고, 우리는 주장을 포기할 수밖에 없게 되었습니다.
+97147:opt:1	5eed3ca0e844	기계	claude-opus	젠장!
+97148:title:1	0fb794f9c707	기계	claude-opus	우리에게 유리한 판정
+97148:desc:1	fa1ebbceb863	기계	claude-opus	뷰캐넌 중재가 정당하게도 우리의 영유권 주장을 인정하여, 푸나데아타카마 전체를 우리에게 넘겨주었습니다.
+97149:title:1	c20b8d506747	기계	claude-opus	절충안?
+97149:desc:1	5045bb4494f3	기계	claude-opus	뷰캐넌 중재는 절충안으로 결론이 나, 푸나의 작은 일부를 칠레에 주고 나머지를 아르헨티나에 넘겨주었습니다.
+97149:opt:1	4b0281528bd9	기계	claude-opus	이 국경을 받아들여야 한다
+97154:title:1	2a31e9d204cd	기계	claude-opus	5월 협약
+97154:opt:1	2a21e9608acd	기계	claude-opus	받아들이겠다!
+97154:opt:2	091bf09a1745	기계	claude-opus	그런 협정은 필요 없다.
+971551:title:1	d1da94a0221b	기계	claude-opus	$FROMCOUNTRY$이(가) 동의하다
+971551:desc:1	94b4c936e825	기계	claude-opus	$FROMCOUNTRY$ 정부가 현재의 영토 분쟁을 끝내고 $FROMCOUNTRY$와(과) $COUNTRY$ 사이에 우호 관계를 맺기 위해 노력하는 데 동의하였습니다.
+971561:desc:1	e1acb34ffd40	기계	claude-opus	$COUNTRY$ 정부가 '그런 협정은 필요 없다'며 영토 분쟁을 해결하자는 우리의 제안을 거절하였습니다.
+971561:opt:1	545e5945891b	기계	claude-opus	이 모욕의 대가를 치르게 해 주겠다!
+97157:title:1	4670e7f6ea0e	기계	claude-opus	안데스 국경 분쟁
+97157:desc:1	6d22d2ebcd34	기계	claude-opus	아르헨티나와 $COUNTRY$ 사이의 협력에 따라, 마침내 파타고니아의 국경 분쟁을 해결할 때가 되었습니다. 공정한 결과를 위해 중재는 영국이 맡게 됩니다.
+97157:opt:1	703f9b57aac8	기계	claude-opus	절충안을 찾아야 한다.
+97158:opt:1	703f9b57aac8	기계	claude-opus	절충안을 찾아야 한다.
+97158:title:1	cf487e7c33d9	기계	claude-opus	안데스 국경 분쟁
+97158:desc:1	2d18e18d11c6	기계	claude-opus	5월 협약에 합의한 뒤, $COUNTRY$ 및 $FROMCOUNTRY$ 외교관들이 영국의 중재 아래 $COUNTRY$와(과) $FROMCOUNTRY$ 사이의 국경을 최종적으로 결정하기 위해 모였습니다.
+97159:title:1	23c977d74225	기계	claude-opus	$YEAR$년 안데스 국경 중재
+97159:opt:1	c3714ca37075	기계	claude-opus	국경은 가장 높은 봉우리를 따라 정해진다 §B(모든 영토를 아르헨티나에 부여)§!
+97159:opt:2	db1e88e554ba	기계	claude-opus	양측의 주장 사이에서 타협안을 마련한다 §B(역사적 국경 설정)§!
+97159:opt:3	4c7a58e88cfa	기계	claude-opus	국경은 하천 분수령을 따라 정해진다 §B(모든 영토를 칠레에 부여)§!
+971601:title:1	1a54e9a3b969	기계	claude-opus	우리에게 유리한 판정이 내려졌습니다
+971601:desc:1	21f544aa22cb	기계	claude-opus	파타고니아의 $COUNTRY$ 국경에 관한 우리의 이론이 전적으로 받아들여져, 분쟁 지역 전체가 우리에게 귀속되었습니다.
+971611:title:1	0e3018fdef44	기계	claude-opus	우리에게 불리한 판정이 내려졌습니다
+971611:desc:1	72e834ce36ee	기계	claude-opus	중재 결과 우리의 정당한 주장이 받아들여지지 않았으며, 우리는 그 지역 전체를 포기할 수밖에 없게 되었습니다.
+97162:title:1	cc4717c24f4a	기계	claude-opus	타협안이 마련되었습니다
+97162:desc:1	d6476d8b3f67	기계	claude-opus	중재 결과 두 이론 사이에서 타협안을 마련하기로 결정되어, 양측이 각각 영토의 약 절반씩을 차지하게 되었습니다.
+97162:opt:1	c2e5799c9fb9	기계	claude-opus	마침내 분쟁이 해결되었다.

@@ -1,0 +1,37 @@
+key	hash	status	source	ko
+736472:opt:1	5331306226c6	기계	reuse	만세!
+736473:opt:1	849a11c9343d	기계	reuse	전쟁이다!
+736482:opt:1	5331306226c6	기계	reuse	만세!
+736483:opt:1	849a11c9343d	기계	reuse	전쟁이다!
+736492:opt:1	5331306226c6	기계	reuse	만세!
+736493:opt:1	849a11c9343d	기계	reuse	전쟁이다!
+736470:title:1	2a4dd935bd3e	기계	claude-opus	오스트리아가 세력 균형을 깨뜨리다
+736470:opt:1	80d4d11f2271	기계	claude-opus	오스트리아에 최후통첩을 보내라.
+736480:opt:1	80d4d11f2271	기계	claude-opus	오스트리아에 최후통첩을 보내라.
+736490:opt:1	80d4d11f2271	기계	claude-opus	오스트리아에 최후통첩을 보내라.
+736470:opt:2	5576299b81f5	기계	claude-opus	우리는 독일 문제에 간섭하지 않겠다.
+736480:opt:2	5576299b81f5	기계	claude-opus	우리는 독일 문제에 간섭하지 않겠다.
+736490:opt:2	5576299b81f5	기계	claude-opus	우리는 독일 문제에 간섭하지 않겠다.
+736471:title:1	4647b61b345d	기계	claude-opus	이탈리아가 국경 지대를 요구하다
+736471:opt:1	2d72c4c01930	기계	claude-opus	그들이 원하는 것이 전쟁이라면...
+736481:opt:1	2d72c4c01930	기계	claude-opus	그들이 원하는 것이 전쟁이라면...
+736491:opt:1	2d72c4c01930	기계	claude-opus	그들이 원하는 것이 전쟁이라면...
+736471:opt:2	e108e0ee85f4	기계	claude-opus	약해진 지금으로서는 굴복할 수밖에 없다. §G악명 3 감소§W
+736481:opt:2	e108e0ee85f4	기계	claude-opus	약해진 지금으로서는 굴복할 수밖에 없다. §G악명 3 감소§W
+736491:opt:2	e108e0ee85f4	기계	claude-opus	약해진 지금으로서는 굴복할 수밖에 없다. §G악명 3 감소§W
+736472:title:1	d857eeb353e1	기계	claude-opus	오스트리아가 수락하다
+736482:title:1	d857eeb353e1	기계	claude-opus	오스트리아가 수락하다
+736492:title:1	d857eeb353e1	기계	claude-opus	오스트리아가 수락하다
+736472:desc:1	eb579c4c17e0	기계	claude-opus	오스트리아가 우리의 요구를 받아들였습니다.
+736482:desc:1	eb579c4c17e0	기계	claude-opus	오스트리아가 우리의 요구를 받아들였습니다.
+736492:desc:1	eb579c4c17e0	기계	claude-opus	오스트리아가 우리의 요구를 받아들였습니다.
+736473:title:1	3dd749672efb	기계	claude-opus	오스트리아가 거부하다
+736483:title:1	3dd749672efb	기계	claude-opus	오스트리아가 거부하다
+736493:title:1	3dd749672efb	기계	claude-opus	오스트리아가 거부하다
+736473:desc:1	0e12e2317a6e	기계	claude-opus	오스트리아가 우리의 요구를 거부했습니다.
+736483:desc:1	0e12e2317a6e	기계	claude-opus	오스트리아가 우리의 요구를 거부했습니다.
+736493:desc:1	0e12e2317a6e	기계	claude-opus	오스트리아가 우리의 요구를 거부했습니다.
+736480:title:1	f5c09d8981f6	기계	claude-opus	오스트리아가 세력 균형을 깨뜨리다
+736490:title:1	f5c09d8981f6	기계	claude-opus	오스트리아가 세력 균형을 깨뜨리다
+736481:title:1	8ff517f7c623	기계	claude-opus	러시아가 갈리시아-로도메리아를 요구하다
+736491:title:1	e1f894e4eab8	기계	claude-opus	프랑스가 라인란트를 요구하다

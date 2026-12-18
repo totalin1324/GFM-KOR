@@ -1,0 +1,20 @@
+key	hash	status	source	ko
+4813525:title:1	ab1a61f042ba	기계	claude-opus	독일의 새 수도 선정
+9899810:title:1	8fd968a45d7c	기계	claude-opus	프라하 조약
+9899810:desc:1	cc75b836fec9	기계	claude-opus	우리는 프로이센과의 전쟁에서 승리했습니다. 이제 우리의 요구 사항을 제시할 때입니다.
+9899810:opt:1	deab2290a852	기계	claude-opus	슐레지엔을 차지하고 서독일 전역을 해방하라!
+9899810:opt:2	37c75041ffdc	기계	claude-opus	브란덴부르크와 프로이센의 연합을 해체하라! §R악명 20 증가§!
+9899812:title:1	7685b8c73620	기계	claude-opus	프로이센 문제
+9899812:opt:1	2d8c4d2f1936	기계	claude-opus	독일을 포기한다. §G악명 10 감소§!
+9899812:opt:2	6e5728a0a1ab	기계	claude-opus	프로이센은 지금도, 과거에도, 앞으로도 언제나 독일이다.
+9899813:title:1	f63b66c47491	기계	claude-opus	프로이센의 연방 탈퇴
+9899813:opt:1	dc16cea9626c	기계	claude-opus	그것이 그들의 뜻이라면 허락하겠다. §G악명 5 감소§!
+9899813:opt:2	e444aa6b92bd	기계	claude-opus	이건 용납할 수 없다!
+9899814:title:1	cde7e1217f35	기계	claude-opus	$FROMCOUNTRY$, 탈퇴 거부
+9899814:opt:1	93b74d3ec292	기계	claude-opus	흥!!
+800832:title:1	30af8a17e3a1	기계	claude-opus	남독일 연방을 확장할 것인가?
+800832:opt:1	0216adaf22ff	기계	claude-opus	연방 회의에서 새 국경을 제안한다
+800832:opt:2	592fd628990c	기계	claude-opus	차라리 우리 괴뢰국들에게 맡겨 두겠다
+800986:title:1	b6771e137fd5	기계	claude-opus	연방의 현 상황
+800986:opt:1	082d7ad0b350	기계	claude-opus	오래전부터 이래 왔으니 그냥 받아들여야 한다...
+800986:opt:2	72902553b037	기계	claude-opus	누군가는 이에 맞서야 한다!

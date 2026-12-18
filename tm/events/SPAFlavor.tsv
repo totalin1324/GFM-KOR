@@ -1,0 +1,37 @@
+key	hash	status	source	ko
+112334:opt:1	2468fac80527	기계	reuse	무기를 들어라!
+112335:opt:1	b4341d9d2d88	기계	reuse	훌륭하다!
+112336:opt:1	b4341d9d2d88	기계	reuse	훌륭하다!
+112337:opt:1	8476bc225366	기계	reuse	빌어먹을 놈들!
+901411:title:1	8cecdab55d2b	기계	reuse	$FROMCOUNTRY$의 거절
+901411:opt:2	187a7714dd2a	기계	reuse	우리가 할 수 있는 일은 없다.
+137700:title:1	3674ab751147	기계	claude-opus	연방제의 종말
+137700:desc:1	7f5b123727a9	기계	claude-opus	새로운 정당이 정부를 구성하면서 기존에 확립되었던 연방 체제를 해체하고 예전의 지역주의 방식으로 되돌아갔습니다.
+137700:opt:1	6c47fb0d2957	기계	claude-opus	스페인이 다시 한번 통일되었다.
+37741:opt:1	344b3b2a8e63	기계	claude-opus	쿠바는 지금도 앞으로도 영원히 미국의 땅이다. §R악명 3 증가§W
+37741:opt:2	d582897fdda9	기계	claude-opus	안정이 회복될 때까지 섬은 군정 아래 둔다.
+37741:opt:3	21f88d08ef66	기계	claude-opus	우리는 쿠바를 독립국으로 인정한다. §G악명 1 감소§W
+112333:title:1	0b2960d6965c	기계	claude-opus	친차 제도 전쟁
+112334:title:1	0b2960d6965c	기계	claude-opus	친차 제도 전쟁
+112333:desc:1	13d4b31bb701	기계	claude-opus	스페인이 탈람보 사건에 대한 배상금 지불을 압박하기 위해 우리 해안에 있는 구아노가 풍부한 귀중한 친차 제도를 점령했습니다.
+112333:opt:1	728a8f2726ad	기계	claude-opus	선택의 여지가 없다!
+112334:desc:1	917407033f39	기계	claude-opus	스페인이 탈람보 사건에 대한 배상금 지불을 압박하기 위해 $FROMCOUNTRY$의 구아노가 풍부한 귀중한 친차 제도를 점령했습니다. 그들을 지원하시겠습니까?
+112334:opt:2	f511eb426da4	기계	claude-opus	우리는 아직 준비가 되지 않았다.
+112335:title:1	2fc212d9a813	기계	claude-opus	비방코-파레하 조약
+112336:title:1	2fc212d9a813	기계	claude-opus	비방코-파레하 조약
+112337:title:1	2fc212d9a813	기계	claude-opus	비방코-파레하 조약
+112335:desc:1	68fb92ddd437	기계	claude-opus	$FROMCOUNTRY$이(가) 공식 사과와 소액의 배상금 지불로 친차 제도 전쟁을 끝내자고 제안했습니다.
+112335:opt:2	5f3754412ce4	기계	claude-opus	어림없다, 호세!
+112336:desc:1	40dd9ace3aea	기계	claude-opus	친차 제도 전쟁을 끝내는 조약이 체결되었습니다. 페루는 명목상 패배를 인정하고, 스페인은 소액의 배상금을 받습니다.
+112337:desc:1	bbb2948e0806	기계	claude-opus	$FROMCOUNTRY$이(가) 우리의 조건을 거부하여 이 피비린내 나는 소모전이 계속됩니다.
+988888:opt:1	dc0b1aedb7b8	기계	claude-opus	1812년 헌법의 복원을 거부한다.
+988888:opt:2	74eeb5dbe91b	기계	claude-opus	과도기 조치로 1812년 헌법을 받아들인다.
+55445545:title:1	2158eb2d7d2c	기계	claude-opus	선전 운동
+55445545:opt:1	3eda5b346745	기계	claude-opus	빌어먹을 혁명가들 같으니!
+98100:title:1	77738b7405e0	기계	claude-opus	채찍의 해
+901411:opt:1	61b077059ace	기계	claude-opus	이 분쟁은 전장에서 결판을 내겠다.
+31748:title:1	da5e59fd59c3	기계	claude-opus	스페인 결혼 문제
+31748:opt:1	7f2a3eead894	기계	claude-opus	그녀에게 사촌보다 나은 상대는 없다!
+31748:opt:2	f35669414896	기계	claude-opus	그녀와 레오폴트는 아주 긴 독일식 성을 가진 아들들을 낳을 것이다!
+31749:title:1	a42670972202	기계	claude-opus	엘아라알 사건
+31749:opt:1	e51fb03a1fbb	기계	claude-opus	'부자에게 죽음을?' 그것 참--부자스러운 농담이군.

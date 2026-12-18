@@ -4,3 +4,67 @@ key	hash	status	source	ko
 50003:prov:1	675424e113b3	기계	claude-opus	주이스지포라
 7391609:prov:1	b277e8c570fd	기계	claude-opus	플로리아노폴리스
 4640050:prov:1	b277e8c570fd	기계	claude-opus	플로리아노폴리스
+187914:title:1	92d75dc7f184	기계	claude-opus	황제 섭정
+187914:opt:1	b835f375a5a0	기계	claude-opus	언젠가는 훌륭한 지도자가 될 것이다.
+110074:opt:1	b127bc4f6b63	기계	claude-opus	브라질의 황금기가 시작된다!
+187890:title:1	25352317af2c	기계	claude-opus	종교 문제
+187892:title:1	25352317af2c	기계	claude-opus	종교 문제
+187894:title:1	25352317af2c	기계	claude-opus	종교 문제
+187890:opt:1	22b22675dd4c	기계	claude-opus	프리메이슨에 대한 성무 금지령을 철회한다.
+187890:opt:2	113bc561bbd1	기계	claude-opus	프리메이슨은 이단이니 즉시 추방해야 한다.
+187892:opt:1	5fc9105887f5	기계	claude-opus	이자들은 국가에 반하는 일을 하고 있다. 투옥하라.
+187892:opt:2	1966bcaaae89	기계	claude-opus	비탈 주교의 뜻은 충분히 전해졌다. 성무 금지령을 통과시켜라.
+187894:opt:1	6f06ae62cd62	기계	claude-opus	주교들을 석방해야 한다.
+187911:opt:1	b437f651c1ad	기계	claude-opus	이 일로 영국과 전쟁까지 할 수는 없다. 그냥 두어라.
+187911:opt:2	715cf0b90f0e	기계	claude-opus	영국이 우리를 지배하게 두지 않겠다!
+187912:title:1	6eed5b558207	기계	claude-opus	브라질의 거부
+187912:desc:1	b6fa6dee335f	기계	claude-opus	브라질인들이 애버딘 법을 거부하고, 영국 선박의 자국 영해 진입을 단호히 막고 있습니다.
+187912:opt:1	8476bc225366	기계	claude-opus	빌어먹을 놈들!
+187913:opt:1	09be97549dcf	기계	claude-opus	그들을 찾아내라!
+187908:title:1	e515376af45f	기계	claude-opus	탈주 노예 발견
+187908:desc:1	29114ec3bd4e	기계	claude-opus	$PROVINCENAME$에서 해방 노예들이 세운 정착촌인 킬롬부가 발견되었습니다!
+187908:opt:1	8dcec08bec37	기계	claude-opus	훌륭한 성과다!
+187918:title:1	1c47b9ab71fa	기계	claude-opus	채찍의 반란
+187918:opt:1	7765bc54b244	기계	claude-opus	병사들의 편에 서서 사면을 약속한다.
+187918:opt:2	a0e08c8afea6	기계	claude-opus	백인 장교들의 편에 서서 수병들을 처벌한다.
+187919:title:1	cb82701e6d3a	기계	claude-opus	노예 수입
+187919:opt:1	9175291df9e7	기계	claude-opus	이는 불법이다!
+187919:opt:2	37febb61d7fc	기계	claude-opus	좋다, 이번 한 번만이다. §R악명 0.25 증가§W
+187923:title:1	9401cae23f5e	기계	claude-opus	동 페드루의 여행
+187923:opt:1	c5322d41302a	기계	claude-opus	참으로 세상 물정에 밝은 분이다.
+187850:title:1	edce61238a9e	기계	claude-opus	국가 간 유대
+187850:opt:1	c450b430e6ec	기계	claude-opus	우리의 우정이 번영하기를!
+7391609:title:1	a34bc0012834	기계	claude-opus	미국의 위협
+7391609:opt:1	e0cbda72212e	기계	claude-opus	군주정은 도망치지 않는다.
+7391609:opt:2	5dd046365e41	기계	claude-opus	브라질은 더 이상 안전하지 않다.
+9452276:title:1	5ce18b52ff40	기계	claude-opus	브라질 혁명
+9452276:opt:1	57cf187a37f1	기계	claude-opus	브라질인들에게 신의 축복이 있기를.
+3886062:title:1	5712a3d3e2f4	기계	claude-opus	공화국의 상태
+3886062:opt:1	84f58137b5a2	기계	claude-opus	공화국은 굳건할 것이다.
+3886062:opt:2	b74c0ae3d715	기계	claude-opus	힘이 안정을 보장한다.
+2791898:title:1	7abddc0f5a6d	기계	claude-opus	리우에서 권력을 장악한 독재자
+2791898:opt:1	bb1c507f84ea	기계	claude-opus	새 정부를 승인한다.
+2791898:opt:2	c0496803cbde	기계	claude-opus	사임하도록 압박하라!
+1595471:title:1	ba3dddb6c455	기계	claude-opus	미국의 압력
+1595471:opt:1	8287c54ba91b	기계	claude-opus	그들에게는 간섭할 권리가 없다.
+1595471:opt:2	8639f4c73811	기계	claude-opus	미국인들에게 굴복해야 한다.
+2931608:title:1	efeda72ae977	기계	claude-opus	브라질의 거부
+2931608:opt:1	cec7bd2e56ce	기계	claude-opus	자유를 위한 또 하나의 전쟁이다! §R악명 4 증가§W
+2931608:opt:2	7d7f84e96634	기계	claude-opus	신대륙끼리 싸워서는 안 된다.
+4949670:title:1	e48871b9dd4d	기계	claude-opus	브라질의 수락
+4949670:desc:1	3a6d6f3d8019	기계	claude-opus	브라질 정부가 개혁에 동의하였으며 선거가 예정대로 치러질 것입니다. 미국 외교의 또 다른 승리입니다.
+4949670:opt:1	dc115d3c5a20	기계	claude-opus	민주주의가 다시 한번 승리한다.
+5984582:title:1	444718ffed3d	기계	claude-opus	브라질 군주정
+4640050:title:1	444718ffed3d	기계	claude-opus	브라질 군주정
+7078003:title:1	444718ffed3d	기계	claude-opus	브라질 군주정
+5984582:opt:1	15d5624f0a0d	기계	claude-opus	개혁에 동의한다.
+5984582:opt:2	1d3aa3954480	기계	claude-opus	황제는 오직 신에게만 답한다!
+4640050:opt:1	1d3aa3954480	기계	claude-opus	황제는 오직 신에게만 답한다!
+4640050:opt:2	7893ca7ab78b	기계	claude-opus	황제를 대통령으로 교체하라.
+7078003:opt:1	3358b24cd6c4	기계	claude-opus	됐다.
+7078003:opt:2	00956f7de886	기계	claude-opus	브라질에 민주주의를 가져다주자! §R악명 2 증가§W
+187920:title:1	bc5c3a850bda	기계	claude-opus	남쪽의 별
+187920:opt:1	3221a1de19d6	기계	claude-opus	팔아라!
+187920:opt:2	e8d501cb6df6	기계	claude-opus	전 세계에 선보여라!
+4206979:title:1	3dd8bd2ca7bd	기계	claude-opus	퍼시 포셋의 실종
+4206979:opt:1	bf277d95ac70	기계	claude-opus	실로 용감한 탐험가였다.

@@ -1,0 +1,23 @@
+key	hash	status	source	ko
+209771:opt:1	10ee0a6ca18d	기계	reuse	놈들을 진압하라!
+203772:opt:1	10ee0a6ca18d	기계	reuse	놈들을 진압하라!
+99999977:opt:1	91bb266617e2	기계	reuse	좋아!
+203880:title:1	479fb34bdbf4	기계	claude-opus	몬테네그로
+203880:desc:1	82f9af6638cd	기계	claude-opus	우리는 몬테네그로를 둘러싼 위치 덕분에 그들을 손쉽게 병합할 기회를 얻었습니다. 이 기회를 외면할 이유가 있겠습니까?
+203880:opt:1	a319d39d7b63	기계	claude-opus	전쟁이다! §R악명 3 증가§W
+203880:opt:2	4812df813b4a	기계	claude-opus	몬테네그로는 내버려 두어라.
+99999977:title:1	c6f293862d89	기계	claude-opus	플레블랴
+99999977:desc:1	dda8072a7242	기계	claude-opus	플레블랴가 터키 주인들과 단절되었습니다. 이곳을 우리 것으로 차지합시다.
+999988888:title:1	b86208fc873a	기계	claude-opus	이탈리아의 재편
+999988888:desc:1	59ffabdceeb2	기계	claude-opus	우리는 통일된 이탈리아 민족을 지배하고 있으므로 우리의 통치 아래 나라를 재편할 기회를 얻었습니다. 하지만 그럴 만한 가치가 있겠습니까?
+999988888:opt:1	a97d58a79029	기계	claude-opus	우리의 통치 아래 이탈리아를 재통일하는 것만이 유일한 길이다!
+999988888:opt:2	766a6ed92de9	기계	claude-opus	그럴 가치는 없다.
+188101:title:1	f2882bea3430	기계	claude-opus	신대륙에서의 새로운 삶
+188101:desc:1	8d41392c812e	기계	claude-opus	우리 선전의 효과가 줄어들고 있지만, 여전히 추가 이민자들이 들어오고 있습니다.
+188101:opt:1	24ee3fdb64d0	기계	claude-opus	계속 오게 하라.
+95523:title:1	0681a23c5081	기계	claude-opus	속국
+95524:title:1	0681a23c5081	기계	claude-opus	속국
+95523:desc:1	2fd28f8d17ef	기계	claude-opus	우리는 속국이며, 우리의 권한은 제한되어 있습니다.
+95523:opt:1	dff9d00c4070	기계	claude-opus	알겠다.
+95524:opt:1	dff9d00c4070	기계	claude-opus	알겠다.
+95524:desc:1	74bd4cda88ec	기계	claude-opus	우리는 더 이상 속국이 아닙니다.

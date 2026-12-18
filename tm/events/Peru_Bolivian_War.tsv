@@ -1,0 +1,30 @@
+key	hash	status	source	ko
+150152:title:1	94983bd6b46b	기계	reuse	전쟁의 끝
+150150:title:1	f5318be0581c	기계	claude-opus	라파스 점령
+150150:desc:1	eda38ec96c5e	기계	claude-opus	페루 대통령 아구스틴 가마라가 군대를 이끌고 우리 영토로 진군하여 라파스시를 점령했습니다. 이는 우리 공화국을 정복하려는 시도의 일환임이 틀림없습니다.
+150150:opt:1	23b2f38e27dc	기계	claude-opus	어떤 대가를 치르더라도 우리의 독립을 지켜 낼 것이다! 무기를 들어라!
+150151:title:1	060dd78db895	기계	claude-opus	푸노 조약
+1601601:title:1	060dd78db895	기계	claude-opus	푸노 조약
+160160:title:1	060dd78db895	기계	claude-opus	푸노 조약
+150151:desc:1	b29e77abb42f	기계	claude-opus	페루와의 전쟁에서 승리한 지금, 그들에게 무엇을 요구해야 하겠습니까?
+150151:opt:1	636255e8a756	기계	claude-opus	우리는 독립을 지켜 냈다. 더 이상 바라는 것은 없다. §G악명 5 감소§W
+150151:opt:2	ffc245dc583d	기계	claude-opus	아리카항과 그 주변 지역을 차지하고 싶다. §R악명 4 증가§W
+150151:opt:3	1599682b91fa	기계	claude-opus	아리카, 푸노, 그리고 페루령 아코를 요구한다. §R악명 6 증가§W
+150152:desc:1	5a0445079f66	기계	claude-opus	볼리비아를 침공하려던 우리의 시도는 실패로 끝났고, 병사들은 패배한 채 고국으로 돌아오고 있습니다.
+150152:opt:1	5b459ae7bab6	기계	claude-opus	이 무슨 굴욕인가...
+150153:opt:1	5b459ae7bab6	기계	claude-opus	이 무슨 굴욕인가...
+150154:opt:1	5b459ae7bab6	기계	claude-opus	이 무슨 굴욕인가...
+160161:opt:1	5b459ae7bab6	기계	claude-opus	이 무슨 굴욕인가...
+150153:title:1	6f67ea5a322f	기계	claude-opus	볼리비아의 요구
+150154:title:1	6f67ea5a322f	기계	claude-opus	볼리비아의 요구
+150153:desc:1	b8c24dc37e04	기계	claude-opus	볼리비아를 침공하려던 우리의 시도는 처참하게 실패했고, 이제 그들은 우리가 받아들일 수밖에 없는 굴욕적인 요구들을 내놓았습니다.
+150154:desc:1	b8c24dc37e04	기계	claude-opus	볼리비아를 침공하려던 우리의 시도는 처참하게 실패했고, 이제 그들은 우리가 받아들일 수밖에 없는 굴욕적인 요구들을 내놓았습니다.
+1601601:desc:1	70ff2b1137b9	기계	claude-opus	볼리비아와의 전쟁에서 승리한 지금, 그들에게 무엇을 요구해야 하겠습니까?
+160160:desc:1	70ff2b1137b9	기계	claude-opus	볼리비아와의 전쟁에서 승리한 지금, 그들에게 무엇을 요구해야 하겠습니까?
+1601601:opt:1	8efb1c1b416b	기계	claude-opus	볼리비아는 차지하더라도 유지하기가 너무 어렵다.
+1601601:opt:2	b05578084261	기계	claude-opus	아코와 볼리비아 서부를 요구한다. §R악명 4 증가§W
+160160:opt:1	b05578084261	기계	claude-opus	아코와 볼리비아 서부를 요구한다. §R악명 4 증가§W
+1601601:opt:3	5a4acd8a722a	기계	claude-opus	알토페루 전체는 당연히 페루의 땅이다. §R악명 8 증가§W
+160160:opt:2	5a4acd8a722a	기계	claude-opus	알토페루 전체는 당연히 페루의 땅이다. §R악명 8 증가§W
+160161:title:1	f79da7382b43	기계	claude-opus	페루의 요구
+160161:desc:1	6bb52f17a9bf	기계	claude-opus	페루와의 전쟁에서 우리 군대는 참패를 당했고, 이제 그들은 우리가 받아들일 수밖에 없는 굴욕적인 요구들을 내놓았습니다.

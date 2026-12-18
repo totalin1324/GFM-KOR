@@ -1,0 +1,105 @@
+key	hash	status	source	ko
+6016828:title:1	11c1cbf35433	기계	reuse	뒷정리
+184812321:title:1	11c1cbf35433	기계	reuse	뒷정리
+184812322:title:1	11c1cbf35433	기계	reuse	뒷정리
+60131:title:1	81ffc96d7cb1	기계	claude-opus	$FROM$의 거절
+60131:desc:1	54958eece4d2	기계	claude-opus	$FROM$은(는) 우리가 그들의 국가에 합류할 만큼 $FROMCOUNTRY$답지 않다고 결정했습니다. 사실 우리도 딱히 원했던 것은 아니지만요...
+60131:opt:1	01c7ddfcf1f0	기계	claude-opus	이 가혹한 현실을 받아들여야 한다. 10년 후에 다시 시도하자.
+60132:title:1	666a66c8f1f7	기계	claude-opus	다시 시도할 때 (정리 이벤트)
+60132:desc:1	efd045a8f8cd	기계	claude-opus	$FROM$은(는) 통일을 재고할 수 있습니다.
+60132:opt:1	ed4e08bd19ba	기계	claude-opus	거의 10년쯤 지났으니 뭐.
+6016815:opt:1	98e3fa3d8e39	기계	claude-opus	영광스러운 고립이 AI의 동맹만 막도록 한다.
+60168162:title:1	7e50791d014a	기계	claude-opus	카를로스주의자 시나리오 고정
+60168162:desc:1	746e382e5f25	기계	claude-opus	카를로스 5세와 그 후계자들은 스페인 왕위에 오르는 경우가 드뭅니다. 일반적인 스페인보다 카를로스주의 스페인이 더 마음에 드십니까?
+60168162:opt:1	11cb5243c9ad	기계	claude-opus	이사벨의 섭정을 유지한다.
+60168162:opt:2	c8b52d2ad486	기계	claude-opus	카를로스를 왕위에 앉혀라!
+60168162:opt:3	69e3f9625c61	기계	claude-opus	부르봉 가문의 집안싸움 따위 누가 신경 쓰겠나?
+60168163:title:1	c04ea606e43a	기계	claude-opus	동방 위기 시나리오 고정
+60168163:desc:1	c2d8f8fce10e	기계	claude-opus	동방 위기는 보통 이집트가 중동에 대한 통제권을 잃는 것으로 끝납니다. 타협안을 선호하십니까?
+60168163:opt:1	3ae4fb9c505b	기계	claude-opus	전쟁으로 끝날 것이다.
+60168163:opt:2	c1ffcc414631	기계	claude-opus	그들은 레반트를 나눠 가질 것이다.
+60168163:opt:3	b5fc23cd932f	기계	claude-opus	술탄과 파샤가 분명 자기들끼리 해결할 수 있을 것이다.
+60168164:title:1	3b513b54270b	기계	claude-opus	스칸디나비아 전쟁 시나리오 고정
+60168164:desc:1	717fbca7f779	기계	claude-opus	개연성이 매우 낮은 설정이기 때문에, 스칸디나비아 전쟁은 AI에 의해 절대 발생하지 않도록 설정되어 있습니다. 그래도 이 전쟁을 게임에 포함하시겠습니까?
+60168164:opt:1	e58bd868ee62	기계	claude-opus	스칸디나비아는 안정을 유지할 것이다.
+60168164:opt:2	e2d3f91e8392	기계	claude-opus	피할 수 없는 분쟁이 다가오고 있다.
+60168165:title:1	695ace1e3bbd	기계	claude-opus	멕시코-미국 전쟁 시나리오 고정
+60168165:desc:1	d1f7ed9803d3	기계	claude-opus	멕시코는 보통 미국의 침공에 일방적으로 짓밟힙니다. 전쟁의 결과를 정할 수는 없지만, 멕시코가 평화적으로 영토를 넘겨주기를 원하십니까, 아니면 미국이 멕시코를 그냥 내버려 두기를 원하십니까?
+60168165:opt:1	d636b3378ff7	기계	claude-opus	유혈 사태는 피할 수 없다.
+60168165:opt:2	2f08fba853b1	기계	claude-opus	멕시코는 요구를 수용할 것이다.
+60168165:opt:3	97600c8b07be	기계	claude-opus	미국은 감히 침공하지 못할 것이다.
+60168165:opt:4	7bac02daa6a6	기계	claude-opus	애리조나? 그게 실제로 있는 곳이긴 한가?
+60168166:title:1	383cd27d033b	기계	claude-opus	역사 고정: 헤라트 공성
+60168166:desc:1	07eac6bd0abc	기계	claude-opus	이란의 헤라트 공성 시도는 보통 영국의 개입으로 좌절됩니다. 영국이 이란에 간섭하지 않기를 원하십니까?
+60168166:opt:1	220d9428e906	기계	claude-opus	영국이 개입할 것이다.
+60168166:opt:2	f489206e409f	기계	claude-opus	아프가니스탄은 홀로 맞설 것이다.
+60168166:opt:3	e9c259f6433d	기계	claude-opus	영국과 카자르 왕조라고? 둘 다 질 수는 없나?
+60168167:title:1	92da347f655c	기계	claude-opus	역사 고정: 헝가리 혁명
+60168167:desc:1	16b64dd342c5	기계	claude-opus	1848년에 헝가리가 봉기하면 오스트리아와의 전쟁에서 살아남는 경우가 드뭅니다. 그 전쟁을 아예 막으시겠습니까, 아니면 헝가리가 끝까지 싸우도록 하시겠습니까?
+60168167:opt:1	3b9f021b1de8	기계	claude-opus	헝가리는 합스부르크와 맞서야 할 것이다.
+60168167:opt:2	4defbd78b752	기계	claude-opus	오스트리아는 손가락 하나 까딱하지 않을 것이다.
+60168167:opt:3	9d446b347ba2	기계	claude-opus	이건 빈의 문제지, 우리 문제가 아니다.
+60168168:title:1	5bf787e69f48	기계	claude-opus	역사 고정: 오리건 분쟁
+60168168:desc:1	acf2ce24bf9b	기계	claude-opus	오리건 분쟁은 전쟁, 두 가지 타협안, 또는 분쟁 당사자 중 한쪽이 평화적으로 영토 전체를 얻는 것으로 끝날 수 있습니다. 어떻게 진행되기를 원하십니까?
+60168168:opt:1	a48d5a608fd0	기계	claude-opus	북위 49도선이 바다까지 이어질 것이다.
+60168168:opt:2	7041621efdd0	기계	claude-opus	밴쿠버 섬마저 북위 49도선으로 나뉠 것이다.
+60168168:opt:3	2f5c280bbb21	기계	claude-opus	국경은 컬럼비아 강에 머문다.
+60168168:opt:4	2be86bea4058	기계	claude-opus	오리건은 영국의 손에 넘어갈 것이다.
+60168168:opt:5	0217ecc648df	기계	claude-opus	명백한 운명은 막을 수 없다.
+60168168:opt:6	51512cb3962d	기계	claude-opus	해답은 전장에 있다.
+60168168:opt:7	d48c7cb5108a	기계	claude-opus	독립된 완충국이 세워질 것이다.
+60168168:opt:8	a5a2ee778b12	기계	claude-opus	말코손바닥사슴과 비버 따위는 우리 관심사가 아니다.
+60168169:title:1	879e015da415	기계	claude-opus	역사 고정: 일본
+60168169:opt:1	ac220194d295	기계	claude-opus	천황이 승리할 것이다!
+60168169:opt:2	d1cc0aa7bca9	기계	claude-opus	막부를 살려 두어라!
+60168169:opt:3	e41c6e83a6b8	기계	claude-opus	잘 모르겠는데, 쇼군이 이름이야 성이야?
+60168153:title:1	651605cbb3d2	기계	claude-opus	역사 고정
+60168153:opt:1	a5267f99fa50	기계	claude-opus	일반적인 확률대로 일이 일어나게 하라.
+60168153:opt:2	c2b7455a08eb	기계	claude-opus	식민지 역사 고정을 끈다.
+60168153:opt:3	9cf4a9e0b8bb	기계	claude-opus	칙칙폭폭!
+60168150:title:1	5a553922af1c	기계	claude-opus	나폴레옹 3세를 얻는 방법
+60168150:opt:1	c5469dc54298	기계	claude-opus	설명해 줘서 고맙다!
+60178150:opt:1	c5469dc54298	기계	claude-opus	설명해 줘서 고맙다!
+60178150:title:1	7146d07ae335	기계	claude-opus	프랑스의 상황
+60178150:opt:2	68070e039757	기계	claude-opus	사실, 나폴레옹 3세에 대해 더 알고 싶다
+60168152:title:1	0b29322aff38	기계	claude-opus	녹색 지옥
+60168152:opt:1	c2c36a25d366	기계	claude-opus	...아니면 열대 낙원인가?
+1412204:title:1	f67d89e820ec	기계	claude-opus	존재하지 않는 국가와의 전쟁 종료
+1412204:desc:1	32a3f4988d34	기계	claude-opus	상대 국가가 더 이상 존재하지 않으므로 전쟁이 종료되었습니다.
+1412204:opt:1	61dedcf053ff	기계	claude-opus	좋다
+95672:title:1	ded9cd22d460	기계	claude-opus	코어 정리
+95672:desc:1	459dc9f195fc	기계	claude-opus	GER 코어를 정리합니다.
+95672:opt:1	0729c635ba0a	기계	claude-opus	확인.
+6016828:opt:1	0729c635ba0a	기계	claude-opus	확인.
+184812321:opt:1	0729c635ba0a	기계	claude-opus	확인.
+184812322:opt:1	0729c635ba0a	기계	claude-opus	확인.
+184812323:opt:1	0729c635ba0a	기계	claude-opus	확인.
+4778821:title:1	24751567db7d	기계	claude-opus	AI: 프랑스 혁명 정상 작동 확인
+4778821:desc:1	cac2ae2ae014	기계	claude-opus	이 결정은 AI용입니다. 이 이벤트가 떴다면... 무언가 잘못된 것입니다.
+4778821:opt:1	944c70383a0c	기계	claude-opus	정상 작동 확인
+6016828:desc:1	f42c1aa0f226	기계	claude-opus	그 반란군은 이 세계선에 존재해서는 안 됩니다
+184812321:desc:1	27877ec5e8d1	기계	claude-opus	그 전쟁은 이 세계선에 존재해서는 안 됩니다
+184812322:desc:1	27877ec5e8d1	기계	claude-opus	그 전쟁은 이 세계선에 존재해서는 안 됩니다
+6016829:title:1	079d42368483	기계	claude-opus	BRZ 태그 정부 정리
+6016829:desc:1	c170985c3d62	기계	claude-opus	목소리가 사라지지 않습니다
+6016829:opt:1	a2a349d0e238	기계	claude-opus	내 벽 안에 사람들이 살고 있다
+42070691:title:1	d8caae04314d	기계	claude-opus	멕시코 광업 정리 1830
+42070691:desc:1	4afffb39f398	기계	claude-opus	으으으
+42070701:desc:1	4afffb39f398	기계	claude-opus	으으으
+42070711:desc:1	4afffb39f398	기계	claude-opus	으으으
+42070721:desc:1	4afffb39f398	기계	claude-opus	으으으
+42070731:desc:1	4afffb39f398	기계	claude-opus	으으으
+42070741:desc:1	4afffb39f398	기계	claude-opus	으으으
+42070691:opt:1	53c02c0202e0	기계	claude-opus	와오스
+42070701:opt:1	53c02c0202e0	기계	claude-opus	와오스
+42070711:opt:1	53c02c0202e0	기계	claude-opus	와오스
+42070721:opt:1	53c02c0202e0	기계	claude-opus	와오스
+42070731:opt:1	53c02c0202e0	기계	claude-opus	와오스
+42070741:opt:1	53c02c0202e0	기계	claude-opus	와오스
+42070701:title:1	0a3a8496dfd6	기계	claude-opus	멕시코 광업 정리 1840
+42070711:title:1	f32038da0fbc	기계	claude-opus	멕시코 광업 정리 1850
+42070721:title:1	4c2d507ea691	기계	claude-opus	멕시코 광업 정리 1860
+42070731:title:1	7c78699043e5	기계	claude-opus	멕시코 광업 정리 1870
+42070741:title:1	e541a8e93d03	기계	claude-opus	멕시코 광업 정리 1880
+184812323:title:1	9df4ad3f213c	기계	claude-opus	BOR 및 SPC 정리
+184812323:desc:1	be6b22dc65b3	기계	claude-opus	FRA 또는 SPA로 전환합니다

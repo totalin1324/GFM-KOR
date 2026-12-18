@@ -1,0 +1,230 @@
+key	hash	status	source	ko
+99102:opt:1	187a7714dd2a	기계	reuse	우리가 할 수 있는 일은 없다.
+992021:opt:2	c7628d62e0a1	기계	reuse	우리는 개입하지 않겠다.
+123691:opt:1	187a7714dd2a	기계	reuse	우리가 할 수 있는 일은 없다.
+123692:opt:1	5eed3ca0e844	기계	reuse	젠장!
+123695:opt:2	d5947f33fab7	기계	reuse	우리는 물러서지 않는다!
+123697:opt:1	849a11c9343d	기계	reuse	전쟁이다!
+123702:opt:1	5331306226c6	기계	reuse	만세!
+123703:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123704:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123711:opt:1	ca199d857473	기계	reuse	우리가 할 수 있는 일은 없다.
+123713:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123714:opt:1	283c774ba6b8	기계	reuse	그들을 분쇄하라!
+123717:opt:1	f56cf2f7adce	기계	reuse	수락한다.
+123717:opt:2	c3c0cf6ea547	기계	reuse	거절한다.
+123718:opt:1	b4341d9d2d88	기계	reuse	훌륭하다!
+123722:opt:1	5331306226c6	기계	reuse	만세!
+123730:opt:1	187a7714dd2a	기계	reuse	우리가 할 수 있는 일은 없다.
+4458136:opt:1	5331306226c6	기계	reuse	만세!
+4458141:opt:1	858f0b04cb91	기계	reuse	만세!
+99202:opt:1	9b9c72a7cc3c	기계	claude-opus	징벌 원정대를 파견하라. §R악명 2 증가§W
+992022:title:1	ae5855dbfcf8	기계	claude-opus	페르시아의 승리
+992022:opt:1	f3889ac03848	기계	claude-opus	우리의 힘은 견줄 자가 없다!
+992021:title:1	c8a4541bb68c	기계	claude-opus	모하마드 샤, 영국의 요구를 거부하다
+992021:opt:1	bd359ae57da0	기계	claude-opus	우리는 페르시아를 지지한다.
+800941:title:1	0093fe5b5ca9	기계	claude-opus	브라후이 연맹
+800941:opt:1	996e95011193	기계	claude-opus	그들은 우리의 권위에 굴복할 것이다
+800942:title:1	f66a46f531ff	기계	claude-opus	발루치스탄의 패권
+800942:opt:1	963729047081	기계	claude-opus	칼라트와 브라후이 부족들에게 영광을!
+800942:opt:2	3cdda2e4c875	기계	claude-opus	천 년을 이어갈 새로운 발루치 국가여, 일어나라!
+800943:title:1	513be9603b1d	기계	claude-opus	벨라의 상인들
+800943:opt:1	5a48f5b523c0	기계	claude-opus	칸께서 그들의 요구를 반드시 들어주실 것이다.
+800944:title:1	252ed068f28d	기계	claude-opus	과다르 항구
+800944:opt:1	ae6c5ad90677	기계	claude-opus	다시는 이렇게 관대하게 굴지 않겠다!
+800947:title:1	49f35d7fa449	기계	claude-opus	$COUNTRY$ 자치의 종말
+800947:opt:1	c472fedb6c50	기계	claude-opus	우리의 역사는 이렇게 끝나는 것인가?
+800947:opt:2	c6d97d07cf84	기계	claude-opus	순순히 물러나지는 않겠다!
+123689:title:1	476de107e6eb	기계	claude-opus	칼라트의 붕괴
+123690:title:1	476de107e6eb	기계	claude-opus	칼라트의 붕괴
+123689:opt:1	62b41b459cc7	기계	claude-opus	그들이 러브데이 중위를 죽이지만 않았더라면...
+123690:opt:1	8cab54be6044	기계	claude-opus	모든 좋은 일에는 끝이 있는 법이다.
+800987:title:1	d8c152dbd156	기계	claude-opus	마스퉁 조약
+800987:opt:1	ef0b0caa6872	기계	claude-opus	돈다발에 승인까지? 나쁘지 않군...
+800989:opt:1	ef0b0caa6872	기계	claude-opus	돈다발에 승인까지? 나쁘지 않군...
+800990:opt:1	ef0b0caa6872	기계	claude-opus	돈다발에 승인까지? 나쁘지 않군...
+800987:opt:2	0d8ec6d8040d	기계	claude-opus	그들의 승인 따위는 필요 없다! 우리 칸국은 강대하다!
+800988:title:1	cfba2243e7c1	기계	claude-opus	칼라트가 우리의 영향력을 거부하다
+800988:opt:1	6e4d4b9b178b	기계	claude-opus	그들이 우리 손아귀에서 벗어나게 두지 않겠다...
+800988:opt:2	d180143a7669	기계	claude-opus	결국에는 그들을 손에 넣을 것이다...
+800989:title:1	5616207feb50	기계	claude-opus	칼라트 조약
+800992:title:1	5616207feb50	기계	claude-opus	칼라트 조약
+800989:opt:2	996ab0282861	기계	claude-opus	그들의 간섭 따위는 필요 없다! 우리 칸국은 강대하다!
+800990:title:1	08de9949996d	기계	claude-opus	영국의 제안
+800990:opt:2	db7ca2047acd	기계	claude-opus	그들의 승인 따위는 필요 없다! 우리는 스스로를 증명했다
+800992:opt:1	eb704b6e62cc	기계	claude-opus	영국에 익숙해지는 편이 낫겠군...
+800992:opt:2	4499b24ce71a	기계	claude-opus	칼라트 칸국에서 떨어져 나간다. 애초에 그들은 필요 없었다.
+800940:title:1	424934a7d78a	기계	claude-opus	사르하드 하일랜즈의 무정부 상태
+800940:opt:1	dcdba9e6b68b	기계	claude-opus	우리의 자유가 무정부 상태로 변해 간다
+800940:opt:2	33fdab6df9e1	기계	claude-opus	하지만 나는 살고 싶다!
+123691:title:1	e63d61866dd4	기계	claude-opus	영국의 침공
+123691:opt:2	7721fb06200e	기계	claude-opus	죽을 때까지 싸우겠다!
+123692:title:1	7d7f5207ae86	기계	claude-opus	아미르 알람의 나드알리 점령
+123692:desc:1	409a72728112	기계	claude-opus	아미르 알람이 우리에게서 많은 땅을 빼앗는 데 성공했습니다.
+123693:title:1	c0dcf48b595b	기계	claude-opus	칸다하르 침공
+123694:title:1	c0dcf48b595b	기계	claude-opus	칸다하르 침공
+123693:desc:1	0ca24b88f30b	기계	claude-opus	아프간인들이 예전 속국이었던 칸다하르를 침공했으며, 칸다하르는 이제 우리에게 개입해 달라고 간청하고 있습니다.
+123693:opt:1	46c3c13246bc	기계	claude-opus	아프간인들을 막아라!
+123693:opt:2	415587e357ff	기계	claude-opus	스스로 알아서 버텨야 할 것이다.
+123694:opt:1	3d5e0b509c78	기계	claude-opus	외교적으로 해결하자.
+123694:opt:2	7dc0a756c7af	기계	claude-opus	칸다하르 따위 누가 신경 쓰나?
+123695:title:1	c0956cf013a2	기계	claude-opus	골드스미드 중재
+123696:title:1	c0956cf013a2	기계	claude-opus	골드스미드 중재
+123698:title:1	c0956cf013a2	기계	claude-opus	골드스미드 중재
+99206:title:1	c0956cf013a2	기계	claude-opus	골드스미드 중재
+123695:desc:1	d159a3ad53f6	기계	claude-opus	영국이 중재를 통해 우리와 아프간인들 사이의 분쟁을 끝내고자 개입했습니다. 우리가 받아들이지 않으면 영국이 아프간 편으로 참전할 수도 있습니다.
+123695:opt:1	81b1dbc18974	기계	claude-opus	중재에 동의한다.
+123696:desc:1	08f90750d149	기계	claude-opus	페르시아가 아프간인들과의 전쟁을 끝내는 데 동의했습니다. 이제 우리는 그들의 국경에 대한 중재를 마무리해야 합니다.
+123696:opt:1	f0beba3a5e60	기계	claude-opus	여기는 강, 저기는 산...
+123697:title:1	73ceb4bdd1ec	기계	claude-opus	페르시아가 중재를 거부하다
+123697:desc:1	5087752abe84	기계	claude-opus	페르시아가 아프간인들과의 전쟁을 끝내기를 거부했습니다. 우리가 군사적으로 개입해야 하겠습니까?
+123697:opt:2	cdb372ac4b6f	기계	claude-opus	칸다하르 때문에 피를 흘릴 수는 없다.
+123698:desc:1	164aa5f08e25	기계	claude-opus	영국인들이 국경을 명확히 정하는 조약을 우리에게 강요했습니다. 우리는 받아들일 수밖에 없습니다.
+99206:desc:1	164aa5f08e25	기계	claude-opus	영국인들이 국경을 명확히 정하는 조약을 우리에게 강요했습니다. 우리는 받아들일 수밖에 없습니다.
+123698:opt:1	108218ba18bc	기계	claude-opus	국경을 확정하라!
+99206:opt:1	108218ba18bc	기계	claude-opus	국경을 확정하라!
+123699:title:1	d647e4831c31	기계	claude-opus	치트랄 원정
+123699:opt:1	9a6b84f1c444	기계	claude-opus	그들을 짓밟아라! §R악명 1 증가§W
+123699:opt:2	f8c03885913a	기계	claude-opus	긁어 부스럼 만들 필요는 없다.
+123700:title:1	d29eb8a1f8e2	기계	claude-opus	헤라트 양도
+123700:desc:1	572b8f713462	기계	claude-opus	영국의 지원을 받지 못한 우리는 공격해 오는 페르시아인들에게 헤라트를 넘겨줄 수밖에 없었습니다.
+123700:opt:1	bd74c31b606f	기계	claude-opus	이 일을 잊지 않겠다!
+123725:opt:1	bd74c31b606f	기계	claude-opus	이 일을 잊지 않겠다!
+123702:title:1	46945b5bd81b	기계	claude-opus	페샤와르 조약
+123702:desc:1	ceea986a192b	기계	claude-opus	영국은 조약을 통해 우리가 페샤와르에 대한 영유권 주장을 포기하는 대가로 칸다하르, 헤라트, 파라, 카불, 잘랄라바드 지역에 대한 우리의 종주권을 인정했습니다.
+123703:title:1	e1915bb4ffd5	기계	claude-opus	하산 칸 살라르의 반란
+123703:desc:1	0837760c42e9	기계	claude-opus	바흐만 미르자와 그의 권력 계승권을 내세우기 위해 살라르가 이끄는 반란이 호라산에서 일어났습니다. 우리의 통치에 분노한 많은 현지 투르크멘인과 쿠르드인이 반란에 가담했습니다.
+123704:title:1	d40b3fa3f316	기계	claude-opus	하산 칸 살라르의 귀환
+123704:desc:1	803d8295b3af	기계	claude-opus	살라르가 모하마드 샤 카자르의 죽음을 틈타 다시 한번 호라산에서 반란을 이끌었으며, 이번에는 쿠르드인과 투르크멘인의 지원을 받아 마슈하드와 사브제바르를 장악했습니다.
+123705:title:1	cc1195dbced9	기계	claude-opus	러시아 외교 사절단
+123705:desc:1	f1df25716b7a	기계	claude-opus	러시아가 초청하지 않은 외교 사절단을 우리에게 보냈습니다. 사절단을 받아들이면 러시아는 기뻐하겠지만 영국은 분노할 것입니다.
+123705:opt:1	b892b6dc177f	기계	claude-opus	그들을 환영하라.
+123709:opt:1	b892b6dc177f	기계	claude-opus	그들을 환영하라.
+123705:opt:2	93f4bf68f9fc	기계	claude-opus	이런 건 받아들일 수 없다!
+123709:opt:2	93f4bf68f9fc	기계	claude-opus	이런 건 받아들일 수 없다!
+123706:title:1	1e392bf81b66	기계	claude-opus	아프간의 수락
+123710:title:1	1e392bf81b66	기계	claude-opus	아프간의 수락
+123706:desc:1	f8a4c4ed8b7c	기계	claude-opus	아프가니스탄의 에미르 셰르 알리 칸이 초청받지 않은 우리 외교 사절단을 따뜻하게 환영했습니다.
+123710:desc:1	f8a4c4ed8b7c	기계	claude-opus	아프가니스탄의 에미르 셰르 알리 칸이 초청받지 않은 우리 외교 사절단을 따뜻하게 환영했습니다.
+123706:opt:1	6f87a4f45826	기계	claude-opus	현명한 결정이다.
+123710:opt:1	6f87a4f45826	기계	claude-opus	현명한 결정이다.
+123707:title:1	2715d034f0a2	기계	claude-opus	아프간의 거절
+123711:title:1	2715d034f0a2	기계	claude-opus	아프간의 거절
+123707:desc:1	f341c539d62b	기계	claude-opus	아프가니스탄의 에미르 셰르 알리 칸이 우리 외교 사절단을 냉정하게 추방했습니다.
+123707:opt:1	9443d3b4a40c	기계	claude-opus	이 일을 잊지 않겠다.
+123734:opt:1	9443d3b4a40c	기계	claude-opus	이 일을 잊지 않겠다.
+123735:opt:1	9443d3b4a40c	기계	claude-opus	이 일을 잊지 않겠다.
+123736:opt:1	9443d3b4a40c	기계	claude-opus	이 일을 잊지 않겠다.
+123737:opt:1	9443d3b4a40c	기계	claude-opus	이 일을 잊지 않겠다.
+123738:opt:1	9443d3b4a40c	기계	claude-opus	이 일을 잊지 않겠다.
+123739:opt:1	9443d3b4a40c	기계	claude-opus	이 일을 잊지 않겠다.
+123708:title:1	54a379f75122	기계	claude-opus	아프가니스탄의 러시아인들
+123708:desc:1	ebc017d6adb4	기계	claude-opus	아프가니스탄의 에미르 셰르 알리 칸이 초청받지 않은 러시아 외교 사절단을 따뜻하게 환영했습니다.
+123708:opt:1	c3d55e48e9ba	기계	claude-opus	걱정스럽군.
+123709:title:1	31c0078e7c50	기계	claude-opus	영국 외교 사절단
+123709:desc:1	615c073b7066	기계	claude-opus	영국이 초청하지 않은 외교 사절단을 우리에게 보냈습니다. 사절단을 받아들이면 영국은 기뻐하겠지만, 거절한다면 러시아의 영향력에 대한 영국의 우려를 확신시켜 전쟁으로 이어질 수도 있습니다.
+123711:desc:1	36015c798dff	기계	claude-opus	아프가니스탄의 에미르 셰르 알리 칸은 우리 외교관들을 냉정하게 추방했으면서도 러시아 외교관들은 환영했습니다. 이는 그레이트 게임에서 심각한 차질입니다. 우리가 개입하지 않는다면 아프가니스탄은 러시아의 동맹국이 될 것입니다.
+123711:opt:2	7174e12a8465	기계	claude-opus	아프가니스탄을 확보해야 한다! §R악명 2 증가§W
+123712:title:1	5bad03e4e2c7	기계	claude-opus	영국 공관 공성
+123712:desc:1	d7bbad730d89	기계	claude-opus	모하마드 야쿠브 칸이 동생 가지 모하마드 아유브 칸에게 폐위되었으며, 아유브 칸은 카불에 있던 우리 사절단을 학살하여 분쟁에 다시 불을 붙였습니다.
+123712:opt:1	5c9c3676fb6e	기계	claude-opus	또다시!
+123712:opt:2	ab25365c42d9	기계	claude-opus	아프가니스탄을 확보해야 한다!
+123713:title:1	e74208c87827	기계	claude-opus	하자라 봉기
+123713:desc:1	6b3ec4c137b2	기계	claude-opus	우리 지도부에 대한 하자라인들의 불만이 급격히 커지자 민병대가 그들을 대량 학살했고, 이에 하자라인들이 반란을 일으켰습니다.
+123714:title:1	f146cf39e482	기계	claude-opus	제3차 영국-아프가니스탄 전쟁
+123714:desc:1	11dd7f68fe2a	기계	claude-opus	압두르 라흐만 칸의 아들 하비불라가 사망하면서 그의 형제인 아마눌라와 나스룰라 사이에 권력 투쟁이 벌어졌습니다. 승리한 쪽은 아마눌라였습니다. 아마눌라는 내부 갈등에서 관심을 돌리기 위해 옛 영토를 되찾겠다며 공격을 개시했습니다.
+123717:title:1	c9d420c68408	기계	claude-opus	헤라트-칸다하르 제안
+123724:title:1	c9d420c68408	기계	claude-opus	헤라트-칸다하르 제안
+123717:opt:3	931ad495dfdc	기계	claude-opus	양보 조건은 빼는 게 좋겠다...
+123718:title:1	2f3be0c886de	기계	claude-opus	페르시아가 수락하다
+123718:desc:1	9ef9942fd7df	기계	claude-opus	몇 가지 양보를 받는 대가로 헤라트와 칸다하르를 넘겨주겠다는 우리의 제안을 페르시아가 흔쾌히 받아들였습니다.
+123719:title:1	be96ecdfe83c	기계	claude-opus	페르시아가 거절하다
+123719:desc:1	a20f9010c8ce	기계	claude-opus	몇 가지 양보를 받는 대가로 헤라트와 칸다하르를 넘겨주겠다는 우리의 제안을 페르시아가 냉정하게 거절했습니다.
+123719:opt:1	01408256fc8f	기계	claude-opus	그들의 손해다.
+123721:opt:1	01408256fc8f	기계	claude-opus	그들의 손해다.
+123720:title:1	d95f22475943	기계	claude-opus	페르시아가 더 나은 조건을 원하다
+123720:desc:1	04826e26642b	기계	claude-opus	페르시아는 우리의 제안을 거절하고, 대신 헤라트와 칸다하르를 무조건 넘겨 달라고 요구하고 있습니다.
+123720:opt:1	1b5b74418bc5	기계	claude-opus	터무니없군!
+123720:opt:2	eb4f2b8b26ed	기계	claude-opus	달리 방법이 없다...
+123721:title:1	c8af06c15d67	기계	claude-opus	영국이 거절하다
+123721:desc:1	7243f3ad2f7e	기계	claude-opus	헤라트와 칸다하르를 무조건 넘기라는 우리의 요구에 영국은 타협할 생각이 없었습니다.
+123722:title:1	6700501d7512	기계	claude-opus	영국이 양보하다
+123722:desc:1	7854e33f8196	기계	claude-opus	헤라트와 칸다하르를 무조건 넘기라는 우리의 요구에 영국은 타협할 뜻을 보였습니다.
+123723:title:1	f8ff4c59c0d6	기계	claude-opus	서부를 넘겨주다
+123723:desc:1	0a8bee2e9c9f	기계	claude-opus	영국이 페르시아와 조약을 맺어 칸다하르, 헤라트, 시스탄을 페르시아에 넘겨주었습니다. 우리는 이에 동의하는 것 외에 할 수 있는 일이 없습니다.
+123723:opt:1	f3efa2df299b	기계	claude-opus	이 대가를 치르게 해 주마!
+4458137:opt:1	f3efa2df299b	기계	claude-opus	이 대가를 치르게 해 주마!
+123724:desc:1	a735c3c5848e	기계	claude-opus	영국-아프가니스탄 전쟁이 한창인 가운데, 영국은 아프가니스탄에 대한 영향력을 얻는 대가로 아프가니스탄의 절반을 우리의 옛 동맹국 페르시아에 할양하기로 했습니다. 이를 용인해야 하겠습니까?
+123724:opt:1	c8c5234be01d	기계	claude-opus	페르시아를 다시 우리 발밑에 굴복시켜라! §R악명 6 증가§W
+123724:opt:2	cf42759393b6	기계	claude-opus	때를 기다리겠다.
+123725:title:1	f293904a09d6	기계	claude-opus	고랸 인도
+123725:desc:1	27399e5dc54d	기계	claude-opus	아프가니스탄이 헤라트를 합병하면서 우리는 고랸을 포기할 수밖에 없게 되었습니다.
+123727:title:1	3d5bda88f768	기계	claude-opus	국경 위원회의 작업 완료
+123727:desc:1	77f3cb0f872f	기계	claude-opus	공동 국경 위원회가 아프가니스탄과 맞닿은 우리 남부 국경의 획정을 마쳤습니다.
+123727:opt:1	f2670a24bf43	기계	claude-opus	참 오래도 걸렸군.
+123728:title:1	0b979d2c98a4	기계	claude-opus	국경 위원회의 결정
+123728:desc:1	24a302ebb65f	기계	claude-opus	영국-러시아 국경 위원회가 우리의 북부 국경을 확정했습니다.
+123728:opt:1	e9aa54946acb	기계	claude-opus	좋든 나쁘든 국경은 정해졌다.
+123729:title:1	d4b8a6cc6a0e	기계	claude-opus	판즈데 상실
+123729:desc:1	866c1df510c9	기계	claude-opus	판즈데는 우리 국경에서 서쪽으로 애처롭게 튀어나온 땅으로, 사방이 포위되어 방어할 수 없습니다. 결국 우리 수비대가 그곳을 포기했습니다.
+123729:opt:1	d809d8825748	기계	claude-opus	다른 방법이 없다.
+123730:title:1	358b34705ecb	기계	claude-opus	판즈데 사건
+123733:title:1	358b34705ecb	기계	claude-opus	판즈데 사건
+123734:title:1	358b34705ecb	기계	claude-opus	판즈데 사건
+123735:title:1	358b34705ecb	기계	claude-opus	판즈데 사건
+123732:title:1	358b34705ecb	기계	claude-opus	판즈데 사건
+123736:title:1	358b34705ecb	기계	claude-opus	판즈데 사건
+123731:title:1	358b34705ecb	기계	claude-opus	판즈데 사건
+123730:desc:1	45bc5964a1fc	기계	claude-opus	폐하! 러시아군이 헤라트 북쪽의 판즈데를 공격하고 있습니다! 우리가 개입하지 않으면 이번 주가 끝나기 전에 그들이 헤라트를 점령할 것입니다! 지금 당장 행동해야 합니다!
+123730:opt:2	3eb49513402e	기계	claude-opus	러시아에 판즈데에서 물러나라는 최후통첩을 보낸다!
+123730:opt:3	43165144f187	기계	claude-opus	판즈데는 가지게 두되, 더 이상 남쪽으로는 한 발짝도 허용하지 않는다!
+123733:desc:1	4fa11fe09f33	기계	claude-opus	영국이 완전히 물러섰습니다. 오히려 헤라트 침공을 암묵적으로 승인한다는 뜻을 전해 왔습니다!
+123733:opt:1	4b17632aefe1	기계	claude-opus	훌륭하다! 헤라트를 점령하라! §R악명 2.5 증가§W
+123733:opt:2	dc91fa3a46ac	기계	claude-opus	헤라트는 아프간인들에게 남겨 두자. §G악명 1 감소§W
+123732:opt:2	dc91fa3a46ac	기계	claude-opus	헤라트는 아프간인들에게 남겨 두자. §G악명 1 감소§W
+123734:desc:1	803c254cee69	기계	claude-opus	러시아가 판즈데를 점령한 뒤 영국은 우리를 완전히 저버렸습니다. 오히려 러시아의 헤라트 침공을 허용했습니다! 우리로서는 그들을 막을 방법이 없습니다.
+123735:desc:1	fd789b738273	기계	claude-opus	러시아가 판즈데를 점령한 뒤 영국은 우리를 완전히 저버렸습니다. 오히려 러시아의 헤라트 침공을 암묵적으로 승인했습니다. 그러나 러시아는 우리를 내버려 두었습니다.
+123732:desc:1	fd98f74c1f32	기계	claude-opus	영국은 우리가 판즈데를 차지해도 좋지만, 헤라트를 점령한다면 개입하겠다고 통보해 왔습니다.
+123732:opt:1	aa6d0c42e452	기계	claude-opus	간악한 영국 놈들! 헤라트를 점령하라! §R악명 2.5 증가§W
+123736:desc:1	b2fafa64bd39	기계	claude-opus	러시아가 판즈데를 점령한 뒤 영국은 러시아의 판즈데 소유를 암묵적으로 승인했지만, 헤라트를 침공한다면 개입하겠다고 경고했습니다.
+123731:desc:1	fce758e4cce2	기계	claude-opus	영국은 24시간 안에 판즈데에서 철수하지 않으면 아프가니스탄을 돕기 위해 진군하겠다고 통보해 왔습니다.
+123731:opt:1	2f1b1962123b	기계	claude-opus	한 발짝도 물러서지 않는다! §R악명 2.5 증가§W
+123731:opt:2	8ed54a05bce2	기계	claude-opus	이건 전쟁을 할 만한 일이 아니다. §G악명 1 감소§W
+123737:title:1	c889bb6077b0	기계	claude-opus	판즈데 조약
+123737:desc:1	630e3c025ae6	기계	claude-opus	우리의 최선의 노력에도 불구하고 러시아의 침공은 대성공을 거두었습니다. 이제 우리는 북부의 상당 부분을 러시아의 위협에 넘겨주는 굴욕적인 조약에 서명해야 합니다.
+123738:title:1	bb366a251488	기계	claude-opus	피슈칸 이양
+123738:desc:1	21ae28eed448	기계	claude-opus	골드스미드 중재에 따라 우리는 피슈칸의 소유권을 마크란에 넘겨주어야 합니다.
+123739:title:1	3684950f4dbf	기계	claude-opus	귈하네 칙령
+123739:desc:1	57165bea17ed	기계	claude-opus	오스만 제국이 속국 통치에 관한 칙령을 반포했습니다. 우리의 존립이 위태롭습니다!
+4458132:title:1	9928963ed175	기계	claude-opus	알타이 중재
+4458133:title:1	9928963ed175	기계	claude-opus	알타이 중재
+4458134:title:1	9928963ed175	기계	claude-opus	알타이 중재
+4458132:opt:1	3f973f4c1b38	기계	claude-opus	이 분쟁을 해결하자.
+4458132:opt:2	672ab697d9bd	기계	claude-opus	우리의 영유권 주장은 협상의 대상이 아니다!
+4458133:opt:1	7fe5a16067ea	기계	claude-opus	알타이 장군의 중재를 승인한다.
+4458133:opt:2	2aabaf614906	기계	claude-opus	투르크인 하나의 변덕에 우리 땅을 내줄 수는 없다!
+4458134:opt:1	4939ecb48c53	기계	claude-opus	이 지역을 아프가니스탄에 귀속시킨다.
+4458134:opt:2	eddf81d3d609	기계	claude-opus	이 지역을 이란에 할당한다.
+4458135:title:1	d0fbf9b4c26b	기계	claude-opus	중재 결과
+4458136:title:1	d0fbf9b4c26b	기계	claude-opus	중재 결과
+4458141:title:1	d0fbf9b4c26b	기계	claude-opus	중재 결과
+4458142:title:1	d0fbf9b4c26b	기계	claude-opus	중재 결과
+4458135:desc:1	cdef961a2fd1	기계	claude-opus	오랜 숙고 끝에 파흐레틴 알타이 장군은 라시와주웨인 지역을 아프가니스탄인들에게 귀속시켰습니다.
+4458135:opt:1	fdd282355310	기계	claude-opus	유감이군.
+4458136:desc:1	bad2fa667a59	기계	claude-opus	오랜 숙고 끝에 파흐레틴 알타이 장군은 라시와주웨인 지역을 우리에게 귀속시켰습니다.
+4458141:desc:1	bad2fa667a59	기계	claude-opus	오랜 숙고 끝에 파흐레틴 알타이 장군은 라시와주웨인 지역을 우리에게 귀속시켰습니다.
+4458137:title:1	ceb4b11ece9a	기계	claude-opus	이란이 중재를 거부하다
+4458137:desc:1	4bd6e53cec62	기계	claude-opus	간악한 이란인들이 터키의 파흐레틴 알타이 장군이 중재를 맡아 우리의 국경 분쟁을 해결하자는 제안을 거부했습니다.
+4458142:desc:1	796c77aa7f07	기계	claude-opus	오랜 숙고 끝에 파흐레틴 알타이 장군은 라시와주웨인 지역을 이란인들에게 귀속시켰습니다.
+4458142:opt:1	92ce6a0d04e2	기계	claude-opus	적어도 분쟁은 마침내 끝났군...
+700701:opt:1	8e574a0f57d0	기계	claude-opus	알겠다.
+700702:opt:1	e127e95abc5a	기계	claude-opus	아아!
+700703:opt:1	a9f03a27866a	기계	claude-opus	붉은 요새에 자리를 마련하라!
+700703:opt:2	a7d79357d0da	기계	claude-opus	우리 궁정은 지금 있는 곳으로 충분하다.
+700704:opt:1	866b68306ab9	기계	claude-opus	테헤란이 당연한 선택이다.
+700704:opt:2	1df483ffc4e6	기계	claude-opus	이스파한이 확실히 더 낫다.
+700704:opt:3	41d4e044ff5f	기계	claude-opus	타브리즈야말로 이란 최대의 도시가 아닌가?
+700704:opt:4	0f6c81527c63	기계	claude-opus	시라즈는 바다로 나가기 좋다.
+700704:opt:5	fdb1fdd57a19	기계	claude-opus	야즈드는 대대적인 재건에 안성맞춤이다.
+700704:opt:6	82eaf9695d77	기계	claude-opus	호라산의 헤라트는 중심에 있고 방어하기 좋은 곳이다.
+700704:opt:7	33460406cc43	기계	claude-opus	우리는 움직이지 않는다!

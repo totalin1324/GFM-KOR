@@ -1,0 +1,15 @@
+key	hash	status	source	ko
+955181692:opt:1	5331306226c6	기계	reuse	만세!
+9551812:opt:1	5331306226c6	기계	reuse	만세!
+95509:opt:1	274fc86fea97	기계	claude-opus	$FROMCOUNTRY$와(과) 좋은 관계를 유지해야 한다.
+955181691:title:1	b436ce94e0cc	기계	claude-opus	$FROMCOUNTRY$, 조약 거부
+9551811:title:1	b436ce94e0cc	기계	claude-opus	$FROMCOUNTRY$, 조약 거부
+955181691:desc:1	e3652752ba86	기계	claude-opus	$FROMCOUNTRY$ 외무장관은 잔뜩 허세를 부리며 제안된 조약이 $FROMCOUNTRY$에 대한 모욕이라고 선언하고, 서명은 고려조차 하지 않겠다고 거부했습니다.
+9551811:desc:1	e3652752ba86	기계	claude-opus	$FROMCOUNTRY$ 외무장관은 잔뜩 허세를 부리며 제안된 조약이 $FROMCOUNTRY$에 대한 모욕이라고 선언하고, 서명은 고려조차 하지 않겠다고 거부했습니다.
+955181691:opt:1	f85e9b3fc2f0	기계	claude-opus	젠장!
+9551811:opt:1	f85e9b3fc2f0	기계	claude-opus	젠장!
+955181692:title:1	0304dbad1629	기계	claude-opus	$FROMCOUNTRY$, 조약 동의
+9551812:title:1	0304dbad1629	기계	claude-opus	$FROMCOUNTRY$, 조약 동의
+955181692:desc:1	4118030bfd3d	기계	claude-opus	성대한 팡파르와 환호 속에서 우리 외무장관과 $FROMCOUNTRY$ 외무장관이 감비아 국경 조약에 서명하여, 이 지역의 분쟁이 공식적으로 해결되었습니다.
+95518169:title:1	0e170c2467d5	기계	claude-opus	감비아 국경 조약
+9551812:desc:1	cfe434ed3de2	기계	claude-opus	성대한 팡파르와 환호 속에서 우리 외무장관과 $FROMCOUNTRY$ 외무장관이 세네갈-기니비사우 국경 조약에 서명하여, 이 지역의 분쟁이 공식적으로 해결되었습니다.

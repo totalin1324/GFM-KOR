@@ -1,2 +1,116 @@
 key	hash	status	source	ko
 1602682:state:1	1db51a0f26de	기계	claude-opus	인디펜던스
+994180:opt:1	cc1a1a7f32cd	기계	reuse	이는 제국에 이로울 수밖에 없다. §G악명 5 감소§W
+2786154:opt:2	7893ca7ab78b	기계	reuse	황제를 대통령으로 교체하라.
+8133696:title:1	444718ffed3d	기계	reuse	브라질 군주정
+72749:title:1	ac1ea670701b	기계	claude-opus	미국이 캐나다 전체의 영유권을 주장하다
+72749:opt:1	d600fdbbc462	기계	claude-opus	기회가 있었을 때 그 식민지를 잿더미로 만들어 버렸어야 했다!
+994180:title:1	a60d1dd08295	기계	claude-opus	뉴잉글랜드 자치령
+994180:desc:1	d6462a890fcc	기계	claude-opus	뉴잉글랜드는 신대륙에서 귀중한 동맹국이 될 것입니다.
+72748:title:1	ae0e78a7a6c1	기계	claude-opus	오타와 조약
+72748:opt:1	c20381e385e6	기계	claude-opus	미국이 과연 이 참패에서 회복할 수 있을까?
+72747:title:1	a6230f01970b	기계	claude-opus	해방인가? 새로운 지배자인가?
+72747:desc:1	8a9734939c4b	기계	claude-opus	최근 미합중국과 우리의 유럽인 지배자들 사이에 벌어진 전쟁의 결과, 우리는 미군에 의해 이른바 해방을 맞이하게 되었습니다.
+72747:opt:1	fba04c518833	기계	claude-opus	미국인들이 유럽인들보다 더 나쁠 리는 없다.
+72738:title:1	f372e7b268f6	기계	claude-opus	퀘벡 매입
+72738:opt:1	ad9229c0c168	기계	claude-opus	매입에 수락한다. 이 나라는 앵글로 국가다.
+72738:opt:2	8a38e6825505	기계	claude-opus	퀘벡에 자치가 보장되는 한 프랑스가 퀘벡을 가져도 좋다.
+72738:opt:3	5b107eb064d9	기계	claude-opus	유럽의 폭군을 또 다른 유럽의 폭군과 맞바꾸지는 않겠다!
+72737:title:1	36adcedb058d	기계	claude-opus	퀘벡 매입 전면 합의
+72737:desc:1	d1c69cc2a624	기계	claude-opus	미국이 거래에 동의했습니다. 퀘벡은 프랑스의 완전한 통치하에 이양될 것입니다.
+72737:opt:1	c771df24839f	기계	claude-opus	프랑스의 잃어버린 자식들이 마침내 고향으로 돌아왔다!
+72736:title:1	0c85a940b26c	기계	claude-opus	조건부 퀘벡 매입
+72736:desc:1	c9c4fbe8ba92	기계	claude-opus	미국이 거래에 동의했지만 조건을 하나 붙였습니다. 원래 거래 가격의 절반으로, 퀘벡의 자치가 보장되는 한 퀘벡을 프랑스의 통치하에 넘겨주겠다는 것입니다.
+72736:opt:1	c19e46cfded5	기계	claude-opus	프랑스는 타협안을 받아들인다.
+72736:opt:2	4f61b4b497ec	기계	claude-opus	거래는 없던 일이다. 우리의 요구는 명확했고 협상의 여지가 없었다.
+72736:opt:3	5d571b9c3830	기계	claude-opus	감히 미국인들이! 이는 전쟁을 해야 할 일이다! §R악명 7 증가§W
+72735:opt:2	5d571b9c3830	기계	claude-opus	감히 미국인들이! 이는 전쟁을 해야 할 일이다! §R악명 7 증가§W
+72735:title:1	0ef2b00f899f	기계	claude-opus	퀘벡 매입 거부
+72735:desc:1	ba6ecd85def6	기계	claude-opus	미국이 우리의 관대한 제안을 거부했습니다. 해방자가 어찌 이리도 압제자로 변한단 말입니까! 
+72735:opt:1	b28f6878cf84	기계	claude-opus	참으로 수치스럽군.
+72734:title:1	21671e53dc13	기계	claude-opus	퀘벡 매입 타협안 거부
+72734:desc:1	38d3cf74cce4	기계	claude-opus	 프랑스는 퀘벡의 자치를 허용하는 우리의 타협안에 동의하기를 거부했습니다. 그러나 이제 몬트리올에서 자치 문제가 논의되고 있으며, 프랑스계 캐나다인들은 프랑스가 받아들이지 않은 것을 미합중국이 자신들에게 허락해 줄 것을 요구하고 있습니다. 
+72734:opt:1	03f12f445105	기계	claude-opus	이 나라는 나뉠 수 없는 하나의 국가다. 자치는 없을 것이다.
+93744:opt:1	03f12f445105	기계	claude-opus	이 나라는 나뉠 수 없는 하나의 국가다. 자치는 없을 것이다.
+72734:opt:2	cb93d757e9f8	기계	claude-opus	퀘벡은 자신의 운명을 스스로 결정할 자격이 있다.
+72733:title:1	66e21bd87bc3	기계	claude-opus	퀘벡 협상 결렬
+72733:desc:1	e74c9bb6f342	기계	claude-opus	프랑스가 협상을 거부함에 따라, 퀘벡의 미래는 프랑스와 미합중국 간의 전쟁으로 결정될 것입니다.
+72733:opt:1	565d447e2fa4	기계	claude-opus	신대륙이 유럽의 공포에서 벗어나 평화를 누릴 날이 오기는 할까?
+93744:title:1	ee6c741b0582	기계	claude-opus	퀘벡 문제?
+93744:opt:2	6d911f714a5c	기계	claude-opus	퀘벡은 스스로 운명을 결정할 자격이 있다. §G악명 5 감소§W
+72666:title:1	fa78a23fad9d	기계	claude-opus	중앙아메리카 연방
+72666:desc:1	7fee0c297dd8	기계	claude-opus	우리는 중앙아메리카 연방의 중핵 지역을 반환해야 합니다.
+72666:opt:1	4df24e455e53	기계	claude-opus	세력권 국가의 삶이란 이런 것이지
+111979:title:1	091578c62d1c	기계	claude-opus	아메리카에서 축출되다
+111979:desc:1	d91d121cbe9a	기계	claude-opus	신대륙의 광신자들이 아메리카에 있는 우리 식민지를 점령했습니다.
+111979:opt:1	569c81611026	기계	claude-opus	빌어먹을 미국인들
+2278764:title:1	b5450c0ac01f	기계	claude-opus	미국의 반제국주의 의도
+2278764:desc:1	dafd749dc1ca	기계	claude-opus	미국인들은 총검을 앞세워 신대륙에서 제국주의자들을 몰아내겠다고 선언했습니다.
+2278764:opt:1	179c420e0740	기계	claude-opus	해볼 테면 해보라지.
+3309812:title:1	7c8838b60538	기계	claude-opus	미합중국, 아메리카의 패권을 확보하다
+3309812:desc:1	2945a44c7839	기계	claude-opus	미합중국이 신대륙에 대한 패권을 선언했으며, 나머지 국제 사회가 할 수 있는 일은 별로 없습니다.
+3309812:opt:1	1980fca1193a	기계	claude-opus	어차피 신대륙은 이미 지난 이야기다.
+5517145:title:1	c16cce956eef	기계	claude-opus	미국의 패권
+5517145:desc:1	9df6d3db0e5d	기계	claude-opus	미합중국이 아메리카 대륙에 대한 확고한 지배권을 확보했습니다. 우리는 양키들과 협력하는 데 익숙해지는 편이 좋을 것입니다.
+5517145:opt:1	8045122acac5	기계	claude-opus	어떻게 되는지 지켜보자.
+7597306:title:1	1e936db67804	기계	claude-opus	멕시코 군주정
+7597306:opt:1	d20ad48972e1	기계	claude-opus	민주주의는 타협할 수 없다!
+8133696:opt:1	d20ad48972e1	기계	claude-opus	민주주의는 타협할 수 없다!
+7597306:opt:2	8e1ac525db3d	기계	claude-opus	제대로만 한다면 민주주의와 전통은 공존할 수 있다.
+8133696:opt:2	8e1ac525db3d	기계	claude-opus	제대로만 한다면 민주주의와 전통은 공존할 수 있다.
+7597306:opt:3	067142b5a4ce	기계	claude-opus	외국 군주들이 더 큰 위협이다.
+8133696:opt:3	067142b5a4ce	기계	claude-opus	외국 군주들이 더 큰 위협이다.
+1726880:title:1	a004594019f1	기계	claude-opus	멕시코 군주정에 대한 미국의 요구
+2786154:title:1	a004594019f1	기계	claude-opus	멕시코 군주정에 대한 미국의 요구
+1726880:opt:1	d2203294d335	기계	claude-opus	개혁에 동의한다.
+1726880:opt:2	d9c6ed6e2ef8	기계	claude-opus	절대 안 된다! 황제 폐하 만세!
+2786154:opt:1	d9c6ed6e2ef8	기계	claude-opus	절대 안 된다! 황제 폐하 만세!
+8981518:title:1	914d5f94ede1	기계	claude-opus	멕시코 제국, 개혁을 거부하다
+8981518:opt:1	4b1b81adaca9	기계	claude-opus	관계 회복을 시도한다.
+8981518:opt:2	653d05254045	기계	claude-opus	민주주의의 아들들을 남쪽으로 보낸다. §R악명 2 증가§W
+5578766:title:1	8bf57dc5ec1f	기계	claude-opus	유카탄 반란
+5578766:desc:1	fe6e44505cac	기계	claude-opus	미국군이 유카탄의 마야인들을 무장시켜 왔으며, 이제 반도 전체가 전면적인 반란 상태에 빠졌다는 보고가 들어왔습니다.
+5578766:opt:1	5638858ec892	기계	claude-opus	혼란을 수습하고 질서를 회복하겠다.
+8194746:title:1	ea683fdff89e	기계	claude-opus	$FROMCOUNTRY$, 타파출라 점령
+8194746:desc:1	e8c7ca40fe2a	기계	claude-opus	최근 유카탄에서 일어난 마야인들의 반란으로 인한 혼란을 틈타 $FROMCOUNTRY$이(가) 타파출라를 점령했습니다.
+8194746:opt:1	fee4dea0be9e	기계	claude-opus	상황이 갈수록 악화되는군.
+8016634:title:1	45e086acb3f9	기계	claude-opus	카리브 연방
+8016634:opt:1	9b3d78c7464b	기계	claude-opus	자메이카가 좋겠군.
+8016634:opt:2	e7b68531efdc	기계	claude-opus	가장 오래되고 가장 웅장한 도시, 아바나.
+8016634:opt:3	842305a81a14	기계	claude-opus	아이티의 혁명을 향하여!
+5853546:title:1	6f33396f86f0	기계	claude-opus	알래스카 개척지
+5853546:opt:1	1dcbd5370263	기계	claude-opus	이 땅은 미국인들이 개척해야 한다.
+5853546:opt:2	9fd3d131a4dd	기계	claude-opus	순례자들도 처음에는 작게 시작했다. §G악명 3 감소§W
+1225875:title:1	a1c66e36b1db	기계	claude-opus	안데스 공화국에 참여하겠습니까?
+1225875:opt:1	3eb80c1e8645	기계	claude-opus	거절한다
+7859305:title:1	5eb318e1bf5d	기계	claude-opus	칠레, 참여 거부
+7859305:opt:1	8f5066ba9491	기계	claude-opus	받아들일 수밖에 없다. §G악명 5 감소§W
+7859305:opt:2	6c4bdb1967e9	기계	claude-opus	거절할 수 있는 제안이 아니었다. §R악명 5 증가§W
+3552310:title:1	9daeb05ec462	기계	claude-opus	파나마 분쟁
+3552310:opt:1	edb923f1a68e	기계	claude-opus	타협이야말로 언제나 올바른 길이다
+3552310:opt:2	f6ea3df7c0e8	기계	claude-opus	중앙아메리카인은 중앙아메리카에 속한다
+3552310:opt:3	45d90b02933a	기계	claude-opus	정당한 영유권은 콜롬비아에 있다
+7680756:title:1	b44e7ebda889	기계	claude-opus	미국 패권의 종말
+2667604:title:1	b44e7ebda889	기계	claude-opus	미국 패권의 종말
+7680756:opt:1	96119acd9cb8	기계	claude-opus	아메리칸 드림이 사라졌다.
+2667604:opt:1	adda94488ac8	기계	claude-opus	다음에는 무슨 일이 일어날까?
+5220256:title:1	de6013203d27	기계	claude-opus	그란콜롬비아의 미래는?
+5220256:opt:1	587c25f0c3f8	기계	claude-opus	연방을 유지한다
+4408766:opt:1	587c25f0c3f8	기계	claude-opus	연방을 유지한다
+4634701:opt:1	587c25f0c3f8	기계	claude-opus	연방을 유지한다
+7281959:opt:1	587c25f0c3f8	기계	claude-opus	연방을 유지한다
+4580109:opt:1	587c25f0c3f8	기계	claude-opus	연방을 유지한다
+5220256:opt:2	082a91381b7a	기계	claude-opus	연방을 해체한다
+4634701:opt:2	082a91381b7a	기계	claude-opus	연방을 해체한다
+7281959:opt:2	082a91381b7a	기계	claude-opus	연방을 해체한다
+4580109:opt:2	082a91381b7a	기계	claude-opus	연방을 해체한다
+4408766:title:1	598ff9895452	기계	claude-opus	중앙아메리카의 미래는?
+4408766:opt:2	4f9c21239bd4	기계	claude-opus	연방을 해체한다.
+4634701:title:1	b49bcbddfff3	기계	claude-opus	안데스의 미래는?
+7281959:title:1	5397d19793ec	기계	claude-opus	연합 주의 미래는?
+4580109:title:1	43976ebbde11	기계	claude-opus	카리브해의 미래는?
+8870778:title:1	8a2a1c65ed8a	기계	claude-opus	불안정의 종식
+8870778:opt:1	ea9303eeca03	기계	claude-opus	마침내 질서가 회복되었다.
+1602682:title:1	4a1a0f5f8672	기계	claude-opus	뉴잉글랜드의 이름을 바꿀 것인가?
+1602682:opt:1	71cc796e418a	기계	claude-opus	이름을 바꾸는 것은 전진을 의미한다.
+1602682:opt:2	de0ebf53394c	기계	claude-opus	어리석은 짓은 하지 말자.

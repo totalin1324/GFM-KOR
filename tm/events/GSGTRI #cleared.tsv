@@ -1,0 +1,12 @@
+key	hash	status	source	ko
+934527:title:1	94983bd6b46b	기계	claude-opus	전쟁의 끝
+934527:desc:1	44139b0e0fd3	기계	claude-opus	우리는 해안을 따라 있는 터키 프로빈스들을 조약을 강요할 수 있을 만큼 충분히 오랫동안 점유해 왔습니다. 그들이 무엇을 내줄지 지켜봅시다.
+934527:opt:1	688f59f4e154	기계	claude-opus	좋다, 강화를 강요하라.
+934527:opt:2	a00150890850	기계	claude-opus	지금 이대로도 괜찮다.
+934528:title:1	511e5eafc9c0	기계	claude-opus	바르바리 전쟁
+934529:title:1	511e5eafc9c0	기계	claude-opus	바르바리 전쟁
+934528:desc:1	0052dcd391e4	기계	claude-opus	우리는 트리폴리 정복에 실패했으며, 그들은 심지어 우리의 리비아 프로빈스들까지 점령했습니다. 우리가 이 전쟁을 계속할 방법은 없습니다.
+934528:opt:1	a46724012a4a	기계	claude-opus	이 얼마나 수치스러운 꼴인가.
+934529:desc:1	8aba27dc629c	기계	claude-opus	터키인들은 리비아에서 영토를 넓히는 데 실패했습니다. 지금이야말로 그들의 지배를 떨쳐 낼 때입니다.
+934529:opt:1	81b2e3ca28d4	기계	claude-opus	봉기할 때다
+934529:opt:2	477ff2703237	기계	claude-opus	지금의 관계로 충분하다

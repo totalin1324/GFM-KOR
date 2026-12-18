@@ -1,0 +1,55 @@
+key	hash	status	source	ko
+187860:title:1	edce61238a9e	기계	reuse	국가 간 유대
+180000:title:1	9559ca566ce2	기계	claude-opus	전후의 자유?
+180000:opt:1	028ef608aa21	기계	claude-opus	약속은 지킨다. 그들을 계속 자유롭게 두어라.
+180000:opt:2	79441abd98f3	기계	claude-opus	그들은 원래 있던 곳인 농장으로 돌아간다!
+181000:title:1	28a56d304c58	기계	claude-opus	노예제의 쇠퇴
+181000:opt:1	c5fc01a2f527	기계	claude-opus	대규모 노동과 노예화의 시대는 끝났다. §G악명 6 감소§W
+181000:opt:2	c88b0d594863	기계	claude-opus	노예제는 산업을 이겨낼 것이다! §R악명 3 증가§W
+184000:desc:1	a9db61407289	기계	claude-opus	아프리카에서 배들이 들어와 우리나라에 더 많은 노예가 들어왔습니다!
+184000:opt:1	ce9c4c204cd7	기계	claude-opus	지금 노예는 이미 충분하다.
+187800:title:1	806deae7d2e4	기계	claude-opus	노예제 종식
+187800:opt:1	643705934e53	기계	claude-opus	우리는 영국의 처분에 달려 있다.
+187810:opt:1	b47e8b900d4b	기계	claude-opus	여기서 우리가 할 일은 끝났다.
+187840:title:1	ea6c5e33b4ce	기계	claude-opus	저항가
+187840:opt:1	4eaa38cc5f94	기계	claude-opus	노래하게 내버려 두어라.
+187840:opt:2	db53b54525c7	기계	claude-opus	이것이 퍼지게 둘 수는 없다. §R악명 1 증가§W
+187860:opt:1	d4fd34869262	기계	claude-opus	우리의 우정이 번영하기를
+187870:title:1	f76fda81cf17	기계	claude-opus	잃어버린 식민지
+187870:opt:1	9cedf9d63038	기계	claude-opus	우리나라가 더 자유주의적으로 나아가는 걸음이다.
+187924:title:1	088363070c75	기계	claude-opus	호황기의 끝
+187924:opt:1	ebd32889749d	기계	claude-opus	어차피 여기도 좀 붐비던 참이었다.
+187925:title:1	ea02757feb01	기계	claude-opus	흑인 노예제 폐지론자
+187925:opt:1	922efb2974ce	기계	claude-opus	말하게 두어라.
+187925:opt:2	ffa9500b3d78	기계	claude-opus	그를 규탄하라!
+187926:opt:1	77efe947462a	기계	claude-opus	이런 말들이 무슨 소용이 있겠는가?
+187930:opt:1	a73fde1ce5a5	기계	claude-opus	이 사회주의 세력을 단속하라.
+187930:opt:2	f792a6519222	기계	claude-opus	어차피 노예에게는 정치적 힘이 없다.
+187935:opt:1	b31bb59b05fd	기계	claude-opus	지역 사업에 간섭하지 마라.
+187935:opt:2	717d09d0c554	기계	claude-opus	공장 고용 할당을 제한하라.
+44371:opt:1	5f42c8e7e757	기계	claude-opus	수도를 뉴올리언스로 옮긴다.
+44371:opt:2	4bf744a1bced	기계	claude-opus	수도를 아바나로 옮긴다.
+44371:opt:3	9ace59725c5b	기계	claude-opus	수도는 리치먼드에 그대로 둔다.
+187940:title:1	233b3bee94d5	기계	claude-opus	트렌트호 사건
+187941:title:1	233b3bee94d5	기계	claude-opus	트렌트호 사건
+187942:title:1	233b3bee94d5	기계	claude-opus	트렌트호 사건
+187943:title:1	233b3bee94d5	기계	claude-opus	트렌트호 사건
+187944:title:1	233b3bee94d5	기계	claude-opus	트렌트호 사건
+187945:title:1	233b3bee94d5	기계	claude-opus	트렌트호 사건
+187940:opt:1	b8601b70aeb3	기계	claude-opus	미국은 이 일에 대한 책임을 져야 한다!
+187940:opt:2	246fa0694fc7	기계	claude-opus	외교 분쟁을 감수할 수는 없다.
+187941:desc:1	173adee649b8	기계	claude-opus	남부 연합 외교관 두 명을 태운 영국 선박 트렌트호가 북부 연방군에게 나포되었습니다.
+187941:opt:1	c2a359497554	기계	claude-opus	이것이 우리의 기회일지도 모른다...
+187942:opt:1	72fa0142ee63	기계	claude-opus	사과하고 사절들을 석방한다. 이 일이 전쟁으로 번져서는 안 된다.
+187942:opt:2	399fcb840a5c	기계	claude-opus	전쟁에서는 모든 것이 정당하다!
+187943:opt:1	b517040a12db	기계	claude-opus	영국의 또 다른 승리다!
+187944:opt:1	5e8cd6c05d91	기계	claude-opus	그들은 이 일을 후회하게 될 것이다.
+187945:desc:1	ffc230f4e4ef	기계	claude-opus	북부 연방이 영국에 굴복하여 우리 외교관들을 석방하였고, 이로써 전쟁은 피하게 되었습니다.
+187945:opt:1	7cee8ed36b7a	기계	claude-opus	우리에게 유리한 상황이 아니다.
+188000:opt:1	121209aed0aa	기계	claude-opus	목화를 커피로 대체한다.
+188000:opt:2	e90592ec088a	기계	claude-opus	목화를 곡물로 대체한다.
+188000:opt:3	2d7878ec7a95	기계	claude-opus	목화를 담배로 대체한다.
+188000:opt:4	4f2b946e1e9a	기계	claude-opus	목화를 과일로 대체한다.
+188000:opt:5	ac22a264eea9	기계	claude-opus	목화를 포기하지 않겠다!
+187922:title:1	cf386e583151	기계	claude-opus	캘리포니아
+187922:opt:1	401a004ae31d	기계	claude-opus	괜히 황금의 주라고 불리는 게 아니다!

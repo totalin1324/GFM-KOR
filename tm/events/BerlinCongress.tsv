@@ -1,0 +1,16 @@
+key	hash	status	source	ko
+801107:title:1	422f192b7f79	기계	claude-opus	레바논 협약
+801108:title:1	422f192b7f79	기계	claude-opus	레바논 협약
+801112:title:1	422f192b7f79	기계	claude-opus	레바논 협약
+801107:opt:1	4f7f02190e8f	기계	claude-opus	제안하라.
+801107:opt:2	71a021c46de5	기계	claude-opus	우리는 이 일에 관심이 없다.
+801108:opt:1	29f11aacf59a	기계	claude-opus	거래를 수락한다
+801108:opt:2	d8408f0a895a	기계	claude-opus	아니다. 그들은 이미 레바논 문제로 우리에게 충분히 피해를 주었다.
+801109:title:1	ee61c09988ac	기계	claude-opus	거래 성사
+801109:opt:1	5e5ceb6d0a14	기계	claude-opus	최선을 다하겠다
+801110:title:1	703bb8f01bf1	기계	claude-opus	오스만이 거절하다
+801110:opt:1	31d6d897b0c8	기계	claude-opus	그들의 결정을 받아들인다.
+801110:opt:2	1c0fd1b3e964	기계	claude-opus	그렇다면 그들은 우리에게서 어떠한 지원도 받지 못할 것이다.
+801111:title:1	fa0476046883	기계	claude-opus	레바논 포기
+801111:opt:1	675df7ab814a	기계	claude-opus	합의를 따르는 수밖에 없다.
+801112:opt:1	9e85f7bf3afa	기계	claude-opus	이전의 합의를 고려하면 크게 달라질 것은 없겠지...

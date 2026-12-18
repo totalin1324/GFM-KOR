@@ -1,0 +1,66 @@
+key	hash	status	source	ko
+160518541:opt:1	0729c635ba0a	기계	reuse	확인.
+97530:opt:1	6fa11021d640	기계	claude-opus	레굴라멘툴 오르가니크를 찢어 버려라! 루마니아 민족은 자유를 얻을 것이다!
+97531:opt:1	59ab3288ce18	기계	claude-opus	혁명가들을 지지하며 러시아의 몰다비아 점령을 규탄하라!
+800951:title:1	3efc16fe5581	기계	claude-opus	오스만 제국, 우리의 몰다비아 점령을 규탄하다
+800951:opt:1	00c31d109dc2	기계	claude-opus	오스만 놈들이 정신이 나갔군! 제 분수를 일깨워 주자!
+800952:title:1	cd1d1a30b636	기계	claude-opus	오스만 제국, 몰다비아 점령을 규탄하다
+800952:opt:1	aa87143b09bf	기계	claude-opus	형제들이여, 우리가 간다!
+800953:title:1	d69e59bf68af	기계	claude-opus	러시아, 도나우 공국에서 축출되다
+800953:opt:1	aa35743101a8	기계	claude-opus	이제 도나우 공국은 우리 것이다!
+800954:opt:1	aa35743101a8	기계	claude-opus	이제 도나우 공국은 우리 것이다!
+800954:title:1	48d841f97753	기계	claude-opus	오스만, 도나우 공국에서 축출되다
+800955:title:1	9bf7e276ce0f	기계	claude-opus	몰다비아 점령의 종식
+800955:opt:1	d2b8765f19d6	기계	claude-opus	우리의 영향력은 확고하다
+800963:title:1	8f1c8cd60707	기계	claude-opus	부쿠레슈티의 축제
+800963:opt:1	326bbb9aa497	기계	claude-opus	잠깐! 그렇다면 이 말은...
+800964:title:1	0b35f9d514e0	기계	claude-opus	남들이 실패한 곳에서...
+800964:opt:1	75b3721ea309	기계	claude-opus	우리는 성공할 것이다.
+800964:opt:2	9790f1cc08fb	기계	claude-opus	아니, 몰다비아에서 철수하고 루마니아인들이 자유를 누리게 하자... §G악명 3 감소§W
+800965:title:1	173801b2a650	기계	claude-opus	몰다비아 대극장 개관
+800965:opt:1	b950140dd41a	기계	claude-opus	우리 문화를 자랑스러워할 또 하나의 이유다!
+800950:title:1	3963fe180f45	기계	claude-opus	몰다비아 혁명
+800950:opt:1	bdac47056c7b	기계	claude-opus	이 사태에 대처하려면 오스만과 협력을 시작하는 편이 좋겠다!
+800948:title:1	5b069296c14c	기계	claude-opus	레굴라멘툴 오르가니크
+800949:title:1	5b069296c14c	기계	claude-opus	레굴라멘툴 오르가니크
+160518541:title:1	5b069296c14c	기계	claude-opus	레굴라멘툴 오르가니크
+800948:opt:1	0b7749242756	기계	claude-opus	도나우강을 예의 주시할 것이다
+800949:opt:1	d62b834f9381	기계	claude-opus	러시아의 영향력이 우리 제국 위에 드리우고 있다...
+801081:title:1	92eeae27cecb	기계	claude-opus	카이마캄 보고리데, 선거를 조작하다
+801081:opt:1	9a9e05000a80	기계	claude-opus	이 위기는 지나갈 것이다.
+801082:title:1	3aa179285645	기계	claude-opus	카이마캄 보고리데의 부정행위
+801082:opt:1	f007667a694d	기계	claude-opus	선거를 승인하라. 그들을 분열된 채로 두어야 한다!
+801082:opt:2	341a6e41c0e6	기계	claude-opus	상황이 악화되기 전에 보고리데를 해임하라
+801083:title:1	d83982572beb	기계	claude-opus	몰다비아에 대한 오스만의 간섭
+801084:title:1	d83982572beb	기계	claude-opus	몰다비아에 대한 오스만의 간섭
+801083:opt:1	51b40c3ee771	기계	claude-opus	선거 결과를 뒤집으라고 요구하라. 그렇지 않으면 각오하라고.
+801083:opt:2	a6dd0403f492	기계	claude-opus	몰다비아가 오스만의 앞마당이든 말든 상관없다.
+801084:opt:1	ab82c5dfeaba	기계	claude-opus	대가가 얼마든 오스만을 지지한다.
+801084:opt:2	ccba682fc3fc	기계	claude-opus	이건 가라앉는 배다. 함께 침몰할 생각은 없다.
+801085:title:1	68d151a35cb3	기계	claude-opus	간섭이 외교적 대실패로 번지다
+801085:opt:1	c45d1aaae5e2	기계	claude-opus	아직 가능할 때 타협을 시도하는 것이 좋겠다...
+801085:opt:2	ba2082075fce	기계	claude-opus	조작되었든 아니든 선거 결과는 확정되었다. §R악명 2.5 증가§W
+801086:title:1	ff2cde97e99f	기계	claude-opus	파리 협약($YEAR$)
+801086:opt:1	8715454e2bcd	기계	claude-opus	참으로 만족스러운 전개다.
+801087:title:1	5923b6832f3e	기계	claude-opus	보고리데의 실책
+801087:opt:1	b7bb98ca3b3d	기계	claude-opus	이아시와 부쿠레슈티가 통합에 한 걸음 더 다가선다...
+801088:title:1	985ff48cfc56	기계	claude-opus	알렉산드루 이오안 쿠자 — 몰다비아의 공작?
+801088:opt:1	359e655ddd72	기계	claude-opus	오직 쿠자만이 우리 공국들을 통합할 수 있다!
+801088:opt:2	febeb10e40df	기계	claude-opus	통합은 애초에 이루어질 일이 아니다.
+801089:title:1	b906e6919c60	기계	claude-opus	알렉산드루 이오안 쿠자 — 왈라키아와 몰다비아의 공작?
+801089:opt:1	337e1ca8a865	기계	claude-opus	통합은 쿠자를 통해서만 이룰 수 있다.
+801089:opt:2	b810af61bc17	기계	claude-opus	군중의 힘에 기대는 공작을 즉위시킬 수는 없다.
+801090:title:1	e9288293ea4f	기계	claude-opus	알렉산드루 이오안 쿠자 — 왈라키아와 몰다비아의 공작
+801090:opt:1	7c22fab37e4f	기계	claude-opus	이게 바로 우리가 막으려던 일이었다!
+97513:title:1	5e8f16a64083	기계	claude-opus	루마니아 공국들의 통합
+97513:opt:1	87f689d7865b	기계	claude-opus	모두가 하나로!
+801091:title:1	04295bd18382	기계	claude-opus	도나우 공국들
+801091:opt:1	9cbe613359dc	기계	claude-opus	다키아 왕국. 듣기 좋지 않은가? §G악명 2 감소§W
+801091:opt:2	84e4a8e0a143	기계	claude-opus	공국들을 통합하고 베사라비아를 넘겨주어라. §G악명 4 감소§W
+801091:opt:3	15bdca5b5c3c	기계	claude-opus	루마니아에 대해서는 다른 계획이 있다...
+801092:title:1	377b00097cd4	기계	claude-opus	320년간의 속국 생활
+801092:opt:1	8b8950c5cbdf	기계	claude-opus	서둘러라! 공국들을 통합하려는 민족당의 계획을 실행하라!
+801093:title:1	9ad062dba885	기계	claude-opus	괴물 연합이 쿠자를 몰아내다!
+801093:opt:1	b5dfb9951944	기계	claude-opus	새 공작이 필요하다. 그런데 누구를?
+801094:title:1	3fcea779f15f	기계	claude-opus	카롤 1세 공과 $YEAR$년 루마니아 헌법
+801094:opt:1	9a1b4491e423	기계	claude-opus	자유주의자들이 원하던 것과는 조금 다르지만, 이 정도면 충분하다...

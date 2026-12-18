@@ -1,2 +1,31 @@
 key	hash	status	source	ko
 97106:prov:1	181d736f8ca4	기계	claude-opus	라플라타
+97098:title:1	5f496163604e	기계	claude-opus	반란의 파타고니아
+97098:desc:1	7cb37861f5a3	기계	claude-opus	최근 양모 시장이 침체하자 리오가예고스에서 아르헨티나 지역 노동자 연맹에 속한 농촌 노동자들이 파업을 결의하였으나, 파업을 진압하는 과정에서 그들 중 상당수가 목숨을 잃었습니다.
+97098:opt:1	6233e9f1b5c3	기계	claude-opus	비극적이군! 어쨌든...
+97106:title:1	4b93ed0b71a8	기계	claude-opus	새 수도 선정
+97106:desc:1	56159c7d2aca	기계	claude-opus	통일된 남아메리카 국가를 수립한 지금, 적절한 수도를 정할 때가 되었습니다. 수도로 적합한 도시들에 대한 몇 가지 제안이 나왔으니, 이제 하나를 고르기만 하면 됩니다.
+97106:opt:1	7775d4507829	기계	claude-opus	우리의 가장 큰 항구이자 도시인 부에노스아이레스가 수도가 되어야 한다.
+97106:opt:2	2fce5fd9e305	기계	claude-opus	수도를 아순시온으로 옮기면 과라니 원주민들을 더 달랠 수 있을 것이다.
+97106:opt:3	bd9601d40e1f	기계	claude-opus	몬테비데오를 라플라타강의 주요 항구로 삼을 수 있다.
+97106:opt:4	8d4175be4961	기계	claude-opus	중앙에 자리한 코르도바시는 통치하기에 완벽할 것이다.
+97106:opt:5	62535fa8ba75	기계	claude-opus	수도로 삼을 새 도시를 처음부터 건설해야 한다.
+97106:opt:6	abe518ae08d9	기계	claude-opus	지금 수도로도 충분하다. 바꿀 필요는 없다.
+97107:title:1	90972b296b8c	기계	claude-opus	라디오 $COUNTRY$
+97107:desc:1	2b79f5cd879d	기계	claude-opus	8월 27일, $COUNTRY$의 젊은 기업가들이 부에노스아이레스 도심에서 리하르트 바그너의 오페라 「파르지팔」을 생중계하며 세계 최초의 정규 라디오 방송을 시작하였습니다. 이는 앞으로 나올 수많은 라디오 프로그램의 선례가 되었습니다.
+97107:opt:1	80519cae3a2f	기계	claude-opus	훌륭하다!
+97112:title:1	1678c5e9f55b	기계	claude-opus	공원 혁명
+97112:opt:1	e2b98266bad8	기계	claude-opus	비극적이군!
+971541:title:1	8ed394f0ebe9	기계	claude-opus	비에드마에 양 도입
+971541:opt:1	c91386c9f345	기계	claude-opus	수익성이 좋은 사업 같군...
+971541:opt:2	6ee6166e5ab7	기계	claude-opus	이건 필요 없다
+971543:opt:3	6ee6166e5ab7	기계	claude-opus	이건 필요 없다
+971542:title:1	e4971c466248	기계	claude-opus	산타페로의 스위스인 이민
+971542:opt:1	74f134a3a347	기계	claude-opus	사람이 많아서 나쁠 게 있겠나?
+971542:opt:2	cd768fff463e	기계	claude-opus	이민자는 더 필요 없다
+971543:title:1	97072408f064	기계	claude-opus	유대인 가우초
+971543:opt:1	4eacfb3b8e00	기계	claude-opus	당장 조치를 취해야 한다. 가족들에게 경제적 지원을 제공하라.
+971543:opt:2	4de0e60fb6ec	기계	claude-opus	대신 보상으로 부에노스아이레스 내륙에 정착할 수 있게 해 주어라
+971545:title:1	a75fcdd42e76	기계	claude-opus	파라나 개발 사업 확대
+971545:opt:1	16fef4048c20	기계	claude-opus	반드시 해야 한다
+971545:opt:2	cad06c6bb37f	기계	claude-opus	제안을 거절한다

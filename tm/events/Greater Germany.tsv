@@ -1,0 +1,56 @@
+key	hash	status	source	ko
+800912:title:1	846c8058a4f0	기계	reuse	$FROMCOUNTRY$의 수락!
+800913:title:1	82384a54909f	기계	reuse	$FROMCOUNTRY$의 거절!
+801079:opt:1	579a2620fb49	기계	reuse	그렇게 되었군...
+315172:title:1	50f2a8c0386c	기계	claude-opus	오스트리아로부터 비독일계 영토를 획득하다
+3151721:title:1	50f2a8c0386c	기계	claude-opus	오스트리아로부터 비독일계 영토를 획득하다
+315172:desc:1	d786913822b8	기계	claude-opus	오스트리아가 독일에 편입됨에 따라, 오스트리아는 비독일계 영토 일부를 우리에게 할양하기로 결정했습니다.
+3151721:desc:1	d786913822b8	기계	claude-opus	오스트리아가 독일에 편입됨에 따라, 오스트리아는 비독일계 영토 일부를 우리에게 할양하기로 결정했습니다.
+31518:opt:1	4b7599d14322	기계	claude-opus	대독일은 우리의 운명이다. §R악명 20 증가§W
+315201:title:1	23b631e9b5d5	기계	claude-opus	독일, 비독일계 영토의 운명을 고심하다
+315201:desc:1	57120fe4e44d	기계	claude-opus	오스트리아와 독일의 통일이 완성되어 감에 따라, 새 국가는 헝가리를 비롯한 오스트리아의 비독일계 영토를 어떻게 처리할지 결정해야 합니다.
+315201:opt:1	606c03bc0771	기계	claude-opus	초조하게 결과를 기다린다.
+315202:title:1	4908ef2fd6f4	기계	claude-opus	비독일계 영토의 운명
+315202:desc:1	c11b4d2756ff	기계	claude-opus	오스트리아와 독일의 통일이 완성되어 감에 따라, 우리는 헝가리를 비롯한 오스트리아의 비독일계 영토를 어떻게 처리할지 결정해야 합니다.
+315202:opt:1	9531d12a4181	기계	claude-opus	헝가리가 모든 비독일계 영토를 차지하게 하라.
+3152001:opt:1	9531d12a4181	기계	claude-opus	헝가리가 모든 비독일계 영토를 차지하게 하라.
+315202:opt:2	3ca78d9c6af1	기계	claude-opus	헝가리 왕국이 영토 대부분을 차지하게 하라.
+3152002:opt:1	3ca78d9c6af1	기계	claude-opus	헝가리 왕국이 영토 대부분을 차지하게 하라.
+315202:opt:3	f9736207b213	기계	claude-opus	헝가리가 우리에게 맞설 힘을 갖지 못하도록 그 규모를 줄여야 한다.
+3152003:opt:1	f9736207b213	기계	claude-opus	헝가리가 우리에게 맞설 힘을 갖지 못하도록 그 규모를 줄여야 한다.
+315202:opt:4	cbc88188d012	기계	claude-opus	새로 생긴 국가들을 최대한 잘게 나눠야 한다.
+3152004:opt:1	cbc88188d012	기계	claude-opus	새로 생긴 국가들을 최대한 잘게 나눠야 한다.
+800828:title:1	ae4e2065e901	기계	claude-opus	프라우엔슈타트 문제
+800828:opt:1	8efaf2c1fd15	기계	claude-opus	폴란드인들에게 넘겨주자. §G악명 0.5 감소§W
+800828:opt:2	e9dd06f4ad2d	기계	claude-opus	그곳은 독일 땅이 될 것이다
+800829:title:1	6b1da81af9ac	기계	claude-opus	보헤미아 문제
+800829:opt:1	690056ff3150	기계	claude-opus	체코 지도자들과 협상을 시작하라. 우리 나라에도 그들의 자리가 있다.
+800829:opt:2	400d06f4c471	기계	claude-opus	이제 그들을 놓아줄 때가 되었다. 자치권을 부여하라. §G악명 5 감소§!
+800833:title:1	a65a1ded2a0e	기계	claude-opus	크로아티아 왕국
+800833:opt:1	670e418dc507	기계	claude-opus	크로아티아와 달마티아의 연합을 공식화하라!
+800833:opt:2	085ce8958537	기계	claude-opus	달마티아와 크로아티아를 완전히 갈라놓아라!
+800833:opt:3	2bae526441ba	기계	claude-opus	달마티아를 해방하고 크로아티아는 헝가리에 넘겨라!
+800833:opt:4	1afef89673da	기계	claude-opus	달마티아와 크로아티아 모두 헝가리와 통합하라!
+800834:title:1	d166084b4c9f	기계	claude-opus	장크트파이트의 운명
+800834:opt:1	6a1b2a5331ea	기계	claude-opus	장크트파이트는 계속 우리 손에 남을 것이다.
+800834:opt:2	41b4c50b6eb9	기계	claude-opus	장크트파이트는 크로아티아 왕국에 반환될 것이다
+800910:title:1	5adc519772f1	기계	claude-opus	카르파티아산맥 너머로
+800910:opt:1	0dfb038d16ef	기계	claude-opus	합스부르크 가문에 우리의 통일을 승인해 달라고 청원하라!
+800910:opt:2	136a87508046	기계	claude-opus	굳이 그럴 필요가 있나?
+800911:opt:2	136a87508046	기계	claude-opus	굳이 그럴 필요가 있나?
+800911:title:1	361afa70431e	기계	claude-opus	$FROMCOUNTRY$, 루마니아 통일을 청원하다
+800911:opt:1	86c6a52bfe3e	기계	claude-opus	우리의 통일을 기념하면서 그들의 통일을 거부할 수는 없다! §G악명 2.5 감소§W
+800912:opt:1	64e9cb10c45c	기계	claude-opus	마침내 진전이다!
+800913:opt:1	53053b719fa9	기계	claude-opus	그들은 다시 우리 소식을 듣게 될 것이다, 두고 보라!
+800914:title:1	72c94b7312c1	기계	claude-opus	바나트의 지위
+800914:opt:1	b366fafc9cca	기계	claude-opus	헝가리인들에게는 바나트에 대한 권리가 없다!
+800914:opt:2	7ab893e1ffd4	기계	claude-opus	골칫거리가 되지 않도록 바나트를 그들에게 넘겨주자.
+801051:title:1	154c109975b2	기계	claude-opus	브르노 회담
+801051:opt:1	3e928d6bba49	기계	claude-opus	우리 나라는 그러한 연합과 공존할 수 있다... §G악명 2.5 감소§W
+801051:opt:2	5d87a39b9a03	기계	claude-opus	그래서 보헤미아인들이 슬로바키아인들을 이용해 우리에게 맞서게 하라고? 어림없다!
+801078:title:1	fdb42f30c660	기계	claude-opus	베네치아 조약
+801080:title:1	fdb42f30c660	기계	claude-opus	베네치아 조약
+801078:opt:1	de88c4235202	기계	claude-opus	그들에게서 영토를 얻고 달마티아에 대한 영유권 주장까지? 완벽해!
+801078:opt:2	128145807710	기계	claude-opus	우리는 국경 문제에서 타협할 생각이 없다!
+801079:title:1	c05d3f3f08e6	기계	claude-opus	이탈리아인들, 베네치아 조약을 거부하다
+801080:opt:1	149ec09bf8d5	기계	claude-opus	평화가 지속되기를!

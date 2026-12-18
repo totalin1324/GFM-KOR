@@ -1,3 +1,7 @@
 key	hash	status	source	ko
 10400:prov:1	5e0b503b0b9b	기계	claude-opus	라레위니옹
 10410:prov:1	bbb429b862db	기계	reuse	부르봉
+1047856:title:1	c12952df1573	기계	claude-opus	국영 작업장
+1047856:opt:1	a2d05a6a84e1	기계	claude-opus	국영 작업장을 설립하라.
+1047856:opt:2	8a039c55ab18	기계	claude-opus	우리 정부는 결코 그런 급진적인 정책을 시행하지 않을 것이다.
+10411:opt:1	13abd74cbfcf	기계	claude-opus	7월 왕정을 복고하라!

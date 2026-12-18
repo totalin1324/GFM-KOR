@@ -5,3 +5,116 @@ key	hash	status	source	ko
 47093:prov:3	e07e778090b8	기계	claude-opus	치라덴치스
 47093:prov:4	14ca77ce6b6e	기계	claude-opus	임페라토리아
 47093:prov:5	1a7173a3583a	기계	claude-opus	베라크루스
+46321:opt:1	91bb266617e2	기계	reuse	좋아!
+46311:opt:1	5331306226c6	기계	reuse	만세!
+46314:opt:1	91bb266617e2	기계	reuse	좋아!
+47080:opt:1	91bb266617e2	기계	reuse	좋아!
+47085:opt:2	82d4cfedb929	기계	reuse	절대 안 된다!
+47089:opt:1	5331306226c6	기계	reuse	만세!
+47110:opt:1	c3c0cf6ea547	기계	reuse	거절한다.
+47115:opt:1	5331306226c6	기계	reuse	만세!
+47118:opt:1	e2b98266bad8	기계	reuse	비극적이군!
+47117:opt:1	5331306226c6	기계	reuse	만세!
+47119:opt:1	e2b98266bad8	기계	reuse	비극적이군!
+47120:opt:1	5331306226c6	기계	reuse	만세!
+47121:opt:1	e2b98266bad8	기계	reuse	비극적이군!
+47122:opt:1	5331306226c6	기계	reuse	만세!
+46320:title:1	215031dcae32	기계	claude-opus	상프란시스쿠강 관할구
+46320:opt:1	08dadab3082b	기계	claude-opus	바이아에 넘겨라.
+46320:opt:2	ed34c4023188	기계	claude-opus	미나스제라이스에 넘겨라.
+46320:opt:3	9def1ca92696	기계	claude-opus	페르남부쿠에 돌려줘라.
+46321:title:1	ddd3633bad3f	기계	claude-opus	에우제비우 지 케이로스 법
+46309:title:1	547b3eedafeb	기계	claude-opus	1842년 자유당 반란
+46309:opt:1	b3c6817343ac	기계	claude-opus	전진하라, 합법파여!
+46309:opt:2	22e961f555d7	기계	claude-opus	전진하라, 자유당이여! §B미나스제라이스로 플레이§!
+46309:opt:3	0eb33beb44cf	기계	claude-opus	전진하라, 자유당이여! §B상파울루로 플레이§!
+46311:title:1	f7e1fc39b3c4	기계	claude-opus	합법파의 승리
+46312:title:1	033b9b2b0e23	기계	claude-opus	자유당의 승리
+46312:opt:1	c7e1d7afbf1d	기계	claude-opus	자유당 만세!
+46312:opt:2	005d3ea640f9	기계	claude-opus	놈들의 목을 쳐라! §B공화국 수립§!
+46313:title:1	8b3a2a226380	기계	claude-opus	세미테라다
+46313:opt:1	c57c2d596ab5	기계	claude-opus	유감이군.
+47111:opt:1	c57c2d596ab5	기계	claude-opus	유감이군.
+47112:opt:1	c57c2d596ab5	기계	claude-opus	유감이군.
+46314:title:1	9b5015f2302e	기계	claude-opus	미터법
+46315:title:1	f0782824adea	기계	claude-opus	킬로그램 파괴자들의 반란
+46315:opt:1	b323b7133e79	기계	claude-opus	젠장!
+187910:title:1	5f7faea51bb4	기계	claude-opus	프라이에이루파
+187910:opt:1	c69146b7fe26	기계	claude-opus	폭력 사태로 번지지 않는 게 좋을 텐데.
+46316:title:1	8cad32e1a91b	기계	claude-opus	프라이에이라 반란
+46316:opt:1	10ee0a6ca18d	기계	claude-opus	놈들을 진압하라!
+46316:opt:2	90e295bc6d6e	기계	claude-opus	자유당 만세! §B페르남부쿠로 플레이§!
+46317:title:1	fbf2b29e24f8	기계	claude-opus	리우 함락
+46317:opt:1	68cffbb42afc	기계	claude-opus	공화국 만세!
+46318:title:1	184efe320ae3	기계	claude-opus	대가뭄
+46318:opt:1	b4722468efd4	기계	claude-opus	끔찍하군.
+46319:title:1	4f0fa64f9512	기계	claude-opus	무커파의 반란
+46319:opt:1	7489f7cf7822	기계	claude-opus	미친 짓이군.
+47076:opt:1	857b2a81c07b	기계	claude-opus	우리는 그들의 결정을 받아들여야 한다.
+47078:title:1	721f00dd23a6	기계	claude-opus	도시 개혁
+47079:title:1	fcf03cc9ffb3	기계	claude-opus	백신 반란
+47080:title:1	f5fd23cbddb1	기계	claude-opus	마샤두 지 아시스
+47081:title:1	0d953ef2bc67	기계	claude-opus	카스트루 아우비스
+47082:title:1	23a504bffaa4	기계	claude-opus	리우브랑쿠 군사 식민지
+47082:opt:1	d21bfa6f0e65	기계	claude-opus	당연하지! §R(50,000¤ 지불 또는 부채)§W
+47082:opt:2	d74447338684	기계	claude-opus	알 게 뭐야! 어차피 나무뿐인 땅이다.
+47083:title:1	960c29380b18	기계	claude-opus	리우브랑쿠의 브라질 전초 기지
+47083:desc:1	653a1a89824a	기계	claude-opus	$FROMCOUNTRY$에서 국경을 획정하고 하천 운송 규정을 마련하기 위한 항행 조약을 제안하고 있습니다. 이 조약은 브라질을 만족시키겠지만, 그 대가로 우리는 넓은 땅에 대한 영유권 주장을 포기해야 합니다.
+47083:opt:1	f75894d5c48e	기계	claude-opus	받아들일 수 없다, 그들을 쫓아내라!
+47083:opt:2	00f05b5c8c8a	기계	claude-opus	항행 조약에 서명한다.
+47084:title:1	442ba7973f06	기계	claude-opus	페루와의 조약
+47084:opt:1	7d6b194ff0fa	기계	claude-opus	물론이지!
+47085:title:1	c854d5167e16	기계	claude-opus	브라질의 조약 제안
+47085:opt:1	c140d5d9d4a1	기계	claude-opus	이런 터무니없는 영유권 주장은 포기해야 한다.
+47086:title:1	7d9bca755c10	기계	claude-opus	$FROMCOUNTRY$, 제안 수락
+47086:desc:1	62a3df9ad8b7	기계	claude-opus	$FROMCOUNTRY$에서 우리의 제안을 수락하여 더 이상 타바칭가 동쪽에 대한 영유권을 주장하지 않습니다!
+47086:opt:1	19673b0ab4dd	기계	claude-opus	현명한 판단이다.
+47087:title:1	5f2fecc55e20	기계	claude-opus	$FROMCOUNTRY$, 제안 거부
+47087:desc:1	e1d82126f701	기계	claude-opus	$FROMCOUNTRY$에서 우리의 제안을 거부하고 계속해서 타바칭가 동쪽에 대한 영유권을 주장하고 있습니다!
+47087:opt:1	c44a2959921c	기계	claude-opus	대가를 치르게 될 것이다...
+47089:title:1	6ec19ee1496b	기계	claude-opus	카바누스의 승리
+127865:title:1	496486df9bb3	기계	claude-opus	파하푸스의 승리
+127865:opt:1	1baed13f46ad	기계	claude-opus	파호필랴 만세! §B브라질로 전환하여 공화국으로 만들기§W
+127865:opt:2	725eabf19ef1	기계	claude-opus	정부의 반동분자들을 몰아내라!
+127868:opt:2	725eabf19ef1	기계	claude-opus	정부의 반동분자들을 몰아내라!
+127865:opt:3	ca1487a8b374	기계	claude-opus	우리의 자유를 지켜라! §B리우그란지 공화국으로 독립 유지§W
+127868:title:1	87034cc87c9d	기계	claude-opus	파하푸스의 승리
+127868:opt:1	046a862df736	기계	claude-opus	군주제에 죽음을! §B브라질로 전환하여 공화국으로 만들기§W
+127869:title:1	b41d3c415f19	기계	claude-opus	리우그란데 공화국과 통일할 것인가?
+127869:opt:1	cd290c4855b3	기계	claude-opus	전우들이여! §B리우그란데 공화국에 합병됨§W
+127869:opt:2	e0bce5ac4484	기계	claude-opus	절대 안 된다! 산타카타리나 자유 공화국 만세!
+47090:title:1	f3d001b91857	기계	claude-opus	독립이 아니면 죽음을
+47090:opt:1	4fa02444c00e	기계	claude-opus	의심할 여지 없이 그의 최고 걸작이다.
+47091:title:1	eb1e2773e509	기계	claude-opus	콘테스타두 전쟁
+47091:opt:1	3514f7b0b9e2	기계	claude-opus	베이지색 군복의 장병들을 보내라!
+47092:title:1	e1154058c576	기계	claude-opus	상파울루-리우그란데 철도
+47092:opt:1	060e2731689b	기계	claude-opus	전부 파라나에 넘겨라
+47092:opt:2	c394b0a54348	기계	claude-opus	전부 산타카타리나에 넘겨라
+47093:title:1	39ef744d26a6	기계	claude-opus	새 수도의 이름 짓기
+47093:opt:1	c5d32fbe270e	기계	claude-opus	브라질리아라고 부르자
+47093:opt:2	6edcecf535ac	기계	claude-opus	중요한 인물의 이름을 따서 짓자
+47093:opt:3	9574beaf55b8	기계	claude-opus	우리 나라의 이름을 따서 짓자
+47110:title:1	28549500f1fe	기계	claude-opus	예라스-리스보아 조약
+47110:opt:2	304d5a176cba	기계	claude-opus	조약을 비준한다.
+47111:title:1	2018c4fd1815	기계	claude-opus	$FROMCOUNTRY$이(가) 우리의 조약을 거부했습니다
+47112:title:1	622221b49e06	기계	claude-opus	$FROMCOUNTRY$이(가) 우리의 조약을 거부했습니다
+47112:opt:2	8773120bf7ec	기계	claude-opus	자푸라는 우리 것이 될 것이다. §R악명 2.5 증가§!
+47113:title:1	70bd3b2181c4	기계	claude-opus	$FROMCOUNTRY$이(가) 수락했습니다
+47113:opt:1	ffcea4764359	기계	claude-opus	현명한 결정이다.
+47114:title:1	e8a49afbb1db	기계	claude-opus	녹색 지옥
+47114:opt:1	7dbefb456e04	기계	claude-opus	기뻐하라!
+47115:title:1	1fec930ce6c8	기계	claude-opus	녹색 지옥 길들이기
+47116:title:1	d2377987e286	기계	claude-opus	아마존 행정
+47116:opt:1	5184573c2ef5	기계	claude-opus	나는 관료제가 좋다.
+47118:title:1	85db763913bf	기계	claude-opus	아리아리 상실
+47118:desc:1	b52ad02545f9	기계	claude-opus	아리아리와 육로로 연결되어 있지 않아, 카사나레의 소유국이 이곳을 차지했습니다.
+47117:title:1	180e740f7c22	기계	claude-opus	아리아리
+47117:desc:1	8b727330ac59	기계	claude-opus	아리아리와 육로로 연결되어 있지 않아, 그 소유국은 더 이상 이곳을 방어할 수 없습니다. 따라서 우리가 이곳을 차지할 것입니다.
+47119:title:1	ec465c8ec59d	기계	claude-opus	이사나 상실
+47119:desc:1	d8e6eb2e5de5	기계	claude-opus	이사나와 육로로 연결되어 있지 않아 오반도의 소유국이 이사나를 차지했습니다.
+47120:title:1	1002cb971acd	기계	claude-opus	이사나
+47120:desc:1	b38be53a0331	기계	claude-opus	이사나와 육로로 연결되어 있지 않아 그 소유국은 더 이상 이사나를 방어할 수 없습니다. 따라서 우리는 이사나를 차지할 것입니다.
+47121:title:1	c6e95fa56013	기계	claude-opus	이니리다 상실
+47121:desc:1	42aa431ef784	기계	claude-opus	이니리다와 육로로 연결되어 있지 않아 푸에르토카레뇨의 소유국이 이니리다를 차지했습니다.
+47122:title:1	2e15c436baf9	기계	claude-opus	이니리다
+47122:desc:1	721b56267ed3	기계	claude-opus	이니리다와 육로로 연결되어 있지 않아 그 소유국은 더 이상 이니리다를 방어할 수 없습니다. 따라서 우리는 이니리다를 차지할 것입니다.

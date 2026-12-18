@@ -1,0 +1,119 @@
+key	hash	status	source	ko
+100001:title:1	037a0daa0409	기계	claude-opus	$FROMCOUNTRY$의 원조 요청
+1000012:title:1	037a0daa0409	기계	claude-opus	$FROMCOUNTRY$의 원조 요청
+1000013:title:1	037a0daa0409	기계	claude-opus	$FROMCOUNTRY$의 원조 요청
+1000014:title:1	037a0daa0409	기계	claude-opus	$FROMCOUNTRY$의 원조 요청
+100001:desc:1	7bd5ec1bd188	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게 보조금을 요청했습니다. 얼마를 지원해야 하겠습니까?
+1000012:desc:1	7bd5ec1bd188	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게 보조금을 요청했습니다. 얼마를 지원해야 하겠습니까?
+1000013:desc:1	7bd5ec1bd188	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게 보조금을 요청했습니다. 얼마를 지원해야 하겠습니까?
+1000014:desc:1	7bd5ec1bd188	기계	claude-opus	$FROMCOUNTRY$이(가) 우리에게 보조금을 요청했습니다. 얼마를 지원해야 하겠습니까?
+100001:opt:1	8a4d844e0001	기계	claude-opus	우리 돈은 국내에 쓰는 편이 낫다.
+1000012:opt:1	8a4d844e0001	기계	claude-opus	우리 돈은 국내에 쓰는 편이 낫다.
+1000013:opt:1	8a4d844e0001	기계	claude-opus	우리 돈은 국내에 쓰는 편이 낫다.
+1000014:opt:1	8a4d844e0001	기계	claude-opus	우리 돈은 국내에 쓰는 편이 낫다.
+100001:opt:2	406f600f8f15	기계	claude-opus	수천 파운드
+1000012:opt:2	406f600f8f15	기계	claude-opus	수천 파운드
+1000013:opt:2	406f600f8f15	기계	claude-opus	수천 파운드
+1000014:opt:2	406f600f8f15	기계	claude-opus	수천 파운드
+100001:opt:3	ce937a90ec42	기계	claude-opus	수만 파운드
+1000012:opt:3	ce937a90ec42	기계	claude-opus	수만 파운드
+1000013:opt:3	ce937a90ec42	기계	claude-opus	수만 파운드
+100001:opt:4	6c7ec7618371	기계	claude-opus	수십만 파운드
+1000012:opt:4	6c7ec7618371	기계	claude-opus	수십만 파운드
+100001:opt:5	0d5e7957cd40	기계	claude-opus	수백만 파운드
+100003:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+100005:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+100007:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+100009:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+100013:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+1000015:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+1000016:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+1000017:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+1000018:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+1000019:title:1	db85162f6bbf	기계	claude-opus	$FROMCOUNTRY$에 대한 원조 규모 결정
+100003:desc:1	a6bca77cee22	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (천 단위)
+100003:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+100005:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+100007:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+100009:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+100013:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+1000015:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+1000016:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+1000017:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+1000018:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+1000019:opt:1	5d43cf79bb7c	기계	claude-opus	0파운드
+100003:opt:2	8a7a4525bb20	기계	claude-opus	1,000파운드
+100003:opt:3	d90cbf157e01	기계	claude-opus	2,000파운드
+100003:opt:4	628e3e15d4b1	기계	claude-opus	3,000파운드
+100003:opt:5	854d7d8ed2bb	기계	claude-opus	4,000파운드
+100003:opt:6	15054026460d	기계	claude-opus	5,000파운드
+100003:opt:7	48ce2d81ffd0	기계	claude-opus	6,000파운드
+100003:opt:8	9abfec7d0d43	기계	claude-opus	7,000파운드
+100003:opt:9	ea1e0319517a	기계	claude-opus	8,000파운드
+100003:opt:10	b82dcbbeed51	기계	claude-opus	9,000파운드
+100005:desc:1	8cb0a5f88108	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (만 단위)
+1000015:desc:1	8cb0a5f88108	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (만 단위)
+100005:opt:2	01b993269d6a	기계	claude-opus	10,000파운드
+1000015:opt:2	01b993269d6a	기계	claude-opus	10,000파운드
+100005:opt:3	95b7cb95e03b	기계	claude-opus	20,000파운드
+1000015:opt:3	95b7cb95e03b	기계	claude-opus	20,000파운드
+100005:opt:4	9d17d51bd52c	기계	claude-opus	30,000파운드
+1000015:opt:4	9d17d51bd52c	기계	claude-opus	30,000파운드
+100005:opt:5	1d9952b3d329	기계	claude-opus	40,000파운드
+1000015:opt:5	1d9952b3d329	기계	claude-opus	40,000파운드
+100005:opt:6	06cda06c2b74	기계	claude-opus	50,000파운드
+1000015:opt:6	06cda06c2b74	기계	claude-opus	50,000파운드
+100005:opt:7	af61496bd1d3	기계	claude-opus	60,000파운드
+100005:opt:8	ae4d2f6d00ae	기계	claude-opus	70,000파운드
+100005:opt:9	236aa40f071b	기계	claude-opus	80,000파운드
+100005:opt:10	d79eaac7d29c	기계	claude-opus	90,000파운드
+100007:desc:1	49680ed1fb79	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (10만 단위)
+1000016:desc:1	49680ed1fb79	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (10만 단위)
+1000017:desc:1	49680ed1fb79	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (10만 단위)
+100007:opt:2	5a9266b5d1bb	기계	claude-opus	10만 파운드
+1000016:opt:2	5a9266b5d1bb	기계	claude-opus	10만 파운드
+1000017:opt:2	5a9266b5d1bb	기계	claude-opus	10만 파운드
+100007:opt:3	16bb3dbd0aeb	기계	claude-opus	20만 파운드
+1000016:opt:3	16bb3dbd0aeb	기계	claude-opus	20만 파운드
+1000017:opt:3	16bb3dbd0aeb	기계	claude-opus	20만 파운드
+100007:opt:4	94a240dbd45d	기계	claude-opus	30만 파운드
+1000017:opt:4	94a240dbd45d	기계	claude-opus	30만 파운드
+100007:opt:5	ad7ec59be1a8	기계	claude-opus	40만 파운드
+1000017:opt:5	ad7ec59be1a8	기계	claude-opus	40만 파운드
+100007:opt:6	e84568bd7533	기계	claude-opus	50만 파운드
+1000017:opt:6	e84568bd7533	기계	claude-opus	50만 파운드
+100007:opt:7	494dc5363ef5	기계	claude-opus	60만 파운드
+100007:opt:8	2b8c3a01f2a8	기계	claude-opus	70만 파운드
+100007:opt:9	169cf24435b0	기계	claude-opus	80만 파운드
+100007:opt:10	b4af970a537a	기계	claude-opus	90만 파운드
+100009:desc:1	064a1c61b1e5	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (100만 단위)
+1000018:desc:1	064a1c61b1e5	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (100만 단위)
+1000019:desc:1	064a1c61b1e5	기계	claude-opus	$FROMCOUNTRY$에 얼마를 지원하시겠습니까? (100만 단위)
+100009:opt:2	c5f1f76e88d8	기계	claude-opus	100만 파운드
+1000018:opt:2	c5f1f76e88d8	기계	claude-opus	100만 파운드
+1000019:opt:2	c5f1f76e88d8	기계	claude-opus	100만 파운드
+100009:opt:3	26dd05dbd08f	기계	claude-opus	200만 파운드
+1000018:opt:3	26dd05dbd08f	기계	claude-opus	200만 파운드
+1000019:opt:3	26dd05dbd08f	기계	claude-opus	200만 파운드
+100009:opt:4	610aca6d54e1	기계	claude-opus	300만 파운드
+1000018:opt:4	610aca6d54e1	기계	claude-opus	300만 파운드
+1000019:opt:4	610aca6d54e1	기계	claude-opus	300만 파운드
+100009:opt:5	dc4f6134dc51	기계	claude-opus	400만 파운드
+1000019:opt:5	dc4f6134dc51	기계	claude-opus	400만 파운드
+100009:opt:6	83a2713cc065	기계	claude-opus	500만 파운드
+1000019:opt:6	83a2713cc065	기계	claude-opus	500만 파운드
+100009:opt:7	c02d30de1e06	기계	claude-opus	600만 파운드
+1000019:opt:7	c02d30de1e06	기계	claude-opus	600만 파운드
+100009:opt:8	7feb701c02d8	기계	claude-opus	700만 파운드
+100009:opt:9	3fd62948fb92	기계	claude-opus	800만 파운드
+100009:opt:10	445cda67d88c	기계	claude-opus	900만 파운드
+100013:desc:1	4f61593d2141	기계	claude-opus	$FROMCOUNTRY$에 얼마만큼 원조하시겠습니까? (100파운드 단위)
+100013:opt:2	edc5719b39ad	기계	claude-opus	100파운드
+100013:opt:3	af9908957c58	기계	claude-opus	200파운드
+100013:opt:4	b7c2e72382b0	기계	claude-opus	300파운드
+100013:opt:5	319dd873b39e	기계	claude-opus	400파운드
+100013:opt:6	6db408683104	기계	claude-opus	500파운드
+100013:opt:7	92acd5c8f791	기계	claude-opus	600파운드
+100013:opt:8	51ba4cdb5241	기계	claude-opus	700파운드
+100013:opt:9	4f312b9c6b23	기계	claude-opus	800파운드
+100013:opt:10	61486ba6d5fb	기계	claude-opus	900파운드

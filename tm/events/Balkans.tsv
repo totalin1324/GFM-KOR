@@ -1,0 +1,47 @@
+key	hash	status	source	ko
+801114:title:1	e724468dc973	기계	claude-opus	밀레타의 반란
+801114:opt:1	5038b69abf69	기계	claude-opus	모두 스스로를 바로잡고 서로를 용서하도록 노력하자
+801115:title:1	b1796f69039e	기계	claude-opus	성촉절 헌법
+801116:title:1	b1796f69039e	기계	claude-opus	성촉절 헌법
+801115:opt:1	bdde9b29697e	기계	claude-opus	터키의 숲에 심어진 프랑스의 묘목이라니...
+801116:opt:1	e10f718cb96b	기계	claude-opus	헌법을 폐지하라고 요구하라!
+801116:opt:2	fef229e7a9e8	기계	claude-opus	내버려 둬라...
+5000000:title:1	5bd76154fd35	기계	claude-opus	성촉절 헌법을 폐지할 것인가?
+5000000:opt:1	48fd0482c77c	기계	claude-opus	터키의 터무니없는 요구를 거부한다. §R전쟁으로 이어짐§W
+801117:title:1	f7814b5319ba	기계	claude-opus	세르비아의 반항
+801117:opt:1	f553ed3913f1	기계	claude-opus	그들이 우리에게 선택의 여지를 남기지 않았다. §R세르비아에 선전포고§W
+801117:opt:2	7aa3ddc66f29	기계	claude-opus	세르비아인들은 다시 자유를 쟁취했다. 다시는 그들을 시험하지 않겠다.
+801118:title:1	9d1248a8167c	기계	claude-opus	$YEAR$년의 하티 샤리프
+801120:title:1	9d1248a8167c	기계	claude-opus	$YEAR$년의 하티 샤리프
+801118:opt:1	2564c376ed20	기계	claude-opus	상황이 더 나빠질 수도 없을 것 같았는데.
+801120:opt:1	f037f9b925ad	기계	claude-opus	상황이 이보다 더 좋을 수는 없다!
+801119:title:1	11c5126b7e21	기계	claude-opus	터키 헌법
+801119:opt:1	1b53559abf88	기계	claude-opus	더 나빠질 수도 있었겠지
+801131:title:1	3f74521def6b	기계	claude-opus	스메데레보 산자크
+801131:opt:1	2c93417793e5	기계	claude-opus	그들의 운도 다했다.
+800800:title:1	c7f10c6c02c3	기계	claude-opus	발칸반도의 재편
+800800:opt:1	783073d1a0c3	기계	claude-opus	통일된 유고슬라비아는 발칸반도에서 훌륭한 동맹이 될 것이다!
+800800:opt:2	dc37ed41f527	기계	claude-opus	그리스정교 유고슬라비아와 천주교 크로아티아로 나누어라
+800800:opt:3	8f2f323c6ab8	기계	claude-opus	나아가 보스니아에 보호령을 세우고 알바니아를 확장하라
+800800:opt:4	bbb5e4391e19	기계	claude-opus	그리고 마지막으로, 몬테네그로에 총독령을 두어라
+800801:title:1	f3c1e9e9e185	기계	claude-opus	남슬라브인에 대한 패권
+800801:opt:1	2a0a9a293584	기계	claude-opus	통일된 유고슬라비아는 곧 발칸반도에 대한 우리의 패권을 의미한다!
+800801:opt:2	859ff8cbda60	기계	claude-opus	유고슬라비아가 너무 강해져서는 안 된다! 불가리아를 독립시켜라!
+800801:opt:3	d19eadac7b3c	기계	claude-opus	그리고 천주교도들에게도 그들만의 나라를 주어라!
+800801:opt:4	a626fdd7232a	기계	claude-opus	베오그라드는 믿을 수 없다! 몬테네그로를 자유롭게 하라!
+800802:title:1	8527ef7a4862	기계	claude-opus	마케도니아 문제
+800802:opt:1	7c6e816d2528	기계	claude-opus	마케도니아는 불가리아의 손에 있어야 한다
+800802:opt:2	db7d60a77d2b	기계	claude-opus	마케도니아는 베오그라드에 주어야 한다!
+800802:opt:3	b803b5054be3	기계	claude-opus	그 누구도 자격이 없다! 마케도니아는 독립할 것이다!
+800803:title:1	b11d4cf7e378	기계	claude-opus	화약고 진압
+800803:opt:1	eeabda0a3f49	기계	claude-opus	세르비아와 몬테네그로는 우리의 감독 아래 통합할 것이다
+800803:opt:2	a285b2460b66	기계	claude-opus	베오그라드를 헝가리 왕국에 편입한다 §R악명 2.5 증가§W
+800803:opt:3	f391d644e222	기계	claude-opus	몬테네그로를 크로아티아 왕국에 통합한다 §R악명 2.5 증가§W
+800803:opt:4	3bfcee0d4684	기계	claude-opus	베오그라드와 몬테네그로를 모두 장악한다 §R악명 5 증가§W
+801076:title:1	7ac9fc000330	기계	claude-opus	세르비아인과 크로아티아인
+801077:title:1	7ac9fc000330	기계	claude-opus	세르비아인과 크로아티아인
+801076:opt:1	dfc97fff7d7a	기계	claude-opus	더 오래 자유를 누려 온 세르비아인이 유고슬라비아를 이끌어야 한다
+801077:opt:1	dfc97fff7d7a	기계	claude-opus	더 오래 자유를 누려 온 세르비아인이 유고슬라비아를 이끌어야 한다
+801076:opt:2	1ba160c97c29	기계	claude-opus	크로아티아인은 타고난 신민 기질이 있다
+801077:opt:2	1ba160c97c29	기계	claude-opus	크로아티아인은 타고난 신민 기질이 있다
+801077:opt:3	4aa2ef7d059f	기계	claude-opus	슬로베니아인이라면 유고슬라비아를 통치하는 데 우리에게 더 의지할 것이다
