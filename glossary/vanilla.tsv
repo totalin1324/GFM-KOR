@@ -103,7 +103,7 @@ Give Military Access	통행권 주기	충돌	통행권 주기(1: GIVEMILITARYACC
 Goods	상품	충돌	상품(1: LEDGER_GOODS) / 물품(1: TRADE_GOODS)	2	LEDGER_GOODS TRADE_GOODS
 Government	정부 체제	충돌	정부 체제(1: LEDGER_COUNTRY_GOVERNMENT) / 정부(1: TRADE_GOVERNMENT)	2	LEDGER_COUNTRY_GOVERNMENT TRADE_GOVERNMENT
 Host	호스트	검수	호스트t(1: FE_HOST) / 호스트(1: HOST_BUTTON)	2	FE_HOST HOST_BUTTON
-Increase Opinion	발언력이 증대	충돌	발언력이 증대(1: INCREASEOPINIONTITLE) / 영향력 확장(1: INCREASEOPINION_BUTTON)	2	INCREASEOPINIONTITLE INCREASEOPINION_BUTTON
+Increase Opinion	발언력 증가	검수	발언력이 증대(1: INCREASEOPINIONTITLE) / 영향력 확장(1: INCREASEOPINION_BUTTON)	2	INCREASEOPINIONTITLE INCREASEOPINION_BUTTON
 Increase Relations	관계개선	충돌	관계개선(1: INCREASERELATIONTITLE) / 관계 개선(1: INCREASERELATION_BUTTON)	2	INCREASERELATIONTITLE INCREASERELATION_BUTTON
 Industrial Goods	가공품	충돌	가공품(1: TRADE_INDUSTRIAL_GOODS) / 공업 자원(1: industrial_goods)	2	TRADE_INDUSTRIAL_GOODS industrial_goods
 Influence	영향력	충돌	영향력(1: OL_GP_INFLUENCE) / 영향(1: MODIFIER_GREATPOWER_INFLUENCE_GAIN)	2	OL_GP_INFLUENCE MODIFIER_GREATPOWER_INFLUENCE_GAIN
@@ -124,7 +124,7 @@ Navies	전대	충돌	전대(1: navy_base) / 해군(1: OL_NAVIES)	2	navy_base OL_
 Need	필요치	충돌	필요치(1: TRADE_NEED) / 수요(1: NEED)	2	TRADE_NEED NEED
 No Voting	무투표	충돌	무투표(1: none_voting) / 투표권 없음(1: none_voting_l)	2	none_voting none_voting_l
 Ocean	바다	충돌	바다(1: ocean) / 해양(1: PV_OCEAN)	2	ocean PV_OCEAN
-Opinion	의견	충돌	의견(1: AIREASON_GP_RELATIONS) / 발언력(1: DIPLOMACY_OPINION)	2	AIREASON_GP_RELATIONS DIPLOMACY_OPINION
+Opinion	발언력	검수	의견(1: AIREASON_GP_RELATIONS) / 발언력(1: DIPLOMACY_OPINION)	2	AIREASON_GP_RELATIONS DIPLOMACY_OPINION
 Partida Nationala	국민당	충돌	국민당(1: MOL_liberal) / 민족당(1: WAL_liberal)	2	MOL_liberal WAL_liberal
 Password:	비밀 번호 :	충돌	비밀 번호 :(1: MS_PASSWORD) / 비밀 번호:(1: MS_PASS)	2	MS_PASSWORD MS_PASS
 Peace	화평 교섭	충돌	화평 교섭(1: PEACETITLE) / 평화(1: peace)	2	PEACETITLE peace
@@ -1827,7 +1827,7 @@ Declare War	선전포고	바닐라		5	WAR_BUTTON WARTITLE
 Declared Independence	독립을 선언했습니다.	바닐라		1	INDEPENDANCE_3
 Decline	거절하기	바닐라		1	DECLINE
 Declined!	거부!	바닐라		3	PEACE_WE_DECLINE_MAP PEACE_THEY_DECLINE_MAP PEACE_OTHER_DECLINE_MAP
-Decrease Opinion	영향력 감축	바닐라		1	DECREASEOPINION_BUTTON
+Decrease Opinion	발언력 감소	검수		1	DECREASEOPINION_BUTTON
 Decrease Relation	관계 악화	바닐라		1	DECREASERELATION_DI
 Decrease Relations	관계 악화	바닐라		2	DECREASERELATIONTITLE DECREASERELATION_BUTTON
 Decrease Speed	속도 감소	바닐라		1	TOPBAR_DEC_SPEED

@@ -207,9 +207,9 @@ TOTAL_TAX_EFFICIENCY	bd638357e598	가져옴	dc20166	세금 효율: §Y$VAL$§W
 TOTAL_TAX_EFFICIENCY_BASED	ba92a26f3619	가져옴	dc20166	기본:
 TAX_POOR_DESC	3dd471dd0b55	가져옴	dc20166	중류층의 소득 중 얼마를 세금으로 징수할지를 조절합니다. 세금이 너무 높다면 수요를 충족하는데 쓸 돈을 줄일 것입니다.
 TAX_RICH_DESC	d06ea22cf479	가져옴	dc20166	중류층의 소득 중 얼마를 세금으로 징수할지를 조절합니다. 세금이 너무 높다면 수요를 충족하거나 건설계획에 투자할 돈을 줄일 것입니다.
-WARSUBSIDIES_EXPENSE	c732a73d542f	가져옴	dc20166	전시보조금: §R$VAL$§W
+WARSUBSIDIES_EXPENSE	c732a73d542f	검수	dc20166	전시 보조금: §R$VAL$§W
 WARINDEMNITIES_EXPENSE	2cd2efaf84b7	가져옴	dc20166	전쟁배상금: §R$VAL$§W
-WARSUBSIDIES_INCOME	21a5a0778762	가져옴	dc20166	전시보조금: §R$VAL$§W
+WARSUBSIDIES_INCOME	21a5a0778762	검수	dc20166	전시 보조금: §G$VAL$§W
 WARINDEMNITIES_INCOME	6a6bf40d3b19	가져옴	dc20166	전쟁배상금: §R$VAL$§W
 REMOVE_BUDGET_DIPL_DESC	8bb4d6492a14	가져옴	dc20166	외교나 평화 협정을 통해 발생한 다양한 비용/수입
 sami	793f38dae1b7	가져옴	dc20166	사미
@@ -898,9 +898,9 @@ PRODUCTION_WANTS_EACH_DAY	5b19535751b4	가져옴	dc20166	§Y매일마다 $TYPE$�
 WARSUBSIDIES_THEY_ACCEPT_SETUP	828f42fa34e3	가져옴	dc20166	우리나라가 다른 국가에 전시 보조금을 지원하기 시작했을 때
 WARSUBSIDIES_WE_ACCEPT_SETUP	d0c4b09e9c67	가져옴	dc20166	다른 국가가 우리나라에게 전시 보조금을 지원하기 시작했을 때
 WARSUBSIDIES_OTHER_ACCEPT_SETUP	fd9ff9ba8bc5	가져옴	dc20166	어떤 국가가 다른국가에게 전시 보조금을 지원하기 시작했을 때
-CANCEL_WARSUBSIDIES_THEY_ACCEPT_SETUP	00431884b412	가져옴	dc20166	우리나라가 다른 국가에 전쟁비용 지원을 중단했을 때
-CANCEL_WARSUBSIDIES_WE_ACCEPT_SETUP	d6173731e0bd	가져옴	dc20166	어느 국가가 우리나라에 전쟁비용 지원을 중단했을 때
-CANCEL_WARSUBSIDIES_OTHER_ACCEPT_SETUP	b2eeeb3aa44f	가져옴	dc20166	어느 국가가 다른 나라의 전쟁비용을 중단했을 때
+CANCEL_WARSUBSIDIES_THEY_ACCEPT_SETUP	00431884b412	검수	dc20166	우리나라가 다른 국가에 전시 보조금 지원을 중단했을 때
+CANCEL_WARSUBSIDIES_WE_ACCEPT_SETUP	d6173731e0bd	검수	dc20166	어느 국가가 우리나라에 전시 보조금 지원을 중단했을 때
+CANCEL_WARSUBSIDIES_OTHER_ACCEPT_SETUP	b2eeeb3aa44f	검수	dc20166	어느 국가가 다른 국가에 전시 보조금 지원을 중단했을 때
 ASKMILITARYACCESS_THEY_ACCEPT_SETUP	6987b0b729a5	가져옴	dc20166	어느 국가가 우리나라와의 군사 통행권 요청을 수락했을 때
 ASKMILITARYACCESS_WE_ACCEPT_SETUP	fe2c7946d283	가져옴	dc20166	우리나라가 다른 국가와의 군사 통행권 요청을 수락했을 때
 ASKMILITARYACCESS_OTHER_ACCEPT_SETUP	8170f70ddcb4	가져옴	dc20166	어느 국가가 다른 국가 간의 군사 통행권 요청을 수락했을 때
@@ -943,12 +943,12 @@ EXPELADVISORS_OTHER_ACCEPT_SETUP	7a9fc7869f7b	가져옴	dc20166	어느 국가가
 BANEMBASSY_THEY_ACCEPT_SETUP	27e3498fbc29	가져옴	dc20166	우리 나라가 다른 국가의 대사를 추방했을 때
 BANEMBASSY_WE_ACCEPT_SETUP	928e9994cd38	가져옴	dc20166	어느 국가가 우리 나라 대사를 추방했을 때
 BANEMBASSY_OTHER_ACCEPT_SETUP	1a2a72b8b2e1	가져옴	dc20166	어느 국가가 다른 국가 대사를 추방했을 때
-INCREASEOPINION_THEY_ACCEPT_SETUP	5d68b8fabe80	가져옴	dc20166	 우리나라의 발언권이 다른 국가에서 증가 할 때
-INCREASEOPINION_WE_ACCEPT_SETUP	a6f3b490371a	가져옴	dc20166	 다른 국가의 발언권이 우리나라에서 증가 할 때
-INCREASEOPINION_OTHER_ACCEPT_SETUP	ca6554a97b79	가져옴	dc20166	 다른 국가의 발언권이 다른 나라에서 증가 할 때
-DECREASEOPINION_THEY_ACCEPT_SETUP	ef950d5e2ebd	기계	claude-opus	우리가 다른 국가의 호감도를 낮췄을 때
-DECREASEOPINION_WE_ACCEPT_SETUP	dd212268a652	기계	claude-opus	한 국가가 우리나라에서 다른 국가에 대한 호감도를 낮췄을 때
-DECREASEOPINION_OTHER_ACCEPT_SETUP	9cbb1f2c0383	기계	claude-opus	한 국가가 다른 국가의 호감도를 낮췄을 때
+INCREASEOPINION_THEY_ACCEPT_SETUP	5d68b8fabe80	검수	dc20166	다른 국가에서 우리나라의 발언력이 증가할 때
+INCREASEOPINION_WE_ACCEPT_SETUP	a6f3b490371a	검수	dc20166	우리나라에서 다른 국가의 발언력이 증가할 때
+INCREASEOPINION_OTHER_ACCEPT_SETUP	ca6554a97b79	검수	dc20166	다른 나라에서 어느 국가의 발언력이 증가할 때
+DECREASEOPINION_THEY_ACCEPT_SETUP	ef950d5e2ebd	검수	claude-opus	우리가 다른 국가의 발언력을 낮췄을 때
+DECREASEOPINION_WE_ACCEPT_SETUP	dd212268a652	검수	claude-opus	한 국가가 우리나라에서 다른 국가의 발언력을 낮췄을 때
+DECREASEOPINION_OTHER_ACCEPT_SETUP	9cbb1f2c0383	검수	claude-opus	한 국가가 다른 국가의 발언력을 낮췄을 때
 ADDTOSPHERE_THEY_ACCEPT_SETUP	09e3ed921f82	가져옴	dc20166	 우리나라가 다른 국가를 세력권에 편입 할 때
 ADDTOSPHERE_WE_ACCEPT_SETUP	3309d3db9338	가져옴	dc20166	어느 나라가 우리나라를 세력권에 편입 할 때
 ADDTOSPHERE_OTHER_ACCEPT_SETUP	a81518519df1	가져옴	dc20166	 어느 나라가 다른 나라를 세력권에 편입 할 때
@@ -964,7 +964,7 @@ DECREASERELATION_OTHER_ACCEPT_SETUP	a1d665ed9544	기계	claude-opus	한 국가�
 WETARGET_DISCREDIT_SETUP	d8311a4f796d	가져옴	dc20166	 우리나라의 신용이 다른 국가에 의해 실추됐을 때
 WETARGET_EXPELADVISORS_SETUP	9443be70eb82	가져옴	dc20166	 우리나라 고문이 다른 국가에서 추방되었을 때
 WETARGET_BANEMBASSY_SETUP	5d5edafbe512	가져옴	dc20166	 우리나라의 대사가 다른 국가에 의해 추방되었을 때
-WETARGET_DECREASEOPINION_SETUP	29eee87bac1d	가져옴	dc20166	어느 국가에서 우리나라의 발언권이 다른 국가에 의해 떨어졌을 때
+WETARGET_DECREASEOPINION_SETUP	29eee87bac1d	검수	dc20166	어느 국가가 다른 국가에서 우리나라의 발언력을 낮췄을 때
 WETARGET_REMOVEFROMSPHERE_SETUP	a45e365b670a	가져옴	dc20166	 우리나라의 세력권에서 한 나라가 다른 나라에 의해 이탈됐을 때
 WAR_WE_ACCEPT_SETUP	24ff72b0ab6b	가져옴	dc20166	어느 나라가 우리나라에 선전 포고를 했을 때
 PEACE_WE_ACCEPT_SETUP	7f0987782f2b	가져옴	dc20166	 우리나라가 평화 제안을 수락했을 때
@@ -1146,8 +1146,8 @@ CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
 CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
 DECREASERELATIONTITLE	39185dcb532b	가져옴	dc20166	관계 악화
 WARGOALTITLE	ca9c6d63c07b	가져옴	dc20166	전쟁목표 추가
-WARSUBSIDIESTITLE	c5a8f5a1c487	가져옴	dc20166	전시보조금 제안
-CANCEL_WARSUBSIDIESTITLE	22e931bb4ed5	가져옴	dc20166	전시보조금 취소
+WARSUBSIDIESTITLE	c5a8f5a1c487	검수	dc20166	전시 보조금 제안
+CANCEL_WARSUBSIDIESTITLE	22e931bb4ed5	검수	dc20166	전시 보조금 취소
 ASKMILITARYACCESSTITLE	af98bad71a60	가져옴	dc20166	군사통행권 요청
 CANCELASKMILITARYACCESSTITLE	b4d9c483c2f8	가져옴	dc20166	군사통행권 반환
 GIVEMILITARYACCESSTITLE	88cd20229864	가져옴	dc20166	군사통행권 제안
@@ -1157,8 +1157,8 @@ CALLALLYTITLE	0d46c496bb5f	가져옴	dc20166	참전 요청
 DISCREDITTITLE	a4fb2383fcea	가져옴	dc20166	발언력 실추
 EXPELADVISORSTITLE	c5145075864c	가져옴	dc20166	고문 추방
 BANEMBASSYTITLE	b1092fdf6238	가져옴	dc20166	대사 추방
-INCREASEOPINIONTITLE	0a89f3ea15ea	가져옴	dc20166	발언력 확대
-DECREASEOPINIONTITLE	3975035a1cac	가져옴	dc20166	발언력 축소
+INCREASEOPINIONTITLE	0a89f3ea15ea	검수	dc20166	발언력 증가
+DECREASEOPINIONTITLE	3975035a1cac	검수	dc20166	발언력 감소
 ADDTOSPHERETITLE	b0685a48bbef	가져옴	dc20166	영향권 편입
 REMOVEFROMSPHERETITLE	051acc4d47a1	가져옴	dc20166	영향권 이탈
 INCREASERELATION_BUTTON	329bd5f9b933	가져옴	dc20166	관계 개선
@@ -1258,7 +1258,7 @@ COUNTRYALERT_CanDoReforms	7ae2e06dfc78	가져옴	dc20166	시행 가능 개혁 �
 COUNTRYALERT_CanDoDecisions	6bc776995806	가져옴	dc20166	실행 가능 결정 목록:
 COUNTRYALERT_IsInElection	2fdd3e605694	가져옴	dc20166	선거운동 중입니다. 선거일: §Y$DATE$§W
 COUNTRYALERT_HaveRebels	71a787d02303	가져옴	dc20166	반군이 봉기했습니다!
-REMOVE_COUNTRYALERT_CanIncreaseOpinion	83ca1c57d6ed	가져옴	dc20166	다음 국가(들)에서 우리 국가에 대한 호감도를 높일 수 있습니다:
+REMOVE_COUNTRYALERT_CanIncreaseOpinion	83ca1c57d6ed	검수	dc20166	다음 국가(들)에서 우리 발언력을 높일 수 있습니다:
 COUNTRYALERT_LoosingGPStatus	1538a4e52587	가져옴	dc20166	§Y$DAYS$§W까지 순위를 복구하지 못하면 §Y강대국§W 지위를 잃습니다!
 COUNTRYALERT_NO_IsBuildingFactories	d62537849dde	가져옴	dc20166	건설/확장 중인 공장이 없습니다.
 REMOVE_COUNTRYALERT_NO_HasClosedFactories	fe39e4b4df36	가져옴	dc20166	우리 국가에 폐쇄된 공장이 없습니다
@@ -1267,7 +1267,7 @@ COUNTRYALERT_NO_CanDoReforms	11499092be20	가져옴	dc20166	시행할 개혁이 
 REMOVE_COUNTRYALERT_NO_CanDoDecisions	6b9849032f59	가져옴	dc20166	어떤 결정도 시행할 수 없습니다
 COUNTRYALERT_NO_IsInElection	f9f7a643a27f	가져옴	dc20166	선거 기간이 아닙니다.
 COUNTRYALERT_NO_HaveRebels	0f939d271701	가져옴	dc20166	반군이 없습니다.
-REMOVE_COUNTRYALERT_NO_CanIncreaseOpinion	015faf28df72	가져옴	dc20166	다른 어떤 국가에서도 우리 국가에 대한 호감도를 높일 수 없습니다
+REMOVE_COUNTRYALERT_NO_CanIncreaseOpinion	015faf28df72	검수	dc20166	다른 어떤 국가에서도 우리 발언력을 높일 수 없습니다
 COUNTRYALERT_NO_LoosingGPStatus	6cef49ee19ee	가져옴	dc20166	§Y강대국§W입니다.
 COUNTRYALERT_NO_GPStatus	79fadc0d6565	가져옴	dc20166	§Y강대국§W이 아닙니다.
 PEACE_DESC	8091554335e7	가져옴	dc20166	평화에 대해 협상합니다.
@@ -1623,7 +1623,7 @@ tut_3b_19	68a868318f69	가져옴	dc20166	사회보장비 - 이 돈은 실업보�
 tut_3b_20	c2dac8f55654	기계	claude-opus	군사 지출 - 병사와 장교의 급여로 사용됩니다.
 tut_3b_21	4d0e0e2e48e3	가져옴	dc20166	이 모든 지출은 다른 계층의 주민들에게 직접 전달됩니다. 여러분이 너무 적은 돈을 지불한다면, 주민들은 새로운 일자리를 찾기 시작할 것이며, 더 많은 돈을 지불한다면 다른 주민들이 승진해 비용을 증가시킵니다. 각 부문의 최적 직원 수를 확보하려 지출의 균형을 맞추는 방법은 여러분에게 달려있습니다.계속하려면 다음을 클릭세요.
 tut_3b_22	5028038a4ca1	가져옴	dc20166	외교적 균형
-tut_3b_23	9c2ff61d766d	가져옴	dc20166	국제관계를 통해 정부 예산에 돈이 들어오거나 나갈 수 있습니다. 여기에는 우호국에게 지불하거나 지불받는 전쟁보조금과 전쟁배상금이 해당합니다.\n계속하려면 다음 버튼을 클릭세요.
+tut_3b_23	9c2ff61d766d	검수	dc20166	국제관계를 통해 정부 예산에 돈이 들어오거나 나갈 수 있습니다. 여기에는 우호국에게 지불하거나 지불받는 전시 보조금과 전쟁배상금이 해당합니다.\n계속하려면 다음 버튼을 클릭세요.
 tut_4b_1	a7f1cb8ce55e	가져옴	dc20166	기술 - 중간
 tut_4b_2	441d683f3466	가져옴	dc20166	여기서 연구를 어떻게 수행하고 그 연구가 국내에 어떤 영향을 미치는가에 관한 몇 가지 개념을 설명하겠습니다.\n상단표시줄의 기술 버튼을 클릭해 기술 화면으로 다시 들어가세요.
 tut_4b_3	9510385882cb	가져옴	dc20166	연구점 획득
