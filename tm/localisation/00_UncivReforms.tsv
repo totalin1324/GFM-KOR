@@ -289,7 +289,7 @@ the_classless_society	520fd4d13ff3	가져옴	dc20166	계급 없는 사회
 the_classless_society_desc	ae14df3ab258	가져옴	dc20166	공산주의 운동의 집권은 대개 학계, 정치적 반대 세력, 사업가, 귀족 및 대지주, 심지어 군 장교들까지 포함하는 '인텔리전트' 계층이 혁명에 반대한다는 이유로 숙청되거나 망명하거나 살해됨을 의미했습니다. 공산주의 국가는 모든 이가 국가를 위한 동지인 계급 없는 사회의 아이디어를 장려했습니다. 조직된 종교와 민족주의는 반체제 활동과 무장 저항의 구심점이 될 수 있었기에 종종 잔혹하게 억압되었습니다. 군대는 숙청 과정에서 지휘부를 상실했을 뿐만 아니라 군대에 영감을 주던 전통적인 군사적 상징들이 공허한 마르크스주의 슬로건을 위해 제거되었습니다.
 acquire_treaty_port	69689ab03448	가져옴	dc20166	조계지 확보
 acquire_treaty_port_desc	b66fac3c30da	가져옴	dc20166	중국으로부터 무력으로 조계지를 확보합니다
-acquire_treaty_port_setup	8499538f9361	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 조계지를 확보합니다
+acquire_treaty_port_setup	8499538f9361	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 조계지를 확보합니다
 acquire_treaty_port_short	f6a0a1637cb3	가져옴	dc20166	$STATE$의 조계를 확보합니다
 conquest_low	d36242ec694e	가져옴	dc20166	소규모 정복
 conquest_low_desc	fb0dd7082cf7	가져옴	dc20166	정복을 통해 인구와 규모가 작은 국가를 합병합니다
@@ -297,7 +297,7 @@ conquest_low_setup	f115ce39e0d5	검수	dc20166	소국인 $RECIPIENT$을(를) 합
 conquest_low_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 establish_colonial_protectorate_casus_belli	f64d4bd1165d	가져옴	dc20166	아프리카 국가 합병
 establish_colonial_protectorate_casus_belli_desc	608689abfa0b	가져옴	dc20166	초기 합병이 차단된 아프리카 국가에 보호령을 수립합니다
-establish_colonial_protectorate_casus_belli_setup	bde05ea83071	가져옴	dc20166	보호령을 수립하여 $RECIPIENT$를 합병합니다.
+establish_colonial_protectorate_casus_belli_setup	bde05ea83071	검수	dc20166	보호령을 수립하여 $RECIPIENT$을(를) 합병합니다.
 establish_colonial_protectorate_casus_belli_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 demand_colonial_concession_casus_belli	6ca938841d42	가져옴	dc20166	아프리카 조계 요구
 demand_colonial_concession_casus_belli_desc	d9855f97a354	가져옴	dc20166	일찍 공격할 수 없었던 아프리카 국가로부터 식민지 조계를 요구합니다
@@ -316,16 +316,16 @@ negotiated_transfer	8660d700378f	가져옴	dc20166	협상된 양도
 negotiated_transfer_desc	d649ad308b17	가져옴	dc20166	악명, 위신 또는 주전론에 영향 없이 주 또는 식민지 지역을 다른 국가로 양도합니다
 negotiated_transfer_short	9c87b14ebcba	검수	dc20166	$RECIPIENT$이(가) 우리로부터 $STATE$ 주를 받습니다
 negotiated_transfer_setup	37e9ce04d527	검수	dc20166	$STATE$ 주를 우리 국가에서 $RECIPIENT$(으)로 양도합니다
-NORMAL_WAR_NEGOTIATE_NAME	ffb9457e2609	가져옴	dc20166	$ORDER$$SECOND$ $FIRST_COUNTRY$로의 $STATE$ 양도
-AGRESSION_WAR_NEGOTIATE_NAME	ffb9457e2609	가져옴	dc20166	$ORDER$$SECOND$ $FIRST_COUNTRY$로의 $STATE$ 양도
+NORMAL_WAR_NEGOTIATE_NAME	ffb9457e2609	검수	dc20166	$ORDER$$SECOND$ $FIRST_COUNTRY$(으)로의 $STATE$ 양도
+AGRESSION_WAR_NEGOTIATE_NAME	ffb9457e2609	검수	dc20166	$ORDER$$SECOND$ $FIRST_COUNTRY$(으)로의 $STATE$ 양도
 demand_for_allies	08063e379701	가져옴	dc20166	동맹국을 위한 요구
 demand_for_allies_desc	0eb9b40d9597	가져옴	dc20166	적대국이 게임 내 다른 국가에 주를 할양하도록 요구합니다
-demand_for_allies_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$이 $STATE$를 획득합니다
-demand_for_allies_setup	f83a61e587e9	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$를 위한 $STATE$ 할양을 요구합니다
+demand_for_allies_short	0c4e62bdfdf4	검수	dc20166	$THIRD$이(가) $STATE$을(를) 획득합니다
+demand_for_allies_setup	f83a61e587e9	검수	dc20166	$RECIPIENT$(으)로부터 $THIRD$을(를) 위한 $STATE$ 할양을 요구합니다
 demand_colony_for_allies	c616f0e721e9	가져옴	dc20166	동맹국을 위한 식민지 요구
 demand_colony_for_allies_desc	a264c7d13f7c	가져옴	dc20166	적대국이 게임 내 다른 국가에 식민지 지역을 할양하도록 요구합니다
-demand_colony_for_allies_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$이 $STATE$를 획득합니다
-demand_colony_for_allies_setup	f83a61e587e9	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$를 위한 $STATE$ 할양을 요구합니다
+demand_colony_for_allies_short	0c4e62bdfdf4	검수	dc20166	$THIRD$이(가) $STATE$을(를) 획득합니다
+demand_colony_for_allies_setup	f83a61e587e9	검수	dc20166	$RECIPIENT$(으)로부터 $THIRD$을(를) 위한 $STATE$ 할양을 요구합니다
 cover_the_senne_title	6da81b1bb8cb	가져옴	dc20166	센강 복개
 cover_the_senne_desc	55dc97f60dc5	가져옴	dc20166	센강은 브뤼셀의 중심부를 흐릅니다. 1860년경 강에 쌓인 폐기물은 인구에게 심각한 건강 위험을 초래하게 되었습니다. 주민들은 도시 밖으로 나가 교외에 살기를 선호했고 이로 인해 도시는 세수가 줄어들었습니다. 1865년 건축가 레옹피에르 쉬스는 도시 중심부 아래에 특별히 건설된 터널을 통해 센강을 우회시키는 계획을 제시했습니다. 노출된 강바닥은 복개되었고 4개의 거대한 대로가 배치되었습니다. 건설은 1867년에 시작되어 1871년에 완료되었습니다. 새로운 건물들이 교외 주민들을 다시 불러들이는 데는 실패했지만 공중보건은 눈에 띄게 개선되었고 교통 정체는 완화되었습니다.
 boulevards_of_brussels	2be066c30e5c	가져옴	dc20166	브뤼셀의 대로들

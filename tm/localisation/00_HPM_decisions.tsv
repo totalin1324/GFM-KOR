@@ -77,8 +77,8 @@ insolvent_ai_cant_borrow_title	c114d033019d	가져옴	dc20166	긴급 조치
 insolvent_ai_cant_borrow_desc	a5942a910744	가져옴	dc20166	경제 위기를 해결하려면 엄격한 조치를 취해야 합니다.
 cleaning_after_international_zones_title	4e3bf7cefabf	가져옴	dc20166	$COUNTRY$령 국제 지구의 끝
 cleaning_after_international_zones_desc	89091a1580e3	가져옴	dc20166	우리가 더 많은 영토를 확보한 이후, 우리 나라의 국제 지구는 점점 더 인정받지 못하고 있습니다. 이제 강대국들은 회의를 통해 국제 지구를 폐지했습니다.Ever since we gained more territory, the international zone in our country has been less and less recognize. A congress of the Great Powers now has removed out international zone status.
-core_heligoland_title	b6379a11d483	가져옴	dc20166	$COUNTRY$령 헬리골란트 영유권 주장
-core_heligoland_desc	b2ce772ce7bc	가져옴	dc20166	북해에 위치한 작은 섬 헬리골란트는 나폴레옹 전쟁 동안 덴마크의 영토였으나, 전쟁이 끝난 후 1814년 킬 조약을 통해 영국의 소유가 되었습니다. 독일의 통일 후 이 섬은 $COUNTRY$에 대한 희망의 대상이 되었습니다. 이제 이곳이 우리의 손안에 확고히 놓여있으니, 아무도 우리의 영유권 주장을 부인할 수 없습니다.The small North Sea island of Heligoland had become a British possession during the Napoleonic Wars, ceded formally by Denmark in the 1814 Treaty of Kiel. After the Unification of Germany the island became an object of desire for $COUNTRY$, as the few inhabitants of the Island were by and large Germans. Now with it firmly in our hands, no one can deny our claims to Heligoland.
+core_heligoland_title	b6379a11d483	검수	dc20166	$COUNTRY$령 헬골란트 영유권 주장
+core_heligoland_desc	b2ce772ce7bc	검수	dc20166	북해에 위치한 작은 섬 헬골란트는 나폴레옹 전쟁 동안 덴마크의 영토였으나, 전쟁이 끝난 후 1814년 킬 조약을 통해 영국의 소유가 되었습니다. 독일의 통일 후 이 섬은 $COUNTRY$에 대한 희망의 대상이 되었습니다. 이제 이곳이 우리의 손안에 확고히 놓여있으니, 아무도 우리의 영유권 주장을 부인할 수 없습니다.The small North Sea island of Heligoland had become a British possession during the Napoleonic Wars, ceded formally by Denmark in the 1814 Treaty of Kiel. After the Unification of Germany the island became an object of desire for $COUNTRY$, as the few inhabitants of the Island were by and large Germans. Now with it firmly in our hands, no one can deny our claims to Heligoland.
 von_moltkes_staff_reforms_desc	d20efc9c9e39	가져옴	dc20166	1857년 헬무트 폰 몰트케는 프로이센 총참모장에 임명되자마다 곧 개혁에 착수했습니다. 폰 몰트케가 시행한 사상 중에는 역사학부, 광범한 모의전, 프로이센의 전신/철도망의 목록화 및 연구를 전담하는 특별부서, 그리고 그것들을 전쟁이 났을 때 어떻게 최선으로 사용할지에 관한 것도 포함했습니다. 최종 결과는 프로이센-프랑스 전쟁에서 무렵 프로이센의 총참모부가 유럽에서 가장 효율적이라고 여겨져 프로이센의 방법이 널리 연구되어 해외에서도 채택되었습니다. 몰트케는 이후 30년 동안 프로이센 참모총장 자리를 지켰고, 19세기의 뛰어난 군사 전략가로 유명합니다.
 option_localized_names_title	89d279473417	가져옴	dc20166	지명 현지화
 option_localized_names_desc	51fbbf3e186d	가져옴	dc20166	기본적으로, 지명은 영어 이름이 있을 경우 영어를 사용합니다. 현지 이름을 쓰고 싶다면 이 설정을 선택하면 됩니다. 이름들은 해당 국가의 현대 국어 또는 주류 문화의 언어를 사용할 것입니다. 이 설정은 현재 제작 중이므로 제안 사항이 있으시면 추가해 드리겠습니다. 이미 외국어 패치를 사용하는 경우에는 사용을 추천하지 않습니다.
@@ -493,7 +493,7 @@ hong_kong_treaty_port_desc	67b6b81da461	가져옴	dc20166	중국은 1830년 국�
 macao_treaty_port_title	9fa035618b64	가져옴	dc20166	마카오 조약항
 macao_treaty_port_desc	edd19ceaef1e	검수	dc20166	마카오는 홍콩 건너편 진주강 삼각주의 서쪽에 있습니다. 만약 우리가 광저우와 남중국에 접근한다면 마카오의 통제는 좋은 출발이 될 것입니다.
 oki_treaty_port_title	c6cc5d2ab2de	가져옴	dc20166	오키 제도 조약항
-oki_treaty_port_desc	0c7de875ecdf	가져옴	dc20166	오키 제도는 일본의 서쪽 해안에 위치해 있습니다. 우리가 동해와 더 넓은 북태평양을 위한 저탄소 보급지와 부동항을 갖고자 한다면 오키 제도는 분명 훌륭한 후보가 될 것입니다.
+oki_treaty_port_desc	0c7de875ecdf	검수	dc20166	오키 제도는 일본의 서쪽 해안에 위치해 있습니다. 우리가 일본해와 더 넓은 북태평양을 위한 저탄소 보급지와 부동항을 갖고자 한다면 오키 제도는 분명 훌륭한 후보가 될 것입니다.
 brunei_treaty_port_title	c325169508eb	가져옴	dc20166	브루나이 조약항
 brunei_treaty_port_desc	583d12409452	가져옴	dc20166	"브루나이 술탄국의 중심은 수도인 캄퐁 아예르(Kampong Ayer)가 위치한 브루나이 강 어귀에 있습니다. ""보르네오의 베네치아""로 알려진 이 마을은 갯벌 위에 세워진 말뚝 위에 지어진 집들로 구성되어 있습니다. 썰물 때는 진흙에, 밀물 때는 물에 둘러싸인 볼품없는 외관에도 불구하고 캄퐁 아예르는 북적이는 시장과 빽빽한 건물들로 유명합니다. 그 옆에 건설된 브루나이만 또한 훌륭한 항구 역할을 하며 동남아시아 상업의 중심지입니다."
 qeshm_treaty_port_title	731d0995c24c	검수	dc20166	케슘 조약항
@@ -957,7 +957,7 @@ abandon_neutrality_desc	19dba284035b	가져옴	dc20166	스위스 군대의 힘�
 violate_neutrality_title	a2e195d9468b	가져옴	dc20166	스위스 중립 침해
 violate_neutrality_desc	307370da4d9e	가져옴	dc20166	스위스는 스스로를 '중립국'으로 선언해왔습니다. 만약 그들 또는 동맹국들의 발언력이 우리를 멈출 것이라고 믿는다면, 이는 엄청난 오판입니다.
 convention_of_peking_title	de9a1385f18f	가져옴	dc20166	베이징 협정
-convention_of_peking_desc	4afd0b59a53b	가져옴	dc20166	네르친스크 조약(1689년) 이후 러시아 제국은 아이훈 강과 스타노보이 산맥을 러시아와 중국 사이의 국경으로 인정해왔습니다. 그러나 현재 러시아 정부는 동해에 부동항을 얻기 위해 기회를 엿보고 있습니다. 청국 정부가 북동부 지방만 간신히 통제하고 있는 지금이 절호의 기회입니다.
+convention_of_peking_desc	4afd0b59a53b	검수	dc20166	네르친스크 조약(1689년) 이후 러시아 제국은 아이훈 강과 스타노보이 산맥을 러시아와 중국 사이의 국경으로 인정해왔습니다. 그러나 현재 러시아 정부는 일본해에 부동항을 얻기 위해 기회를 엿보고 있습니다. 청국 정부가 북동부 지방만 간신히 통제하고 있는 지금이 절호의 기회입니다.
 the_great_game_makran_title	4ed781728112	가져옴	dc20166	마크란에서의 그레이트게임
 the_great_game_makran_desc	81a1c08c1e1e	가져옴	dc20166	중앙아시아를 지배권에 두어야 합니다. 이는 영국의 중앙아시아 침략을 막으려면 마크란을 러시아의 영토로 복속해야함을 의미합니다.
 the_great_game_panjab_title	03257ae42dab	가져옴	dc20166	펀자브에서의 그레이트게임
@@ -979,8 +979,8 @@ trucial_protectorate_title	7d77e768ee63	가져옴	dc20166	트루시알국 조약
 trucial_protectorate_desc	f6d491dbbf92	가져옴	dc20166	트루시알국들 사이에 충분한 영향력이 있다면, 우리를 주권자로 인정하도록 강요하는 조약을 체결할 수 있습니다. 그들은 우리의 명시적인 허가 없이는 다른 나라들과 어떠한 관계도 맺지 못할 것이며 아라비아 반도에 대한 지속적인 영향력도 확보될 것입니다.
 aden_protectorate_title	1f52193930a2	가져옴	dc20166	아덴 보호령
 aden_protectorate_desc	a9923c4adec1	가져옴	dc20166	남예멘의 셰이크(족장)들에게 충분한 영향력을 투사하고 있었기에, 우리를 그들의 주권자로 인정하도록 요구하는 조약을 체결할 수 있었습니다. 이후 아덴을 양도하는 대가로 우리의 명시적인 허락 없이는 어떠한 외교 관계도 맺지 않겠노라는 약속을 받아냈습니다. 아라비아 반도에 대한 영향력은 계속 지속될 것입니다.
-gold_coast_treaty_title	61f90e986daf	가져옴	dc20166	골드코스트 조약
-gold_coast_treaty_desc	a365c53b6caa	가져옴	dc20166	황금해안 및 인접 지방의 식민지 소유권에 대해 네덜란드 정부와 수많은 분쟁을 겪었습니다. 그러나 골드코스트의 지배력을 공고히 하고 네덜란드와의 관계를 계선하려면 조약을 맺어야 합니다.
+gold_coast_treaty_title	61f90e986daf	검수	dc20166	황금 해안 조약
+gold_coast_treaty_desc	a365c53b6caa	검수	dc20166	황금 해안 및 인접 지방의 식민지 소유권에 대해 네덜란드 정부와 수많은 분쟁을 겪었습니다. 그러나 황금 해안의 지배력을 공고히 하고 네덜란드와의 관계를 계선하려면 조약을 맺어야 합니다.
 ultimatum_to_portugal_title	b1accdf32a88	가져옴	dc20166	포르투갈에 최후통첩
 ultimatum_to_portugal_desc	022c50120bca	가져옴	dc20166	남아프리카의 식민지를 북쪽으로 확장하는 것은 영국 정부의 가장 큰 관심사입니다. 만약 포르투갈이 앙골라와 모잠비크를 연결함으로써 '장밋빛 지도'를 완성한다면 영국의 꿈은 물거품이 되겠지요. 우리가 나서지 않으면 중앙아프리카를 다른 강대국들에게 고스란히 빼앗기고 말 것입니다.
 treaty_of_nanking_title	db6e11c4b2b2	가져옴	dc20166	난징 조약
@@ -2011,7 +2011,7 @@ form_iberia_por_spa_title	4b85400f3754	가져옴	dc20166	이베리아 연합 형
 form_iberia_por_spa_desc	da08909d2584	검수	dc20166	§R악명 7 증가§! 이베리아 연합은 1580년에서 1640년 사이에 존재했던 스페인 왕관 아래 스페인 왕국과 포르투갈 왕국의 동군연합으로, 이베리아 반도 전체와 포르투갈의 해외 점유지를 스페인 합스부르크 왕가인 펠리페 2세, 펠리페 3세, 펠리페 4세 치하로 통합했습니다. 이제 우리는 우리의 모습대로 연합을 재건해야 합니다!
 claim_galicia_title	d3358b199255	가져옴	dc20166	갈리시아 지역 영유권 주장
 claim_galicia_desc	f628de4b204d	검수	dc20166	§R악명 5 증가§! 갈리시아 사회와 문화의 다른 많은 측면과 마찬가지로 언어도 갈리시아에서는 깊이 정치화되어 있습니다. 전통적으로 갈리시아어의 수호와 증진은 갈리시아 민족주의와 연결되어 왔으며, 우리는 우리가 보유한 공유된 유산을 바탕으로 갈리시아를 우리 나라에 재통합하도록 밀어붙이는 데 이를 활용할 수 있습니다.
-scania_rename_den_title	3b203c961dc2	가져옴	dc20166	스카니아인들이 $COUNTRYNAME$으로 돌아온 것을 환영하십시오!
+scania_rename_den_title	3b203c961dc2	검수	dc20166	스카니아인들이 $COUNTRYNAME$(으)로 돌아온 것을 환영하십시오!
 scania_rename_den_desc	e2070d261460	가져옴	dc20166	스카니아인들은 전통적으로 스웨덴어와 덴마크어가 섞인 언어를 사용합니다. 그들이 어떤 국적을 정체성으로 삼느냐는 대개 그 시점에 누가 그들을 통치하느냐에 달려 있을 뿐입니다!
 scania_rename_swe_title	53b446f380e0	가져옴	dc20166	스카니아인들이 스웨덴으로 돌아온 것을 환영하십시오!
 scania_rename_swe_desc	e2070d261460	가져옴	dc20166	스카니아인들은 전통적으로 스웨덴어와 덴마크어가 섞인 언어를 사용합니다. 그들이 어떤 국적을 정체성으로 삼느냐는 대개 그 시점에 누가 그들을 통치하느냐에 달려 있을 뿐입니다!
@@ -2213,7 +2213,7 @@ philippine_micronesia_desc	146cc103c0b9	검수	dc20166	우리 국가가 주목�
 philippine_formosa_title	219253307d2b	가져옴	dc20166	대만 영유권 주장
 philippine_formosa_desc	75bf61013712	검수	dc20166	§R악명 8 증가§! 17세기 동안 잠시 대만 섬은 우리의 이전 상전인 스페인 사람들에 의해 점유되었습니다. 정복된 후 그곳은 마닐라의 통제 하에 놓여 다스려졌습니다. 하지만 우리의 통치는 짧았습니다. 네덜란드인들이 해안에서 스페인 식민 정부를 몰아냈고 섬에 대한 영향력을 상실하게 되었습니다. 거의 200년이 지난 지금, 우리는 대만에 대한 이전의 권리를 행사하고 영토에 대한 외세의 통치를 종식시킬 특권적인 위치에 있습니다.
 treaty_of_petropolis_title	bb8bd819c526	기계	claude-opus	페트로폴리스 조약
-treaty_of_petropolis_desc	0349eb8556e3	검수	claude-opus	$COUNTRY$ 정부가 제안하여 브라질의 도시 페트로폴리스에서 열릴 회담은 여러 국가가 영유권을 주장하는 아크레 지역을 둘러싼 긴장을 끝내는 것을 목표로 합니다. 우리가 이 프로빈스의 사실상 소유자이므로, 이 국경 문제를 평화롭게 해결하는 대가로 다른 국가들에 금전적 보상과 우호 조약을 제공하고, 그들의 영토에 철도를 건설하는 비용도 부담할 것입니다. 아마존 열대우림의 국경도 제대로 획정될 것이며, 이것이 당사국들 사이의 마지막 국경 문제가 되기를 바랍니다.
+treaty_of_petropolis_desc	0349eb8556e3	검수	claude-opus	$COUNTRY$ 정부가 제안하여 브라질의 도시 페트로폴리스에서 열릴 회담은 여러 국가가 영유권을 주장하는 아크리 지역을 둘러싼 긴장을 끝내는 것을 목표로 합니다. 우리가 이 프로빈스의 사실상 소유자이므로, 이 국경 문제를 평화롭게 해결하는 대가로 다른 국가들에 금전적 보상과 우호 조약을 제공하고, 그들의 영토에 철도를 건설하는 비용도 부담할 것입니다. 아마존 열대우림의 국경도 제대로 획정될 것이며, 이것이 당사국들 사이의 마지막 국경 문제가 되기를 바랍니다.
 claim_mongolia_title	fd38819c7517	기계	claude-opus	몽골 영유권 주장
 claim_mongolia_desc	f5ce6c92bc74	기계	claude-opus	§R악명 2 증가§! 몽골은 오랫동안 중국의 일부였으나, 혼란기에 떨어져 나갔습니다. 이제 길 잃은 아들을 조국의 품으로 되돌릴 때입니다.
 invest_in_irish_desc	2d6a6c80a69d	기계	claude-opus	아일랜드인을 영국 제국의 필수적인 일부로서 동등한 수준으로 끌어올리려면 막대한 투자가 필요합니다. 수 세기 동안 섬을 통치해 온 낡은 제도를 개선해야 할 뿐 아니라, 섬의 관료제 전반에 만연하여 섬을 비효율의 표본으로 만든 부재지주 제도도 끝내야 합니다. 그렇게 해야만 아일랜드인이 영국 법 아래 동등한 신민으로 통합되기 시작할 수 있습니다.

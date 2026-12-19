@@ -63,11 +63,11 @@ key	hash	status	source	ko
 807:opt:2	59d249e10ec4	기계	claude-opus	안 된다! 그 계승은 무효다! 당장 룩셈부르크를 짓밟아라! §R악명 4 증가§!
 808:opt:1	c31915d475c1	기계	claude-opus	우리는 지금 그대로의 우리로 남기를 원한다.
 809:opt:1	bffba25d6c81	기계	claude-opus	그러나 네덜란드는 우리를 놓아주기를 거부하고 침공을 계획하고 있다!
-211607:title:1	aab350a755de	기계	claude-opus	$FROMCOUNTRY$이(가) 헬리골란트 매입을 원합니다!
+211607:title:1	aab350a755de	검수	claude-opus	$FROMCOUNTRY$이(가) 헬골란트 매입을 원합니다!
 211607:opt:1	6882e1dfe4ce	기계	claude-opus	어차피 휴양지일 뿐이지...
 211607:opt:2	ea144a7544e0	기계	claude-opus	하지만 총리가 그 섬을 꽤 아끼는데...
 211608:title:1	1c8b3f483cd6	기계	claude-opus	$FROMCOUNTRY$이(가) 수락했습니다!
-211608:opt:1	f9f623c0b6a7	기계	claude-opus	헬리골란트는 우리 것이다!
+211608:opt:1	f9f623c0b6a7	검수	claude-opus	헬골란트는 우리 것이다!
 211609:opt:1	75ce97816fe6	기계	claude-opus	쓸모없는 작은 섬에 대한 애착이 대단하군...
 800839:title:1	642449be414a	기계	claude-opus	네덜란드의 남아프리카 귀환
 800839:opt:1	b8da5d84147e	기계	claude-opus	아마도 한 번 더 기회를 줘 볼 수 있겠지...

@@ -8250,7 +8250,7 @@ PROV102	c0e69590c032	가져옴	dc20166	투산
 PROV132	3ac6c1a95ce6	가져옴	dc20166	휴스턴
 PROV133	5bd5a12c3d76	기계	claude-opus	워털루
 PROV136	c00d991ee406	가져옴	dc20166	엘파소
-PROV137	3fc530ddfef6	가져옴	dc20166	샌앤토니오
+PROV137	3fc530ddfef6	검수	dc20166	샌안토니오
 PROV138	707dd1e4fbb0	가져옴	dc20166	라레도
 PROV139	f7a7c61a5949	가져옴	dc20166	뉴올리언스
 PROV140	49cf6f808b2a	가져옴	dc20166	배턴루지
@@ -8573,7 +8573,7 @@ PROV529	3ffb5fe62663	가져옴	dc20166	라우엔부르크
 PROV530	883437325daa	가져옴	dc20166	뤼베크
 PROV531	1a762e1c4843	가져옴	dc20166	슈타데
 PROV532	8a3ca170ba91	가져옴	dc20166	뤼네부르크
-PROV533	d6a16ed5a761	가져옴	dc20166	헬리골란트
+PROV533	d6a16ed5a761	검수	dc20166	헬골란트
 PROV535	c26e5ab65899	기계	claude-opus	니엔부르크
 PROV537	97d9ef3866e6	가져옴	dc20166	괴팅겐
 PROV538	99bf9b2bc2fd	가져옴	dc20166	오스나브뤼크
@@ -9703,7 +9703,7 @@ PROV2292	817408a06265	가져옴	dc20166	트루히요
 PROV2293	94926d5b355a	가져옴	dc20166	우아누코
 PROV2294	a528c94da8f9	가져옴	dc20166	모요밤바
 PROV2295	e263b90fdf4b	가져옴	dc20166	리마
-PROV2296	179e66c55248	기계	claude-opus	우안카요
+PROV2296	179e66c55248	검수	claude-opus	우앙카요
 PROV2297	b6cb42d008ea	가져옴	dc20166	이카
 PROV2298	45ffea4348ef	가져옴	dc20166	우아라스
 PROV2299	c7da89367653	가져옴	dc20166	아야쿠초
@@ -10073,7 +10073,7 @@ PROV2915	033100684edc	가져옴	dc20166	앙골라해안
 PROV2916	d1280ac0cd6d	가져옴	dc20166	콩고만
 PROV2917	6d37b8cddd0e	가져옴	dc20166	카메룬해안
 REMOVE_PROV2918	8209a969e940	가져옴	dc20166	나이지리아만
-PROV2919	9176e942ecc4	가져옴	dc20166	황금해안
+PROV2919	9176e942ecc4	검수	dc20166	황금 해안
 PROV2920	ffb0eaf998e6	검수	dc20166	상아 해안
 REMOVE_PROV2921	961ccdef49cf	가져옴	dc20166	감비아해안
 REMOVE_PROV2922	643e5eb15f29	가져옴	dc20166	기니해안
@@ -10230,7 +10230,7 @@ PROV3111	4992d665af4c	가져옴	dc20166	세드나 분지
 PROV3112	98d6f8ace5c4	가져옴	dc20166	온타리오호
 PROV3113	b5be924cb69b	검수	dc20166	이리호
 PROV3114	cd8c7b4d2585	가져옴	dc20166	휴런호
-PROV3115	bf0013b097ed	가져옴	dc20166	미시건호
+PROV3115	bf0013b097ed	검수	dc20166	미시간호
 PROV3116	b2d52c6f6528	가져옴	dc20166	슈피리어호
 PROV3117	0924a9432733	가져옴	dc20166	니피곤호
 PROV3118	7cc335906cee	가져옴	dc20166	위니펙호
@@ -10415,7 +10415,7 @@ USA_158	60590f7c8d85	가져옴	dc20166	미네소타
 USA_162	52b2489ffd6e	가져옴	dc20166	위스콘신
 USA_168	31b9d2eef058	가져옴	dc20166	일리노이
 USA_170	5d00be2150a7	가져옴	dc20166	인디애나
-USA_176	5110b352c6bc	가져옴	dc20166	미시건
+USA_176	5110b352c6bc	검수	dc20166	미시간
 USA_178	d318c17a6d88	가져옴	dc20166	오하이오
 USA_185	e3b665d0ff09	가져옴	dc20166	켄터키
 USA_188	1f4d4cf91512	가져옴	dc20166	테네시

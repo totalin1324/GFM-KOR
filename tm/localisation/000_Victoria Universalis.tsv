@@ -84,11 +84,11 @@ acquire_all_cores_setup	deb5542f95a5	가져옴	dc20166	$RECIPIENT$에 속한 모
 acquire_all_cores_short	deb5542f95a5	가져옴	dc20166	$RECIPIENT$에 속한 모든 코어 탈환
 acquire_small_state	9af871bc7df7	가져옴	dc20166	소규모 주 획득
 acquire_small_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
-acquire_small_state_short	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
+acquire_small_state_short	d14410e80317	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 획득
 acquire_small_state_desc	466e036762b5	가져옴	dc20166	인구 15만 명 미만의 주를 획득합니다
 acquire_massive_state	0c36434ac063	가져옴	dc20166	대규모 주 획득
 acquire_massive_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
-acquire_massive_state_short	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
+acquire_massive_state_short	d14410e80317	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 획득
 acquire_massive_state_desc	dea85156d637	가져옴	dc20166	인구 400만 명이 넘는 주를 획득합니다.
 chinese_civil_war	f5f41afb0182	가져옴	dc20166	질서 회복
 chinese_civil_war_setup	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
@@ -96,7 +96,7 @@ chinese_civil_war_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 chinese_civil_war_desc	34327f9beae8	가져옴	dc20166	모든 주가 우리의 핵심 주인 외국을 합병합니다.
 chinese_civil_war_acquire_state	ff097fa2de6e	가져옴	dc20166	핵심 주 획득
 chinese_civil_war_acquire_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
-chinese_civil_war_acquire_state_short	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 주 $STATE$ 획득
+chinese_civil_war_acquire_state_short	54962b565c6f	검수	dc20166	$RECIPIENT$(으)로부터 핵심 주 $STATE$ 획득
 chinese_civil_war_acquire_state_desc	04af527b2af6	가져옴	dc20166	우리가 §Y핵심 주§W를 보유한 적의 §Y주§W를 획득합니다.
 african_acquire_african_state	221c9f6dad9e	가져옴	dc20166	사하라 이남 주 획득
 african_acquire_african_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
@@ -106,8 +106,8 @@ european_acquire_african_state	63095d69ab8e	가져옴	dc20166	아프리카 분�
 european_acquire_african_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
 european_acquire_african_state_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
 european_acquire_african_state_desc	4e0fcfcaacb4	가져옴	dc20166	비서구권 사하라 이남 아프리카 주를 대폭 감소된 악명 비용으로 획득합니다.
-NORMAL_WAR_FORALLIES_NAME	ea1c59dfe25f	가져옴	dc20166	$COUNTRY$를 위한 $ORDER$$FIRST$의 $STATE$ 정복
-AGRESSION_WAR_FORALLIES_NAME	ea1c59dfe25f	가져옴	dc20166	$COUNTRY$를 위한 $ORDER$$FIRST$의 $STATE$ 정복
+NORMAL_WAR_FORALLIES_NAME	ea1c59dfe25f	검수	dc20166	$COUNTRY$을(를) 위한 $ORDER$$FIRST$의 $STATE$ 정복
+AGRESSION_WAR_FORALLIES_NAME	ea1c59dfe25f	검수	dc20166	$COUNTRY$을(를) 위한 $ORDER$$FIRST$의 $STATE$ 정복
 demand_for_ally	995c83a5f159	가져옴	dc20166	동맹을 위한 요구
 demand_for_ally_setup	95c8ca0f7e01	가져옴	dc20166	$STATE$ 양도
 demand_for_ally_short	95c8ca0f7e01	가져옴	dc20166	$STATE$ 양도

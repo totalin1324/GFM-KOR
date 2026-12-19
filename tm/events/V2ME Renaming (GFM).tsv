@@ -439,7 +439,7 @@ key	hash	status	source	ko
 566777744:prov:416	27aba3312776	기계	reuse	쓰시마
 566777744:prov:417	32bc818ab59f	기계	claude-opus	헬골란트
 566777744:prov:418	24dab243b7b0	기계	claude-opus	엘리골란
-566777744:prov:419	d6a16ed5a761	기계	reuse	헬리골란트
+566777744:prov:419	d6a16ed5a761	검수	reuse	헬골란트
 566777744:prov:420	87e65024db54	기계	reuse	펭귄 제도
 566777744:prov:421	1a77d79e9613	기계	claude-opus	핑구인인젤른
 566777744:prov:422	c40b2d9616bd	기계	claude-opus	피케베인에일란더
@@ -4752,12 +4752,12 @@ key	hash	status	source	ko
 566777744:prov:4069	c305e971029c	기계	claude-opus	메스콰키우시피아
 566777744:prov:4070	3f48a0e387c2	기계	claude-opus	테이초페라
 566777744:prov:4071	d7da5fa95e28	기계	reuse	디트로이트
-566777744:state:683	5110b352c6bc	기계	reuse	미시건
+566777744:state:683	5110b352c6bc	검수	reuse	미시간
 566777744:prov:4072	c9f6112a462a	기계	reuse	그랜드래피즈
 566777744:prov:4073	83bb19ebc27f	기계	reuse	새기노
 566777744:prov:4074	91796027bc5d	기계	reuse	트래버스시티
 566777744:prov:4075	9a64b3ac8ff6	기계	reuse	마켓
-566777744:prov:4076	bf0013b097ed	기계	reuse	미시건호
+566777744:prov:4076	bf0013b097ed	검수	reuse	미시간호
 566777744:prov:4077	68a0f241be1f	기계	claude-opus	와위야타농
 566777744:state:684	c126612871dc	기계	claude-opus	미시가미
 566777744:prov:4078	e7e9913866ae	기계	claude-opus	바위팅
@@ -4931,12 +4931,12 @@ key	hash	status	source	ko
 566777744:prov:4220	c305e971029c	기계	claude-opus	메스콰키우시피아
 566777744:prov:4221	3f48a0e387c2	기계	claude-opus	테이초페라
 566777744:prov:4222	d7da5fa95e28	기계	reuse	디트로이트
-566777744:state:711	5110b352c6bc	기계	reuse	미시건
+566777744:state:711	5110b352c6bc	검수	reuse	미시간
 566777744:prov:4223	c9f6112a462a	기계	reuse	그랜드래피즈
 566777744:prov:4224	83bb19ebc27f	기계	reuse	새기노
 566777744:prov:4225	91796027bc5d	기계	reuse	트래버스시티
 566777744:prov:4226	9a64b3ac8ff6	기계	reuse	마켓
-566777744:prov:4227	bf0013b097ed	기계	reuse	미시건호
+566777744:prov:4227	bf0013b097ed	검수	reuse	미시간호
 566777744:prov:4228	68a0f241be1f	기계	claude-opus	와위야타농
 566777744:state:712	c126612871dc	기계	claude-opus	미시가미
 566777744:prov:4229	e7e9913866ae	기계	claude-opus	바위팅

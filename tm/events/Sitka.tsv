@@ -1349,7 +1349,7 @@ key	hash	status	source	ko
 54679026:title:1	6c662404315b	기계	claude-opus	코비하
 54679026:desc:1	b6b886427f88	검수	claude-opus	코비하와 육로로 연결되어 있지 않아 그 소유국은 더 이상 이곳을 방어할 수 없습니다. 따라서 우리가 이곳을 차지하겠습니다.
 54679027:title:1	99351d81d442	기계	claude-opus	코비하 상실
-54679027:desc:1	f2900091423e	검수	claude-opus	코비하와 육로로 연결되어 있지 않아 아크레의 소유국이 이곳을 차지했습니다.
+54679027:desc:1	f2900091423e	검수	claude-opus	코비하와 육로로 연결되어 있지 않아 아크리의 소유국이 이곳을 차지했습니다.
 54679028:title:1	f9fc1568d11f	기계	claude-opus	마아노
 54679028:desc:1	53ac624b0e59	검수	claude-opus	마아노와 육로로 연결되어 있지 않아 그 소유국은 더 이상 이곳을 방어할 수 없습니다. 따라서 우리가 이곳을 차지하겠습니다.
 54679029:title:1	67016ec44e40	기계	claude-opus	마아노 상실
@@ -1833,7 +1833,7 @@ key	hash	status	source	ko
 123570:opt:1	c314acc5dc01	기계	claude-opus	통합을 진행하라.
 123571:title:1	c69c57c76de3	기계	claude-opus	마니파 장악
 123571:desc:1	5e5e8614e049	기계	claude-opus	쿠웨이트가 점령된 지금, 우리는 마니파에 있는 그들의 영토를 장악할 수 있습니다.
-123573:desc:1	762b92969196	기계	claude-opus	미국을 상대로 압도적인 승리를 거둔 지금, 샌앤토니오 조약을 통해 전리품을 거둘 때가 왔습니다.
+123573:desc:1	762b92969196	검수	claude-opus	미국을 상대로 압도적인 승리를 거둔 지금, 샌안토니오 조약을 통해 전리품을 거둘 때가 왔습니다.
 123573:opt:1	0cc1198fc580	기계	claude-opus	애덤스-오니스 조약을 존중한다. §G악명 5 감소§W
 123573:opt:2	5094f943ad87	기계	claude-opus	오리건 지역을 차지한다. §R악명 5 증가§W
 123573:opt:3	29fa7d5eb320	기계	claude-opus	미시시피강 서쪽의 모든 땅은 멕시코의 것이다. §R악명 15 증가§W
@@ -1843,9 +1843,9 @@ key	hash	status	source	ko
 123575:opt:1	7b5a4fa00cc0	기계	claude-opus	이 무슨 굴욕인가.
 123576:opt:1	7b5a4fa00cc0	기계	claude-opus	이 무슨 굴욕인가.
 123577:opt:1	7b5a4fa00cc0	기계	claude-opus	이 무슨 굴욕인가.
-123575:desc:1	da1e8161a0fa	기계	claude-opus	멕시코-미국 전쟁에서 패배한 우리는 샌앤토니오 조약을 통해 멕시코의 요구를 받아들일 수밖에 없게 되었습니다.
-123576:desc:1	da1e8161a0fa	기계	claude-opus	멕시코-미국 전쟁에서 패배한 우리는 샌앤토니오 조약을 통해 멕시코의 요구를 받아들일 수밖에 없게 되었습니다.
-123577:desc:1	da1e8161a0fa	기계	claude-opus	멕시코-미국 전쟁에서 패배한 우리는 샌앤토니오 조약을 통해 멕시코의 요구를 받아들일 수밖에 없게 되었습니다.
+123575:desc:1	da1e8161a0fa	검수	claude-opus	멕시코-미국 전쟁에서 패배한 우리는 샌안토니오 조약을 통해 멕시코의 요구를 받아들일 수밖에 없게 되었습니다.
+123576:desc:1	da1e8161a0fa	검수	claude-opus	멕시코-미국 전쟁에서 패배한 우리는 샌안토니오 조약을 통해 멕시코의 요구를 받아들일 수밖에 없게 되었습니다.
+123577:desc:1	da1e8161a0fa	검수	claude-opus	멕시코-미국 전쟁에서 패배한 우리는 샌안토니오 조약을 통해 멕시코의 요구를 받아들일 수밖에 없게 되었습니다.
 123578:title:1	fe077b0a7d86	기계	claude-opus	도거 뱅크 사건
 123579:title:1	fe077b0a7d86	기계	claude-opus	도거 뱅크 사건
 123580:title:1	fe077b0a7d86	기계	claude-opus	도거 뱅크 사건
@@ -1939,9 +1939,9 @@ key	hash	status	source	ko
 123621:opt:1	e34b25af64a8	기계	claude-opus	중재를 거부하라! §R악명 1 증가§W
 123621:opt:2	ab607939ff01	기계	claude-opus	중재를 수락한다.
 123627:title:1	d20385091dcc	기계	claude-opus	아야쿠초 조약
-123627:desc:1	4e21288a4ca6	검수	claude-opus	$FROMCOUNTRY$이(가) 아크레 지역을 우리와 분할하는 방식으로 아크레 분쟁을 해결하는 협상을 제안했습니다.
+123627:desc:1	4e21288a4ca6	검수	claude-opus	$FROMCOUNTRY$이(가) 아크리 지역을 우리와 분할하는 방식으로 아크리 분쟁을 해결하는 협상을 제안했습니다.
 123628:title:1	cb5fff2deb4c	기계	claude-opus	아야쿠초 조약 결렬
-123628:desc:1	121c75e31fd4	검수	claude-opus	$FROMCOUNTRY$이(가) 아크레 분쟁 해결을 위한 협상을 거부했습니다.
+123628:desc:1	121c75e31fd4	검수	claude-opus	$FROMCOUNTRY$이(가) 아크리 분쟁 해결을 위한 협상을 거부했습니다.
 123628:opt:1	87baefeab691	기계	claude-opus	어떻게든 그 땅을 손에 넣고 말겠다.
 123629:title:1	c5020a6eab2e	기계	claude-opus	아야쿠초 조약 수락
-123629:desc:1	05a859eb88e5	검수	claude-opus	$FROMCOUNTRY$이(가) 아크레 분쟁 해결을 위한 협상에 동의했습니다.
+123629:desc:1	05a859eb88e5	검수	claude-opus	$FROMCOUNTRY$이(가) 아크리 분쟁 해결을 위한 협상에 동의했습니다.

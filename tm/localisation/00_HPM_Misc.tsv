@@ -705,7 +705,7 @@ RANK_INDUSTRY_D	d917d887828e	가져옴	dc20166	산업력은 우리나라의 산�
 take_puppet	bbb7647c4a4c	가져옴	dc20166	속국 강탈
 take_puppet_desc	d858c63cae92	가져옴	dc20166	주권 국가로부터 특정 §Y국가§W를 뺏어옵니다.
 take_puppet_short	ef75ccc4ca4d	가져옴	dc20166	$THIRD$ 강탈
-take_puppet_setup	c6e35827dd4d	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$를 뺏어옴
+take_puppet_setup	c6e35827dd4d	검수	dc20166	$RECIPIENT$(으)로부터 $THIRD$을(를) 뺏어옴
 charcoal_factory	eddbe1cf6ec7	가져옴	dc20166	목탄 공장
 charcoal_factory_desc	f1f8ec17c89c	가져옴	dc20166	목탄은 연소를 방지하기 위해 산소를 차단한 상태에서 나무를 가열할 때 얻어지는 결과물입니다. 광업보다 경제적 효율성은 떨어지지만, 목탄 연소는 자체 광산이 부족한 국가에 대체 석탄 공급원을 제공합니다.
 charcoal_factory_i	eddbe1cf6ec7	가져옴	dc20166	목탄 공장

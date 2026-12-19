@@ -175,8 +175,8 @@ northern_norway_nor_title	c1f00354cfd4	가져옴	dc20166	우리는 핀란드인�
 northern_norway_nor_desc	50fc9db8c4d0	가져옴	dc20166	이곳은 정당한 핀란드 영토가 아닙니다!
 demand_reperations_desc	34e9dd41e240	가져옴	dc20166	타국에 우리를 향한 배상금 지불을 강제합니다
 demand_reperations	ee968fd258a4	가져옴	dc20166	배상금 요구
-demand_reperations_short	051337f844ca	가져옴	dc20166	$RECIPIENT$이 배상금을 지불하게 합니다
-demand_reperations_setup	051337f844ca	가져옴	dc20166	$RECIPIENT$이 배상금을 지불하게 합니다
+demand_reperations_short	051337f844ca	검수	dc20166	$RECIPIENT$이(가) 배상금을 지불하게 합니다
+demand_reperations_setup	051337f844ca	검수	dc20166	$RECIPIENT$이(가) 배상금을 지불하게 합니다
 EVTNAME40000	8bd77663d856	가져옴	dc20166	샤의 유럽 방문
 EVTDESC40000	1f0d48e7170e	가져옴	dc20166	샤가 산업화와 계몽주의의 혜택을 직접 목격하기 위해 유럽을 방문하기로 결정했습니다. 일부 유럽 군주들은 이 기회를 빌려 샤를 유럽 기사단에 초대하기까지 했습니다. 이것이 그에게 어떤 영향을 미칠지 궁금해집니다...
 EVTOPTA40000	6f46e17000d5	가져옴	dc20166	놀라운 진보로군!
@@ -1052,17 +1052,17 @@ ARK_proletarian_dictatorship_ADJ	b904bd7614a7	기계	claude-opus	아르한겔스
 ARK_democracy	c468d5b666ae	가져옴	dc20166	아르한겔스크 공화국
 ARK_democracy_ADJ	b904bd7614a7	기계	claude-opus	아르한겔스카야령
 ARK_presidential_dictatorship	fb8feac58d43	가져옴	dc20166	아르한겔스크 공화국
-ACE	30e624d49737	가져옴	dc20166	아크레
-ACE_absolute_monarchy	d8877613a3fc	가져옴	dc20166	아크레 왕국
-ACE_hms_government	30e624d49737	가져옴	dc20166	아크레
-ACE_prussian_constitutionalism	30e624d49737	가져옴	dc20166	아크레
-ACE_ADJ	30e624d49737	기계	claude-opus	아크레령
-ACE_fascist_dictatorship	6f920e6c082a	가져옴	dc20166	아크레 국가
-ACE_proletarian_dictatorship	67a42a7944a4	가져옴	dc20166	아크레 인민 공화국
-ACE_proletarian_dictatorship_ADJ	30e624d49737	기계	claude-opus	아크레령
-ACE_democracy	a944e04bcafe	가져옴	dc20166	아크레 공화국
-ACE_democracy_ADJ	30e624d49737	기계	claude-opus	아크레령
-ACE_presidential_dictatorship	e10bd7a07447	가져옴	dc20166	아크레 공화국
+ACE	30e624d49737	검수	dc20166	아크리
+ACE_absolute_monarchy	d8877613a3fc	검수	dc20166	아크리 왕국
+ACE_hms_government	30e624d49737	검수	dc20166	아크리
+ACE_prussian_constitutionalism	30e624d49737	검수	dc20166	아크리
+ACE_ADJ	30e624d49737	검수	claude-opus	아크리령
+ACE_fascist_dictatorship	6f920e6c082a	검수	dc20166	아크리 국가
+ACE_proletarian_dictatorship	67a42a7944a4	검수	dc20166	아크리 인민 공화국
+ACE_proletarian_dictatorship_ADJ	30e624d49737	검수	claude-opus	아크리령
+ACE_democracy	a944e04bcafe	검수	dc20166	아크리 공화국
+ACE_democracy_ADJ	30e624d49737	검수	claude-opus	아크리령
+ACE_presidential_dictatorship	e10bd7a07447	검수	dc20166	아크리 공화국
 HNZ	d9699990c387	가져옴	dc20166	훈자-나가르
 HNZ_absolute_monarchy	d9699990c387	가져옴	dc20166	훈자-나가르
 HNZ_hms_government	d9699990c387	가져옴	dc20166	훈자-나가르
@@ -1666,7 +1666,7 @@ MEX_2177	dc1f52442a34	가져옴	dc20166	오아하카 및 치아파스
 restore_byzantine_empire	e55922284d49	가져옴	dc20166	비잔티움 핵심 지역 확보
 restore_byzantine_empire_desc	bd6c44703281	가져옴	dc20166	비잔티움이 §Y전통적으로 통치했던§W 적의 §Y주§W를 확보합니다.
 restore_byzantine_empire_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
-restore_byzantine_empire_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 지역 $STATE$ 확보
+restore_byzantine_empire_setup	54962b565c6f	검수	dc20166	$RECIPIENT$(으)로부터 핵심 지역 $STATE$ 확보
 immigration_policy	512d416da1bc	가져옴	dc20166	이민정책
 nobody_gets_out	5483eeb616cf	가져옴	dc20166	금지
 nobody_gets_out_l	5483eeb616cf	가져옴	dc20166	금지
@@ -1899,11 +1899,11 @@ AGRESSION_WAR_LIBERATE_BALKANS_NAME	7cf31b3e79c4	가져옴	dc20166	제$ORDER$차
 substate_acquire_state	cc4e32dc6079	가져옴	dc20166	하위 국가를 위한 주 확보
 substate_acquire_state_desc	2c6ba6e28db2	가져옴	dc20166	우리의 하위 국가, 종속국 또는 세력권 내 국가를 위해 적의 §Y주§W를 확보합니다.
 substate_acquire_state_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ 가 $STATE$ 를 확보함
-substate_acquire_state_setup	418286cba2ba	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 를 $THIRD$ 에게 넘겨줌
+substate_acquire_state_setup	418286cba2ba	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 를 $THIRD$ 에게 넘겨줌
 imperial_reconquest	381e2bb6df6a	가져옴	dc20166	제국 영토 재정복
 imperial_reconquest_desc	c4cc560f989d	가져옴	dc20166	우리 제국이 §Y전통적으로 통치했던§W 적의 §Y주§W를 확보합니다.
 imperial_reconquest_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
-imperial_reconquest_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 지역 $STATE$ 확보
+imperial_reconquest_setup	54962b565c6f	검수	dc20166	$RECIPIENT$(으)로부터 핵심 지역 $STATE$ 확보
 reparations	2c8380699c04	가져옴	dc20166	배상금 지불
 reparations_short	6e252ff5dc23	검수	dc20166	$RECIPIENT$ 정부로부터 배상금 지불 강제
 reparations_setup	6e252ff5dc23	검수	dc20166	$RECIPIENT$ 정부로부터 배상금 지불 강제
@@ -1927,7 +1927,7 @@ AGRESSION_WAR_NATURAL_BORDERS_NAME	575ac9facb33	가져옴	dc20166	제$ORDER$차 
 restore_natural_borders	e570cfd38fc4	가져옴	dc20166	자연 국경 회복
 restore_natural_borders_desc	d8d343cfe9f5	가져옴	dc20166	프랑스가 §Y전통적으로 통치했던§W 적의 §Y주§W를 확보합니다.
 restore_natural_borders_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
-restore_natural_borders_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 지역 $STATE$ 확보
+restore_natural_borders_setup	54962b565c6f	검수	dc20166	$RECIPIENT$(으)로부터 핵심 지역 $STATE$ 확보
 liberate_puppet	1da559379117	가져옴	dc20166	해방 및 괴뢰화
 liberate_puppet_desc	337137020e74	가져옴	dc20166	압제자로부터 §Y국가 전체§W를 해방시키고 괴뢰국으로 만듭니다\n\n§Y참고: §R존재하지 않는 다른 국가를 위한 일반적인 민족 해방이나 국가 해방 전쟁 명분과 함께 사용하지 마십시오.§W
 liberate_puppet_short	47df01b2cdde	가져옴	dc20166	$THIRD$ 가 $STATE$ 를 확보하고 괴뢰국이 됨
@@ -1938,12 +1938,12 @@ dismantle_factories_short	bc268462850e	가져옴	dc20166	$STATE$ 의 산업 해�
 dismantle_factories_setup	9838fb1ea18e	가져옴	dc20166	$STATE$ 의 공장을 해체하고 모든 건설 및 모집을 취소합니다.
 take_colony	720f17cddeb3	가져옴	dc20166	식민지 탈취
 take_colony_short	38b70ec430f3	가져옴	dc20166	$THIRD$ 확보
-take_colony_setup	af80bb946648	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$ 식민지 확보
+take_colony_setup	af80bb946648	검수	dc20166	$RECIPIENT$(으)로부터 $THIRD$ 식민지 확보
 take_colony_desc	91d1c99f88ea	가져옴	dc20166	적의 §Y조직된 식민지§W를 확보합니다.
 NORMAL_WAR_COLONY_NAME	1610b581e1a9	가져옴	dc20166	$ORDER$차 $COUNTRY$ 식민지 정복 전쟁($FIRST$)
 AGRESSION_WAR_COLONY_NAME	eca3fd4f9253	가져옴	dc20166	제$ORDER$차 $COUNTRY$ 식민지 전쟁($FIRST$)
 substate_annex	54407566e26b	가져옴	dc20166	하위 국가로 합병
-substate_annex_setup	0aab4bb14dd7	가져옴	dc20166	$RECIPIENT$를 $THIRD$ 에 합병
+substate_annex_setup	0aab4bb14dd7	검수	dc20166	$RECIPIENT$을(를) $THIRD$ 에 합병
 substate_annex_short	92e2d42151e6	가져옴	dc20166	$THIRD$ 가 $RECIPIENT$ 를 합병함
 substate_annex_desc	c369caa6ec43	가져옴	dc20166	우리의 하위 국가, 종속국 또는 세력권 내 국가를 위해 단일 주 §Y국가§W를 합병합니다.
 NORMAL_WAR_SUBSTATE_ANNEX_NAME	51b0d89dbc53	가져옴	dc20166	제$ORDER$차 $COUNTRY$ 정복 전쟁($FIRST$)
@@ -2017,7 +2017,7 @@ rename_artois_FRA_desc	3173e7efe416	가져옴	dc20166	아르투아 지역이 마
 build_neuschwanstein_title	ed3565f0354d	가져옴	dc20166	노이슈반슈타인 성
 build_neuschwanstein_desc	57cc98e19f0f	가져옴	dc20166	노이슈반슈타인 성은 호엔슈반가우 마을의 거친 언덕 위에 있는 19세기 로마네스크 양식의 궁전입니다. 이 궁전은 '백조의 왕' 바이에른의 루트비히 2세가 은퇴 후 리하르트 바그너에 대한 경의로 지은 것입니다. 이 궁전은 철저히 그를 위한 피난처로 설계되었습니다.
 EVTNAME110082	b4c51258be23	가져옴	dc20166	$COUNTRY$의 차 밀수
-EVTDESC110082	c6b6f45a74b5	가져옴	dc20166	인도에서 씨앗을 가져와 1882년에 $COUNTRY$에서 차를 재배하려던 시도가 실패한 후 러히전에서 태어난 무함마드 미르자(흔히 카시프 알 살타네로 알려져 있음)는 인도 차를 수입해 러히전에서 재배하기 시작했습니다. 테헤란의 첫 번째 시장이자 영국령 인도 대사였던 그는 영국의 차 생산 비법을 배울 수 없다는 것을 알고 있었습니다. 차가 인도에서의 최대 사업이었기 때문입니다. 그래서 그는 차를 생산하는 법을 배우기 위해 프랑스 노동자인 척하며 차 농장과 공장에서 일했습니다. 궁극적으로 그의 계획은 경작을 위해 이 차의 일부 표본을 $COUNTRY$로 가져가는 것이었습니다. 그는 자신의 외교적 면제권 덕에 은밀한 비밀 표본을 영국인들이 찾지 못하도록 하는데 성공했다. 카시프는 인도 북부에서 3000개의 묘목을 자국으로 가져와 카스피해 남쪽의 길란 지역에서 재배를 시작했습니다. 그곳의 기후는 차 재배에 매우 적합했으며, 차 산업은 길란과 마잔다란 지역에서 빠르게 확장되었습니다.
+EVTDESC110082	c6b6f45a74b5	검수	dc20166	인도에서 씨앗을 가져와 1882년에 $COUNTRY$에서 차를 재배하려던 시도가 실패한 후 러히전에서 태어난 무함마드 미르자(흔히 카시프 알 살타네로 알려져 있음)는 인도 차를 수입해 러히전에서 재배하기 시작했습니다. 테헤란의 첫 번째 시장이자 영국령 인도 대사였던 그는 영국의 차 생산 비법을 배울 수 없다는 것을 알고 있었습니다. 차가 인도에서의 최대 사업이었기 때문입니다. 그래서 그는 차를 생산하는 법을 배우기 위해 프랑스 노동자인 척하며 차 농장과 공장에서 일했습니다. 궁극적으로 그의 계획은 경작을 위해 이 차의 일부 표본을 $COUNTRY$(으)로 가져가는 것이었습니다. 그는 자신의 외교적 면제권 덕에 은밀한 비밀 표본을 영국인들이 찾지 못하도록 하는데 성공했다. 카시프는 인도 북부에서 3000개의 묘목을 자국으로 가져와 카스피해 남쪽의 길란 지역에서 재배를 시작했습니다. 그곳의 기후는 차 재배에 매우 적합했으며, 차 산업은 길란과 마잔다란 지역에서 빠르게 확장되었습니다.
 EVT110082OPTA	c061ead71411	가져옴	dc20166	훌륭한 발상이군!
 EVT110082OPTB	83eadeb12c80	가져옴	dc20166	괜찮아.
 EVTNAME110083	6f8a6358b1bd	가져옴	dc20166	유럽 여행

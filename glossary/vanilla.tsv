@@ -2785,7 +2785,7 @@ Hedjaz	히자즈	바닐라		2	HDJ_1151
 Hegelian Idealism	헤겔학파의 관념론	바닐라		1	hegelian_idealism
 Heilbronn	하일브론	바닐라		1	PROV590
 Helgoland Bight	헬골랜더 만	바닐라		0	PROV2721
-Heligoland	헬리골란트	바닐라		3	PROV533
+Heligoland	헬골란트	검수		3	PROV533
 Hellbent	광분한	바닐라		1	hellbent
 Helsinki	헬싱키	바닐라		1	PROV343
 Henan	허난	바닐라		1	CHI_1513
@@ -3495,7 +3495,7 @@ Lake Dongting	둥팅 호	바닐라		1	PROV3108
 Lake Erie	에리 호	바닐라		1	PROV3113
 Lake Huron	휴런 호	바닐라		1	PROV3114
 Lake Malawi	말라위 호	바닐라		0	PROV3104
-Lake Michigan	미시건 호	바닐라		1	PROV3115
+Lake Michigan	미시간 호	검수		1	PROV3115
 Lake Mweru	음웨루 호	바닐라		1	PROV3238
 Lake Nicaragua	니카라과 호	바닐라		0	PROV3110
 Lake Nipigon	니피곤 호	바닐라		1	PROV3117
@@ -4067,7 +4067,7 @@ Mexican	멕시코	바닐라		3	mexican
 Mexico City	멕시코시티	바닐라		1	PROV2172
 Mezen	메젠	바닐라		1	PROV985
 Miao	묘	바닐라		3	miao
-Michigan	미시건	바닐라		1	USA_176
+Michigan	미시간	검수		1	USA_176
 Micronesia	미크로네시아	바닐라		1	SPA_2517
 Micronesia Sea	미크로네시아 해	바닐라		1	PROV2888
 Micronesian	미크로네시아	바닐라		2	micronesian
@@ -5679,7 +5679,7 @@ Samarkand	사마르칸트	바닐라		1	PROV1199
 Samarra	사마라	바닐라		1	PROV927
 Sambalpur	삼발푸르	바닐라		1	PROV1263
 Samlingspartiet	연합당	바닐라		2	NOR_liberal_4
-San Antonio	샌앤토니오	바닐라		2	PROV137
+San Antonio	샌안토니오	검수		2	PROV137
 San Diego	샌디에이고	바닐라		1	PROV90
 San Felipe	산펠리페	바닐라		1	PROV2268
 San Francisco	샌프란시스코	바닐라		0	PROV84

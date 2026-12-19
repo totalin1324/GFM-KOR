@@ -535,7 +535,7 @@ PROV3318	c16e90a5e41e	기계	claude-opus	아르와
 PROV3319	16015ff237a4	기계	claude-opus	자크멜
 PROV3320	007b8b1f1382	기계	claude-opus	제레미
 PROV3324	b8dbe92b1a4e	기계	claude-opus	제슈프
-PROV3326	30e624d49737	기계	claude-opus	아크레
+PROV3326	30e624d49737	검수	claude-opus	아크리
 PROV3330	83ca09269877	기계	claude-opus	마리아테레지오펠
 PROV3331	d05f1b1f6755	기계	claude-opus	그로스키킨다
 PROV3332	dc89fbe1ee6d	기계	claude-opus	베르크자스
@@ -1279,7 +1279,7 @@ ETH_3591	40682a30999a	가져옴	dc20166	카파
 SOM_1868	8946e24ef3ea	기계	claude-opus	바나디르
 SOM_1872	0c12fd27f632	기계	claude-opus	헤브타아우달
 FRA_1878	b07cb9a2b248	가져옴	dc20166	기니비사우
-ASH_1909	9176e942ecc4	가져옴	dc20166	황금해안
+ASH_1909	9176e942ecc4	검수	dc20166	황금 해안
 FRA_1919	63e521808670	기계	claude-opus	다호메이
 SOK_1934	512d9dbfea60	가져옴	dc20166	비아프라
 SPA_1955	80eaf3087b0b	가져옴	dc20166	적도기니

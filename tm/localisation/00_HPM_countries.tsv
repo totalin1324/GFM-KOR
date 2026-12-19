@@ -558,15 +558,15 @@ ABU_absolute_monarchy	7ce4be25a866	기계	claude-opus	아부다비
 ABU_absolute_monarchy_ADJ	410bb07ca66f	기계	claude-opus	아부다비령
 ABU_parliamentary_republic	ba149d31809f	가져옴	dc20166	연합 아랍 평의회
 ABU_parliamentary_republic_ADJ	af4f4762f9bd	가져옴	dc20166	아랍령
-ACR	30e624d49737	가져옴	dc20166	아크레
-ACR_ADJ	00f323c051d4	가져옴	dc20166	아크레령
-ACR_liberal	c8ad97617f30	가져옴	dc20166	자유 아크레
-ACR_conservative	50e1c6631f93	가져옴	dc20166	보수 아크레
-ACR_reactionary	b053f79782e4	가져옴	dc20166	카라무루 아크레
-ACR_radical	98c39cd77f17	가져옴	dc20166	급진 아크레
-ACR_socialist	335e08441ea1	가져옴	dc20166	사회주의 아크레
-ACR_communist	b86142582c4a	가져옴	dc20166	아크레 인민 공화국
-ACR_fascist	9377d3b5564e	가져옴	dc20166	파시스트 아크레
+ACR	30e624d49737	검수	dc20166	아크리
+ACR_ADJ	00f323c051d4	검수	dc20166	아크리령
+ACR_liberal	c8ad97617f30	검수	dc20166	자유 아크리
+ACR_conservative	50e1c6631f93	검수	dc20166	보수 아크리
+ACR_reactionary	b053f79782e4	검수	dc20166	카라무루 아크리
+ACR_radical	98c39cd77f17	검수	dc20166	급진 아크리
+ACR_socialist	335e08441ea1	검수	dc20166	사회주의 아크리
+ACR_communist	b86142582c4a	검수	dc20166	아크리 인민 공화국
+ACR_fascist	9377d3b5564e	검수	dc20166	파시스트 아크리
 EZO	cc9cca5ae9a7	가져옴	dc20166	에조
 EZO_ADJ	cc9cca5ae9a7	가져옴	dc20166	에조령
 EZO_absolute_monarchy	cbc0fdce273e	기계	claude-opus	마쓰마에
@@ -1482,9 +1482,9 @@ LXA_socialist	f122827f9f6c	가져옴	dc20166	사회주의 라오스
 LXA_communist	c839c54a1cb9	가져옴	dc20166	라오스 인민 공화국
 LXA_fascist	cee531114d99	가져옴	dc20166	파시스트 라오스
 MAH	997c4cba218f	가져옴	dc20166	마하라슈트라
-MAH_absolute_monarchy	f5d24909748b	기계	claude-opus	콜하푸르
-MAH_hms_government	f5d24909748b	기계	claude-opus	콜하푸르
-MAH_prussian_constitutionalism	f5d24909748b	기계	claude-opus	콜하푸르
+MAH_absolute_monarchy	f5d24909748b	검수	claude-opus	콜라푸르
+MAH_hms_government	f5d24909748b	검수	claude-opus	콜라푸르
+MAH_prussian_constitutionalism	f5d24909748b	검수	claude-opus	콜라푸르
 MAH_ADJ	0e57191593a4	가져옴	dc20166	마하라슈트라령
 MAH_liberal	e34c663a429a	기계	claude-opus	자유주의파
 MAH_reactionary	d27ad87651c6	기계	claude-opus	민족주의파
@@ -1966,8 +1966,8 @@ SHA_communist	e49e27ed322d	기계	claude-opus	공산당
 SHA_reactionary	b1b30d9e3cb6	기계	claude-opus	통합당
 SHA_radical	d4990125beb9	기계	claude-opus	급진당
 SHA_fascist	28a7aae505e1	기계	claude-opus	파시스트당
-SAK	23d5938d76d9	가져옴	dc20166	시아크
-SAK_ADJ	23d5938d76d9	가져옴	dc20166	시아크령
+SAK	23d5938d76d9	검수	dc20166	시악
+SAK_ADJ	23d5938d76d9	검수	dc20166	시악령
 SIB	e605b2819260	가져옴	dc20166	시베리아 공화국
 SIB_absolute_monarchy	1ebc4b935be6	가져옴	dc20166	시베리아
 SIB_prussian_constitutionalism	1ebc4b935be6	가져옴	dc20166	시베리아
@@ -2149,7 +2149,7 @@ TAI_radical	d4990125beb9	기계	claude-opus	급진당
 TAI_socialist	86c45cd4b342	기계	claude-opus	사회당
 TAI_communist	e49e27ed322d	기계	claude-opus	공산당
 TAI_fascist	28a7aae505e1	기계	claude-opus	파시스트당
-NJN	bbd473625543	가져옴	dc20166	나지란
+NJN	bbd473625543	검수	dc20166	나즈란
 NJN_ADJ	c7c79b82cca5	기계	claude-opus	나즈란령
 TAR	c64b42f997c3	가져옴	dc20166	타타르스탄
 TAR_prov_gov_conservative	0f64e175ed65	가져옴	dc20166	이델-우랄
@@ -2547,7 +2547,7 @@ ASH_conservative	d2d4d503eb4e	기계	claude-opus	왕당파
 ASH_liberal	cd7daa15c473	기계	claude-opus	개혁파
 ASH_reactionary	c66eb4ba2f1e	기계	claude-opus	제국파
 ASH_conservative_2	69bd0e50af82	가져옴	dc20166	국민해방운동
-ASH_liberal_2	f00d711617b9	가져옴	dc20166	통합황금해안연합
+ASH_liberal_2	f00d711617b9	검수	dc20166	통합 황금 해안 연합
 ASH_reactionary_2	922b34bac96b	가져옴	dc20166	국민해방의회
 ASH_radical	e8d91c60d94d	기계	claude-opus	진보당
 ASH_socialist	6e2dd9137f2e	기계	claude-opus	가나 회의당

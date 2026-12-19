@@ -71,11 +71,11 @@ BHT_absolute_monarchy	5b07f0b9a2fb	기계	claude-opus	소도회
 BHT_hms_government	4bd2985af130	기계	claude-opus	소도회
 BHT_prussian_constitutionalism	4bd2985af130	기계	claude-opus	소도회
 BHT_fascist_dictatorship	5272c8ae48e7	기계	claude-opus	소도회
-BHT_proletarian_dictatorship	247c80750b3a	기계	claude-opus	상해 코뮌
-BHT_proletarian_dictatorship_ADJ	ea4c157a381d	기계	claude-opus	상해령
-BHT_democracy	5cba7645ac27	기계	claude-opus	상해 공화국
-BHT_democracy_ADJ	ea4c157a381d	기계	claude-opus	상해령
-BHT_presidential_dictatorship	be3b1ded6ba8	기계	claude-opus	상해 천상 공화국
+BHT_proletarian_dictatorship	247c80750b3a	검수	claude-opus	상하이 코뮌
+BHT_proletarian_dictatorship_ADJ	ea4c157a381d	검수	claude-opus	상하이령
+BHT_democracy	5cba7645ac27	검수	claude-opus	상하이 공화국
+BHT_democracy_ADJ	ea4c157a381d	검수	claude-opus	상하이령
+BHT_presidential_dictatorship	be3b1ded6ba8	검수	claude-opus	상하이 천상 공화국
 KHL_colonial_company	f0cf64486f63	가져옴	dc20166	지르칸
 KHL_colonial_company_ADJ	2771a9e58048	가져옴	dc20166	지르칸령
 TSI_colonial_company	1f181d58dd04	가져옴	dc20166	타시니
