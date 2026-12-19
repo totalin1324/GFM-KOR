@@ -11,8 +11,8 @@ key	hash	status	source	ko
 4872004:title:1	25aef03386f8	기계	claude-opus	수도 이전
 4872004:opt:1	5fdc12085862	기계	claude-opus	보고타야말로 그란콜롬비아의 유일하고 진정한 수도다!
 4872004:opt:2	d03126ef36d8	기계	claude-opus	수도는 지금 있는 곳에 그대로 둔다.
-974830:title:1	c4a88c3eb753	기계	claude-opus	에스퀴보 매입
-974830:desc:1	3c122fcf364a	기계	claude-opus	$FROMCOUNTRY$이(가) 에스퀴보강까지 이르는 기아나 내 우리 영토를 매입하여 이 지역의 분쟁을 해결하자고 제안했습니다. 이 제안을 받아들여야 하겠습니까?
+974830:title:1	c4a88c3eb753	검수	claude-opus	에세키보 매입
+974830:desc:1	3c122fcf364a	검수	claude-opus	$FROMCOUNTRY$이(가) 에세키보강까지 이르는 기아나 내 우리 영토를 매입하여 이 지역의 분쟁을 해결하자고 제안했습니다. 이 제안을 받아들여야 하겠습니까?
 974830:opt:2	4b74d3a1ecce	기계	claude-opus	그곳은 계속 우리 땅으로 남을 것이다.
 974831:opt:2	4b74d3a1ecce	기계	claude-opus	그곳은 계속 우리 땅으로 남을 것이다.
 974832:opt:2	4b74d3a1ecce	기계	claude-opus	그곳은 계속 우리 땅으로 남을 것이다.

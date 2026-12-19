@@ -5,18 +5,18 @@ key	hash	status	source	ko
 97141:opt:1	80519cae3a2f	기계	reuse	훌륭하다!
 97137:title:1	4bc4810a64eb	기계	claude-opus	클리브랜드 중재
 97140:title:1	4bc4810a64eb	기계	claude-opus	클리브랜드 중재
-97137:desc:1	17422ae99645	기계	claude-opus	$FROMCOUNTRY$이(가) 파우마스 분쟁을 외국 중재자인 현 미국 대통령 스티븐 그로버 클리브랜드에게 맡기자고 제안하고 있습니다.
+97137:desc:1	17422ae99645	검수	claude-opus	$FROMCOUNTRY$이(가) 팔마스 분쟁을 외국 중재자인 현 미국 대통령 스티븐 그로버 클리브랜드에게 맡기자고 제안하고 있습니다.
 97137:opt:1	c84888589655	기계	claude-opus	그들의 제안을 수락한다.
 97137:opt:2	86e3e617d773	기계	claude-opus	절대 안 된다! §R악명 0.5 증가§W
-97138:desc:1	028eb9687088	기계	claude-opus	$FROMCOUNTRY$ 정부가 파우마스 문제를 해결하는 데 동의했습니다.
+97138:desc:1	028eb9687088	검수	claude-opus	$FROMCOUNTRY$ 정부가 팔마스 문제를 해결하는 데 동의했습니다.
 97139:title:1	789ddf3344c7	기계	claude-opus	$FROMCOUNTRY$, 중재 거부
-97139:desc:1	9a88101200e8	기계	claude-opus	$FROMCOUNTRY$이(가) 파우마스의 현 국경 분쟁을 해결하자는 우리의 제안을 거부했습니다.
+97139:desc:1	9a88101200e8	검수	claude-opus	$FROMCOUNTRY$이(가) 팔마스의 현 국경 분쟁을 해결하자는 우리의 제안을 거부했습니다.
 97139:opt:1	996bec456eca	기계	claude-opus	그들의 무례함에 대가를 치르게 하겠다!
-97140:desc:1	c26b09b483eb	기계	claude-opus	파우마스 문제로 알려진 아르헨티나와 브라질 간의 분쟁으로 인해, 브라질 정부는 미국 대통령 스티븐 그로버 클리브랜드에게 분쟁 중재를 요청했습니다.
+97140:desc:1	c26b09b483eb	검수	claude-opus	팔마스 문제로 알려진 아르헨티나와 브라질 간의 분쟁으로 인해, 브라질 정부는 미국 대통령 스티븐 그로버 클리브랜드에게 분쟁 중재를 요청했습니다.
 97140:opt:1	e56dc7602ac5	기계	claude-opus	영토를 브라질에 귀속시킨다.
 97140:opt:2	4050ac8c7f83	기계	claude-opus	영토를 아르헨티나에 귀속시킨다.
 97141:title:1	2e07c4dab567	기계	claude-opus	$COUNTRY$에 유리한 중재 판정
 97141:desc:1	d93a7dbc62fb	기계	claude-opus	미국 대통령 스티븐 그로버 클리브랜드가 영토를 $COUNTRY$에 귀속시키는 판정을 내림으로써 마침내 우리의 분쟁이 해결되었습니다.
 97142:title:1	c5ec8cad6ebe	기계	claude-opus	클리브랜드 중재에서 불리한 판정을 받다
-97142:desc:1	1d191f4c86fb	기계	claude-opus	미국 대통령 스티븐 그로버 클리브랜드의 중재 결과 우리는 파우마스의 정당한 소유자가 아니라는 판정이 내려졌으며, 우리는 이 지역에 대한 영유권 주장을 포기할 수밖에 없게 되었습니다.
+97142:desc:1	1d191f4c86fb	검수	claude-opus	미국 대통령 스티븐 그로버 클리브랜드의 중재 결과 우리는 팔마스의 정당한 소유자가 아니라는 판정이 내려졌으며, 우리는 이 지역에 대한 영유권 주장을 포기할 수밖에 없게 되었습니다.
 97142:opt:1	912bd312e18b	기계	claude-opus	젠장...

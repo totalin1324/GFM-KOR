@@ -9,7 +9,7 @@ key	hash	status	source	ko
 150151:desc:1	b29e77abb42f	기계	claude-opus	페루와의 전쟁에서 승리한 지금, 그들에게 무엇을 요구해야 하겠습니까?
 150151:opt:1	636255e8a756	기계	claude-opus	우리는 독립을 지켜 냈다. 더 이상 바라는 것은 없다. §G악명 5 감소§W
 150151:opt:2	ffc245dc583d	기계	claude-opus	아리카항과 그 주변 지역을 차지하고 싶다. §R악명 4 증가§W
-150151:opt:3	1599682b91fa	기계	claude-opus	아리카, 푸노, 그리고 페루령 아코를 요구한다. §R악명 6 증가§W
+150151:opt:3	1599682b91fa	검수	claude-opus	아리카, 푸노, 그리고 페루령 아크레를 요구한다. §R악명 6 증가§W
 150152:desc:1	5a0445079f66	기계	claude-opus	볼리비아를 침공하려던 우리의 시도는 실패로 끝났고, 병사들은 패배한 채 고국으로 돌아오고 있습니다.
 150152:opt:1	5b459ae7bab6	기계	claude-opus	이 무슨 굴욕인가...
 150153:opt:1	5b459ae7bab6	기계	claude-opus	이 무슨 굴욕인가...
@@ -22,8 +22,8 @@ key	hash	status	source	ko
 1601601:desc:1	70ff2b1137b9	기계	claude-opus	볼리비아와의 전쟁에서 승리한 지금, 그들에게 무엇을 요구해야 하겠습니까?
 160160:desc:1	70ff2b1137b9	기계	claude-opus	볼리비아와의 전쟁에서 승리한 지금, 그들에게 무엇을 요구해야 하겠습니까?
 1601601:opt:1	8efb1c1b416b	기계	claude-opus	볼리비아는 차지하더라도 유지하기가 너무 어렵다.
-1601601:opt:2	b05578084261	기계	claude-opus	아코와 볼리비아 서부를 요구한다. §R악명 4 증가§W
-160160:opt:1	b05578084261	기계	claude-opus	아코와 볼리비아 서부를 요구한다. §R악명 4 증가§W
+1601601:opt:2	b05578084261	검수	claude-opus	아크레와 볼리비아 서부를 요구한다. §R악명 4 증가§W
+160160:opt:1	b05578084261	검수	claude-opus	아크레와 볼리비아 서부를 요구한다. §R악명 4 증가§W
 1601601:opt:3	5a4acd8a722a	기계	claude-opus	알토페루 전체는 당연히 페루의 땅이다. §R악명 8 증가§W
 160160:opt:2	5a4acd8a722a	기계	claude-opus	알토페루 전체는 당연히 페루의 땅이다. §R악명 8 증가§W
 160161:title:1	f79da7382b43	기계	claude-opus	페루의 요구

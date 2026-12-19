@@ -55,11 +55,11 @@ key	hash	status	source	ko
 80121:opt:1	f6d23341bc79	기계	claude-opus	회족을 위하여! §B다리로 플레이§W
 16121930:title:1	90c90410aac3	기계	claude-opus	일곱 호자의 성전
 16121930:opt:2	c547a36b7bd9	기계	claude-opus	카슈가리아를 호자들에게 되돌려라! §B침공 세력으로 플레이§W
-130671:title:1	cb60a7e131e1	기계	claude-opus	저우산 군도 반환
+130671:title:1	cb60a7e131e1	검수	claude-opus	저우산 제도 반환
 130671:opt:1	53142b968e24	기계	claude-opus	조약을 준수한다.
 130671:opt:2	65fb73db7084	기계	claude-opus	섬들은 우리가 계속 차지하겠다! §R악명 1.5 증가§!
-130672:title:1	6f90fa322129	기계	claude-opus	저우산 군도 인도
-130673:title:1	7b5b98fb673c	기계	claude-opus	$FROMCOUNTRY$이(가) 저우산 군도 인도를 거부하다
+130672:title:1	6f90fa322129	검수	claude-opus	저우산 제도 인도
+130673:title:1	7b5b98fb673c	검수	claude-opus	$FROMCOUNTRY$이(가) 저우산 제도 인도를 거부하다
 130673:opt:1	f92467cbd5ca	기계	claude-opus	이는 곧 전쟁이다! §R$FROMCOUNTRY$에 선전포고§W
 130673:opt:2	9c9abf6847bf	기계	claude-opus	뼈아프지만 우리가 할 수 있는 일은 없다.
 203922:title:1	997aec3168fd	기계	claude-opus	유조변

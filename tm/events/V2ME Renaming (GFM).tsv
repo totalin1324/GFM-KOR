@@ -2519,7 +2519,7 @@ key	hash	status	source	ko
 566777744:prov:2182	77cb57115f0e	기계	reuse	알룰라
 566777744:prov:2183	0051b78ec104	기계	claude-opus	알룰라
 566777744:prov:2184	9a93617c4305	기계	claude-opus	에울룰라
-566777744:prov:2185	e4b6037823f9	기계	reuse	바바라
+566777744:prov:2185	e4b6037823f9	검수	reuse	베르베라
 566777744:prov:2186	9da65b08bc61	기계	claude-opus	베르베라
 566777744:prov:2187	e94248dba459	기계	reuse	바르데레
 566777744:prov:2188	080c97613cb3	기계	reuse	잘랄락시
@@ -3731,7 +3731,7 @@ key	hash	status	source	ko
 566777744:prov:3194	25c41f47cd00	기계	claude-opus	고틀란디아
 566777744:prov:3195	fad63f68ba6f	기계	reuse	고틀란드
 566777744:prov:3196	6df05b460e60	기계	claude-opus	올란디아
-566777744:prov:3197	c2fa11a04ba0	기계	reuse	올란드
+566777744:prov:3197	c2fa11a04ba0	검수	reuse	욀란드
 566777744:prov:3198	e49be5036278	기계	claude-opus	포차
 566777744:state:537	9bc496b9aea9	기계	claude-opus	보스니아에르제고비니
 566777744:prov:3199	896a8381d10a	기계	claude-opus	투즐라
@@ -4490,7 +4490,7 @@ key	hash	status	source	ko
 566777744:prov:3859	1bf9797e6879	기계	reuse	몰생니콜라
 566777744:prov:3860	f94c5e8a3abd	기계	reuse	포르토프랭스
 566777744:state:631	7e91e97ba90f	기계	reuse	이스파니올라옥시당탈
-566777744:prov:3861	c04bb3e0920b	기계	reuse	카파이티앙
+566777744:prov:3861	c04bb3e0920b	검수	reuse	카프아이시앵
 566777744:prov:3862	007b8b1f1382	기계	reuse	제레미
 566777744:prov:3863	c2f3dba65140	기계	claude-opus	라나바즈
 566777744:prov:3864	ac52c10702b2	기계	claude-opus	라나바사

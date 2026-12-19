@@ -181,8 +181,8 @@ key	hash	status	source	ko
 83670412:opt:1	c0ff4882d161	기계	claude-opus	빅 청거스가 안부를 전한다!
 83670413:opt:1	c0ff4882d161	기계	claude-opus	빅 청거스가 안부를 전한다!
 83670441:opt:1	c0ff4882d161	기계	claude-opus	빅 청거스가 안부를 전한다!
-8367002:title:1	c2fa11a04ba0	기계	claude-opus	엘란드섬
-83670021:title:1	c2fa11a04ba0	기계	claude-opus	엘란드섬
+8367002:title:1	c2fa11a04ba0	검수	claude-opus	욀란드
+83670021:title:1	c2fa11a04ba0	검수	claude-opus	욀란드
 8367004:title:1	a01c80b10d7d	기계	claude-opus	뤼겐섬
 83670041:title:1	a01c80b10d7d	기계	claude-opus	뤼겐섬
 8367006:title:1	fb2118597570	기계	claude-opus	서프리지아 제도
@@ -195,8 +195,8 @@ key	hash	status	source	ko
 83670111:title:1	d26eeac5aeed	기계	claude-opus	비오코
 8367012:title:1	bafa5d5b960d	기계	claude-opus	상투메
 83670121:title:1	bafa5d5b960d	기계	claude-opus	상투메
-8367013:title:1	2fde06cc3b1c	기계	claude-opus	페르난두지노로냐
-83670131:title:1	2fde06cc3b1c	기계	claude-opus	페르난두지노로냐
+8367013:title:1	2fde06cc3b1c	검수	claude-opus	페르난두 데 노로냐
+83670131:title:1	2fde06cc3b1c	검수	claude-opus	페르난두 데 노로냐
 8367014:title:1	4afc8d66db95	기계	claude-opus	트린다지 마르칭바스
 83670141:title:1	4afc8d66db95	기계	claude-opus	트린다지 마르칭바스
 8367015:title:1	222a11eb747f	기계	claude-opus	칠로에섬
@@ -205,8 +205,8 @@ key	hash	status	source	ko
 83670161:title:1	4c3d8ad56ff5	기계	claude-opus	이스터섬
 8367017:title:1	82945165fffc	기계	claude-opus	갈라파고스 제도
 83670171:title:1	82945165fffc	기계	claude-opus	갈라파고스 제도
-8367018:title:1	eb6d666b573b	기계	claude-opus	나배사섬
-83670181:title:1	eb6d666b573b	기계	claude-opus	나배사섬
+8367018:title:1	eb6d666b573b	검수	claude-opus	나바사섬
+83670181:title:1	eb6d666b573b	검수	claude-opus	나바사섬
 8367019:title:1	f6442de8e3ad	기계	claude-opus	마사와섬
 83670191:title:1	f6442de8e3ad	기계	claude-opus	마사와섬
 8367020:title:1	05693fa27f04	기계	claude-opus	베이 제도
@@ -235,8 +235,8 @@ key	hash	status	source	ko
 83670311:title:1	f72f3b62d826	기계	claude-opus	롱아일랜드
 8367032:title:1	6251f4d722ac	기계	claude-opus	코만도르스키 제도
 83670321:title:1	6251f4d722ac	기계	claude-opus	코만도르스키 제도
-8367033:title:1	c5faf1ad477b	기계	claude-opus	펑후 제도
-83670331:title:1	c5faf1ad477b	기계	claude-opus	펑후 제도
+8367033:title:1	c5faf1ad477b	검수	claude-opus	페스카도레스제도
+83670331:title:1	c5faf1ad477b	검수	claude-opus	페스카도레스제도
 8367034:title:1	241fc0cd4829	기계	claude-opus	오키 제도
 83670341:title:1	241fc0cd4829	기계	claude-opus	오키 제도
 8367035:title:1	31c2fc550fd5	기계	claude-opus	쿠리아 무리아 제도
@@ -245,8 +245,8 @@ key	hash	status	source	ko
 83670371:title:1	27aba3312776	기계	claude-opus	쓰시마
 8367038:title:1	fa7feb34d811	기계	claude-opus	제주
 83670381:title:1	fa7feb34d811	기계	claude-opus	제주
-8367041:title:1	9f1cdd373b40	기계	claude-opus	저우산 군도
-83670411:title:1	9f1cdd373b40	기계	claude-opus	저우산 군도
+8367041:title:1	9f1cdd373b40	검수	claude-opus	저우산 제도
+83670411:title:1	9f1cdd373b40	검수	claude-opus	저우산 제도
 8367042:title:1	f9797e3b38f2	기계	claude-opus	발레아레스 제도
 83670412:title:1	f9797e3b38f2	기계	claude-opus	발레아레스 제도
 8367043:title:1	b9b96cdabfee	기계	claude-opus	코르시카섬
