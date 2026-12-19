@@ -62,6 +62,8 @@
 - (2026-12-19 세션 24) 동해·일본해 구분: 지도 East Sea=동해, Sea of Japan=일본해, Northern Sea of Japan=북일본해. 문장 속 Sea of Japan도 일본해
 - (2026-12-19 세션 24) 나라 이름을 지도에 맞춤: 예레반·시악·콜라푸르·나즈란·상하이. 브라질 Acre는 포르투갈어 표기대로 아크리(지도도 아크레→아크리, 나라 ACR·ACE·문장 따라감). 쿠르드 Akre·이스라엘 Acre·스페인어 보카데아크레는 그대로
 - (2026-12-20 세션 24) 디시 가져옴 줄 중 다른 글·자작 해설·문장 통째 빠짐 줄은 Opus로 다시 옮김. 용어집 오역 고침: Upper House→상원, Insurance Companies→보험 회사, Local Consciousness→지역 정치의식
+- (2026-12-20 세션 25) 7단계에 서브모드 스크립트에 박힌 영어 문장·지방 이름 번역도 넣음. 사본 이름: 폴더 `mod/GFM_KOR Fantasy Formables`·`mod/GFM_KOR Fluff Decisions`, 런처 이름 `GFM_KOR Fantasy Formables Submod`·`GFM_KOR Fluff Decisions Submod`
+- (2026-12-20 세션 25) Arkham(러브크래프트) 아컴. `ANY_ALL`(GFM 영어 Any province) 아무 지방
 - (2026-12-03) 중복 키는 먼저 읽힌 쪽만 번역 대상 — 2026-12-03 0단계 추가 시험으로 "먼저 읽힌 쪽 우선 + 바이트 순 정렬" 확인
 
 ## 미정 (제안 단계)
