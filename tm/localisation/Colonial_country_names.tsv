@@ -141,16 +141,16 @@ NGR_colonial_company_2	6687e1896dd8	가져옴	dc20166	니제르
 NGR_colonial_company_3	b37db3f67102	가져옴	dc20166	하부 나이지리아
 NGR_colonial_company_4	9742d008c420	가져옴	dc20166	나이지리아
 IRE_colonial_company	afa33d5efae8	기계	claude-opus	아일랜드 자치령
-UBD_colonial_company	1651bfcf1526	검수	claude-opus	리플랸디야 현
+UBD_colonial_company	1651bfcf1526	검수	claude-opus	리플랸드스카야 현
 UBD_colonial_company_ADJ	c646cbab0617	가져옴	dc20166	리보니아령
 UBD_colonial_company_3	d235ac7bbd07	기계	claude-opus	리블란드 대공국
-LAT_colonial_company	c0c1d44bb6e3	기계	claude-opus	쿠를랸디야 현
+LAT_colonial_company	c0c1d44bb6e3	검수	claude-opus	쿠를랸드스카야 현
 LAT_colonial_company_3	652ea3d4bb39	기계	claude-opus	레틀란드 공국
 LAT_colonial_company_ADJ	d5c750005309	가져옴	dc20166	쿠로니아령
-LIT_colonial_company	c1b3dde354db	기계	claude-opus	리트바 현
+LIT_colonial_company	c1b3dde354db	검수	claude-opus	리톱스카야 현
 LIT_colonial_company_3	44015bf80745	가져옴	dc20166	리투아니아 자유국
 LIT_colonial_company_4	724146b802a2	가져옴	dc20166	리투아니아 공국
-EST_colonial_company	4722b8797a53	기계	claude-opus	에스틀랸디야 현
+EST_colonial_company	4722b8797a53	검수	claude-opus	에스틀랸드스카야 현
 EST_colonial_company_2	db4aa3ac5922	가져옴	dc20166	에스틀란트
 EST_colonial_company_3	e66f2bc8fbfa	기계	claude-opus	에스틀란드 공국
 TCA_colonial_company	ac029940538b	검수	claude-opus	캅카스 부왕령
