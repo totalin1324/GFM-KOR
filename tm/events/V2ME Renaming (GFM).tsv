@@ -5232,7 +5232,7 @@ key	hash	status	source	ko
 566777744:prov:4470	195efcee9581	기계	reuse	카브리요
 566777744:prov:4471	4ab2842b34c6	기계	reuse	푸에르토 트리니다드
 566777744:prov:4472	dfab9858a38d	기계	reuse	카보 멘도시노
-566777744:prov:4473	e5799f42be02	기계	reuse	로스엔젤레스
+566777744:prov:4473	e5799f42be02	검수	reuse	로스앤젤레스
 566777744:prov:4474	538cf2e7aba6	기계	reuse	산타바바라
 566777744:prov:4475	33128f8c5f89	기계	reuse	아르치피엘라고 델 노르테
 566777744:prov:4476	d74d60a7b463	기계	reuse	몬테레이
@@ -5246,7 +5246,7 @@ key	hash	status	source	ko
 566777744:prov:4484	651617dc8ea7	기계	claude-opus	레딩
 566777744:prov:4485	5cf8d3c2439e	기계	claude-opus	클래머스
 566777744:prov:4486	cc9c8ab87a43	기계	claude-opus	유리카
-566777744:prov:4487	96d0aa70fa02	기계	reuse	로스엔젤레스
+566777744:prov:4487	96d0aa70fa02	검수	reuse	로스앤젤레스
 566777744:prov:4488	b8c0c5223239	기계	reuse	산타바바라
 566777744:prov:4489	33fad17e4f74	기계	reuse	채널제도
 566777744:prov:4490	db8e72fbb707	기계	claude-opus	몬터레이

@@ -631,7 +631,7 @@ Atbara	아트바라	바닐라		1	PROV1837
 Athabaska Landing	애서배스카랜딩	바닐라		0	PROV23
 Atheism	무신론	바닐라		3	pro_atheism pro_atheism_l atheism
 Athens	아테네	바닐라		1	PROV834
-Atlanta	애틀란타	바닐라		0	PROV201
+Atlanta	애틀랜타	검수		0	PROV201
 Atlantic City	애틀랜틱시티	바닐라		0	PROV231
 Atlin	애틀린	바닐라		1	PROV17
 Attack Commenced	공격 개시	바닐라		2	ATTACKTHEM_MAP
@@ -3720,7 +3720,7 @@ Lop Nur	롭 누르	바닐라		0	PROV2607
 Lopburi	롭부리	바닐라		1	PROV1347
 Loreto	로레토	바닐라		2	PROV2138
 Los Albañiles	로스알바닐레스	바닐라		0	PROV2171
-Los Angeles	로스엔젤레스	바닐라		0	PROV89
+Los Angeles	로스앤젤레스	검수		0	PROV89
 Los Ríos	로스리오스	바닐라		0	CHL_2327
 Lose	감소	바닐라		1	LOSE
 Losing money	금전 손실	바닐라		1	TB_PRODUCTION_LOSING_MONEY

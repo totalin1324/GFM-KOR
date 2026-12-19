@@ -16,7 +16,7 @@ key	hash	status	source	ko
 4207088:title:1	f7e0100793ca	기계	claude-opus	미국의 어느 도시를 수도로 할 것인가?
 4207088:opt:1	a6bd6522bd6c	기계	claude-opus	뉴욕을 수도로 하라!
 4207088:opt:2	dedd585940d1	기계	claude-opus	워싱턴 DC를 수도로 하라!
-4207088:opt:3	0bce239ae6dc	기계	claude-opus	로스엔젤레스를 수도로 하라!
+4207088:opt:3	0bce239ae6dc	검수	claude-opus	로스앤젤레스를 수도로 하라!
 4207088:opt:4	365f0c6fdf6d	기계	claude-opus	샌프란시스코를 수도로 하라!
 4207088:opt:5	d772007f3ab1	기계	claude-opus	뉴올리언스를 수도로 하라!
 4207089:title:1	cb6c905f220a	기계	claude-opus	캐나다의 어느 도시를 수도로 할 것인가?
