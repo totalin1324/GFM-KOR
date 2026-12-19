@@ -34,7 +34,7 @@ key	hash	status	source	ko
 160519171:opt:1	4646fea06b43	기계	claude-opus	알바니아 만세!
 45267678:title:1	09351d5b8981	기계	claude-opus	소란의 침공 개시
 45267678:opt:1	0890dd781f14	기계	claude-opus	우리 힘만으로 맞서 싸운다.
-45267678:opt:2	28fe3c082b13	기계	claude-opus	포르테에 도움을 요청하라!
+45267678:opt:2	28fe3c082b13	검수	claude-opus	오스만 조정에 도움을 요청하라!
 45267677:title:1	f0dfd4b7df56	기계	claude-opus	소란의 바흐디난 공격
 45267677:opt:1	7ed4a9796c72	기계	claude-opus	무슨 수를 써서라도 지켜라!
 45267679:opt:1	7ed4a9796c72	기계	claude-opus	무슨 수를 써서라도 지켜라!
@@ -42,8 +42,8 @@ key	hash	status	source	ko
 45267679:opt:2	0bb143bc7d96	기계	claude-opus	가져가게 내버려 둬라.
 45267679:title:1	84dc709394de	기계	claude-opus	소란의 바흐디난 점령 원정 개시
 89678432:title:1	4b739896f11c	기계	claude-opus	키르쿠크 공성전
-89678432:opt:1	a6a3402c8206	기계	claude-opus	포르테는 쿠르드 민족에게 고통만 안겨 줄 뿐이다.
-89678432:opt:2	84ba2c299dde	기계	claude-opus	포르테는 소란의 압제로부터 우리를 지켜야 한다!
+89678432:opt:1	a6a3402c8206	검수	claude-opus	오스만 조정은 쿠르드 사람들에게 고통만 안겨 줄 것이다.
+89678432:opt:2	84ba2c299dde	검수	claude-opus	오스만 조정은 소란의 압제로부터 우리를 지켜야 한다!
 89678433:title:1	975f92a64dbe	기계	claude-opus	소란의 바반 공격
 89678433:opt:1	5802263dde9e	기계	claude-opus	바반은 오스만 제국의 불가분한 일부다!
 89678434:opt:1	5802263dde9e	기계	claude-opus	바반은 오스만 제국의 불가분한 일부다!
@@ -134,7 +134,7 @@ key	hash	status	source	ko
 89678462:opt:1	4548f8eb7065	기계	claude-opus	아시리아 소수민족과 함께 방어를 조직하라 (30일 이내 동원).
 89678463:title:1	df1754069140	기계	claude-opus	아시리아 수용 문화 제거
 89678464:title:1	b3a7f59f6dbd	기계	claude-opus	소란이 하카리를 차지하기 위한 원정에 나서다
-89678464:opt:1	12dcab0ed34f	기계	claude-opus	하카리는 오스만 제국의 불가분의 일부다!
+89678464:opt:1	12dcab0ed34f	검수	claude-opus	하카리는 오스만 제국의 불가분한 일부다!
 89678465:title:1	104978522f3a	기계	claude-opus	오스만 제국이 우리에게 속국이 될 것을 요구하다
 89678465:opt:1	e00e1b9bd436	기계	claude-opus	우리는 오스만 제국에 굴복하지 않겠다!
 89678465:opt:2	6b07b3ff66b0	기계	claude-opus	우리에게는 더 나은 보호가 필요하다.
@@ -224,9 +224,9 @@ key	hash	status	source	ko
 160519371:title:1	253414ec7cdb	기계	claude-opus	새 통치자, 모술을 장악하다
 160519372:title:1	22ed10530381	기계	claude-opus	모술에서 새 통치자 암살
 16051941:title:1	7fc1eade1fc5	기계	claude-opus	1833년 알바니아 반란
-16051941:opt:2	747a0b67a539	기계	claude-opus	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
-16051942:opt:2	747a0b67a539	기계	claude-opus	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
-16051943:opt:2	747a0b67a539	기계	claude-opus	알바니아는 자유로워질 것이다! §B반란군으로 플레이§W
+16051941:opt:2	747a0b67a539	검수	claude-opus	알바니아는 자유를 얻으리라! §B반란군으로 플레이§W
+16051942:opt:2	747a0b67a539	검수	claude-opus	알바니아는 자유를 얻으리라! §B반란군으로 플레이§W
+16051943:opt:2	747a0b67a539	검수	claude-opus	알바니아는 자유를 얻으리라! §B반란군으로 플레이§W
 16051941:opt:3	473e3605e3a0	기계	claude-opus	파샤들을 그 자리에서 쫓아내라.
 16051942:opt:3	473e3605e3a0	기계	claude-opus	파샤들을 그 자리에서 쫓아내라.
 16051941:opt:4	f08d03eb26d9	기계	claude-opus	유혈 사태를 피하기 위해 자치권을 부여하라.

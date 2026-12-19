@@ -685,7 +685,7 @@ key	hash	status	source	ko
 18490054:title:1	e3468bc4aa78	기계	claude-opus	주발란드 국경 공식화
 18490053:desc:1	29e819f94f21	기계	claude-opus	주발란드에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18490054:desc:1	29e819f94f21	기계	claude-opus	주발란드에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
-18490053:opt:1	93d5f1262199	기계	claude-opus	국경을 공식화하라! (부르 가보 할양) §G악명 0.5 감소§W
+18490053:opt:1	93d5f1262199	검수	claude-opus	국경을 공식화하라! (부르가보 할양) §G악명 0.5 감소§W
 18490053:opt:2	f8b01094a261	기계	claude-opus	이는 우리의 이익에 맞지 않는다.
 18490054:opt:2	f8b01094a261	기계	claude-opus	이는 우리의 이익에 맞지 않는다.
 18490056:opt:2	f8b01094a261	기계	claude-opus	이는 우리의 이익에 맞지 않는다.
@@ -701,11 +701,11 @@ key	hash	status	source	ko
 18494563:opt:2	f8b01094a261	기계	claude-opus	이는 우리의 이익에 맞지 않는다.
 18482480:opt:2	f8b01094a261	기계	claude-opus	이는 우리의 이익에 맞지 않는다.
 31454134:opt:2	f8b01094a261	기계	claude-opus	이는 우리의 이익에 맞지 않는다.
-184900531:title:1	17d904423371	기계	claude-opus	$FROMCOUNTRY$이(가) 주발란드 국경을 공식화하기로 결정하다!
-184900541:title:1	17d904423371	기계	claude-opus	$FROMCOUNTRY$이(가) 주발란드 국경을 공식화하기로 결정하다!
-184900531:desc:1	52764bb5cf16	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$은(는) 부르 가보를 우리에게 할양하기로 결정했습니다.
+184900531:title:1	17d904423371	검수	claude-opus	$FROMCOUNTRY$, 주발란드 국경 확정 결정!
+184900541:title:1	17d904423371	검수	claude-opus	$FROMCOUNTRY$, 주발란드 국경 확정 결정!
+184900531:desc:1	52764bb5cf16	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 부르가보를 할양하기로 결정했습니다.
 18490054:opt:1	2e936ade03bd	기계	claude-opus	국경을 공식화하라! (바르데레 할양) §G악명 1 감소§W
-184900541:desc:1	468b00cbca1b	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$은(는) 바르데레를 우리에게 할양하기로 결정했습니다.
+184900541:desc:1	468b00cbca1b	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 바르데레를 할양하기로 결정했습니다.
 18490055:title:1	030fa802ba08	기계	claude-opus	나지란의 붕괴
 184900551:title:1	030fa802ba08	기계	claude-opus	나지란의 붕괴
 184900552:title:1	030fa802ba08	기계	claude-opus	나지란의 붕괴
@@ -723,52 +723,52 @@ key	hash	status	source	ko
 184900566:desc:1	7c69ddc28ccb	기계	claude-opus	소말릴란드에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18490057:desc:1	7c69ddc28ccb	기계	claude-opus	소말릴란드에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18490056:opt:1	518e5f3f70b0	기계	claude-opus	국경을 공식화하라! (보사소 할양) §G악명 0.5 감소§W
-184900561:title:1	60f521b97eac	기계	claude-opus	$FROMCOUNTRY$이(가) 소말릴란드 국경을 공식화하기로 결정하다!
-184900564:title:1	60f521b97eac	기계	claude-opus	$FROMCOUNTRY$이(가) 소말릴란드 국경을 공식화하기로 결정하다!
-184900567:title:1	60f521b97eac	기계	claude-opus	$FROMCOUNTRY$이(가) 소말릴란드 국경을 공식화하기로 결정하다!
-184900571:title:1	60f521b97eac	기계	claude-opus	$FROMCOUNTRY$이(가) 소말릴란드 국경을 공식화하기로 결정하다!
-184900561:desc:1	33eb45aea00b	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$은(는) 보사소를 우리에게 할양하기로 결정했습니다.
+184900561:title:1	60f521b97eac	검수	claude-opus	$FROMCOUNTRY$, 소말릴란드 국경 확정 결정!
+184900564:title:1	60f521b97eac	검수	claude-opus	$FROMCOUNTRY$, 소말릴란드 국경 확정 결정!
+184900567:title:1	60f521b97eac	검수	claude-opus	$FROMCOUNTRY$, 소말릴란드 국경 확정 결정!
+184900571:title:1	60f521b97eac	검수	claude-opus	$FROMCOUNTRY$, 소말릴란드 국경 확정 결정!
+184900561:desc:1	33eb45aea00b	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 보사소를 할양하기로 결정했습니다.
 184900563:opt:1	d29e4712998e	기계	claude-opus	국경을 공식화하라! (라무 할양) §G악명 0.5 감소§W
-184900564:desc:1	871634822d81	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$은(는) 라무를 우리에게 할양하기로 결정했습니다.
+184900564:desc:1	871634822d81	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 라무를 할양하기로 결정했습니다.
 184900566:opt:1	ec22566fe22f	기계	claude-opus	국경을 공식화하라! (갈카이오 할양) §G악명 0.5 감소§W
 184900567:desc:1	bf5ac63cfc2d	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 갈카요를 할양하기로 결정했습니다.
-18490057:opt:1	ca8e169476a7	기계	claude-opus	확정하라! (자일라 할양) §G악명 0.5 감소§W
-184900571:desc:1	d370d0f49636	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 자일라를 할양하기로 결정했습니다.
+18490057:opt:1	ca8e169476a7	검수	claude-opus	확정하라! (제일라 할양) §G악명 0.5 감소§W
+184900571:desc:1	d370d0f49636	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 제일라를 할양하기로 결정했습니다.
 18490058:title:1	1c03b53c530a	기계	claude-opus	지부티 국경 확정
-18490058:desc:1	ee173d97a87f	기계	claude-opus	현재 지부티에 있는 우리의 국경은 다른 식민 열강과 획정한 경계를 따르고 있지 않습니다. 이를 바로잡겠습니까?
+18490058:desc:1	ee173d97a87f	검수	claude-opus	지부티에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18490058:opt:1	7a71c3b3ec9f	기계	claude-opus	확정하라! (타주라 할양) §G악명 0.5 감소§W
 184900581:title:1	97d7ad8ee37e	기계	claude-opus	$FROMCOUNTRY$, 지부티 국경 확정 결정!
 184900581:desc:1	21b65419eb32	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 타주라를 할양하기로 결정했습니다.
 18490059:title:1	e9f5a97af35d	기계	claude-opus	소말리아 국경 확정
-18490059:desc:1	324ee9ab9a80	기계	claude-opus	현재 소말리아에 있는 우리의 국경은 다른 식민 열강과 획정한 경계를 따르고 있지 않습니다. 이를 바로잡겠습니까?
+18490059:desc:1	324ee9ab9a80	검수	claude-opus	소말리아에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18490059:opt:1	fc78614f6763	기계	claude-opus	확정하라! (바라웨 해안 할양) §G악명 0.5 감소§W
 184900591:title:1	443f992fc466	기계	claude-opus	$FROMCOUNTRY$, 소말리아 국경 확정 결정!
 184900591:desc:1	eed9cf9c230a	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 바라웨 해안을 할양하기로 결정했습니다.
 18490060:title:1	bfa7236e4afd	기계	claude-opus	차드 국경 확정
-18490060:desc:1	21fa9104fd19	기계	claude-opus	현재 차드에 있는 우리의 국경은 다른 식민 열강과 획정한 경계를 따르고 있지 않습니다. 이를 바로잡겠습니까?
+18490060:desc:1	21fa9104fd19	검수	claude-opus	차드에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18490060:opt:1	516541b6105e	기계	claude-opus	확정하라! (쿠페 할양) §G악명 0.5 감소§W
 184900601:title:1	6821d41ea1fd	기계	claude-opus	$FROMCOUNTRY$, 차드 국경 확정 결정!
 184900601:desc:1	77fb1e140295	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 쿠페를 할양하기로 결정했습니다.
 18490061:title:1	4f12acd7ba05	기계	claude-opus	베냉 국경 확정
-18490061:desc:1	2075df935808	기계	claude-opus	현재 베냉에 있는 우리의 국경은 다른 식민 열강과 획정한 경계를 따르고 있지 않습니다. 이를 바로잡겠습니까?
+18490061:desc:1	2075df935808	검수	claude-opus	베냉에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18490061:opt:1	671ddd2f3a03	기계	claude-opus	확정하라! (케투 할양) §G악명 0.5 감소§W
 184900611:title:1	11639bb222d9	기계	claude-opus	$FROMCOUNTRY$, 베냉 국경 확정 결정!
 184900611:desc:1	1420b0e94a81	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 케투를 할양하기로 결정했습니다.
 18490062:title:1	13a4375fcdbf	기계	claude-opus	나이지리아 국경 확정
-18490062:desc:1	139e854f7392	기계	claude-opus	현재 나이지리아에 있는 우리의 국경은 다른 식민 열강과 획정한 경계를 따르고 있지 않습니다. 이를 바로잡겠습니까?
+18490062:desc:1	139e854f7392	검수	claude-opus	나이지리아에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18490062:opt:1	1366e09dde3a	기계	claude-opus	확정하라! (나코니 할양) §G악명 1 감소§W
 184900621:title:1	4dadc1c9037b	기계	claude-opus	$FROMCOUNTRY$, 나이지리아 국경 확정 결정!
 184900621:desc:1	ca8603289af2	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 콘니와 나코니를 할양하기로 결정했습니다.
 18494562:title:1	2219c94906f2	기계	claude-opus	트란스발 국경 확정
-18494562:desc:1	000bbf23c9a0	기계	claude-opus	현재 트란스발에 있는 우리 국경은 다른 식민 열강들과 획정한 경계를 따르고 있지 않습니다. 이를 바로잡아야 하겠습니까?
+18494562:desc:1	000bbf23c9a0	검수	claude-opus	트란스발에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18494562:opt:1	27ec884858cc	기계	claude-opus	국경을 확정하라! (은코마지 할양) §G악명 1 감소§W
 184945621:title:1	3ac5425a9948	기계	claude-opus	$FROMCOUNTRY$, 트란스발 국경 확정 결정!
-184945621:desc:1	df89abfef55c	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 끝에 $FROMCOUNTRY$ 측은 우리에게 은코마지를 할양하기로 결정했습니다.
+184945621:desc:1	df89abfef55c	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 은코마지를 할양하기로 결정했습니다.
 18494563:title:1	2b1a54c61efd	기계	claude-opus	예멘 국경 확정
-18494563:desc:1	e95a3ef7f88a	기계	claude-opus	현재 예멘에 있는 우리 국경은 다른 식민 열강들과 획정한 경계를 따르고 있지 않습니다. 이를 바로잡아야 하겠습니까?
+18494563:desc:1	e95a3ef7f88a	검수	claude-opus	예멘에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18494563:opt:1	22f073c2226d	기계	claude-opus	국경을 확정하라! (히슨 알아브르 할양) §G악명 1 감소§W
 184945631:title:1	1da169bbc39c	기계	claude-opus	$FROMCOUNTRY$, 예멘 국경 확정 결정!
-184945631:desc:1	ac74c4b7209e	기계	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 끝에 $FROMCOUNTRY$ 측은 우리에게 히슨 알아브르를 할양하기로 결정했습니다.
+184945631:desc:1	ac74c4b7209e	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 히슨 알아브르를 할양하기로 결정했습니다.
 18490063:title:1	721e78387c8e	기계	claude-opus	보어인에게 넘어간 아만짐토티!
 18490063:desc:1	1f67c8520d9d	기계	claude-opus	지난 몇 달 사이에 나타우가 세워졌고, 우리 국경에 가해지는 압박은 점점 커지고 있습니다. 우리가 에뇨케니를 지킬 수 없다는 사실을 그들이 알아채기 전에 이곳을 할양해야 하겠습니까?
 18490063:opt:1	a26e6865f0cd	기계	claude-opus	너무 늦기 전에 에뇨케니를 할양하라! §G악명 1 감소§W
@@ -1102,7 +1102,7 @@ key	hash	status	source	ko
 18482000:title:1	eb4fec70cb7d	기계	claude-opus	살레 포격
 18482068:title:1	624435750923	기계	claude-opus	근왕 운동
 18482068:opt:1	a9880839810e	기계	claude-opus	놈들을 짓밟아라! §R근왕파에 선전포고§W
-18482068:opt:2	642f9a52bc6d	기계	claude-opus	베트남은 자유로워질 것이다! §B반란군으로 플레이§W
+18482068:opt:2	642f9a52bc6d	검수	claude-opus	베트남은 자유를 얻으리라! §B반란군으로 플레이§W
 16121929:title:1	974b2daa4715	기계	claude-opus	정무 대재앙
 16121929:opt:1	5c60cb94fa0c	기계	claude-opus	큰일이군. §R(100,000¤ 지불)§W
 6765859:title:1	60f19f77078e	기계	claude-opus	$YEAR$년 프라하 봉기
@@ -1556,7 +1556,7 @@ key	hash	status	source	ko
 1849221:title:1	9192a78b1dae	기계	claude-opus	산후안 분쟁 중재
 1849221:opt:1	e1ef83a90921	기계	claude-opus	우리에게 유리한 판정이 나오기를 바랄 수밖에...
 12580286:title:1	8f618176db5f	기계	claude-opus	산후안 중재 판정
-12580286:opt:1	0d685ff9ec91	기계	claude-opus	제도는 미국이 차지한다.
+12580286:opt:1	0d685ff9ec91	검수	claude-opus	섬은 미국의 것으로 한다.
 85932:opt:1	268226642122	기계	claude-opus	어쩔 수 없지. 다시 티타임이나 즐기자.
 38906:opt:1	f2abbe911ace	기계	claude-opus	그래, 어차피 멍청한 분쟁이었어.
 18482220:title:1	f4a5a9f11c95	기계	claude-opus	텍사스와 남부 연합
@@ -1671,8 +1671,8 @@ key	hash	status	source	ko
 18482284:title:1	68d52f9c1c49	기계	claude-opus	베렌스파블로프스키 살해 사건
 18482285:title:1	68d52f9c1c49	기계	claude-opus	베렌스파블로프스키 살해 사건
 18482284:opt:1	1416c4982fa7	기계	claude-opus	크라쿠프를 점령하는 것만이 그곳을 진정시킬 유일한 방법이다. §R크라쿠프에 선전포고§W
-18482284:opt:2	03be8708619d	기계	claude-opus	크라쿠프 문제에 간섭하지 않겠다.
-18482285:opt:2	03be8708619d	기계	claude-opus	크라쿠프 문제에 간섭하지 않겠다.
+18482284:opt:2	03be8708619d	검수	claude-opus	우리는 크라쿠프 문제에 간섭하지 않겠다.
+18482285:opt:2	03be8708619d	검수	claude-opus	우리는 크라쿠프 문제에 간섭하지 않겠다.
 18482285:opt:1	86550cdd9974	기계	claude-opus	크라쿠프를 점령하는 것만이 그곳을 진정시킬 유일한 방법이다.
 184822831:title:1	8b6e98c7762b	기계	claude-opus	오스트리아의 점령
 184822831:opt:1	a612d8b1cf8e	기계	claude-opus	아이고...
@@ -1680,14 +1680,14 @@ key	hash	status	source	ko
 18482286:opt:1	fdf8eee56208	기계	claude-opus	그가 왕국을 되찾도록 돕는다. §R(50,000¤ 지불)§W
 18482286:opt:2	ac38f3da642e	기계	claude-opus	산악 지대로 군대를 보낸다. §R아바스에 선전포고§W
 18482287:title:1	3abde97de9b1	기계	claude-opus	니카라과의 분리 독립
-18482287:opt:2	1bbad1e42f68	기계	claude-opus	무슨 수를 써서라도 연방을 지켜야 한다! §R니카라과에 선전포고§W
+18482287:opt:2	1bbad1e42f68	검수	claude-opus	어떤 대가를 치르더라도 연방을 지켜야 한다! §R니카라과에 선전포고§W
 18482287:opt:3	25dcb489075d	기계	claude-opus	니카라과 만세!
 19482287:title:1	2368e978de62	기계	claude-opus	니카라과가 $FROMCOUNTRY$에서 분리 독립하다
 19482287:opt:1	b7da816041c3	기계	claude-opus	개입해야 한다.
 19482287:opt:2	f5a4ae0a178f	기계	claude-opus	더 이상 중앙 아메리카 문제에 간섭하지 않겠다.
 18482288:title:1	cbb783a4a957	기계	claude-opus	온두라스의 분리 독립
 18492288:title:1	cbb783a4a957	기계	claude-opus	온두라스의 분리 독립
-18482288:opt:2	bf73a131da25	기계	claude-opus	무슨 수를 써서라도 연방을 지켜야 한다! §R온두라스에 선전포고§W
+18482288:opt:2	bf73a131da25	검수	claude-opus	어떤 대가를 치르더라도 연방을 지켜야 한다! §R온두라스에 선전포고§W
 18482288:opt:3	de7787a9c71d	기계	claude-opus	온두라스 만세!
 18492288:opt:2	de7787a9c71d	기계	claude-opus	온두라스 만세!
 18482289:title:1	e61a962d2cb4	기계	claude-opus	코스타리카의 분리 독립
@@ -2261,7 +2261,7 @@ key	hash	status	source	ko
 18482471:title:1	46c76a4af183	기계	claude-opus	청나라에 맞서 승리했습니다!
 18482471:desc:1	758b4b9c7b40	기계	claude-opus	우리는 호자들에게 승리를 거두고 신장에 대한 식민 통치를 회복했습니다.
 184824711:title:1	05622fe03afe	기계	claude-opus	호자들에게 패배했습니다
-184824711:desc:1	c6c107eadf90	기계	claude-opus	신장에서 패배한 후 우리는 그들의 요구를 받아들일 수밖에 없었습니다.
+184824711:desc:1	c6c107eadf90	검수	claude-opus	신장에서 패배한 뒤 우리는 그들의 요구를 받아들일 수밖에 없었습니다.
 18482473:title:1	1bf85cebe9f4	기계	claude-opus	수도를 잔지바르로 옮기는가?
 18482473:desc:1	050f7df22d14	기계	claude-opus	1810년 네지드의 침공 이후 우리는 잔지바르에서 영향력을 잃어 왔습니다. 수도를 그 지역으로 옮긴다면 그곳을 되찾을 명분을 얻을 수 있을 것입니다.
 18482473:opt:1	9f4461b38c81	기계	claude-opus	수도를 옮겨라! (무료 개전명분)
@@ -2309,10 +2309,10 @@ key	hash	status	source	ko
 18482479:title:1	0e719ad76dca	기계	claude-opus	풀라두구 합병
 18482479:desc:1	2001f4514a48	기계	claude-opus	풀라두구의 국력이 쇠퇴하고 있습니다. 풀라두구가 우리 국가의 약점이 되지 않도록 그곳을 차지해야 합니다.
 18482480:title:1	debbc62ca3a8	기계	claude-opus	다르푸르 국경 공식화
-18482480:desc:1	708ed7aa3c74	기계	claude-opus	현재 다르푸르에서 우리의 국경은 다른 식민 열강들과 획정한 경계를 따르고 있지 않습니다. 이를 바꾸어야 하겠습니까?
+18482480:desc:1	708ed7aa3c74	검수	claude-opus	다르푸르에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 18482480:opt:1	e7e388cb5ca1	기계	claude-opus	국경을 공식화하라! (비라오 할양) §G악명 0.5 감소§W
-184824801:title:1	2e6735efb427	기계	claude-opus	$FROMCOUNTRY$이(가) 다르푸르 국경을 공식화하기로 결정했습니다!
-184824801:desc:1	9de12c4f0c51	기계	claude-opus	양측 외교관들이 베를린 회의에 근거하여 합의를 마친 뒤, $FROMCOUNTRY$은(는) 우리에게 비라오를 할양하기로 결정했습니다.
+184824801:title:1	2e6735efb427	검수	claude-opus	$FROMCOUNTRY$, 다르푸르 국경 확정 결정!
+184824801:desc:1	9de12c4f0c51	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 비라오를 할양하기로 결정했습니다.
 18482482:title:1	3771cdf4bc07	기계	claude-opus	영국-줄루 전쟁 승리!
 18482482:desc:1	a0c8705ac2f9	기계	claude-opus	몇 차례의 전투 끝에, 우리는 이 지역까지 식민지를 확장할 수 있었습니다.
 18482485:title:1	8c4316b0a393	기계	claude-opus	수도를 시카소로 옮겨야 합니까?
@@ -2328,12 +2328,12 @@ key	hash	status	source	ko
 184824862:title:1	05c6d9904416	기계	claude-opus	위투가 보호령이 되기를 거부했습니다
 184824862:desc:1	617dae731dcb	기계	claude-opus	위투랜드가 보호령으로서 우리 제국에 합류하기를 거부했습니다.
 184824862:opt:2	204eab68122f	기계	claude-opus	위투를 공격할 가치는 없다.
-18482487:desc:1	ab34d247d48b	기계	claude-opus	$FROMCOUNTRY$이(가) 토고랜드에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보내왔습니다. 우리가 지배하고 있는 토고랜드 지역을 할양하지 않으면 그 대가를 치르게 될 것이라고 합니다.
-184824871:desc:1	95d8532b0117	기계	claude-opus	$FROMCOUNTRY$이(가) 자신들이 지배하고 있는 토고 지역을 할양하는 데 동의했습니다.
-184824872:desc:1	ce0765608324	기계	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점령하고 있는 토고 지역을 할양하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
-184824876:desc:1	f5684734f44c	기계	claude-opus	$FROMCOUNTRY$이(가) 시에라리온에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보내왔습니다. 우리가 지배하고 있는 시에라리온 지역을 할양하지 않으면 그 대가를 치르게 될 것이라고 합니다.
-184824877:desc:1	d4f50a5e839c	기계	claude-opus	$FROMCOUNTRY$이(가) 자신들이 지배하고 있는 시에라리온 지역을 할양하는 데 동의했습니다.
-184824878:desc:1	95dc09d0211c	기계	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점령하고 있는 시에라리온 지역을 할양하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
+18482487:desc:1	ab34d247d48b	검수	claude-opus	$FROMCOUNTRY$이(가) 토고랜드에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 토고랜드 지역을 할양하지 않으면 그 대가를 치르게 될 것이라고 합니다.
+184824871:desc:1	95d8532b0117	검수	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 토고 지역을 할양하는 데 동의했습니다.
+184824872:desc:1	ce0765608324	검수	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 토고 지역을 할양하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
+184824876:desc:1	f5684734f44c	검수	claude-opus	$FROMCOUNTRY$이(가) 시에라리온에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 시에라리온 지역을 할양하지 않으면 그 대가를 치르게 될 것이라고 합니다.
+184824877:desc:1	d4f50a5e839c	검수	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 시에라리온 지역을 할양하는 데 동의했습니다.
+184824878:desc:1	95dc09d0211c	검수	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 시에라리온 지역을 할양하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
 18482488:title:1	8c7df14cc45e	기계	claude-opus	파쇼다 사건
 184824881:title:1	8c7df14cc45e	기계	claude-opus	파쇼다 사건
 184824882:title:1	8c7df14cc45e	기계	claude-opus	파쇼다 사건
@@ -2359,18 +2359,18 @@ key	hash	status	source	ko
 18482490:title:1	19c809b38fc9	기계	claude-opus	$FROMCOUNTRY$의 침공
 18482490:desc:1	e9967a1898c8	기계	claude-opus	오늘 $FROMCOUNTRY$ 군대가 국경을 넘어 나일강 유역에서 전투를 시작했습니다. 우리는 독립을 위해 싸우지 않으면 정복당할 것입니다.
 18482490:opt:1	1a72ec7e060a	기계	claude-opus	전쟁이다.
-18482491:desc:1	ffd90145ef5f	기계	claude-opus	$FROMCOUNTRY$이(가) 아다마와에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 아다마와 지역을 양도하지 않으면 그 대가를 치르게 될 것이라고 합니다.
-184824911:desc:1	9fe18998d906	기계	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 아다마와 지역을 양도하는 데 동의했습니다.
-184824912:desc:1	f5f7466d917f	기계	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 아다마와 지역을 양도하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
-184824913:desc:1	d87cd85d6513	기계	claude-opus	$FROMCOUNTRY$이(가) 카메룬에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 카메룬 지역을 양도하지 않으면 그 대가를 치르게 될 것이라고 합니다.
-184824914:desc:1	70f2795312a4	기계	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 카메룬 지역을 양도하는 데 동의했습니다.
-184824915:desc:1	9fdc5d5c69d2	기계	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 카메룬 지역을 양도하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
-18482492:desc:1	cfaaeb6cdcac	기계	claude-opus	$FROMCOUNTRY$이(가) 마루아에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 마루아 지역을 양도하지 않으면 그 대가를 치르게 될 것이라고 합니다.
-184824921:desc:1	042ab3268bff	기계	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 마루아 지역을 양도하는 데 동의했습니다.
-184824922:desc:1	4311c0460089	기계	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 마루아 지역을 양도하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
-18482493:desc:1	73e45022468f	기계	claude-opus	$FROMCOUNTRY$이(가) 베냉에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 베냉 지역을 양도하지 않으면 그 대가를 치르게 될 것이라고 합니다.
-184824931:desc:1	5284861fc9e9	기계	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 베냉 지역을 양도하는 데 동의했습니다.
-184824932:desc:1	f33b1a0d1786	기계	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 베냉 지역을 양도하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
+18482491:desc:1	ffd90145ef5f	검수	claude-opus	$FROMCOUNTRY$이(가) 아다마와에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 아다마와 지역을 할양하지 않으면 그 대가를 치르게 될 것이라고 합니다.
+184824911:desc:1	9fe18998d906	검수	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 아다마와 지역을 할양하는 데 동의했습니다.
+184824912:desc:1	f5f7466d917f	검수	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 아다마와 지역을 할양하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
+184824913:desc:1	d87cd85d6513	검수	claude-opus	$FROMCOUNTRY$이(가) 카메룬에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 카메룬 지역을 할양하지 않으면 그 대가를 치르게 될 것이라고 합니다.
+184824914:desc:1	70f2795312a4	검수	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 카메룬 지역을 할양하는 데 동의했습니다.
+184824915:desc:1	9fdc5d5c69d2	검수	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 카메룬 지역을 할양하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
+18482492:desc:1	cfaaeb6cdcac	검수	claude-opus	$FROMCOUNTRY$이(가) 마루아에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 마루아 지역을 할양하지 않으면 그 대가를 치르게 될 것이라고 합니다.
+184824921:desc:1	042ab3268bff	검수	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 마루아 지역을 할양하는 데 동의했습니다.
+184824922:desc:1	4311c0460089	검수	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 마루아 지역을 할양하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
+18482493:desc:1	73e45022468f	검수	claude-opus	$FROMCOUNTRY$이(가) 다호메이에 대한 영유권을 주장했습니다. 이에 따라 $FROMCOUNTRY$ 정부는 우리에게 최후통첩을 보냈습니다. 우리가 지배하는 다호메이 지역을 할양하지 않으면 그 대가를 치르게 될 것이라고 합니다.
+184824931:desc:1	5284861fc9e9	검수	claude-opus	$FROMCOUNTRY$이(가) 자국이 지배하는 다호메이 지역을 할양하는 데 동의했습니다.
+184824932:desc:1	f33b1a0d1786	검수	claude-opus	우리는 $FROMCOUNTRY$에 불법으로 점유하고 있는 다호메이 지역을 할양하라는 최후통첩을 보냈지만, 그들은 이를 거부했습니다.
 18482494:title:1	9869257cf138	기계	claude-opus	치디마의 붕괴
 18482494:desc:1	bf698eeb8af2	기계	claude-opus	치코아가 함락되었고, 우리 왕국도 함께 무너졌습니다.
 184824941:title:1	ee123cc943d7	기계	claude-opus	$FROMCOUNTRY$ 붕괴
@@ -2540,7 +2540,7 @@ key	hash	status	source	ko
 184825101:opt:3	dcdaaa285212	기계	claude-opus	할양하지 않겠다.
 184825451:opt:3	dcdaaa285212	기계	claude-opus	할양하지 않겠다.
 184825102:title:1	aaf7a8c5f772	기계	claude-opus	$FROMCOUNTRY$, 수아킨 할양
-184825102:desc:1	4d52145496ca	기계	claude-opus	$FROMCOUNTRY$이(가) 마침내 수아킨을 할양하기로 결정했습니다.
+184825102:desc:1	4d52145496ca	검수	claude-opus	$FROMCOUNTRY$은(는) 수아킨을 완전히 할양하기로 결정했습니다.
 184825103:title:1	ea558af04663	기계	claude-opus	$FROMCOUNTRY$, 금전적 보상을 요구하다
 184825453:title:1	ea558af04663	기계	claude-opus	$FROMCOUNTRY$, 금전적 보상을 요구하다
 184825103:desc:1	cf3c705dcc40	검수	claude-opus	$FROMCOUNTRY$은(는) 수아킨을 할양하는 대가로 ¤50,000을 요구했습니다.
@@ -2548,7 +2548,7 @@ key	hash	status	source	ko
 184825453:opt:2	f19858c62fd3	기계	claude-opus	다시 요구하지 않는 것이 좋겠다.
 184825104:title:1	cead072eed18	기계	claude-opus	$FROMCOUNTRY$, 보상금을 지불하다
 184825454:title:1	cead072eed18	기계	claude-opus	$FROMCOUNTRY$, 보상금을 지불하다
-184825104:desc:1	afaac13f296c	검수	claude-opus	$FROMCOUNTRY$은(는) 우리가 수아킨을 완전히 할양하도록 ¤50,000을 지불하기로 결정했습니다.
+184825104:desc:1	afaac13f296c	검수	claude-opus	$FROMCOUNTRY$은(는) 우리가 수아킨을 완전히 할양하는 조건으로 ¤50,000을 지불하기로 결정했습니다.
 184825104:opt:1	8c6404c55eb2	기계	claude-opus	좋아. §G(50,000¤ 증가)§W
 18482516:opt:1	8c6404c55eb2	기계	claude-opus	좋아. §G(50,000¤ 증가)§W
 184825454:opt:1	8c6404c55eb2	기계	claude-opus	좋아. §G(50,000¤ 증가)§W
@@ -2577,7 +2577,7 @@ key	hash	status	source	ko
 18482517:opt:1	c986d35f6cb6	기계	claude-opus	좋아. §R이메리나에 선전포고§W
 18482517:opt:2	564587657437	기계	claude-opus	그냥 독립하게 내버려 두어라.
 18482520:title:1	0f8ba6e0d44e	기계	claude-opus	부르가보 점령
-18482520:desc:1	7857ea783e3e	기계	claude-opus	우리의 종주국이 부르가보 시를 봉쇄하고 우리가 그 지역을 점령하도록 허락했습니다.
+18482520:desc:1	7857ea783e3e	검수	claude-opus	우리의 종주국이 부르가보 시를 봉쇄하고 우리가 그 지역을 점령하도록 해 주었습니다.
 18482521:title:1	ce1b757631fc	기계	claude-opus	혈세 폭동
 18482521:opt:1	a307e969ddcd	기계	claude-opus	무자비하게 진압하라. 병사들에게 사살을 명령하라.
 18482521:opt:2	0e8da9278857	기계	claude-opus	징병 기간을 줄여 그들을 달래 보자.
@@ -2785,10 +2785,10 @@ key	hash	status	source	ko
 184825451:desc:1	b22ea2044d1f	기계	claude-opus	제일라는 수 세기 동안 우리의 지배를 받아 왔지만, 이제 이집트인들이 이곳의 영유권을 주장하고 있습니다. 그들은 우리에게 이 영토를 할양하라고 요구했습니다.
 184825452:title:1	f46c1f983881	기계	claude-opus	$FROMCOUNTRY$, 제일라를 할양
 184825452:desc:1	fd8a27b953d0	기계	claude-opus	$FROMCOUNTRY$은(는) 제일라를 완전히 할양하기로 결정했습니다.
-184825453:desc:1	b40135aedb7a	검수	claude-opus	$FROMCOUNTRY$은(는) 자일라를 할양하는 대가로 ¤50,000을 요구했습니다.
-184825454:desc:1	9926286cf829	검수	claude-opus	$FROMCOUNTRY$은(는) 우리가 자일라를 완전히 할양하는 조건으로 ¤50,000을 지불하기로 결정했습니다.
-184825455:title:1	fa2904ee5fd2	기계	claude-opus	$FROMCOUNTRY$, 자일라 할양 거부
-184825455:desc:1	868b193d2b92	기계	claude-opus	$FROMCOUNTRY$은(는) 자일라 할양을 거부했습니다.
+184825453:desc:1	b40135aedb7a	검수	claude-opus	$FROMCOUNTRY$은(는) 제일라를 할양하는 대가로 ¤50,000을 요구했습니다.
+184825454:desc:1	9926286cf829	검수	claude-opus	$FROMCOUNTRY$은(는) 우리가 제일라를 완전히 할양하는 조건으로 ¤50,000을 지불하기로 결정했습니다.
+184825455:title:1	fa2904ee5fd2	검수	claude-opus	$FROMCOUNTRY$, 제일라 할양 거부
+184825455:desc:1	868b193d2b92	검수	claude-opus	$FROMCOUNTRY$은(는) 제일라 할양을 거부했습니다.
 18482546:title:1	8b205824d850	기계	claude-opus	트리폴리타니아 내전
 184825461:title:1	8b205824d850	기계	claude-opus	트리폴리타니아 내전
 184825469:title:1	8b205824d850	기계	claude-opus	트리폴리타니아 내전
@@ -3012,12 +3012,12 @@ key	hash	status	source	ko
 184825612:desc:1	5fa1686acc1f	기계	claude-opus	보어인들이 무분별하게 우리에게서 린덴버그를 빼앗았고, 그 결과 우리는 그곳을 잃었습니다.
 184825612:opt:1	4da8e5a49dd7	기계	claude-opus	그렇다면 전쟁이다! §R트란스발에 선전포고§W
 31454134:title:1	9d36d794497b	기계	claude-opus	남아프리카 국경 공식화
-31454134:desc:1	bd7f22594c67	기계	claude-opus	남아프리카에 있는 우리의 현재 국경은 다른 식민 열강들과 획정한 경계를 따르지 않고 있습니다. 이를 바꾸시겠습니까?
+31454134:desc:1	bd7f22594c67	검수	claude-opus	남아프리카에 있는 우리의 현재 국경은 다른 식민 열강과 획정한 국경을 따르지 않고 있습니다. 이를 바꾸시겠습니까?
 31454134:opt:1	1c04633d1061	기계	claude-opus	국경을 공식화하라! (템베 할양) §G악명 0.5 감소§W
-184825613:title:1	927cccfa04e2	기계	claude-opus	$FROMCOUNTRY$, 모잠비크 국경 공식화 결정!
-184825613:desc:1	aaca2252324f	기계	claude-opus	양측 외교관들이 베를린 회의에 근거하여 협의를 마친 끝에, $FROMCOUNTRY$은(는) 우리에게 템베를 할양하기로 결정하였습니다.
-184825623:title:1	f71d583a6886	기계	claude-opus	부르 가아보 점령
-184825623:desc:1	5714bd6eda07	기계	claude-opus	우리의 종주국이 부르 가아보 시를 봉쇄하고 우리가 그 지역을 점령하도록 해 주었습니다.
+184825613:title:1	927cccfa04e2	검수	claude-opus	$FROMCOUNTRY$, 모잠비크 국경 확정 결정!
+184825613:desc:1	aaca2252324f	검수	claude-opus	양측 외교관들이 베를린 회의를 바탕으로 합의를 마친 뒤, $FROMCOUNTRY$ 측은 우리에게 템베를 할양하기로 결정했습니다.
+184825623:title:1	f71d583a6886	검수	claude-opus	부르가보 점령
+184825623:desc:1	5714bd6eda07	검수	claude-opus	우리의 종주국이 부르가보 시를 봉쇄하고 우리가 그 지역을 점령하도록 해 주었습니다.
 18482562:title:1	29d6d4a5c390	기계	claude-opus	킬와 점령
 18482562:desc:1	848fa4480dc7	기계	claude-opus	우리의 종주국이 킬와 시를 봉쇄하고 우리가 그 지역을 점령하도록 해 주었습니다.
 184825621:title:1	de1e9857f529	기계	claude-opus	$FROMCOUNTRY$, 소말리아 요구!
@@ -3322,7 +3322,7 @@ key	hash	status	source	ko
 18482612:opt:3	d6233d56e1ac	기계	claude-opus	메소포타미아의 부족들을 복속시켜야 한다. §R악명 3 증가§W
 184826121:title:1	a4eb65177b02	기계	claude-opus	오스만 제국의 선전포고!
 184826121:opt:1	2546869a16df	기계	claude-opus	항복하는 것 외에는 선택지가 없다. (게임 종료)
-184826121:opt:2	233a7f5de5dd	기계	claude-opus	오스만 놈들에게 분수를 알게 해 주마.
+184826121:opt:2	233a7f5de5dd	검수	claude-opus	오스만 놈들에게 분수를 알게 해 주겠다.
 18482613:title:1	b82bed6cddde	기계	claude-opus	앗주바이르 공성
 184826131:title:1	b82bed6cddde	기계	claude-opus	앗주바이르 공성
 184826132:title:1	b82bed6cddde	기계	claude-opus	앗주바이르 공성
@@ -3733,7 +3733,7 @@ key	hash	status	source	ko
 184826572:opt:2	8c0cd4f5ea31	기계	claude-opus	예멘 룹알할리 전체를 요구하라.
 184826573:title:1	81c0b52dcc76	기계	claude-opus	$FROMCOUNTRY$이(가) 알하르히르를 요구하다
 18482658:title:1	02a3c533cbc9	기계	claude-opus	$FROMCOUNTRY$와(과)의 하파르 협약
-18482658:opt:2	c4b0043aef3b	기계	claude-opus	하파르와 알자흐라 사이에 경계선을 긋는 데 동의하겠다.
+18482658:opt:2	c4b0043aef3b	검수	claude-opus	하파르와 알자흐라 사이의 경계선이라면 동의하겠다.
 18482658:opt:3	359110cae8ac	기계	claude-opus	알자흐라에서는 한 치도 양보하지 않겠다.
 184826581:title:1	8b18d33a4653	기계	claude-opus	$FROMCOUNTRY$, 하파르 할양
 184826582:title:1	421999106a89	기계	claude-opus	$FROMCOUNTRY$, 하파르와 마니파 할양

@@ -165,7 +165,7 @@ key	hash	status	source	ko
 718171:opt:1	70eb0f8fb476	기계	claude-opus	옛 포르투갈의 대도시 리스본에 그대로 둔다!
 718171:opt:2	65dca6bb6f82	기계	claude-opus	포르투갈 북부의 유서 깊고 이름난 도시 포르투로 옮긴다!
 718171:opt:3	169ad381f51c	기계	claude-opus	위대한 리우데자네이루로 옮긴다. 미래는 신세계에 있다!
-123942:desc:1	aeaa632c4614	기계	claude-opus	에스파냐가 베네수엘라 총독령에 자치권을 부여하기로 결정했습니다.
+123942:desc:1	aeaa632c4614	검수	claude-opus	스페인이 베네수엘라 총독령에 자치권을 부여하기로 결정했습니다.
 18482243:title:1	20e1172c7b16	기계	claude-opus	오키나와인의 하와이 이민
 18482243:opt:1	a15672586bd4	기계	claude-opus	농장 노동자가 좀 더 있으면 좋겠군.
 18482257:title:1	4454edfebdee	기계	claude-opus	지나친 역할극, 이건 FF를 사용할 것
