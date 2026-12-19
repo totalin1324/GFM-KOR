@@ -1,7 +1,7 @@
 key	hash	status	source	ko
 BRIGADES_COMPARE_GREATER	ab1ea08cc3ad	가져옴	dc20166	두 국가의 여단 수 차이 > §Y$VAL$§W입니다.\n
 BRIGADES_COMPARE_SMALLER	49fc6f522066	가져옴	dc20166	두 국가의 여단 수 차이 < §Y$VAL$§W입니다.\n
-jefferson_method_desc	94ac839a8ae0	가져옴	dc20166	"""돈트 방식""은 의석을 배분하기 위한 최고 평균 방식의 하나입니다."
+jefferson_method_desc	94ac839a8ae0	기계	claude-opus	제퍼슨 방법은 의석을 배분하는 최대 평균법의 하나로, 정당 명부식 비례대표제의 일종입니다. 비례대표제는 각 정당이 얻은 득표수에 대략 비례하여 의석을 배분하는 것을 목표로 합니다. 예를 들어 어떤 정당이 득표의 3분의 1을 얻었다면 의석도 약 3분의 1을 얻어야 합니다. 일반적으로는 이렇게 나누면 의석수가 소수로 나오기 때문에 정확한 비례는 불가능합니다. 그래서 당연히 정수일 수밖에 없는 각 정당의 의석 배분이 최대한 비례에 가깝도록 하는 여러 방법이 고안되었습니다. 생라그 방법과 비교하면 §Y제퍼슨 방법은 흩어진 소규모 정당보다 대규모 정당과 연합에 약간 유리합니다§W.
 precious_goods	35108c677eff	가져옴	dc20166	귀금속
 precious_goods_RGO_SIZE	e0a435de38b3	가져옴	dc20166	귀금속 광산 규모
 PARTY_LOYALTY_EFFECT_DESC	17a1dd60c9a4	가져옴	dc20166	 §Y$PROV$§W의 §Y$PARTY$§W 지지도: $OPERATOR$ §Y$VALUE$§W합니다.\n
@@ -14,15 +14,15 @@ precious_metal	8697f432058b	가져옴	dc20166	귀금속
 precious_metal_RGO_SIZE	72b5c349e312	가져옴	dc20166	귀금속 광산 규모
 cattle	d17858483509	가져옴	dc20166	가축
 cattle_RGO_SIZE	f86cb52bfffa	가져옴	dc20166	가축 목장 규모
-no_health_care_desc	a1d69549f5d2	가져옴	dc20166	의료 보험 제도는 없습니다.
+no_health_care_desc	a1d69549f5d2	기계	claude-opus	정부는 의료에 관심이 없으며 의료에 대한 재정 지원도 전혀 없습니다. 몇 안 되는 의료 기관은 중세 시대부터 이어져 온 것으로, 시설 역시 그 수준에 머물러 있습니다. 의사는 비공식적인 직업으로, 주로 교회와 연관되어 있습니다. 병원은 원시적인 조명을 쓰고, 시설은 사람들로 붐비며, 전염병이 건물 복도와 구석구석에 퍼져 있습니다. 병을 고치려면 기도하라는 권유가 흔합니다.
 trinket_health_care	ecafa9c1f85f	가져옴	dc20166	최소한의 보건복지
-trinket_health_care_desc	294bf56f35b3	가져옴	dc20166	의료 보험 제도는 최소한의 수준입니다.
+trinket_health_care_desc	294bf56f35b3	기계	claude-opus	의사와 간호사는 상처와 질병에 대해 초보적인 이해만 갖추고 있어 환자를 치료할 때 옛 믿음에 일부 의존하지만, 정식 교육은 받았습니다. 병원에는 과밀을 줄이기 위한 규칙(침대 간격 1미터)과 환기 시설이 있으며, 병원에서 나가는 하수구는 하루에 여러 번 물로 씻어 내고 변소와 배수구는 이탄 숯으로 소독합니다. 환자 기록도 조금은 수집하지만, 병원에 대한 제대로 된 위생 기준도, 이를 점검할 정부 기관도 없습니다. 의료 시설은 찾아보기 어렵습니다.\n§Y이 개혁의 효과를 온전히 누리려면 행정 지출이 최소 20%는 되어야 합니다.§W
 low_health_care	14cd1aedd6e0	가져옴	dc20166	낮은 보건복지
-low_health_care_desc	d9f9a7accc00	가져옴	dc20166	의료 보험 제도는 낮은 수준입니다.
+low_health_care_desc	d9f9a7accc00	기계	claude-opus	"의사와 간호사는 수련 과정에서 상처와 질병을 더 잘 이해하기 시작했으며, 환자를 치료할 때 이른바 ""세균설""의 원리를 적용합니다. 위생 위원회가 설립되어, 드물기는 하지만 그 요원들이 병원을 순찰하며 기초적인 위생 기준을 지키게 하는 모습을 볼 수 있습니다. 의료 시설도 흔해지기 시작했습니다.\n§Y이 개혁의 효과를 온전히 누리려면 행정 지출이 최소 30%는 되어야 합니다.§W"
 acceptable_health_care	188648bfd106	가져옴	dc20166	적당한 보건복지
-acceptable_health_care_desc	25ade83e1d34	가져옴	dc20166	의료 보험 제도는 상당한 수준입니다.
+acceptable_health_care_desc	25ade83e1d34	기계	claude-opus	의학은 완전한 전문직으로 자리 잡았으며, 의사와 간호사는 인체에 대한 완전한 이해와 질병 및 그 치료법에 대한 폭넓은 지식을 갖추고 졸업합니다. 시설과 장비의 멸균이 일반화되어, 샹베를랑 여과기로 물을 거르고 샹베를랑 고압멸균기로 용액을 끓는점 이상으로 가열해 위험한 미생물을 없앱니다. 위생 관리를 시행하고 과밀을 막는 정부 기관도 있습니다. 도시에서는 진료소를 비교적 쉽게 찾을 수 있으며, 병원은 기름 램프를 버리고 직원의 효율을 높여 주는 가스등을 쓰고 있습니다.\n§Y이 개혁의 효과를 온전히 누리려면 행정 지출이 최소 40%는 되어야 합니다.§W
 good_health_care	5406e0885638	가져옴	dc20166	높은 보건복지
-good_health_care_desc	450fa5d79389	가져옴	dc20166	의료 보험 제도는 높은 수준입니다. 
+good_health_care_desc	450fa5d79389	기계	claude-opus	여러 백신이 발견되면서 의학에 혁명이 일어났고, 정부는 예방 접종을 의무화하거나 강력히 권장합니다. 이제 의사는 의약품으로 환자를 치료하며, 모든 의료 장비와 시설의 완전한 멸균, 전염병 격리 절차, 의료 폐기물의 적절한 처리는 정부 기관의 위생 기준에 따라 의무적으로 시행됩니다. 작은 인구 밀집지에서도 진료소나 병원을 흔히 찾을 수 있고, 과밀은 드물며, 농촌 지역에도 작은 보건소가 생겨나기 시작했습니다. 병원에는 현대식 전등과 직원용 안내 포스터가 갖춰져 있습니다.\n§Y이 개혁의 효과를 온전히 누리려면 행정 지출이 최소 50%는 되어야 합니다.\n행정에 예산을 전액 지원하면 이 개혁에 보너스가 주어집니다.§W
 school_reforms	2a95381c0d2f	가져옴	dc20166	교육제도
 RULE_RICH_ONLY	aa89c957b98d	가져옴	dc20166	부유층만
 RULE_SAME_AS_RULING_PARTY	944292cbac21	가져옴	dc20166	여당만
@@ -38,7 +38,7 @@ no_state_interference_l	29b233ca5762	가져옴	dc20166	복지 반대
 no_state_interference_desc	81cc3f391b6f	가져옴	dc20166	복지 지출이 불필요하며 개인은 자신을 스스로 돌봐야 한다고 생각합니다.
 no_position_set	26af752a2a5d	가져옴	dc20166	공식정책 없음
 no_position_set_l	31bff07dbc17	가져옴	dc20166	공식정책 없음
-no_position_set_desc	57621f962044	가져옴	dc20166	복지정책에 대해 공식 입장을 밝히지 않았습니다.
+no_position_set_desc	57621f962044	기계	claude-opus	복지 정책과 정부가 복지에 얼마나 지출해야 하는지에 대한 공식 입장이 없으며, 그 액수는 대체로 통치자의 결정에 맡겨져 있습니다.
 populist_welfare	36895b701812	가져옴	dc20166	온정주의 정책
 populist_welfare_l	24ea9a8cfb57	가져옴	dc20166	온정주의 정책
 populist_welfare_desc	454a82b88270	가져옴	dc20166	온정주의인 특성을 가지고 있어 대중주의적 정책을 지지합니다.
@@ -56,20 +56,20 @@ NO_RAIL_YET	5cd8e9f2f3c9	가져옴	dc20166	철도 건설법을 모르므로 철�
 CAN_NOT_BUILD_FACTORY	a4a35005d971	가져옴	dc20166	공장을 건설할 수 없습니다.\n
 CAN_BUILD_FACTORY	6ba8c1411eee	가져옴	dc20166	공장을 건설할 수 있습니다.\n
 no_safety	a88568088b03	가져옴	dc20166	안전규제 없음
-no_safety_desc	936dcc3f88a6	가져옴	dc20166	안전 규제는 없습니다.
+no_safety_desc	936dcc3f88a6	기계	claude-opus	고용주는 안전은 신경 쓰지 않고 이윤만 생각하면 되기 때문에, 작업장에서 사망하거나 중상을 입는 일이 드물지 않습니다. 정부에는 작업장 안전을 다루는 법률이 전혀 없으며, 노동자가 사고를 이유로 고용주를 고소해 이기는 일은 거의 없습니다.
 trinket_safety	32970452555d	가져옴	dc20166	최소한의 안전규제
-trinket_safety_desc	0a5c9e9f7465	가져옴	dc20166	치명적인 위험이 있는 작업에만 안전 규제가 존재합니다.
+trinket_safety_desc	0a5c9e9f7465	기계	claude-opus	공장은 적절한 환기 시설을 갖추고 작업 공간을 정기적으로 청소해야 합니다. 노동자는 사고가 나면 고용주를 고소할 수 있지만 보상을 받아 내는 경우는 드뭅니다. 받더라도 대개 액수가 미미합니다. 안전 규정은 공장에만 적용됩니다.
 low_safety	78eaea3c0198	가져옴	dc20166	낮은 안전규제
-low_safety_desc	ff61b8f40035	가져옴	dc20166	위험한 작업에만 안전 규제가 존재합니다.
+low_safety_desc	ff61b8f40035	기계	claude-opus	안전 규정이 농업, 토목 건설, 광업 부문으로 확대됩니다. 광산에서는 안전등 사용이 의무화됩니다. 고용주를 고소한 피고용인이 상당한 보상을 받아 내기는 여전히 어렵지만, 정부가 피해 가족을 지원합니다. 다만 그 액수는 겨우 입에 풀칠할 정도에 불과합니다.
 acceptable_safety	e95112792e86	가져옴	dc20166	적당한 안전규제
-acceptable_safety_desc	8074bc64a99b	가져옴	dc20166	모든 육체 노동에 대한 안전 규칙이 정해져 있습니다.
+acceptable_safety_desc	8074bc64a99b	기계	claude-opus	안전 규정이 우리나라의 모든 작업장으로 확대됩니다. 정부 기관은 농약에 독성과 잠재적 건강 영향을 표시하고, 광부와 건설 노동자는 보호 장비를 착용해야 하며, 노동자가 열차 지붕에 올라타 조작하던 수동 브레이크는 폐지되었습니다. 피고용인의 권리가 보장되며, 고용주의 과실로 일어난 사고에 대해 보상을 받는 일이 흔해졌습니다. 피해자에 대한 정부 지원도 적정한 수준입니다.
 good_safety	9e050af42fb0	가져옴	dc20166	높은 안전규제
-good_safety_desc	a3f9e4b6bfe6	가져옴	dc20166	충분한 노동 안전 보건 체제가 갖추어져있습니다.
-no_work_hour_limit_desc	7ca426b0c0e0	가져옴	dc20166	1일당 근로 시간은 무제한입니다.
-fourteen_hours_desc	35cd52a9db37	가져옴	dc20166	1일당 근로 시간은 최대 14시간입니다.
-twelve_hours_desc	159da57de18f	가져옴	dc20166	1일당 근로 시간은 최대 12시간입니다.
-ten_hours_desc	92fe4c0f9f3e	가져옴	dc20166	1일당 근로 시간은 최대 10시간입니다.
-eight_hours_desc	fec330a3f170	가져옴	dc20166	1일당 근로 시간은 최대 8시간입니다.
+good_safety_desc	a3f9e4b6bfe6	기계	claude-opus	안전 규정이 우리나라의 모든 작업장으로 확대되며, 장기간의 고립으로 인한 잠재적인 심리 문제와 사소한 부상까지 포괄합니다. 고용주는 노동자에게 보호 장비와 안전 교육을 제공할 의무가 있습니다. 노동자들이 안전 수칙을 잊지 않도록 작업장 곳곳에 경고문과 주의 사항이 붙어 있습니다. 작업장에서 고용주의 과실에 대한 보상을 받기는 쉬우며, 정부는 피해자에게 넉넉한 금액을 지원합니다.
+no_work_hour_limit_desc	7ca426b0c0e0	기계	claude-opus	하루 노동 시간에 제한이 없습니다. 노동자에게는 사실상 아무런 권리가 없으며, 고용주는 노동자를 마음대로 부립니다. 일부 작업장의 환경은 노예제와 다를 바 없습니다.
+fourteen_hours_desc	35cd52a9db37	기계	claude-opus	노동 시간 법률은 노동량을 줄이는 것뿐 아니라, 노동자의 임금을 깎지 않으면서 매년 최소한의 휴일을 누릴 권리를 보장하고, 과도한 야간 노동을 제한하며, 휴가를 누릴 권리를 확립하는 것을 목표로 합니다. 임금이 오르고 노동 시간이 줄면 사람들은 여가와 소비에 쓸 시간이 늘어나 수요가 증가합니다. 하루 14시간 노동에서는 대부분의 노동자가 가족과 보낼 시간이 거의 없습니다.
+twelve_hours_desc	159da57de18f	기계	claude-opus	노동 시간 법률은 노동량을 줄이는 것뿐 아니라, 노동자의 임금을 깎지 않으면서 매년 최소한의 휴일을 누릴 권리를 보장하고, 과도한 야간 노동을 제한하며, 휴가를 누릴 권리를 확립하는 것을 목표로 합니다. 임금이 오르고 노동 시간이 줄면 사람들은 여가와 소비에 쓸 시간이 늘어나 수요가 증가합니다. 하루 12시간 노동에서는 노동자들이 가족과 함께할 시간을 갖기 시작했으며, 퇴근 후 선술집과 카바레의 단골손님이 되어 가고 있습니다.
+ten_hours_desc	92fe4c0f9f3e	기계	claude-opus	노동 시간 법률은 노동량을 줄이는 것뿐 아니라, 노동자의 임금을 깎지 않으면서 매년 최소한의 휴일을 누릴 권리를 보장하고, 과도한 야간 노동을 제한하며, 휴가를 누릴 권리를 확립하는 것을 목표로 합니다. 임금이 오르고 노동 시간이 줄면 사람들은 여가와 소비에 쓸 시간이 늘어나 수요가 증가합니다. 일하지 않는 주말이 흔해졌으며, 사무직 노동자에게는 연차 휴가 제도가 있습니다.
+eight_hours_desc	fec330a3f170	기계	claude-opus	노동 시간 법률은 업무량을 줄이는 것뿐만 아니라, 매년 최소한의 휴일을 보장하고, 과도한 야간 노동을 제한하며, 휴가를 누릴 권리를 확립하는 것을 목표로 합니다. 이 모든 것은 노동자의 임금 삭감 없이 이루어집니다. 임금이 오르고 노동 시간이 줄어들면서 사람들은 여가와 소비에 쓸 시간이 늘어나고, 이는 수요를 끌어올립니다. 하루 8시간 노동제 아래에서는 거의 모든 노동자가 주말 휴무와 연차 휴가를 누릴 권리를 가집니다. 여가 시간은 사상 최고 수준에 이르렀고 오락 산업은 호황을 맞고 있습니다. 저렴한 호텔과 값싼 철도 요금, 널리 퍼진 공휴일 덕분에 전국 곳곳에 휴양지가 생겨나고 있으며, 일요일의 세속 활동을 금지하던 수많은 종교적 금기도 사라져 가고 있습니다.
 work_hours	095cef152548	가져옴	dc20166	최대 근로시간
 movement_fourteen_hours	797c7b98bf41	가져옴	dc20166	노동시간 단축 운동
 movement_twelve_hours	797c7b98bf41	가져옴	dc20166	노동시간 단축 운동
@@ -120,8 +120,8 @@ SATELLITE_OF_NOCOLOR	46b296ff8b5f	가져옴	dc20166	종주국
 SUBSTATE_OF_NOCOLOR	546efe6c15c7	가져옴	dc20166	종주국
 HAVE_MORE_NATIONAL_PROVINCES_OCCUPIED_THAN	a1cb780d7260	가져옴	dc20166	 국민지역 점령 비율 ≥ 
 HAVE_LESS_NATIONAL_PROVINCES_OCCUPIED_THAN	9c890895b988	가져옴	dc20166	국민지역 점령 비율 < 
-NEED_POSITIVE_WARSCORE	99ba0c702c89	가져옴	dc20166	전쟁이 순조롭다고는 말하기 어렵습니다.
-WARGOAL_LACK_JINGO	be053c68b678	가져옴	dc20166	주전주의에 대한 지지를 $REQUIRED$ 필요로 하고 있습니다만 현재 상태로서는 $VALUE$ 밖에 없습니다 
+NEED_POSITIVE_WARSCORE	99ba0c702c89	기계	claude-opus	전쟁이 충분히 유리하게 진행되고 있지 않습니다. §R전쟁 주도국이 아닌 전쟁에서는 기여도가 개별적으로 계산됩니다. 전체 전쟁 점수가 양수이더라도, 전쟁 목표를 추가할 수 있는지는 이 전쟁에서의 개별 전쟁 점수, 즉 개별 기여도에 따라 결정됩니다.§W
+WARGOAL_LACK_JINGO	be053c68b678	기계	claude-opus	우리는 국내에서 팽창주의에 대한 지지가 $REQUIRED$ 필요하지만, 현재 $VALUE$밖에 되지 않습니다. 팽창주의는 통치자 또는 여당의 전쟁 확대 의지를 나타냅니다. 팽창주의가 높을수록 필요한 주체들이 전쟁을 확대할 의지와 지지를 갖출 가능성이 커집니다.
 enforce_conference_decision	a26bc5d85074	가져옴	dc20166	회담 집행
 enforce_conference_decision_desc	125de8a4cce6	가져옴	dc20166	상대국에게 강대국의 결정에 따르도록 요구합니다.
 enforce_conference_decision_short	5641f2b87edb	가져옴	dc20166	강대국의 결정에 따릅니다.
@@ -187,16 +187,16 @@ clay_and_douglas_draft_enacted	189e4a7fb04a	가져옴	dc20166	클레이와 더�
 wilmot_proviso_providing	8a41988e2e59	가져옴	dc20166	윌못 조항 서명
 timber	b3b5a34500ef	가져옴	dc20166	목재
 timber_RGO_SIZE	63b7453433b8	가져옴	dc20166	적재장 규모
-aeroplane_factory_desc	3c720657362f	가져옴	dc20166	기계 부품, 전기 부품과 고무가 항공기를 제조하기 위해서 필요합니다.
-barrel_factory_desc	76a5ac4fe760	가져옴	dc20166	전차는 차대에 대포를 탑재한 것에 지나지 않았습니다. 그러므로, 전차의 제조에는 자동차와 대포가 필요합니다. Therefore, automobiles and artillery are required to produce tanks.
-automobile_factory_desc	8e7cd945c4b8	가져옴	dc20166	기계 부품, 전기 부품과 고무가 자동차를 제조하기 위해서 필요합니다.
+aeroplane_factory_desc	3c720657362f	기계	claude-opus	이 시대의 항공기 대부분은 목재로 제작되며, 부재를 연결하는 데 금속 소켓을 사용하고 보강재로는 피아노 줄이나 강철 연선 케이블을 사용합니다. 목재 구조에는 보통 여러 종류의 목재가 사용되었으며, 각 목재의 기계적 특성에 따라 신중하게 골라 썼습니다. 기체는 대개 고무 처리한 면직물이나 니스를 칠한 비단 등 다양한 직물로 덮였습니다. 항공기 동력용으로 처음 널리 사용된 엔진은 앙투아네트 수랭식 V8 엔진으로, 실제로 생산된 최초의 V형 8기통 내연 기관으로 여겨집니다.
+barrel_factory_desc	76a5ac4fe760	기계	claude-opus	전차는 군대에 기동성 있는 방호력과 화력을 제공한다는 오래된 개념을 20세기에 실현한 것으로, 전장을 지배하던 참호와 철조망, 기관총을 돌파해야 한다는 필요에서 탄생했습니다. 내연 기관, 장갑판, 무한궤도는 현대 전차의 발명으로 이어진 핵심 혁신이었습니다. 초기에 사용된 설계 중 하나는 무게 중심이 낮고 궤도가 긴 마름모꼴 차량으로, 험한 지형을 돌파하고 참호를 건널 수 있었으며 주무장은 차체 측면의 돌출 포탑에 탑재되었습니다.
+automobile_factory_desc	8e7cd945c4b8	기계	claude-opus	"""말 없는 마차""로 알려진 초기 자동차는 250rpm에서 2/3마력(0.50kW)을 내는 2행정 또는 4행정 내연 기관을 갖춘 단순한 차량이었습니다. 개방형 크랭크케이스와 푸시로드로 작동하는 배기용 포핏 밸브, 단기통 엔진의 출력을 안정시키는 커다란 수평 플라이휠, 출력과 엔진 속도를 조절하는 슬리브 밸브식 증발 기화기를 갖추고 있었습니다. 자동차는 작은 작업장에서 생산되었지만 빠르게 발전했고, 단순한 개방형 금속 프레임은 곧 유리창이 달린 차체로 바뀌었습니다."
 telephone_factory_desc	d7bec74366a6	가져옴	dc20166	전화는 통신기술의 큰 발전의 상징입니다.유리와 전기 부품이 이 공장에 필요합니다.
 electric_gear_factory_desc	c584e4ecc8a1	가져옴	dc20166	고무, 석탄과 철을 사용하여 전기 부품은 제조됩니다.전기 부품은 여러가지 물건 특히 자동차와 항공기의 제조에 필요합니다.
 machine_parts_factory_desc	86eb47599470	가져옴	dc20166	기계 부품은 모든 산업설비에 있어서 매우 중요한 부품입니다.강철과 석탄등이 제조에 필요합니다.
 fuel_refinery	13df627cec70	가져옴	dc20166	정제소
 fuel_refinery_desc	d7b7851347ab	가져옴	dc20166	제유소는 석유를 자동차용의 연료에 정제 합니다.
 radio_factory_desc	9a2209cedeb0	가져옴	dc20166	라디오는 20 세기에 있어 최초로 대량생산 된 소비재의 하나입니다.유리와 전기 부품이 라디오를 제조하기 위해서 필요합니다.
-synthetic_oil_factory	a696ec296337	가져옴	dc20166	석유화학 공장
+synthetic_oil_factory	a696ec296337	기계	claude-opus	석탄 액화 공장
 synthetic_oil_factory_desc	c526fe67f43f	가져옴	dc20166	합성석유 공장은 석탄으로부터 석유를 생산합니다.석유의 입수가 곤란한 나라에 있어서는 필요한 시설입니다.
 steamer_shipyard_desc	ae2fbf5437c6	가져옴	dc20166	기선은 풍향을 신경쓰지 않고 항행할 수 있고 게다가 대형으로 튼튼한 배를 건조할 수 있는 등, 범선에 비해 크게 진보하고 있습니다.강철과 석탄이 기선의 건조에 필요합니다.
 clipper_shipyard_desc	d130c85f7b4c	가져옴	dc20166	범선은 돛과 바람을 사용해서 운행되는 단순한 상용 선박입니다.직물과 목재가 범선 조선소에서는 필요합니다.
@@ -214,17 +214,17 @@ explosives_factory_desc	1b5d70c6c597	가져옴	dc20166	비료와 탄약을 소�
 ammunition_factory_desc	0679ff372939	가져옴	dc20166	이 공장에서는 다양한 탄약이 제조되고 있습니다.제조에 필요한 것은 철, 석탄과 유황입니다.
 canned_food_factory_desc	521172eee3aa	가져옴	dc20166	통조림의 제조에는 철과 쇠고기가 필요합니다. 통조림은 주로 근거지에서 떨어져 장기간 활동하는 군대의 휴대 식량으로 이용됩니다.
 dye_factory	dc90ef621fd5	가져옴	dc20166	염료 공장
-dye_factory_desc	e71bfefd6416	가져옴	dc20166	염료는 농장에서만 얻게 되는 것은 아니고 석탄으로부터 화학 합성해 생산할 수도 있습니다.
+dye_factory_desc	e71bfefd6416	기계	claude-opus	천연염료는 소량만 존재하고 추출 효율도 낮은 경우가 많아 대체로 값이 비쌉니다. 콜타르의 가장 단순한 화학 성분 중 하나인 아닐린이라는 화합물로 실험하던 한 발명가는 알코올로 보라색 색소를 추출할 수 있다는 사실을 발견했습니다. 이 색소는 비단을 쉽게 물들였으며, 당시 사용되던 어떤 보라색 염료보다도 햇빛에 훨씬 안정적이었습니다. 합성 염료 공장에서는 염료를 혼합하여 반응기에서 합성한 뒤, 불순물을 걸러내고 건조시켜 배합합니다. 이 과정에서 반응을 일으키기 위해 다양한 첨가제, 용매, 화합물이 사용됩니다.
 liquor	7e98f05e2815	가져옴	dc20166	증류주
 liquor_distillery	aa2102440cfc	가져옴	dc20166	증류소
-winery_desc	b3f59f88daa1	가져옴	dc20166	양조주은 부유층에 있어서 주된 지위의 상징중의 하나입니다. 양조소는 양조주을 제조하기 위해서 과일을 소비합니다.
+winery_desc	b3f59f88daa1	기계	claude-opus	"포도주 양조 과정에는 천연 효모를 쓰거나 쓰지 않은 과일의 발효와 배합이 포함됩니다. 그 후 말로락트 발효가 일어나는데, 이는 ""상큼한 풋사과"" 맛의 사과산을 ""부드럽고 크리미한"" 젖산으로 바꾸어 포도주의 맛을 부드럽게 하는 세균 작용입니다. 포도주는 때때로 오크통으로 옮겨져 몇 주에서 몇 달간 숙성됩니다. 병에 담기 전에 포도주를 가라앉히거나 정제하고 맛을 조정해야 합니다. 이 과정에서 폐수, 포도 찌꺼기, 앙금이 발생하며, 이를 수거하여 처리하고 폐기하거나 유용하게 활용해야 합니다."
 lumber_mill	e890e0b35859	가져옴	dc20166	제재소
-lumber_mill_desc	da1264e5caac	가져옴	dc20166	제재소에서는 재목이 목재로 가공됩니다.가공된 목재는 건물, 종이, 범선이나 가구등을 만들 때에 사용됩니다.
+lumber_mill_desc	da1264e5caac	기계	claude-opus	제재소에서는 원형 톱과 띠톱 같은 장비로 통나무를 판재로 자릅니다. 이를 제재라고 합니다. 제재의 첫 단계는 대강 켜기를 뜻하는 분할이라는 과정입니다. 두 번째 단계는 재제재라고 하며, 대패질과 추가 가공처럼 더 정확하고 정밀한 절단과 마감을 말합니다. 19세기에 증기 동력이 도입되면서 제재소에는 수많은 새로운 가능성이 열렸습니다. 증기 동력 제재소는 훨씬 더 기계화되었고, 제재소에서 나온 자투리 목재는 보일러를 때는 손쉬운 연료가 되었습니다.
 fabric_factory	4f874755783d	가져옴	dc20166	직물공장
-fabric_factory_desc	cfd39f2a5248	가져옴	dc20166	무명은 이 공장에서 직물로 가공됩니다. 직물은 특히 범선의 돛이나 의류를 생산할 때에 사용되는 잘짜여진 천입니다.
-cement_factory_desc	f922c162fb1b	가져옴	dc20166	시멘트는 요새나 다리등의 견고한 건조물을 건설할 때에 사용되는 건축 자재입니다. 시멘트의 생산에는 석탄이 필요합니다.
-glass_factory_desc	f2542ebc67ab	가져옴	dc20166	이 공장은 유리를 제조하기 위해서 석탄이 필요합니다. 유리는 주로 거울이나 유리창의 용도로 사용됩니다.
-fertilizer_factory_desc	f737f4b8eecf	가져옴	dc20166	이 공장에서는 유황을 사용해 비료를 생산하고 있습니다. 비료는 농장의 생산성을 향상시키기 위해서 사용됩니다.
+fabric_factory_desc	cfd39f2a5248	기계	claude-opus	직물은 방직 공장에서 촘촘하게 짜낸 섬유로, 특히 선박의 돛과 의복을 만드는 데 쓰입니다. 카트라이트 직기, 뮬 방적기, 볼턴 & 와트 증기 기관이 등장하면서 기계화된 섬유 산업을 세울 기반이 갖추어졌습니다. 이후로는 새로운 발명이 없었지만, 공장주들이 비용을 줄이고 품질을 높이고자 노력하면서 기술은 꾸준히 개선되었습니다. 교통 기반 시설의 발전으로 원자재 수입과 완성된 직물의 수출이 쉬워져 비용은 줄고 이윤은 늘어났습니다.
+cement_factory_desc	f922c162fb1b	기계	claude-opus	1824년, 벽돌공 출신 건축업자인 영국인 조지프 애스프딘은 포틀랜드 시멘트를 만드는 화학 공정으로 특허를 받았으며, 이는 건설업에서 중요한 진보였습니다. 이 공정은 점토와 석회석의 혼합물을 약 1,400°C(2,552°F)로 소결한 뒤 고운 가루로 분쇄하는 것으로, 이 가루를 물, 모래, 자갈과 섞으면 콘크리트가 됩니다. 콘크리트는 공장, 요새, 조선소, 건물, 하수도, 터널을 짓는 데 사용됩니다. 콘크리트의 사용은 민간 및 군사 건설 분야에서 빠르게 확산되었습니다.
+glass_factory_desc	f2542ebc67ab	기계	claude-opus	19세기 초 유럽에서 원통법이라는 새로운 유리 제조법이 개발되었습니다. 1832년, 챈스 형제는 이 공정을 사용하여 판유리를 만들었습니다. 이 발전 덕분에 더 큰 유리판을 끊김 없이 만들 수 있게 되었고, 실내 공간 설계와 건물의 창 배치가 훨씬 자유로워졌습니다. 또 다른 유리 제조법은 병과 기타 용기를 만드는 유리 불기입니다. 유리는 병, 창문, 그릇, 꽃병, 램프, 단지, 진공관, 전구 등 다양한 용도로 사용됩니다.
+fertilizer_factory_desc	f737f4b8eecf	기계	claude-opus	이 공장에서는 구아노, 황, 골분으로 비료를 만듭니다. 비료를 만드는 가장 일반적인 방법은 비르셀란-에위데 공정입니다. 이 공정은 대기 중의 질소(N2)를 질산(HNO3)으로 고정하는 데 사용되었으며, 흔히 질소 고정이라고 불리는 여러 화학 공정 중 하나입니다. 이렇게 얻은 질산은 비료의 질산염(NO3-) 공급원으로 쓰였습니다. 이러한 비료는 농장의 생산성을 높이는 데 사용되거나, 그 화학 성분을 더 정제하여 폭약을 만드는 데 쓰입니다.
 MODIFIER_CB_GENERATION_SPEED_MODIFIER	5c89ff31442c	가져옴	dc20166	전쟁 정당화 속도
 MODIFIER_MOBILIZATION_IMPACT	6159d3307be1	가져옴	dc20166	동원 영향
 GREAT_WARS_ENABLED_DESC	5bd0394e3849	가져옴	dc20166	세계대전이 활성화됐습니다.
@@ -239,10 +239,10 @@ INFLUENCE_CHANGE	03b2f2a0f87f	가져옴	dc20166	 §Y$ACTIVE$§W이(가) §Y$PASS
 THE_CAPITAL_IS_NOT	abb513d33dc8	가져옴	dc20166	 수도 아님
 ENDGAME_DESC	24a6dfaeacd1	가져옴	dc20166	현대 세계에 들어온지 100년이라는 시간이 흘렀습니다. 세계는 가파르게 바뀌었습니다. 우리나라는 어땠나요?
 DIPLOMACY_FILTER_NORTH_AMERICA	247ce5d5d915	가져옴	dc20166	북아메리카
-DIPLOMACY_FILTER_OCEANIA	593a0434fda5	가져옴	dc20166	오세아니아
-DIPLOMACY_FILTER_OCEANIA_TOOLTIP	e568d967e686	가져옴	dc20166	§Y오세아니아§W의 국가들만 표시합니다.
+DIPLOMACY_FILTER_OCEANIA	593a0434fda5	기계	claude-opus	근동
+DIPLOMACY_FILTER_OCEANIA_TOOLTIP	e568d967e686	검수	claude-opus	§Y근동§W의 국가들만 표시합니다.
 north_america	247ce5d5d915	가져옴	dc20166	북아메리카
-oceania	593a0434fda5	가져옴	dc20166	오세아니아
+oceania	593a0434fda5	기계	claude-opus	근동
 siberian	dc01f2bf95e9	가져옴	dc20166	시베리아
 tanzimat_reforms_enacted	ac9a70b87357	가져옴	dc20166	탄지마트 개혁 제정
 indo_iranian	303785e4c78c	가져옴	dc20166	인도-이란
@@ -303,7 +303,7 @@ islamic_fundamentalists_name	61373ed787c2	가져옴	dc20166	이슬람 근본주�
 islamic_fundamentalists_desc	4c2fc014c8dd	가져옴	dc20166	"이슬람 근본주의자들은 이슬람교가 쿠란, 하디스, 순나에 근거하고 있으며 ""전통, 논평, 인기 있는 종교 관습들, (종교, 성인의 숭배), 탈선, 미신을 비판한다""고 믿습니다. 그들은 초심으로 돌아가 외국의 퇴폐를 떨쳐버리고 정부를 전복해 근본주의 국가를 건설하는 것을 목표로 합니다."
 islamic_fundamentalists_army	61373ed787c2	가져옴	dc20166	이슬람 근본주의자
 theocracy	ab1a1f939bde	가져옴	dc20166	신정제
-artillery_production_desc	98732fe36b11	가져옴	dc20166	19세기의 산업 혁명은 사실상 인간의 모든 노력에 영향을 미쳤고, 중화기의 생산도 예외는 아니었습니다. 이전에 대포를 주조했던 긴 과정은 이제 없습니다.
+artillery_production_desc	98732fe36b11	기계	claude-opus	19세기 산업 혁명은 사실상 인간 활동의 모든 분야에 영향을 미쳤으며, 대포 생산도 예외는 아니었습니다. 이전에는 청동 대포를 주조하는 데 오랜 시간이 걸렸지만, 알프레트 크루프나 하이럼 맥심 같은 업계 거물들의 손을 거치며 대포 생산은 산업화된 정밀 과학이 되었습니다.
 serfdom_not_abolished	41d3c7711f3a	가져옴	dc20166	농노제 합법
 communist_gov	f03783ad0cdb	가져옴	dc20166	프롤레타리아독재제
 absolute_monarchy_gov	522e02324885	가져옴	dc20166	전제군주제
@@ -322,7 +322,7 @@ nv_autocracy	86ca6a5320c6	가져옴	dc20166	전제정치
 nv_tradition	94cd71c046fa	가져옴	dc20166	전통
 nv_productivity	e140460ced64	가져옴	dc20166	생산성
 french_claimed_the_rhine	9e3887d28a2a	가져옴	dc20166	프랑스의 자연국경론
-CANAL_5	d4183ed8d14b	가져옴	dc20166	니카과라 운하
+CANAL_5	d4183ed8d14b	기계	claude-opus	다르다넬스 해협
 CANAL_4	3fab5e90ed2b	가져옴	dc20166	보스포러스 해협
 MODIFIER_LAND_ATTACK	76e1b519a0d4	가져옴	dc20166	육군 부대 공격력
 MODIFIER_NAVAL_ATTACK	5a899b138963	가져옴	dc20166	해군 부대 공격력
@@ -339,7 +339,7 @@ BUDGET_TAX_RICH	53e0af46e0e7	가져옴	dc20166	세금(상류층)
 BUDGET_TAX_MIDDLE	f84efd630db9	가져옴	dc20166	세금(중류층)
 BUDGET_TAX_POOR	df91eecc0ec6	가져옴	dc20166	세금(하류층)
 NATIONAL_BANK	ed3af5768828	가져옴	dc20166	국립 은행
-immigration_focus_desc	96358e589f9a	가져옴	dc20166	이민자들이 이주를 선택할 가능성을 §Y$VAL$§W% 상승시킵니다.
+immigration_focus_desc	96358e589f9a	기계	claude-opus	이주민이 이 주를 선택할 가능성이 §Y$VAL$§W% 증가합니다. 이 집중은 이민자가 이 주에 정착할 가능성을 높이지만, 이민자가 우리나라를 선택할 가능성을 높이지는 않습니다.
 emigration_focus	8ff33604b1ba	가져옴	dc20166	출국이민 장려
 emigration_focus_desc	975c113d8d49	가져옴	dc20166	주민들이 해당 주를 떠날 확률이 §Y$VAL$§W% 증가합니다.
 not_AI	c7f6864726a8	가져옴	dc20166	인공지능 아님
@@ -348,27 +348,27 @@ land_reform	1f438b50be56	가져옴	dc20166	토지개혁
 land_reform_l	1f438b50be56	가져옴	dc20166	토지개혁
 no_land_reform	9eb062786cb7	가져옴	dc20166	토지개혁 없음
 yes_land_reform	1f438b50be56	가져옴	dc20166	토지개혁
-no_land_reform_desc	934b3ca246ec	가져옴	dc20166	토지개혁을 실시하지 않았습니다.
+no_land_reform_desc	934b3ca246ec	기계	claude-opus	토지는 전통적인 엘리트들이 세습적으로 소유하며, 옛날처럼 그들이 원하는 대로 사용합니다.
 yes_land_reform_desc	b08a419c8fed	가져옴	dc20166	토지권의 재분배가 농사와 채굴의 효율을 높입니다.
 admin_reform	20c2d66d1441	가져옴	dc20166	행정개혁
 admin_reform_l	20c2d66d1441	가져옴	dc20166	행정개혁
 no_admin_reform	3e0648167d8e	가져옴	dc20166	행정개혁 없음
 yes_admin_reform	20c2d66d1441	가져옴	dc20166	행정개혁
-no_admin_reform_desc	2d506c49c028	가져옴	dc20166	행정개혁 없음
+no_admin_reform_desc	2d506c49c028	기계	claude-opus	행정 개혁이 없습니다. 국가 관료제는 존재한다 하더라도 옛날 방식 그대로 운영됩니다.
 yes_admin_reform_desc	7393fdf0ae0e	가져옴	dc20166	정부가 이제 현대적이고 효율적입니다.
 finance_reform	c1d7443c60e7	가져옴	dc20166	금융개혁
 finance_reform_l	c1d7443c60e7	가져옴	dc20166	금융개혁
 no_finance_reform	dd4be51bbcad	가져옴	dc20166	금융개혁 없음
 yes_finance_reform	7fd14fd392fa	가져옴	dc20166	금융개혁 시행
 finance_reform_two	f6f6b77e8119	가져옴	dc20166	국제차관
-no_finance_reform_desc	5320d8b02cf7	가져옴	dc20166	금융개혁 없음
-yes_finance_reform_desc	24bd591de2c8	가져옴	dc20166	금융개혁
+no_finance_reform_desc	5320d8b02cf7	기계	claude-opus	우리의 금융 기관과 경제는 옛날 방식 그대로 운영되고 있습니다.
+yes_finance_reform_desc	24bd591de2c8	기계	claude-opus	우리는 금융 기관의 근대화를 시작했습니다.
 finance_reform_two_desc	ef523249bebc	가져옴	dc20166	다른 국가에게서 차관을 빌릴 수 있습니다.
 education_reform	8f30a2391659	가져옴	dc20166	교육개혁
 education_reform_l	8f30a2391659	가져옴	dc20166	교육개혁
 no_education_reform	1c12cd873591	가져옴	dc20166	교육개혁 없음
 yes_education_reform	e97bcd87a602	가져옴	dc20166	교육개혁 시행
-no_education_reform_desc	5f59b87c3d33	가져옴	dc20166	교육개혁 없음
+no_education_reform_desc	5f59b87c3d33	기계	claude-opus	우리나라에는 학교가 없으며 교육은 대체로 체계가 잡혀 있지 않습니다.
 yes_education_reform_desc	8e98c20f3e25	가져옴	dc20166	기초적인 교육제도를 갖춥니다.
 transport_improv	88d730cd8acb	가져옴	dc20166	운송체계
 transport_improv_l	88d730cd8acb	가져옴	dc20166	운송체계
@@ -391,7 +391,7 @@ foreign_officers_l	732d015fc2da	가져옴	dc20166	장교 훈련
 no_foreign_officers	3813107e9c01	가져옴	dc20166	토착민 장교 훈련
 yes_foreign_officers	13341552f1e7	가져옴	dc20166	외국인 장교 훈련
 no_foreign_officers_desc	925277b7ceb3	가져옴	dc20166	토착민 장교가 병력을 지휘합니다.
-yes_foreign_officers_desc	1e3f7e2ede47	가져옴	dc20166	아군은 이제 세계 최고입니다.
+yes_foreign_officers_desc	1e3f7e2ede47	기계	claude-opus	이제 우리 군대는 외국인 장교들에게 훈련과 지원을 받고, 때로는 그들의 지휘를 받습니다.
 army_schools	2e5fdcf79cce	가져옴	dc20166	육군 훈련
 army_schools_l	2e5fdcf79cce	가져옴	dc20166	육군 훈련
 no_army_schools	270ff968765e	가져옴	dc20166	실전
@@ -403,7 +403,7 @@ naval_schools_l	a026b0f7f25a	가져옴	dc20166	해군 훈련
 no_naval_schools	270ff968765e	가져옴	dc20166	실전
 yes_naval_schools	b1ee1e1d7b46	가져옴	dc20166	해군사관학교
 no_naval_schools_desc	5fd4b0d08d99	가져옴	dc20166	실전이 곧 훈련입니다.
-yes_naval_schools_desc	d0b6a0a1152b	가져옴	dc20166	이론을 먼저 가르칩니다.
+yes_naval_schools_desc	d0b6a0a1152b	기계	claude-opus	우리 해군 장교들은 특별 해군 사관학교에서 훈련받으며, 외국인들에게서 해전술을 배웁니다.
 foreign_navies	4158d639302e	가져옴	dc20166	외국 함대
 foreign_navies_l	4158d639302e	가져옴	dc20166	외국 함대
 no_foreign_navies	fd1c3cef4a45	가져옴	dc20166	토착식 전함
@@ -442,12 +442,12 @@ no_writing_language	ca8224ae3e15	가져옴	dc20166	표준 표기법 없음
 no_writing_language_desc	0e9e2b95e192	가져옴	dc20166	언어는 의사소통의 유일한 방법입니다. 그러나 우리나라엔 표준 표기법이 없습니다.
 writing_language	10da3638ec6c	가져옴	dc20166	표준 표기법
 writing_language_l	10da3638ec6c	가져옴	dc20166	표준 표기법
-writing_language_desc	60a6127e530a	가져옴	dc20166	우리는 정부 주도로 도처에서 사용되는 표준 표기법를 가지고 있습니다.
+writing_language_desc	60a6127e530a	기계	claude-opus	우리는 문자 체계와 공식 문어를 갖추고 있으며, 정부가 이를 두루 사용합니다. 문어 없이는 근대 국가를 이룰 수 없습니다.
 monetary_reform	140c6757ffba	가져옴	dc20166	화폐개혁
 monetary_reform_l	140c6757ffba	가져옴	dc20166	화폐개혁
 no_monetary_reform	03da81fc65a1	가져옴	dc20166	화폐개혁 없음
 no_monetary_reform_l	03da81fc65a1	가져옴	dc20166	화폐개혁 없음
-no_monetary_reform_desc	5e64f96e0047	가져옴	dc20166	통화제도를 개혁하지 않았습니다.
+no_monetary_reform_desc	5e64f96e0047	검수	claude-opus	각 지방마다 고유한 화폐를 사용합니다.
 yes_monetary_reform	cddb9bff1719	가져옴	dc20166	표준통화 지정
 yes_monetary_reform_l	cddb9bff1719	가져옴	dc20166	표준통화 지정
 yes_monetary_reform_desc	8e57c2e086d4	가져옴	dc20166	일부 화폐를 공식 통화로 채택합니다. 그러나 이를 중앙은행이 직접 발행하지는 않습니다.
@@ -518,7 +518,7 @@ MOR_1696	fab1a5239120	기계	claude-opus	서사하라
 anti__rationalism	627e7bc3670e	가져옴	dc20166	비이성주의
 time_saving_measures	5c915cb3c077	가져옴	dc20166	시간 절약
 time_saving_measures_desc	5c915cb3c077	가져옴	dc20166	시간단축방법
-FOCUS_OWNED_BY	f8a50df31501	가져옴	dc20166	우리나라의 코어가 있는 잠재적 분쟁 지역이 아니므로 국가중점을 설정할 수 없습니다.
+FOCUS_OWNED_BY	f8a50df31501	기계	claude-opus	자국 코어의 잠재적 분쟁 지점이 아닌 한, 다른 나라의 프로빈스에는 국가 중점을 둘 수 없습니다. 분쟁 지점의 긴장을 고조시키려면 혁명과 반혁명을 연구해야 합니다.
 secularized_desc	780769d7664e	가져옴	dc20166	종교는 국가와는 명확하기 분리되어 있습니다. 그러나 국가는 정톤적 종교의 가치관에 대해 경의를 가지고 있습니다.
 dismantle_declared	95a10ae1e5ef	가져옴	dc20166	해체 선언
 in_great_war	46405e058d5e	가져옴	dc20166	세계대전
@@ -531,7 +531,7 @@ leon_walras_desc	673e8ff2b27f	가져옴	dc20166	"레옹 발라는 프랑스의 �
 jean_jaures	05cb870f3a3d	가져옴	dc20166	장 조레스
 jean_jaures_desc	a6b188e706b6	가져옴	dc20166	장 조레스는 1885년에 국회의원에 선출되었습니다. 1889년 선거에서 패배한 그는 툴루즈 대학에 돌아왔습니다. 그는 정치적 견해에서 점점 급진적이 되었고, 칼 마르크스의 저서를 읽고 나서 사회주의를 지지하기 시작했습니다. 그는 혁명가가 아니었고 독립 사회주의자들을 지지했습니다. 그는 국회를 떠나 프랑스 혁명의 거대한 사회주의 역사를 완성했습니다. 그는 또한 1904년에 아리스티드 브리아드와 르네 비비아니와 함께 좌파 신문인 루마닛을 설립했다. 1904년에 설립된 자우레의 새 사회당은 20세기 초에 급속히 성장했지만 독일 군국주의에 대한 대응으로 분열되었습니다. 조레스는 국제 중재를 지지한 반면 다른 사람들은 3국 협상을 지지했습니다.
 johann_heinrich_von_thunen	4afe8e30ad7a	가져옴	dc20166	요한 하인리히 폰 튀넨
-johann_heinrich_von_thunen_desc	9efcc3f69c5d	가져옴	dc20166	요한 하인리히 폰 튀넨은 메클렌부르크 지역의 지주였습니다. 그는 첫 번째 논문 '고립된 나라'(1826년)에서 임대 이론과 연계해 공간경제학의 진지한 치료법을 내놓았습니다. 그의 두 번째 논문(1850년)은 수학적으로 정확한 분포의 한계생산성 이론의 정수를 발전시켜 당대의 유명인 중 한 사람이 되었습니다. 그는 죽을 무렵 노동의 한계 산물 즉, 자연스러운 임금을 위한 자신의 유명한 공식을 자신의 묘비에 새길 것을 요청했습니다.
+johann_heinrich_von_thunen_desc	9efcc3f69c5d	기계	claude-opus	요한 하인리히 폰 튀넨은 메클렌부르크 지역 출신의 북독일 지주였습니다. 괴팅겐에서 교육을 받았지만, 생애 대부분을 자신의 농촌 영지인 텔로를 경영하며 보냈습니다. 그는 저서 『고립국』의 제1권(1826)에서 지대 이론과 연결하여 공간 경제학을 처음으로 본격적으로 다루었습니다. 제2권(1850)에서는 분배에 관한 한계 생산력 이론의 핵심을 수학적으로 정밀하게 발전시켰으며, 이로써 당대 가장 중요한 초기 한계주의자 중 한 사람이 되었습니다. 죽음을 앞두고 그는 노동의 한계 생산물, 즉 자연 임금에 관한 자신의 유명한 공식을 묘비에 새겨 달라고 부탁했습니다.
 colorado_rebels_title	6b9f4fb98104	가져옴	dc20166	콜로라도
 colorado_rebels_name	63e26b7d62a7	가져옴	dc20166	콜로라도 반군
 colorado_rebels_desc	7c832d84f034	가져옴	dc20166	콜로라도는 블랑코 정부를 전복하고 권력을 장악하려 합니다.
@@ -583,7 +583,7 @@ culture_voting_only_desc	2a2d414219b7	가져옴	dc20166	수용 문화 주민들�
 movement_culture_voting_only	d3511894c0a3	가져옴	dc20166	문화적 권리 쟁취운동
 all_voting_pops	1149f030fc3f	가져옴	dc20166	모든 권리
 all_voting_pops_l	1149f030fc3f	가져옴	dc20166	모든 권리
-all_voting_pops_desc	59e8e60ba5d9	가져옴	dc20166	문화에 관계없이 투표권을 부여합니다.
+all_voting_pops_desc	59e8e60ba5d9	기계	claude-opus	문화와 관계없이 모든 합법적 이민자에게 투표권이 주어집니다. 시민권 취득이 쉬워집니다.
 movement_all_voting_pops	7cbfbc64fe2a	가져옴	dc20166	보편정치 권력연맹
 border_policy	5dfaac569b52	가져옴	dc20166	국경정책
 closed_borders	b7415d88e087	가져옴	dc20166	국경 폐쇄
@@ -592,7 +592,7 @@ closed_borders_desc	d3fbb920c0ff	가져옴	dc20166	출입국을 금지합니다.
 movement_closed_borders	8b485f0b6ed1	가져옴	dc20166	국가 보호 운동
 quota_immigration	f1c1b8987f43	가져옴	dc20166	이민 할당
 quota_immigration_l	f1c1b8987f43	가져옴	dc20166	이민 할당
-quota_immigration_desc	2e3bc78776e7	가져옴	dc20166	교육받은 이민자만을 할당량만큼 받아들입니다.
+quota_immigration_desc	2e3bc78776e7	기계	claude-opus	외국인은 식자율이 60% 이상이고, 최근 또는 현재 우리나라와 전쟁 중인 나라의 시민이 아니라면 우리나라로 이민할 수 있습니다. 해외 이주에는 제한이 없습니다.
 movement_quota_immigration	df7e58d8d5fd	가져옴	dc20166	이민 제한운동
 open_borders	4f66450da3c2	가져옴	dc20166	국경 개방
 open_borders_l	4f66450da3c2	가져옴	dc20166	국경 개방
@@ -642,14 +642,14 @@ colonial_transportation_desc	71e2a940d8c6	가져옴	dc20166	죄수들을 모국 
 movement_colonial_transportation	3d18296565b1	가져옴	dc20166	사형 폐지운동
 incarceration	02d09700f1cb	가져옴	dc20166	투옥
 incarceration_l	02d09700f1cb	가져옴	dc20166	투옥
-incarceration_desc	416a3a10b5b3	가져옴	dc20166	죄를 저지른 사람을 투옥합니다.
+incarceration_desc	416a3a10b5b3	기계	claude-opus	죄수들은 바람직하지 않은 자들을 사회에서 격리할 목적으로 투옥되지만, 대부분의 경우 고된 육체노동에 동원되지는 않습니다.\n§Y이 개혁은 중립적이며 효과가 없습니다.§W
 movement_incarceration	0d5faadb9128	가져옴	dc20166	식민지 유배 폐지운동
 rehabilitation	e25d2d9a3843	가져옴	dc20166	재활훈련
 rehabilitation_l	e25d2d9a3843	가져옴	dc20166	재활훈련
 rehabilitation_desc	52e1d0fd1652	가져옴	dc20166	범법자들이 다시는 범죄를 저지르지 않도록 사회복귀에 대비한 훈련을 시킵니다.
 movement_rehabilitation	9509aa62e8d6	가져옴	dc20166	죄수 복권운동
 EVTNAME34608	d2dcd1d08356	가져옴	dc20166	아동 노동법 가결
-EVTDESC34608	984d136fc75c	가져옴	dc20166	종교계와 사회 단체의 움직임으로 영국에 이어 프로이센에서도 1839년에 아동 노동법이 제정되었습니다.  이 법으로 아동 노동자의 연간 노동 시간은 엄격히 제한되었습니다.
+EVTDESC34608	984d136fc75c	기계	claude-opus	영국의 선례를 따라, $YEAR$년 프로이센은 일부 종교계 및 사회 인사들의 영향을 받아 한 해 동안 허용되는 아동 노동의 양을 엄격히 규제하는 법을 통과시켰습니다. 새 법률에 따라 프로이센 정부는 아동 노동을 제한하게 되며, 주요 내용은 다음과 같습니다. 9세 미만 아동의 공장 노동을 금지하고, 아동은 일하기 전에 최소 3년간 학교 교육을 받아야 하며, 16세 미만 아동은 하루 10시간을 넘겨 일할 수 없습니다. 그 밖의 조항으로는 의무 휴식 시간과 아동 야간 노동의 전면 금지가 포함되었습니다.
 EVTOPTA34608	ed3955b2cc79	가져옴	dc20166	불쌍한 아이들!
 EVTOPTB34608	1cf4f7c5edc0	가져옴	dc20166	정말로 필요없다. 법을 폐지해야 한다.
 EVTNAME3700	15d29cbb3d3c	가져옴	dc20166	굴뚝 청소부
@@ -699,9 +699,9 @@ native_rebels_title	67e2a5616e9c	가져옴	dc20166	반식민지
 native_rebels_name	a92de792107d	가져옴	dc20166	반식민지 반군
 native_rebels_desc	f5ef9ecacd1c	가져옴	dc20166	반식민지 반군들은 적법한 토착문화의 통치를 복원하려 합니다.
 native_rebels_army	a92de792107d	가져옴	dc20166	반식민지 반군
-liberal_rebels_desc	ce3a67f4dff5	가져옴	dc20166	자유주의자 모임인 자코뱅파 반군은 투표권 확대를 요구합니다. 전제군주제 하에서는 입헌군주제를 실현하려 하며, 이외의 통치체제에서는 민주주의를 실현하려 합니다.
+liberal_rebels_desc	ce3a67f4dff5	기계	claude-opus	전제 군주정에서 자유주의자들은 입헌 군주정을 수립하려 할 것입니다. 그렇지 않은 경우, 자유주의자들은 자유주의 이념을 바탕으로 정치 개혁에 중점을 둔 민주 정부를 세우려 할 것입니다.
 AGRESSION_WAR_CONQUEST_ANY_NAME	a4df1eaf23b5	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
-RANK_INDUSTRY_D	d917d887828e	가져옴	dc20166	산업력은 우리나라의 산업화 정도를 가늠할 수 있는 척도입니다. 국내의 공장 수와 공산품 총생산량을 합산해 계산합니다.
+RANK_INDUSTRY_D	d917d887828e	기계	claude-opus	산업 점수는 산업화 수준을 나타내는 척도입니다. 고용된 직공과 사무원의 수를 2500으로 나눈 값에 해외 투자액을 더해 산출합니다.
 take_puppet	bbb7647c4a4c	가져옴	dc20166	속국 강탈
 take_puppet_desc	d858c63cae92	가져옴	dc20166	주권 국가로부터 특정 §Y국가§W를 뺏어옵니다.
 take_puppet_short	ef75ccc4ca4d	가져옴	dc20166	$THIRD$ 강탈

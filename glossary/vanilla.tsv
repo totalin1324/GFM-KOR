@@ -3010,7 +3010,7 @@ Install communism	공산주의 체제를 세운다	바닐라		4	install_communis
 Install communist government	공산당 정부를 세운다	바닐라		2	CB_ALLOWED_INSTALL_COMMUNIST_GOV_TYPE po_install_communist_gov_type
 Installation Successful!	설치 성공!	바닐라		1	ME_INSTALL_SUCCESS
 Installation failed!	설치 실패!	바닐라		1	ME_INSTALL_FAIL
-Insurance Companies	투자 은행	바닐라		1	insurance_companies
+Insurance Companies	보험 회사	검수		1	insurance_companies
 Inta	인타	바닐라		1	PROV2688
 Integral Distillery Process	전반적인 증류 공정	바닐라		1	integral_distillery_process
 Integral Rail System	완전한 철도 시스템	바닐라		2	integral_rail_system
@@ -3680,7 +3680,7 @@ Loan Interest	대출 이자	바닐라		2	MODIFIER_LOAN_INTEREST LOAN_INTEREST_TE
 Loango	로안고	바닐라		1	PROV2624
 Loans Given	빌려준 차관	바닐라		1	BUDGET_LOANS_GIVEN
 Loans Taken	빌린 차관	바닐라		1	BUDGET_LOANS_TAKEN
-Local Consciousness	국지적 투쟁성	바닐라		1	MODIFIER_POP_CONSCIOUSNESS_MODIFIER
+Local Consciousness	지역 정치의식	검수		1	MODIFIER_POP_CONSCIOUSNESS_MODIFIER
 Local Economic Downturn	지방 경제의 추락	바닐라		1	local_economic_downturn
 Local Enemy	지역 적대 세력	바닐라		1	TRIGGER_LOCAL_ENEMY
 Local Manpower Modifier	국지적 인적 자원 수정	바닐라		1	LOCAL_MANPOWER
@@ -6781,7 +6781,7 @@ Unsound	부패한	바닐라		1	unsound
 Unyamwezi	니암웨지	바닐라		7	unyamwezi
 Upgrade factory\n	공장을 확장\n	바닐라		1	PRODUCTION_ALLOWED_TO_UPGRADE_TOOLTIP
 Upper Egypt	상 이집트	바닐라		1	EGY_1771
-Upper House	여당	바닐라		2	upper_house_composition
+Upper House	상원	검수		2	upper_house_composition
 Upper House rearranged	상원 재개편됨	바닐라		1	UPPERHOUSE_1
 Upper House rearranged.	상원 재개편됨.	바닐라		1	UPPERHOUSE_LOG
 Upper Okhotsk	상 오호츠크	바닐라		0	RUS_2618

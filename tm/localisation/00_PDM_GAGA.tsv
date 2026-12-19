@@ -573,7 +573,7 @@ import_substitution_industrialization_2_desc	79157a8be769	가져옴	dc20166	19�
 improved_synthetic_materials	6dda1c19900d	가져옴	dc20166	개선된 합성 재료
 improved_synthetic_materials_desc	9ffc63583c12	가져옴	dc20166	새로운 합성 재료의 발명 덕분에 우리는 이제 자원을 훨씬 더 효율적으로 사용할 수 있습니다.
 colonial_exploitation	b225bb2a29a9	가져옴	dc20166	식민지 착취
-colonial_exploitation_desc	d624c642d965	가져옴	dc20166	우리나라는 이 지역에서 가치가있는 물건을 모두 착취하고 있습니다.
+colonial_exploitation_desc	d624c642d965	기계	claude-opus	착취 식민주의는 적은 수의 식민자를 동반하며, 주로 본국으로 수출할 자원을 확보하는 데 중점을 둡니다. 이 범주에는 교역소뿐만 아니라, 식민자들이 정치 및 경제 행정의 상당 부분을 차지하되 노동력과 물자는 원주민의 자원에 의존하는 대규모 식민지도 포함됩니다.
 hide_extra_decisions_title	ce995c548385	가져옴	dc20166	추가 결정 숨기기
 hide_extra_decisions_desc	faf219f1b43a	가져옴	dc20166	어수선한 결정 탭은 상당히 짜증스럽습니다. 이 결정을 통해 다른 토글 방식의 결정들을 숨길 수 있습니다.
 show_extra_decisions_title	17b9190fd5f8	가져옴	dc20166	추가 결정 표시
@@ -1016,11 +1016,11 @@ nicolas_rashevsky_desc	ea5750ad59fb	가져옴	dc20166	니콜라스 라셰프스�
 anatol_rapoport	176440c58cd3	가져옴	dc20166	아나톨 라포포트
 anatol_rapoport_desc	42dafc6f4b23	가져옴	dc20166	아나톨 라포포트는 러시아 태생의 미국 수리 심리학자였습니다. 그는 일반 시스템 이론, 수리 생물학, 그리고 사회적 상호작용의 수학적 모델링과 전염의 확률적 모델에 기여했습니다. 라포포트는 수학, 심리학, 생물학, 게임 이론, 사회 네트워크 분석, 그리고 평화 및 갈등 연구 분야에서 활동하며 다재다능한 지성을 보여주었습니다. 예를 들어, 그는 사이버네틱 이론을 연구하며 기생과 공생의 모델링을 개척했습니다. 이는 그의 평생에 걸친 갈등과 협력에 관한 연구의 개념적 기초가 되었습니다.
 systems_theory	6dbeba89b1ce	가져옴	dc20166	시스템 이론
-systems_theory_desc	436fb49c00f6	가져옴	dc20166	시스템 이론은 모든 연구 분야의 모든 내포 단계에 있는 모든 유형의 시스템에 적용될 수 있는 원리를 규명하는 것을 목표로 하는 시스템 전반에 관한 학제간 연구입니다. 이 용어는 아직 잘 확립된 정밀한 의미를 가지고 있지는 않지만, 시스템 사고의 전문화로 간주되는 것이 타당합니다. 또는 광범위한 시스템 전반에 유용한 일반성을 강조하는 시스템 과학 및 시스템 공학의 목표 산출물(개별 분야의 특정 모델과 대조되는 것)로 볼 수도 있습니다.
+systems_theory_desc	436fb49c00f6	기계	claude-opus	시스템 이론은 시스템 전반에 대한 학제 간 연구로, 모든 연구 분야에서 모든 계층 수준의 모든 유형의 시스템에 적용할 수 있는 원리를 밝히는 것을 목표로 합니다. 이 용어는 아직 확립된 정확한 의미를 갖고 있지 않지만, 시스템 이론은 시스템적 사고의 한 전문 분야로 볼 수 있습니다
 mahatma_gandhi	6365cc21747b	가져옴	dc20166	마하트마 간디
 mahatma_gandhi_desc	5b5e5a60faca	가져옴	dc20166	모한다스 카람찬드 간디는 영국이 통치하던 인도에서 인도 독립 운동의 탁월한 지도자였습니다. 비폭력 시민 불복종을 고용하여 간디는 인도를 독립으로 이끌었고 전 세계의 민권 및 자유 운동에 영감을 주었습니다. 간디는 1930년 영국이 부과한 소금세에 도전하는 400km의 단디 소금 행진을 이끌었으며, 이후 1942년에는 영국에게 인도를 떠나라는 '인도 철수 운동'을 촉구한 것으로 유명합니다. 그는 수년 동안 남아프리카 공화국과 인도 모두에서 여러 차례 투옥되었습니다. 간디는 모든 상황에서 비폭력과 진실을 실천하려 노력했으며 다른 이들도 그렇게 하도록 옹호했습니다. 그는 자급자족하는 공동체에서 검소하게 살았으며 물레(charkha)로 직접 짠 실로 만든 전통적인 인도식 도티와 숄을 입었습니다. 그는 단순한 채식 음식을 먹었으며 자기 정화와 사회적 항의의 수단으로 장기 단식을 하기도 했습니다. 힌두 민족주의자인 나투람 고드세는 1948년 1월 30일 간디의 가슴에 근거리에서 세 발의 총탄을 발사하여 그를 암살했습니다.
 mackinder_and_the_heartland_theory	62c99ee8a8e5	가져옴	dc20166	매킨더와 심장지대 이론
-mackinder_and_the_heartland_theory_desc	213ebd61d7f4	가져옴	dc20166	매킨더의 심장지대 이론은 결속을 유지하기 위해 해안이나 대양 횡단 운송을 사용할 필요가 없는 심장지대(Heartland)에 거대한 제국이 탄생할 것이라고 가설을 세웠습니다. 매킨더 교리의 기본 개념은 지구의 지리를 두 구역으로 나누어 고려하는 것입니다. 즉 유라시아와 아프리카를 포함하는 세계 섬(또는 핵심부)과 미대륙, 호주, 일본, 영국 제도 및 오세아니아를 포함하는 주변부 '섬들'입니다. 매킨더의 지정학적 개념은 그가 다음과 같이 말했을 때 요약되었습니다. '중앙 및 동유럽을 지배하는 자가 심장지대를 장악한다. 심장지대를 지배하는 자가 세계 섬을 장악한다. 세계 섬을 지배하는 자가 세계를 장악한다.' 그의 교리는 세계 대전과 냉전 기간 동안 독일과 이후 러시아가 각각 '심장지대'를 향해 영토적 진전을 이루면서 영향력을 발휘했습니다.
+mackinder_and_the_heartland_theory_desc	213ebd61d7f4	기계	claude-opus	매킨더의 심장지대 이론은 해안 운송이나 대양 횡단 운송 없이도 결속을 유지할 수 있는 거대한 제국이 심장지대에서 탄생할 것이라고 가정했습니다. 매킨더 이론의 기본 개념은 지구의 지리를 두 부분으로 나누어 보는 것으로, 그중 하나는 유라시아와 아프리카로 이루어진 세계도(또는 핵심부)입니다
 appeasement	5644c254ff0c	가져옴	dc20166	융화 정책
 appeasement_desc	744ea09df1b8	가져옴	dc20166	정치적 문맥에서의 융화 정책은 갈등을 피하기 위해 적대 세력에게 정치적 또는 물질적 양보를 하는 외교 정책입니다. 이 용어는 가장 흔히 1937년에서 1939년 사이 나치 독일에 대한 영국 총리 네빌 체임벌린의 외교 정책에 적용됩니다. 독일과의 전쟁을 피하려는 그의 정책은 70년 동안 학계, 정치인, 외교관들 사이에서 격렬한 논쟁의 주제가 되었습니다. 역사학자들의 평가는 아돌프 히틀러의 독일이 너무 강해지도록 방치했다는 비난부터, 그에게 대안이 없었으며 영국의 최선의 이익을 위해 행동했다는 판단까지 다양합니다. 당시 이러한 양보들은 널리 긍정적으로 받아들여졌으며, 1938년 9월 30일 독일, 영국, 프랑스, 이탈리아 사이에 체결된 뮌헨 협정으로 체임벌린은 '우리 시대의 평화'를 확보했다고 선언했습니다.
 abraham_maslow	432d2d740c00	가져옴	dc20166	에이브러햄 매슬로
@@ -1118,7 +1118,7 @@ POP_DOMINANT_ISSUE_EFFECT	daa54eb7fde9	가져옴	dc20166	 주민의 §Y$PERCENTA
 INHERIT	f64b29e5663e	가져옴	dc20166	 §Y$WHO$§W(을)를 계승합니다.\n
 RELATION_CHANGE_SHORT	2a24f139d82e	가져옴	dc20166	 §Y$PASSIVE$§W(과)와의 관계가 $MUCH$ 바뀝니다.\n
 IDEOLOGY_ENABLED	a9b60df6debc	가져옴	dc20166	 §Y$NAME$§W(이)가 등장합니다.\n
-CHANGE_NATIONALVALUE	2cfa87cacf74	가져옴	dc20166	 기술학파이 §Y$NATIONALVALUE$§W(으)로 바뀝니다.\n
+CHANGE_NATIONALVALUE	2cfa87cacf74	기계	claude-opus	* 국가 가치가 §Y$NATIONALVALUE$§W(으)로 변경됩니다.\n
 ADD_ACCEPTED_CULTURE	c8fe6bd321c2	가져옴	dc20166	 §Y$CULTURE$§W(이)가 수용 문화가 됩니다.\n
 REMOVE_ACCEPTED_CULTURE	e7f563b789e0	가져옴	dc20166	 §Y$CULTURE$§W(이)가 수용 문화에서 빠집니다.\n
 CHANGE_RELIGION_EFFECT	51b3f8958174	가져옴	dc20166	 국교가 §Y$NAME$§W(으)로 바뀝니다.\n
@@ -1154,7 +1154,7 @@ RELATION_CHANGE	4245e6b4d734	가져옴	dc20166	 §Y$ACTIVE$§W-§Y$PASSIVE$§W �
 GOV_CHANGE	1dac48b4d458	가져옴	dc20166	 정부가 §Y$GOV$§W(으)로 바뀝니다.\n
 CHANGE_TAG	572f1302aa94	가져옴	dc20166	 §Y$NEW$§W(이)가 됩니다.\n
 SECEDE_PROVINCE	44d1a0ed6b86	가져옴	dc20166	 §Y$WHO$§W(이)가 §Y$WHERE$§W을(를) 잃습니다.\n
-MODIFIER_ISSUE_CHANGE_SPEED	22b296abdbed	가져옴	dc20166	정치적 자각
+MODIFIER_ISSUE_CHANGE_SPEED	22b296abdbed	기계	claude-opus	쟁점 변화 속도
 ADD_SUB_UNIT_EFFECT	132259a330ba	가져옴	dc20166	 §Y$WHERE$§W에서 $UNIT$(을)를 얻습니다.\n
 CHANGE_CONTROLLER_EFFECT	3b318d86d7a1	가져옴	dc20166	 §Y$WHO$§W(이)가 §Y$WHERE$§W에 통치권을 확립합니다.\n
 WAR_EFFECT	ad32d1a67c0e	가져옴	dc20166	 §Y$WHO$§W에 선전 포고를 합니다.\n

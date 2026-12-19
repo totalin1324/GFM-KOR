@@ -72,8 +72,8 @@ colony_to_be_annexed_desc	bfa429a8d324	가져옴	dc20166	옛 지배자는 전쟁
 permanent_occupation	5cfc07a7327e	가져옴	dc20166	패전국 점령
 permanent_occupation_desc	49ea7097e8fa	가져옴	dc20166	패전국에 대한 점령이 너무 길어져 국제적인 비난을 사고 있습니다.
 regency_government	3f8c3f587b7a	가져옴	dc20166	섭정
-regency_government_desc	81093dac3c17	가져옴	dc20166	질병, 해외여행 등 여러 가지 이유가 섭정를 유발할 수 있습니다. 우리나라는 혼란의 기로에 서 있습니다.
-reactionary_demands	b91028548d4f	가져옴	dc20166	반동주의자들이 반서방적 의제를 시행할 것을 강요하고 있습니다.
+regency_government_desc	81093dac3c17	기계	claude-opus	질병, 해외 순방, 요절, 퇴위 등 섭정이 시작되는 이유는 여러 가지입니다. 분명한 사실은 지금 우리나라가 섭정 체제에 놓여 있고, 섭정들은 제 역할을 잘 해내지 못하고 있으며, 나라가 혼란에 빠지기 직전이라는 것입니다.
+reactionary_demands	b91028548d4f	기계	claude-opus	반동주의 의제
 integrating_colony	501c0b753791	가져옴	dc20166	식민지 통합
 integrating_colony_desc	b5b48da66013	가져옴	dc20166	우리 식민제국의 거대한 식민지들을 완전히 통합하기 위해 노력하고 있습니다. 이것은 식민지로 향할 수 있는 우리의 모든 노력을 필요로 할 것입니다.
 non_interventionism_trade_policy	1d260bf0c97f	가져옴	dc20166	경제 경제 불간섭주의
@@ -111,7 +111,7 @@ using_foreign_shipyards	1ef54f1961d8	가져옴	dc20166	서양 조선소 사용
 using_foreign_weapons	f9849bab1e11	가져옴	dc20166	외국 무기 사용
 using_foreign_artillery	e8daa42ce7e0	가져옴	dc20166	외국 대포 사용
 sicilian_mafia	07d50ef1b38e	가져옴	dc20166	시칠리아 마피아
-desc_sicilian_mafia	d0466a8e3bf9	가져옴	dc20166	마피아나 코사 노스트라로도 알려진 시칠리아 마피아는 시칠리아에서 탄생해 남부 이탈리아 지역에서 활동하는 범죄 조직입니다. 그들은 주로 폭력 행위를 통해 이익을 얻으며 생산자의 이익과 노동자 고용에 심각한 영향을 미칩니다.
+desc_sicilian_mafia	d0466a8e3bf9	기계	claude-opus	시칠리아 마피아는 단순히 마피아 또는 코사 노스트라라고도 불리며, 시칠리아에서 탄생하여 남부 이탈리아인이 사는 주에서 활동하는 범죄 조직입니다. 이들은 주로 갈취로 수익을 올리며, 이는 생산자의 이윤과 신규 노동자 고용 능력에 큰 악영향을 미칩니다. 또한 정치 부패를 비롯한 여러 범죄 분야에도 손을 뻗고 있습니다. 잔혹한 수법 때문에 이들이 활동하는 곳에서는 악명이 높습니다.
 total_reform	b628946a95e0	가져옴	dc20166	포괄적인 기적
 total_reform_desc	327fdd5147ad	가져옴	dc20166	우리나라는 진정한 기적에 못지 않게 대대적인 개혁을 단행하고 있습니다
 slave_revolution	fa380ab458bc	가져옴	dc20166	노예 혁명
@@ -238,7 +238,7 @@ southern_manorialism	026bfec53dfb	가져옴	dc20166	남부의 장원제도
 southern_pride	046bc24af040	가져옴	dc20166	남부의 자존심
 desc_southern_pride	dff0b00f89ac	가져옴	dc20166	딕시들은 그들의 땅과 여성들의 아름다움을 자랑스러워하는 긍지 높은 사람들입니다.
 enclosures	7a308792271b	가져옴	dc20166	인클로저
-desc_enclosures	ad02496ac1ae	가져옴	dc20166	인클로저, 즉 울타리 두르기란 대농장을 만들기 위해 남의 소규모 토지들을 통합하는 법적 절차를 말합니다.
+desc_enclosures	ad02496ac1ae	기계	claude-opus	여러 소규모 토지를 울타리로 둘러싸 하나의 대규모 농장으로 만드는 법적 절차입니다. 울타리가 쳐진 토지는 소유주만 사용할 수 있게 되었고, 더 이상 공동체가 함께 쓰는 공유지가 아니게 되었습니다.
 desc_haussmanns_renovations	51b3b0d74c23	가져옴	dc20166	조르주외젠 오스만이 기획한 파리 개조에는 혼잡하고 건강에 해로운 중세풍 건물 철거, 도로 확장, 공원과 광장의 건설, 파리를 둘러싼 교외의 합병, 하수구 신설, 분수대와 수로의 건설이 포함되어 있었습니다.
 foreign_claims	65efa99c1e3c	가져옴	dc20166	다른 국가의 영유권 주장
 foreign_claims_desc	9bed6bbbc83d	가져옴	dc20166	다른 국가가 이 지역에 영유권을 주장하고 있습니다
@@ -272,13 +272,13 @@ thessalia_exchange	8efe90af3a64	가져옴	dc20166	테살리아 인구 교환
 southern_macedonia_exchange	74ab2b7ea9c1	가져옴	dc20166	남마케도니아 인구 교환
 eastern_macedonia_exchange	7bf28b90e10b	가져옴	dc20166	동마케도니아 인구 교환
 machine_politics	ae4c498bf711	가져옴	dc20166	정치기계
-desc_machine_politics	53933d40cfd7	가져옴	dc20166	정치기계는 본질적으로 정치에서 자신이 영향력을 행사해 소수의 편의를 도모하는 것입니다. 정치기계는 일반적으로 공직을 뇌물로 사용합니다.
+desc_machine_politics	53933d40cfd7	기계	claude-opus	정치 머신은 한 명의 보스나 소수의 독재적 집단이 이끄는 정당 조직으로, 도시나 카운티, 주의 정치적·행정적 통제권을 유지할 만큼의 표를 장악합니다. 본질적으로는 정치인이 자신의 영향력을 이용해 주로 소수 집단을 매수하는 것입니다. 이 체제에서는 공직 임명을 매수 수단으로 사용하는 일이 흔합니다.
 spoil_system	2871d0a0b26e	가져옴	dc20166	엽관제
-desc_spoil_system	8033aaf116b9	가져옴	dc20166	감시기관을 충분히 정비하지 않으면 개인의 재산과 영예를 위해 스스로 권력과 영향력을 행사하게 되고, 궁극적으로는 지역 주민들의 불만도가 상승합니다.
+desc_spoil_system	8033aaf116b9	기계	claude-opus	엽관제(후원제라고도 함)는 선거에서 승리한 정당이 승리를 위해 힘쓴 데 대한 보상이자 계속 당을 위해 일하도록 하는 동기로서 지지자, 친구, 친척에게 공직을 나누어 주는 관행입니다. 이는 정치 활동과 무관하게 일정한 능력 기준에 따라 관직을 수여하는 실적제와 반대되는 개념입니다.
 instigators	65181d198b90	가져옴	dc20166	정치 선동가
 desc_instigators	bd94b0c9239e	가져옴	dc20166	한 지역의 범죄단체들이 과도하게 확장된다면 선동자들은 미쳐날뛸 것입니다. 종국엔 확립된 질서에 악영향을 줄 정도로 많은 관심과 지원을 받을 것입니다.
 kleptocrats	fcf4801a524c	가져옴	dc20166	도둑 정치
-desc_kleptocrats	2d82f1f53379	가져옴	dc20166	도둑 정치는 공직자나 지배계급이 특히 심각하고 체계적인 문제를 안고 있는 정부에 적용되는 용어입니다. 외부 감시가 불가능하거나 존재하지 않는 나라에 제대로 된 통제 기관이 없는 것은 관료들이 도둑 정치인이 될 수 있음을 의미합니다.
+desc_kleptocrats	2d82f1f53379	기계	claude-opus	도둑 정치란 관리나 지배 계급(통틀어 도둑 정치가)이 부패를 이용해 개인의 부와 정치 권력을 늘리는 문제가 특히 심각하고 체계적인 정부를 가리키는 용어입니다. 일반적으로 이 체제에서는 국민 전체의 희생을 대가로 국가 자금이 횡령되며, 때로는 정직하게 봉사하는 척조차 하지 않습니다. 외부 감시가 불가능하거나 존재하지 않는 나라에서 충분한 통제 기관이 없다면 관료들이 도둑 정치가가 될 수 있습니다.
 international_zone_modifier	8c45a1ace8be	가져옴	dc20166	국제지구
 international_zone_modifier_desc	769dfe9681aa	가져옴	dc20166	우리나라는 국제 지구로, 무역과 상업의 중심지, 그리고 외국인들이 만날 수 있는 중립지역으로 선포되었습니다.
 international_zone	8c45a1ace8be	가져옴	dc20166	국제지구
@@ -299,7 +299,7 @@ preparations_for_war_desc	2097624ff48d	가져옴	dc20166	전쟁이 하루하루 
 congo_company	e54dfb2e873f	가져옴	dc20166	콩고 회사
 congo_company_desc	adf58427f685	가져옴	dc20166	콩고 회사는 콩고의 천연자원을 탐구하고 원주민을 부리기 위해 세워졌습니다.
 congo_exploitation	9bf3603797e6	가져옴	dc20166	콩고인 착취
-congo_exploitation_desc	e08848411314	가져옴	dc20166	모든 흑인은 이 남자를 적도의 흑인으로 간주했습니다...
+congo_exploitation_desc	e08848411314	기계	claude-opus	모든 흑인은 이 사람을 적도의 악마로 여겼습니다... 들판에서 죽인 모든 시체의 손을 잘라야 했습니다. 그는 병사마다 잘라 온 손의 수를 확인하고 싶어 했고, 병사들은 손을 바구니에 담아 가져와야 했습니다... 고무 공출을 거부한 마을은 완전히 쓸려 나갔습니다. 젊은 시절 저는 당시 보예카 마을을 지키던 [피에베즈의] 병사 몰릴리가 그물을 가져와 붙잡힌 원주민 열 명을 넣고, 그물에 큰 돌을 매단 뒤 강으로 굴려 떨어뜨리는 것을 보았습니다... 고무가 이런 고통을 낳습니다
 philantropic_work	d17b7cca3691	가져옴	dc20166	박애 사업
 philantropic_work_desc	c79799b2f103	가져옴	dc20166	우리는 이 나라를 문명화하고 토착민들을 돕고 있습니다.We are guiding this nation in the principles of civilizing and helping the natives.
 refused_gp_deliberation	6b32156153ba	가져옴	dc20166	강대국에 반항
@@ -309,7 +309,7 @@ the_congo_reform_association_desc	0582daddfb69	가져옴	dc20166	한 국제 인�
 indian_territory	ddb8bc026a4c	가져옴	dc20166	원주민 구역
 indian_territory_desc	3f7580ff6588	가져옴	dc20166	원주민 구역은 미국 정부가 원주민의들을 이주시키기 위해 남겨둔 땅입니다.
 reconstruction	dacb4c2076e0	가져옴	dc20166	복원 정책
-reconstruction_desc	259e8f8851fa	가져옴	dc20166	남북전쟁이 끝난 후, 분열된 우리나라는 재건되어야 합니다.
+reconstruction_desc	259e8f8851fa	기계	claude-opus	내전이 끝난 뒤, 찢긴 우리나라는 재건되어야 합니다. 분리 독립한 각 주가 헌법을 다시 작성해야 하며 유권자의 10퍼센트가 미합중국에 충성 서약을 한 뒤에야 연방에 재가입할 수 있도록 규정한 10퍼센트 계획과 같은 정책, 그리고 그 밖의 재건 계획을 통해 미국은 이 참혹한 전쟁의 상처에서 회복할 수 있을 것입니다.
 cultural_resurgence	1cf1758ee12d	가져옴	dc20166	문화적 재기
 cultural_resurgence_desc	7e5a7596c44e	가져옴	dc20166	이 지역은 옛 문화의 완전한 부활을 경험하고 있습니다
 chinese_treaty_port	24d2ed92ef37	가져옴	dc20166	중국 조약항
@@ -327,7 +327,7 @@ penal_colony_desc	7932e292280d	가져옴	dc20166	이 지역에는 형벌 식민�
 divided_society	615f5f4a3b13	가져옴	dc20166	분열된 사회
 divided_society_desc	214929861ce6	가져옴	dc20166	우리 사회는 인종 문제로 깊게 분열되어 있습니다. 도처에 불신과 원한이 깔려 있어 통합에 심각한 지장을 주고 있습니다.
 caudillo_leaders	bedfa5160eb5	가져옴	dc20166	코딜로
-caudillo_leaders_desc	ae92077d5ceb	가져옴	dc20166	코딜로는 남아메리카의 군사 독재자를 뜻하는 단어입니다.
+caudillo_leaders_desc	ae92077d5ceb	기계	claude-opus	카우디요는 카리스마 있는 성격과 막연한 미래 개혁을 내건 포퓰리즘 강령을 갖추어, 적어도 초기에는 민중 사이에서 폭넓은 공감을 얻는 민병대 지도자입니다. 카우디요 체제가 효과적으로 작동하려면 개인숭배가 필요합니다. 카우디요는 대개 어떤 경쟁 조직도 용납하지 않는 후원 관계망을 장악하여 권력을 유지했기 때문에, 일부 카우디요는 반교권주의 입장을 취했습니다. 많은 카우디요는 헌법 밖에 있어 견제받지 않는 새로 얻은 권력을 이용해 자신의 부와 이익을 늘렸습니다.
 corrupt_army	70cf55f764c2	가져옴	dc20166	부패한 장교
 corrupt_army_desc	04f9916e6f25	가져옴	dc20166	장교 중 한 명이 패배의 원인을 적의 마법 탓으로 돌렸고, 그것은 원수의 성난 반응을 불러일으켰습니다. 우리 군대의 조직과 보급이 불충분하고, 장교 훈련도 부족하며, 부패가 만연하다는 것은 명백합니다.
 fanatic_army	8518478cfed9	가져옴	dc20166	높은 충성심
@@ -389,7 +389,7 @@ new_constitution_desc	d2200e2a8575	가져옴	dc20166	우리나라는 새로운 �
 rise_of_a_nation	4aee3b77ee03	가져옴	dc20166	국가의 부상
 rise_of_a_nation_desc	4b856c0601b0	가져옴	dc20166	우리의 자랑스러운 나라는 자유로우며 우리의 문화는 다시 꽃을 피웁니다.
 sounds_dues_toll	43f28eb7c89b	가져옴	dc20166	외레순 통행료
-sounds_dues_toll_desc	656f180261e8	가져옴	dc20166	외레순 통행료는 16세기와 17세기 덴마크의 국가 수입의 3분의 2에 해당하는 통행료입니다.
+sounds_dues_toll_desc	656f180261e8	기계	claude-opus	외레순 해협 통행세는 외레순 해협 이용에 부과된 통행세로, 16~17세기에는 덴마크 국가 수입의 최대 3분의 2를 차지했습니다. 이 통행세는 1429년 포메라니아의 에리크 왕이 도입했습니다.
 hunger_riots	4a698323a0e6	가져옴	dc20166	굶주린 자들의 폭동
 desc_hunger_riots	a4b2d9e09587	가져옴	dc20166	빈민들이 심각한 어려움을 겪으며 경찰력이 없고 범죄와의 전쟁에 쓸 예산이 적은 지역은 시위가 걷잡을 수 없게 되어 노골적인 폭동에 휩쓸리게 됩니다.
 preparations_to_kill_desc	d63de99b1038	가져옴	dc20166	우리는 우리나라의 소수 문화 문제를 해결하고 있습니다. 소수 문화에 속한 이들은 집단수용소에 배치되어 자신들의 운명을 기다리고 있습니다.
@@ -412,7 +412,7 @@ let_the_chips_fall_desc	5ad455fb887f	가져옴	dc20166	우리는 올해 선거�
 the_big_army	2e92ff67a051	가져옴	dc20166	대군
 the_big_army_desc	06c5e66e7257	가져옴	dc20166	우르키사 장군은 로사스를 물리치기 위해 우루과이와 전국 각지의 자원 봉사자들과 타협해 대군를 모으고 있습니다.
 the_big_ben	e1c03084c64d	가져옴	dc20166	빅벤
-the_big_ben_desc	2d059613f744	가져옴	dc20166	빅벤은 런던에서 항상 제 시간에 종을 울립니다.
+the_big_ben_desc	2d059613f744	기계	claude-opus	시계탑의 별칭은 종의 이름인 빅 벤에서 유래했습니다. 매우 정확한 이 시계탑은 언제나 제시간에 종을 울리며 런던의 생활과 일과를 좌우합니다.
 bigben_construction	954fd1ee588a	가져옴	dc20166	웨스트민스터 궁전 재건
 bigben_construction_desc	4474e8444b28	가져옴	dc20166	웨스트민스터 궁전은 거대한 시계탑과 함께 재건되고 있습니다.
 eiffel_tower_construction	0bb85b5981ae	가져옴	dc20166	에펠탑 공사 중
@@ -421,13 +421,13 @@ eiffel_torre_construction	bb961b43e525	가져옴	dc20166	에펠탑 건설 중
 eiffel_torre_construction_desc	f2e6b88adc7b	가져옴	dc20166	우리의 위대한 국가는 웅장한 탑을 건설하기 위해 자원과 노동력을 투입하고 있습니다.
 suez_canal_construction	e90e39459229	가져옴	dc20166	수에즈 운하 건설 중
 kra_canal_construction	113b068821a6	가져옴	dc20166	크라 운하 건설 중
-suez_canal_construction_desc	eb3e84b7d851	가져옴	dc20166	위대한 우리나라는 웅장한 탑을 건설하기 위해 자원과 노동자들을 쏟아붓고 있습니다.
+suez_canal_construction_desc	eb3e84b7d851	기계	claude-opus	우리나라는 거대한 운하를 건설하는 데 자원을 쏟고 있습니다.
 kiel_canal_construction	a6a1db2d10fe	가져옴	dc20166	킬 운하 건설 중
-kiel_canal_construction_desc	eb3e84b7d851	가져옴	dc20166	위대한 우리나라는 웅장한 탑을 건설하기 위해 자원과 노동자들을 쏟아붓고 있습니다.
+kiel_canal_construction_desc	eb3e84b7d851	기계	claude-opus	우리나라는 거대한 운하를 건설하는 데 자원을 쏟고 있습니다.
 panama_canal_construction	b3534c411d69	가져옴	dc20166	파나마 운하 건설 중
-panama_canal_construction_desc	eb3e84b7d851	가져옴	dc20166	위대한 우리나라는 웅장한 탑을 건설하기 위해 자원과 노동자들을 쏟아붓고 있습니다.
+panama_canal_construction_desc	eb3e84b7d851	기계	claude-opus	우리나라는 거대한 운하를 건설하는 데 자원을 쏟고 있습니다.
 kinda_bad_badboy	b7236c715f91	가져옴	dc20166	국제 제재
-kinda_bad_badboy_desc	870b232a154f	가져옴	dc20166	우리는 세계의 안전과 힘의 균형에 위협이 된다고 여겨져 국제 제재를 받고 있습니다.
+kinda_bad_badboy_desc	870b232a154f	기계	claude-opus	우리는 세계 안보와 국제 세력 균형에 대한 위협으로 선포되었습니다. 우리나라와 국민에게 제재가 가해졌으며, 우리가 계속 공격적인 행보를 보인다면 열강이 제재를 더욱 강화할 것이라는 경고를 받았습니다.
 solano_lopez_industrialization	2e0eaaa57422	가져옴	dc20166	솔라노 로페스 공업화
 solano_lopez_industrialization_desc	dd851f1ffa4e	가져옴	dc20166	카를로스 솔라노 로페스는 권좌에 오른 후 산업화 및 군국화라는 공격적인 계획을 실행했는데, 여기에는 부실 산업 퇴출, 군비 지출 최소화, 생산성에 대한 강한 집중 등이 포함되었습니다.
 bad_badboy	6c8b07443283	가져옴	dc20166	국제적 고립
@@ -450,7 +450,7 @@ krakow_uprising	33714b5b911b	가져옴	dc20166	윙드 후사르가 곧 일어설
 polish_spirit	8e42b4863122	가져옴	dc20166	폴란드인 정서
 polish_spirit_desc	b9fde766e89e	가져옴	dc20166	크라쿠프의 혁명이 성공하자 도처의 폴란드인들은 다시 한번 통일된 독립 폴란드를 요구하고 있습니다.
 official_nationality	b7efa757fc9d	가져옴	dc20166	공식 민족 선전
-official_nationality_desc	c3abc2f2d550	가져옴	dc20166	정교회, 전제 정치, 민족은 러시아의 차르 니콜라이 1세의 정책 기조입니다.
+official_nationality_desc	c3abc2f2d550	기계	claude-opus	정교, 전제, 민족은 관제 민족주의라고도 불리며, 러시아 황제 니콜라이 1세의 지배적인 이념 원칙이었습니다. 차르는 현재 우리나라를 러시아화하려 하고 있으며, 이는 국가 조직력을 크게 흔들지만 민족의식을 고취하고 있습니다!
 orthodoxy_autocracy_nationality	e08485f77165	가져옴	dc20166	정교회, 전제 정치, 민족!
 orthodoxy_autocracy_nationality_desc	b16e95163cdb	가져옴	dc20166	공식적인 민족 정책은 효력을 발휘해 동화를 가속화하고 있습니다.
 communists_ruling	22b9e1d4bab9	가져옴	dc20166	자본가의 몰락!

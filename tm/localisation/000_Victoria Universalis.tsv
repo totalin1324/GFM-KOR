@@ -1,9 +1,9 @@
 key	hash	status	source	ko
 labourers_gold	382cd7d7d35f	가져옴	dc20166	금 광부
-commerce_raider	900e9d896091	가져옴	dc20166	통상파괴함
-commerce_raider_short	320144db7b4b	가져옴	dc20166	통상파괴함
-commerce_raiders	900e9d896091	가져옴	dc20166	통상파괴함
-commerce_raiders_desc	aa499c7fbb5a	가져옴	dc20166	통상파괴함은 주로 민간선박에 화포를 장착하는 형태로 제작되어 적국의 해상교역로를 방해하는 임무를 맡았습니다. 이들은 군함들을 상대할 수 있도록 하기 위해 때때로 어뢰를 장착하기도 하였습니다.
+commerce_raider	900e9d896091	검수	claude-opus	증기 호위함
+commerce_raider_short	320144db7b4b	검수	claude-opus	증기 호위함
+commerce_raiders	900e9d896091	검수	claude-opus	증기 호위함
+commerce_raiders_desc	aa499c7fbb5a	검수	claude-opus	증기 호위함은 전열에 서기 위해 만들어지지 않은 증기 동력 군함입니다. 바람을 거슬러 움직일 수 있어, 범선을 상대로 교전 거리를 스스로 정할 수 있습니다.
 GC2_NAME	795c27d5cd3c	가져옴	dc20166	대캠페인 추가 국가
 large_promotion_focus	d954540d6861	가져옴	dc20166	대규모 국가 장려
 insane_promotion_focus	41b01738cf16	가져옴	dc20166	초대규모 국가 장려
@@ -12,7 +12,7 @@ industrial_and_consumer_goods	c8b29289d3bd	가져옴	dc20166	산업 및 소비�
 pharmaceuticals	d1d6bbb361ce	가져옴	dc20166	제약회사
 pharmaceuticals_desc	4340e3e36c51	가져옴	dc20166	의학의 발전은 전통적인 치료법을 대체하고 적절한 의약품, 특히 아편을 사용하는 의약품의 개발을 이끌었습니다.
 pharmaceutical_plant	36efb676ef37	가져옴	dc20166	제약 공장
-pharmaceutical_plant_desc	7144dbe004bc	가져옴	dc20166	현대 의약품이 생산하려면 반드시 동방의 아편을 사용해야 합니다.
+pharmaceutical_plant_desc	7144dbe004bc	기계	claude-opus	이 공장은 아편으로부터 새로운 화학 화합물을 합성하여 현대 의약품을 만들어 냅니다.
 wool_fabric_factory	53431cd44cfc	가져옴	dc20166	모직 방직소
 cotton_fabric_factory	8a8b16a31f62	가져옴	dc20166	면직물 공장
 cotton_fabric_factory_desc	5669df5d19f4	가져옴	dc20166	이곳에서 면을 가공하여 직물을 만듭니다.
@@ -26,7 +26,7 @@ coffee_beans	5ca20461c927	가져옴	dc20166	커피 원두
 coffee_packaging_factory	6aec03186797	가져옴	dc20166	커피 포장 공장
 coffee_packaging_factory_desc	67f8f0145ecc	가져옴	dc20166	이 공장은 커피 원두를 분쇄하여 캔에 포장합니다.
 synthetic_rubber_factory	208faf51577e	가져옴	dc20166	합성고무 공장
-synthetic_rubber_factory_desc	3d34e2bb2ca9	가져옴	dc20166	합성고무를 생산해 천연자원에 대한 의존도를 줄입니다.
+synthetic_rubber_factory_desc	3d34e2bb2ca9	기계	claude-opus	합성 고무는 다른 중합체와 마찬가지로 다양한 석유 기반 단량체로 만들어집니다. 석탄과 석유를 혼합한 뒤 정제하여 가연성 탄화수소인 나프타를 생산하고, 이를 천연가스와 결합하여 단량체를 만듭니다. 화학 첨가제가 단량체와 결합하여 중합체 사슬을 형성하며, 이렇게 만들어진 생성물은 가황 처리를 거쳐 합성 고무가 됩니다.
 synthetic_nitrate_factory	47d6e8a8bc51	가져옴	dc20166	합성 질산염 공장
 synthetic_nitrate_factory_desc	e8f286c619d0	가져옴	dc20166	하버-보슈법은 인공적인 질소 고정 공정으로, 오늘날 암모니아를 생산하는 주요 산업 공정입니다. 이 공정은 고온 고압 하에서 금속 촉매를 사용하여 대기 중의 질소(N2)를 수소(H2)와 반응시켜 암모니아(NH3)로 전환합니다.
 haber_bosch_process	4d4a8f2d26fe	가져옴	dc20166	하버-보슈법
@@ -79,9 +79,9 @@ ENG_1236	cc675d4d1af0	기계	claude-opus	서연합주
 ENG_1243	8a09474b564b	기계	claude-opus	동연합주
 movement_universal_health_care	abef5683d57a	가져옴	dc20166	보편적 의료 보장 운동
 acquire_all_cores	456409ea7641	가져옴	dc20166	모든 코어 탈환
-acquire_all_cores_desc	1701831746ee	가져옴	dc20166	다른 국가에 속한 §Y코어 지역§W이 위치한 모든 §Y주§W를 획득합니다.
-acquire_all_cores_setup	deb5542f95a5	가져옴	dc20166	$RECIPIENT$에 속한 모든 코어를 탈환합니다.
-acquire_all_cores_short	deb5542f95a5	가져옴	dc20166	$RECIPIENT$에 속한 모든 코어 탈환
+acquire_all_cores_desc	1701831746ee	기계	claude-opus	압제자들로부터 조국을 해방합니다
+acquire_all_cores_setup	deb5542f95a5	기계	claude-opus	$STATE$ 획득
+acquire_all_cores_short	deb5542f95a5	기계	claude-opus	$STATE$ 획득
 acquire_small_state	9af871bc7df7	가져옴	dc20166	소규모 주 획득
 acquire_small_state_setup	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
 acquire_small_state_short	d14410e80317	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 획득
@@ -218,20 +218,20 @@ administrative_points	f009553d0acc	가져옴	dc20166	행정력
 province_selector	2a18f84313bf	가져옴	dc20166	주 선택기
 PS_unlocked	5ff43f9754b9	가져옴	dc20166	주 선택기 건물 잠금 해제
 PS_unlocked_desc	33eace693f10	가져옴	dc20166	이제 주 선택기 건물을 건설할 수 있습니다.
-economic_thought_and_critique	b8be3d126431	가져옴	dc20166	경제사상
-economic_thought_and_critique_desc	b8be3d126431	가져옴	dc20166	경제학의 과학적 발전은 마이크로, 매크로 양쪽 차원에서 세계 경제의 기능에 큰 영향을 주었습니다.  새로운 사상이나 지식은 업무의 효율화를 추진하기 위해 경제계와 국가에서 적극적으로 받아들여졌습니다.
-early_classical_theory_and_critique	2831192fd7b2	가져옴	dc20166	초기 고전물리학 이론과 분석
-early_classical_theory_and_critique_desc	2831192fd7b2	가져옴	dc20166	초기 고전물리학 이론과 분석
-late_classical_theory	233cbb305c5e	가져옴	dc20166	후기 고전물리학 이론
-late_classical_theory_desc	233cbb305c5e	가져옴	dc20166	후기 고전물리학 이론
-collectivist_theory	7285003cdb00	가져옴	dc20166	집산주의 이론
-collectivist_theory_desc	7285003cdb00	가져옴	dc20166	집산주의론
-the_historical_theory	bb1130656545	가져옴	dc20166	역사적 이론
-the_historical_theory_desc	bb1130656545	가져옴	dc20166	역사 학파 이론
-neoclassical_theory	852ae4782d91	가져옴	dc20166	신고전주의 이론
-neoclassical_theory_desc	852ae4782d91	가져옴	dc20166	신고전주의 이론
-keynesian_economics	24a195be4196	가져옴	dc20166	케인즈 경제학
-keynesian_economics_desc	24a195be4196	가져옴	dc20166	케인즈 경제학
+economic_thought_and_critique	b8be3d126431	기계	claude-opus	행정
+economic_thought_and_critique_desc	b8be3d126431	기계	claude-opus	행정
+early_classical_theory_and_critique	2831192fd7b2	기계	claude-opus	원시적 행정
+early_classical_theory_and_critique_desc	2831192fd7b2	기계	claude-opus	원시적 행정
+late_classical_theory	233cbb305c5e	기계	claude-opus	초기 행정
+late_classical_theory_desc	233cbb305c5e	기계	claude-opus	초기 행정
+collectivist_theory	7285003cdb00	기계	claude-opus	기초 행정
+collectivist_theory_desc	7285003cdb00	기계	claude-opus	기초 행정
+the_historical_theory	bb1130656545	기계	claude-opus	후기 행정
+the_historical_theory_desc	bb1130656545	기계	claude-opus	후기 행정
+neoclassical_theory	852ae4782d91	기계	claude-opus	초기 근대 행정
+neoclassical_theory_desc	852ae4782d91	기계	claude-opus	초기 근대 행정
+keynesian_economics	24a195be4196	기계	claude-opus	근대 행정
+keynesian_economics_desc	24a195be4196	기계	claude-opus	근대 행정
 AP1	da245be395dc	가져옴	dc20166	+100 행정 포인트
 AP1_desc	da245be395dc	가져옴	dc20166	+100 행정 포인트
 AP2	4da4e84cf981	가져옴	dc20166	+50 행정 포인트
@@ -533,7 +533,7 @@ embrace_albanian_minority_desc	b6c1fa47aa6a	가져옴	dc20166	알바니아인들
 embrace_bosniak_minority_title	74f2c77a9932	가져옴	dc20166	보스니아인 소수민족 포용
 embrace_bosniak_minority_desc	38c80598525f	가져옴	dc20166	보스니아인들에게 평등한 권리를 부여할 때가 되었습니다
 embrace_polish_minority_title	be32c6804dbf	가져옴	dc20166	폴란드 수용
-embrace_polish_minority_desc	177c011b016e	가져옴	dc20166	폴란드 시민들을 수용함과 동시에 그들에게도 헝가리인들끼리 공유하는 지위를 주어야 합니다.
+embrace_polish_minority_desc	177c011b016e	기계	claude-opus	폴란드인에게 동등한 권리를 부여할 때입니다
 common_army_0	209cb0357e67	가져옴	dc20166	공동군
 common_army_0_desc	c0edbe1e5024	가져옴	dc20166	공동군은 오스트리아 제국의 비독일계 군사 조직을 일컫는 명칭이었습니다. 더 많은 문화가 수용될수록, 각 민족의 독립적인 군대 창설을 나타내기 위해 공동군의 규모는 축소됩니다.
 common_army_1	209cb0357e67	가져옴	dc20166	공동군
@@ -550,7 +550,7 @@ end_christian_subjugation_title	f44f2ac8f25b	가져옴	dc20166	기독교도 박�
 end_christian_subjugation_desc	56b8cf86eb7d	가져옴	dc20166	1826년 상서로운 사건 당시 예니체리가 해체되었음에도 불구하고, 기독교도에 대한 박해와 노예화는 계속되고 있습니다. 통합된 오스만 국가를 건설하기 위해서는 이러한 차별을 근절해야 합니다.
 annex_egypt_title	c752ff61f960	가져옴	dc20166	이집트 합병
 oriental_crisis_title	ec7fa3e74b77	가져옴	dc20166	동방 문제
-oriental_crisis_desc	531c8460d44a	가져옴	dc20166	이집트에 속한 §Y오스만의 국토§W를 해방합니다.
+oriental_crisis_desc	531c8460d44a	기계	claude-opus	무함마드 알리가 오스만 정부로부터 독립을 선언하고 시리아에 있는 우리 영토를 위협하고 있습니다. 이집트와 레반트에서 오스만의 권위를 다시 세우려면 지금 당장 행동해야 합니다.
 embrace_ottomanism_title	a580b11f03b6	가져옴	dc20166	오스만주의 수용
 embrace_ottomanism_desc	89484c72e6ea	가져옴	dc20166	오스만 제국 자유주의 개혁 운동의 초기 목표 중 하나는 모든 문화와 종교가 공감할 수 있는 새로운 범오스만 정체성을 창조하는 것이었습니다. 역사적으로 이 아이디어는 일련의 재앙적인 전쟁, 쿠데타, 봉기로 제국이 불안정해지면서 실현되지 못했지만, 당신에게는 이 모든 것을 바꿀 기회가 있습니다.
 form_north_italy_title	bc15d6db9870	가져옴	dc20166	이탈리아여 전진하라!
@@ -627,7 +627,7 @@ EVTOPTB90824	743806f5873f	가져옴	dc20166	그들의 주권을 존중하라.
 chinese_confusion	bf18a926824e	가져옴	dc20166	무질서한 군대
 chinese_confusion_desc	ec7e67e10778	가져옴	dc20166	우리 군대는 혼란에 빠져 효과적으로 싸울 수 없습니다.
 mandate_of_heaven	ee2920bf7ad2	가져옴	dc20166	천명
-mandate_of_heaven_desc	513f13099e97	가져옴	dc20166	신의 권한으로, 황제는 만민의 통치자입니다.
+mandate_of_heaven_desc	513f13099e97	기계	claude-opus	청 왕조가 권력을 유지하는 한 천명은 계속될 것입니다.
 opium_addiction	cd33463521e8	가져옴	dc20166	아편 중독
 opium_addiction_desc	6d28b0ee3e62	가져옴	dc20166	"우리 국민들은 ""검은 향료""에 절망적으로 중독되었습니다. 이는 그들의 정신을 둔하게 만들고, 생산성을 파괴했으며, 그들을 빈곤의 나락으로 떨어뜨렸습니다."
 opium_war_lost	349c7c56d85f	가져옴	dc20166	아편 전쟁 패배
@@ -677,7 +677,7 @@ budapest_united_desc	20574555106f	가져옴	dc20166	18세기와 19세기를 거�
 irish_potato_blight	a445a67a97a7	가져옴	dc20166	감자 병충해
 irish_potato_blight_desc	1cef25f2a4a0	가져옴	dc20166	밭에서 작물이 병에 걸려 죽고 썩어갈수록 기근도 퍼져갑니다.
 corn_laws	c4f80a0fbc4d	가져옴	dc20166	곡물법
-corn_laws_desc	29cd82268eeb	가져옴	dc20166	곡물법은 영국에서 시행된 수입 식품 및 곡물(
+corn_laws_desc	29cd82268eeb	기계	claude-opus	"곡물법은 영국에서 시행된, 수입 식량과 곡물(""콘"")에 대한 관세 및 기타 무역 제한 조치였습니다. 이 법은 영국 국민의 식료품 가격과 생활비를 끌어올렸고, 영국 국민의 가처분 소득을 줄임으로써 제조업 등 영국의 다른 경제 부문의 성장을 저해했습니다."
 haussmanns_renovations	bad5dd37eab0	가져옴	dc20166	조르주외젠 오스만의 혁신
 die_wacht_am_rhein	aeab3cb8cd78	가져옴	dc20166	라인강의 파수꾼
 wool_fabric_factory_desc	38688c04cadc	기계	claude-opus	이곳에서 섬유를 직물로 가공합니다.

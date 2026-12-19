@@ -123,7 +123,7 @@ la_coruna	fcdadaea00f9	가져옴	dc20166	숲 언덕
 lima	ae7d5065c570	가져옴	dc20166	건조 초원 언덕
 madeira	132a732d69f0	가져옴	dc20166	섬
 mendoza	ae7d5065c570	가져옴	dc20166	건조 초원 언덕
-merida	3a682b2fa18a	가져옴	dc20166	메리다
+merida	3a682b2fa18a	기계	claude-opus	정글
 minsk	222ef3633b25	가져옴	dc20166	습지
 mogadishu	f2ed90b6b265	가져옴	dc20166	사바나
 mombasa	f2ed90b6b265	가져옴	dc20166	사바나
@@ -234,7 +234,7 @@ luanda	7895869b708b	가져옴	dc20166	정글 농경지
 pristina	fcdadaea00f9	가져옴	dc20166	숲 언덕
 tahiti	132a732d69f0	가져옴	dc20166	섬
 jujuy	65a703fbf393	가져옴	dc20166	산악 초원
-edo	686a1026a22c	가져옴	dc20166	에도
+edo	686a1026a22c	기계	claude-opus	범람원 농경지
 canton	686a1026a22c	가져옴	dc20166	범람원 농경지
 annecy	65a703fbf393	가져옴	dc20166	산악 초원
 kassel	9de4e0248db4	가져옴	dc20166	초원
@@ -403,7 +403,7 @@ brasov	65a703fbf393	가져옴	dc20166	산악 초원
 bologna	b67c708719de	가져옴	dc20166	농경지
 bluefields	bf8768635c0d	가져옴	dc20166	정글 언덕
 besancon	f41c4e4dab0b	가져옴	dc20166	숲
-bari	b67c708719de	가져옴	dc20166	바리
+bari	b67c708719de	기계	claude-opus	농경지
 banja_luka	f41c4e4dab0b	가져옴	dc20166	숲
 bangor	f41c4e4dab0b	가져옴	dc20166	숲
 ayan	8627372a6bf5	가져옴	dc20166	고산 툰드라
@@ -717,7 +717,7 @@ guaymas	9de4e0248db4	가져옴	dc20166	초원
 cartagenaspa	d183d4cf7e2e	가져옴	dc20166	스텝
 bornholm	132a732d69f0	가져옴	dc20166	섬
 aland	132a732d69f0	가져옴	dc20166	섬
-faroe	132a732d69f0	가져옴	dc20166	페로
+faroe	132a732d69f0	기계	claude-opus	섬
 corsica	f3f7f336ed4d	가져옴	dc20166	산악림
 kunming	f3f7f336ed4d	가져옴	dc20166	산악림
 nagoya	686a1026a22c	가져옴	dc20166	범람원 농경지
@@ -1458,7 +1458,7 @@ sanmen	fcdadaea00f9	가져옴	dc20166	산림 언덕
 santander	fcdadaea00f9	가져옴	dc20166	산림 언덕
 santiago_de_cuba	7a7057e604d8	가져옴	dc20166	초원 언덕
 sao_tome	029e141d0384	가져옴	dc20166	플랜테이션 섬
-sikkim	f3f7f336ed4d	가져옴	dc20166	시킴
+sikkim	f3f7f336ed4d	기계	claude-opus	산지 숲
 sondrio	65a703fbf393	가져옴	dc20166	산악 초원
 sucre	65a703fbf393	가져옴	dc20166	산악 초원
 taizz	e753f97c3efe	가져옴	dc20166	반사막 산악지

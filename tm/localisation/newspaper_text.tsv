@@ -7,7 +7,7 @@ battle_we_win_medium	37d95d333a7c	가져옴	dc20166	$DATE_LONG_0$, 우리는 $VA
 battle_we_win_title_small	25296a531b53	가져옴	dc20166	승리!
 battle_we_win_small	87f8e5faea14	가져옴	dc20166	$DATE_LONG_0$, 우리는 $VALUE_INT_0_3$ $TAG_0_3$ 군대를 맞아 $STRING_0_3$ 에서 승리했다.
 battle_we_lose_title_large	3df8d5cd2af0	가져옴	dc20166	$STRING_0_3$ 군 작전 실패로 패배!
-battle_we_lose_large	f2fe7581a3fe	가져옴	dc20166	$DATE_LONG_0$, 기가막히게도 무능한 사령부가 $STRING_0_3$ 에서 $TAG_0_2$ 군을 맞아 $VALUE_INT_0_4$ 명의 용감한 아군 병사들을 전사 시켰다. $DATE_LONG_0$, 기가막히게도 무능한 사령부가 $STRING_0_3$ 에서 $TAG_0_2$ 군을 맞아 $VALUE_INT_0_4$ 명의 용감한 아군 병사들을 전사 시켰다. 우리는 $VALUE_INT_0_3$ 명의 질좋은 $VALUE_INT1$ $TAG_0_2$ 병사들을 맞아, 서툰 지휘수완과 적의 비열한 전술 운용에도 불구하고 거센 저항을 하여 $VALUE_INT_0_2$ 명의 사상자가 발생하고 말았다. 본지에서는 사령부가 전쟁을 수행하는 방식에 심각한 우려를 표하고 있으며, 너무 늦기 전에 문제를 해결하기 위한 조치를 취하도록 정부에 강력히 촉구한다!
+battle_we_lose_large	f2fe7581a3fe	기계	claude-opus	$DATE_LONG_0$, 무능한 우리 최고 사령부는 $STRING_0_3$에서 $TAG_0_2$ 군대와 맞서 싸우며 용감한 우리 병사 $VALUE_INT_0_4$명을 죽음으로 내모는 충격적인 일을 저질렀습니다. 우리의 정예 병력 $VALUE_INT_0_3$명은 $TAG_0_2$ 병사 $VALUE_INT1$명과 맞섰으며, 형편없는 지휘와 적의 비열한 전술에도 불구하고 적에게 $VALUE_INT_0_2$명의 사상자를 입혔습니다. 본지는 최고 사령부가 이 전쟁을 이끌어 가는 방향에 깊은 우려를 표하며, 너무 늦기 전에 정부가 이를 바로잡기 위한 조치를 취할 것을 강력히 촉구합니다!
 battle_we_lose_title_medium	7d68b90b4a34	가져옴	dc20166	$STRING_0_3$ 패배
 battle_we_lose_medium	2a2429abc6dd	가져옴	dc20166	$DATE_LONG_0$, $STRING_0_3$ 전투에서 졌다. $VALUE_INT_0_4$ 명의 병사들이 $TAG_0_2$ 에게 전장에서 목숨을 빼앗겼다.
 battle_we_lose_title_small	8cdcc2e1c8ee	가져옴	dc20166	$STRING_0_3$ 패배
@@ -301,7 +301,7 @@ INVENTION_SUFFIX_LONG4	d44b9fa37f94	가져옴	dc20166	 그들은 분명히 우�
 PARTY_NEWS_TITLE_LARGE	5921129334f6	가져옴	dc20166	새 정당 $TAG_0_0_UPPER$ 창당
 PARTY_NEWS_LARGE	a51435ddce63	가져옴	dc20166	$STRING_0_2$ 의 $STRING_0_0$ 정당이 $TAG_0_0$ 에서 새롭게 창당되었다. '우리는 현재 새 당원을 모집하고 있는 중이며, 조직화의 구조적지지는 모든 근대 정당에서 요구되고 있습니다.'라고 당 관계자는 언급했다. 불만가득한 운동가들과 다른 집단에 환멸을 느끼는 구성원들을 통합한 새 정당은 전국 대회를 일정에 잡았으며, 그곳에서 그들의 대표 선출과 정견을 합의 할 계획이다. 그들은 모든 가능성에도 불구하고 집권 가능성에 대해 여전히 긍정적이라고 주장했다.
 PARTY_NEWS_TITLE_MEDIUM	5921129334f6	가져옴	dc20166	새 정당 $TAG_0_0_UPPER$ 창당
-PARTY_NEWS_MEDIUM	d60bdc80e2be	가져옴	dc20166	$STRING_0_2$ 의 $STRING_0_0$ 정당이 $TAG_0_0$ 에서 새롭게 창당되었다. '우리는 현재 새 당원을 모집하고 있는 중이며, 조직화의 구조적지지는 모든 근대 정당에서 요구되고 있습니다.'라고 당 관계자는 언급했다. 불만가득한 운동가들과 다른 집단에 환멸을 느끼는 구성원들을 통합한 새 정당은 전국 대회를 일정에 잡았다.
+PARTY_NEWS_MEDIUM	d60bdc80e2be	기계	claude-opus	$TAG_0_0$에서 새로운 $STRING_0_2$ 정당인 $STRING_0_0$이(가) 결성되었습니다. 불만을 품은 활동가들과 다른 단체에 환멸을 느낀 구성원들을 규합한 이 신생 정당은 전국 전당 대회 일정을 잡았다고 발표했습니다.
 PARTY_NEWS_TITLE_SMALL	af715f836d5f	가져옴	dc20166	새 정당
 PARTY_NEWS_SMALL	e85b40502797	가져옴	dc20166	$STRING_0_2$ 의 $STRING_0_0$ 정당이 $TAG_0_0$ 에서 새롭게 창당되었다. 그들은 모든 가능성에도 불구하고 집권 가능성에 대해 여전히 긍정적이라고 주장했다.
 PROVINCE_NEWS_TITLE_LARGE	8e2067c5d4ac	가져옴	dc20166	$TAG_0_1_UPPER$ 편입!

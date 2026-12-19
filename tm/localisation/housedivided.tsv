@@ -9,7 +9,7 @@ TRADE_SUPPLY_NEED_A	9af3880c43fc	가져옴	dc20166	일일 육군 보급량: $VAL
 TRADE_SUPPLY_NEED_N	98d286769a79	가져옴	dc20166	일일 해군 보급량: $VAL$.\n
 DIPLOMACY_CANNOT_SET_PRIO_WAR	52aec486b682	가져옴	dc20166	해당 국가와 교전 중이므로 영향력을 투사할 수 없습니다.
 DIPLOMACY_INFLUENCE_NOT_WORTH	5aad6ee91111	가져옴	dc20166	해당 국가에 대한 영향력은 이미 최대치이며, 영향력을 투사하는 국가도 우리나라 뿐입니다. 영향력 우선도를 낮춰야 합니다.
-COLONY_ABORT_HEADER	684ee2e48e97	가져옴	dc20166	식민부 보고서
+COLONY_ABORT_HEADER	684ee2e48e97	기계	claude-opus	식민화가 중단되었을 때
 COLONY_ABORT_1	fa1c1cfe39dc	가져옴	dc20166	식민화 중단!
 COLONY_ABORT_2	29a56f301ae2	가져옴	dc20166	$MONARCHTITLE$, §Y$TARGET$§b의
 COLONY_ABORT_3	2376e5a038a4	가져옴	dc20166	우리 식민지가
@@ -159,7 +159,7 @@ PRODUCTION_FACTORY_TODAY_PROFIT	b94c7fa0c8ec	가져옴	dc20166	어제의 수익:
 PRODUCTION_FACTORY_PROFITABILITY	89d6f85372ef	가져옴	dc20166	최근 $DAYS$일 동안의 평균 수익: $VALUE$
 PRODUCTION_FACTORY_CURRENT_BUDGET	7ddadac158d8	가져옴	dc20166	현재 공장 예산: $VALUE$
 PRODUCTION_FACTORY_INVESTMENT	cee45200aa19	가져옴	dc20166	투자: $VALUE$
-PRODUCTION_FACTORY_SUBSIDIES	cee45200aa19	가져옴	dc20166	보조금: $VALUE$
+PRODUCTION_FACTORY_SUBSIDIES	cee45200aa19	기계	claude-opus	투자에서: $VALUE$
 INFLUENCE_OVERFLOW_TOOLTIP	e828b37e4d36	가져옴	dc20166	다른 국가들의 영향력을 감소시키는데 영향력을 매일마다 §Y$VALUE$§W 쓰고 있습니다.
 TRADE_FLOW_PRODUCED	e7d1da7673ba	가져옴	dc20166	§Y생산자:§W
 TRADE_FLOW_USED	18afde2afc43	가져옴	dc20166	§Y소비자:§W
@@ -247,7 +247,7 @@ become_independent_setup	7884250d5a7d	가져옴	dc20166	$RECIPIENT$에게서 독
 make_puppet	3c967ff711de	가져옴	dc20166	괴뢰국 설립
 make_puppet_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$ 괴뢰화
 make_puppet_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$을(를) 괴뢰화합니다.
-make_puppet_desc	b7dac7863cbe	가져옴	dc20166	적국의 수도에 괴뢰국을 설립합니다.
+make_puppet_desc	b7dac7863cbe	기계	claude-opus	괴뢰국 되기
 make_puppet_no_infamy	3c967ff711de	가져옴	dc20166	괴뢰국으로 만듦
 make_puppet_no_infamy_short	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
 make_puppet_no_infamy_setup	7f93ee4c5272	가져옴	dc20166	$RECIPIENT$이(가) $ACTOR$의 괴뢰국이 됩니다.
@@ -430,7 +430,7 @@ EVTDESC90105	6e3e2b40d49b	가져옴	dc20166	노동조합 허가 약속도 불구
 EVTOPTA90105	3a940c1ada27	가져옴	dc20166	좋은 빨갱이는 죽은 빨갱이 뿐이다!
 MOVEMENT_RADICALISM_BASE	2eaa2f27202c	가져옴	dc20166	기본값: §R$VAL$§W
 MOVEMENT_RADICALISM_ACCUMULATED	9ba6cb5966ad	가져옴	dc20166	억제점: §R$VAL$§W
-MOVEMENT_RADICALISM_GRANTED_REFORMS	fc66fca601d4	가져옴	dc20166	개혁 요구: §R$VAL$§W
+MOVEMENT_RADICALISM_GRANTED_REFORMS	fc66fca601d4	기계	claude-opus	승인된 개혁: §G$VAL$§%§!
 ALREADY_SUPPRESSED	e9dbeaa15f1c	가져옴	dc20166	운동이 급진적이지 않아 억제할 수 없습니다.
 EVTNAME90900	404aa95c4c93	가져옴	dc20166	중화제국
 EVTDESC90900	8d75527d9de5	가져옴	dc20166	"현재 중국은 양이들이 ""문명화""됐다고 이를만큼 충분히 발전했습니다. 따라서 양이들도 중국의 속국 합병과 이권 침탈 거부를 존중해야 할 것입니다."
@@ -463,7 +463,7 @@ movement_wealth_weighted_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 
 movement_wealth_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 운동
 movement_universal_weighted_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 운동
 movement_universal_voting	b2ffc866856c	가져옴	dc20166	참정권 확대 운동
-movement_party_appointed	6f128dcee31d	가져옴	dc20166	참정권 확대 운동
+movement_party_appointed	6f128dcee31d	기계	claude-opus	정치적 대표권 획득 운동
 movement_appointed	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
 movement_state_equal_weight	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
 movement_population_equal_weight	6f128dcee31d	가져옴	dc20166	정치적 의사표현 운동
@@ -615,7 +615,7 @@ recent_safari2_desc	4de68445dc88	가져옴	dc20166	최근에 너무 많은 여�
 unciv_reactionary_rebels_title	1d5e4a61c31e	가져옴	dc20166	반동주의 반군
 unciv_reactionary_rebels_name	f602e8c8b19c	가져옴	dc20166	$COUNTRY$ 반동주의 반군
 unciv_reactionary_rebels_desc	bf31d941a37a	가져옴	dc20166	반동주의자 반군들은 조상들처럼 전통적인 방식으로 살기를 갈망하며 유럽인들의 방식을 모방하는 모든 개념을 거부합니다.
-unciv_reactionary_rebels_army	f26127208d6c	가져옴	dc20166	$COUNTRY$ 반동주의 반군
+unciv_reactionary_rebels_army	f26127208d6c	기계	claude-opus	$COUNTRY$ 군
 SET_ECONOMIC_REFORM_EFFECT	55e527e44c78	가져옴	dc20166	 경제개혁(§Y$NAME$§W)을 실시합니다.\n
 SET_MILITARY_REFORM_EFFECT	8ad72ac6758c	가져옴	dc20166	 군사개혁(§Y$NAME$§W)을 실시합니다.\n
 DIPLOMACY_ALMOST_WESTERN_NATION_STATUS	0916a3915cd3	가져옴	dc20166	준문명국
@@ -655,7 +655,7 @@ BOL_2314	1b62ffc39143	가져옴	dc20166	포토시
 LEADERSHIP	f5427e8f6f25	가져옴	dc20166	지휘력
 XBI	1e306c59aa20	기계	claude-opus	청해
 EVTNAME23213	8eade3e1374e	가져옴	dc20166	광기의 산
-EVTDESC23213	7deecf60ea66	가져옴	dc20166	우리 남극 탐사대원들이 어떤 공포를 느꼈습니다. 분간할 수 없는 어마어마한 이색적인 도시의 폐허에서 동식물을 발견했습니다. 고대에는 지구를 지배했던 것들이죠.
+EVTDESC23213	7deecf60ea66	기계	claude-opus	남극으로 떠난 우리 탐험대가 끔찍한 무언가를 깨우고 말았습니다. 탐험대는 거대한 외계 도시의 폐허에서 식물인지 동물인지조차 분간할 수 없는 존재들을 발견했습니다. 그것들은 아득한 옛날 지구를 지배했던 존재들입니다. 그리고 지금, 형언할 수 없는 굶주림에 사로잡힌 채 돌아오고 있습니다.
 EVTOPTA23213	e3a0bf586046	가져옴	dc20166	음 별로 좋치 않아...
 COLONY_SUCCESS_5	8aa84d4f873b	기계	claude-opus	위신 §Y$PRESTIGE$§! 획득.
 COLONY_SUCCESS_6	02789071f8ff	기계	claude-opus	(기본값 §Y$BASE$§! x 프로빈스 §Y$PROV$§!개)

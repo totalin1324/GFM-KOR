@@ -345,9 +345,9 @@ latvian_courland_desc	e884203240c8	가져옴	dc20166	쿠를란트가 자유를 �
 latvian_livonia_title	c5cc28b60a55	가져옴	dc20166	라트비아계 리보니아
 latvian_livonia_desc	3baa7238edee	가져옴	dc20166	리보니아가 자유를 얻었으므로 정당한 라트비아어 지명을 이 땅에 복원할 수 있습니다.
 rename_malvinas_title	6b8b11d82a96	가져옴	dc20166	아르헨티나의 말비나스
-rename_malvinas_desc	c10f3461248a	가져옴	dc20166	형식적으로 영국의 해외 영토인 말비나스는 포클랜드 전쟁의 원인입니다. 영국 정부는 해군을 파견해 아르헨티나 해군과 공군에 수륙양용 공격을 감행했습니다. 해당 분쟁은 아르헨티나가 항복하고 섬을 영국에게 반환하면서 74일만에 종결됐습니다. 이제 말비나스를 통제하고 있으니 이름을 바꿀 때입니다!
+rename_malvinas_desc	c10f3461248a	기계	claude-opus	우리는 마침내 말비나스 제도를 영국의 지배로부터 해방했습니다. 이제 그 올바른 이름을 당당히 요구할 수 있습니다!
 restore_falkland_title	c1d3cce90a74	검수	dc20166	포클랜드 제도 회복
-restore_falkland_desc	faed22f7e74c	가져옴	dc20166	공식적으로 영국의 해외 영토인 포클랜드는 포클랜드 전쟁의 원인입니다. 영국 정부는 해군을 파견해 아르헨티나 해군과 공군에 수륙양용 공격을 감행했습니다. 해당 분쟁은 아르헨티나가 항복하고 섬을 영국에게 반환하면서 74일만에 종결됐습니다. 이제 포클랜드를 통제하고 있으니 이름을 되돌릴 때입니다!
+restore_falkland_desc	faed22f7e74c	기계	claude-opus	포클랜드 제도를 해방했으니, 이제 지도에 표기된 그 이름을 바로잡을 수 있습니다.
 become_antillean_confederation_title	3ce60a7d20ae	가져옴	dc20166	안틸레스 연합으로 전환
 become_antillean_confederation_desc	d3643d59f134	가져옴	dc20166	옛 스페인령 카리브해의 국가들은 언어, 문화, 주변 바다, 그리고 역사적 유산을 공유합니다. 우리는 안틸레스 연합 아래 섬들을 통일하고 함께 새로운 시대를 열어가야 합니다.
 manifest_destiny_title	e5257e756aa3	가져옴	dc20166	명백한 운명

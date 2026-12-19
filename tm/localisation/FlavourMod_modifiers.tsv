@@ -105,7 +105,7 @@ sepoy_mutiny_desc	4f5e64863b70	가져옴	dc20166	회사령 군대 내 많은 토
 global_baby_boom_small	838e0d69962f	가져옴	dc20166	베이비 붐
 global_baby_boom_small_desc	7cd6af04f5da	가져옴	dc20166	우리나라의 생활 여건 개선으로 전국적인 베이비 붐이 일어나고 있다.
 puppet_rhineland	38b5f5fe3143	가져옴	dc20166	라인강
-puppet_rhineland_desc	41a9680c5f7f	가져옴	dc20166	우리는 프랑스의 속국이지만 여전히 일정한 자치권을 보유하고 있다.
+puppet_rhineland_desc	41a9680c5f7f	기계	claude-opus	우리는 프랑스의 봉신국이지만, 여전히 어느 정도의 자치권을 가지고 있습니다.
 ruhr_boom_city	ca44b6c47f57	가져옴	dc20166	루르 붐
 desc_ruhr_boom_city	75fc9df6a83f	가져옴	dc20166	독일 전역의 도시들이 루르 산업 발전의 본보기에 힘입어 농촌 마을에서 현대 산업 중심지로 성장하고 변화하고 있다.
 enacted_french_schooling	c8ee76c57b56	가져옴	dc20166	프랑스어 교육
@@ -121,7 +121,7 @@ help_ai_arc	11de59745395	가져옴	dc20166	AI: 스페인 강화
 drang_nach_osten	a47fec2e8b19	가져옴	dc20166	동진 정책
 drang_nach_osten_country	a47fec2e8b19	가져옴	dc20166	동방 진출
 drang_nach_osten_country_desc	61df7ce69cd7	가져옴	dc20166	"동방 진출 ""동방에 대한 열망""은 19세기에 독일의 동쪽 확장을 지칭하기 위해 만들어진 용어입니다. 현재 발트 지역은 독일 본토와 더 긴밀히 통합하기 위한 독일화 정책이 진행 중입니다"
-french_growth_nerf	84af975aa94e	가져옴	dc20166	프랑스 인구 감소
+french_growth_nerf	84af975aa94e	기계	claude-opus	낮은 출생률
 french_growth_nerf_desc	2e392d24d13c	가져옴	dc20166	출산율이 낮습니다.
 constantinople_conference	ec105e77496c	가져옴	dc20166	콘스탄티노플 회의 개최
 eastern_crisis_dismantle_ottomans	95d693ba52a4	가져옴	dc20166	오스만 제국 해체

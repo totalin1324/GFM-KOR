@@ -78,7 +78,7 @@ CB_DESC_HEAD	24f515e16a32	가져옴	dc20166	전쟁명분 효과:
 CB_ALLOWED_DISARMAMENT	ed06d42ca2dc	가져옴	dc20166	군비 제한
 CB_ALLOWED_REPARATIONS	6f57abba619a	가져옴	dc20166	전쟁배상금 요구
 CB_ALLOWED_STATES	1cdd63eb505d	가져옴	dc20166	영토 할양
-TRADE_DISABLED_AUTOMATE	7c5e0891e89a	가져옴	dc20166	해당 상품의 무역을 수동화합니다.
+TRADE_DISABLED_AUTOMATE	7c5e0891e89a	기계	claude-opus	이 상품의 무역은 자동으로 관리되고 있습니다. 설정을 바꾸려면 자동 관리를 끄십시오.
 AUTOMATE_TRADE_CHECK	4770b3e51a7e	가져옴	dc20166	해당 상품의 무역을 자동화합니다.
 TECHNOLOGYVIEW_RESEARCH_TOOLTIP	0be119174690	가져옴	dc20166	§Y$TECH$§W을(를) 연구하고 있습니다.\n지금과 같은 속도라면 §Y$DATE$§W에 완료될 예정입니다.
 INCREASERELATION_THEY_ACCEPT_4	774388c203e2	가져옴	dc20166	양국의 관계는 기존보다 §G$CHANGE$§W 개선된 §Y$RELATION$§W입니다.
@@ -230,7 +230,7 @@ EVTNAME13201	aee99a154082	가져옴	dc20166	외교단 포위!
 EVTDESC13201	3bb8d9908ff9	가져옴	dc20166	$FROMCOUNTRY$에서 도착한 소식에 따르면 그들이 우리 대사를 국외로 추방했으며, 동시에 군대를 동원해 대사관을 포위했다고 합니다. 해당 사건은 우리나라의 국제적 위신에 매우 큰 타격을 줬습니다. $FROMCOUNTRY$에 대한 공식적인 선전포고만이 더이상의 위신 하락을 피하는 길입니다. 어떻게 하시겠습니까?
 EVTOPTA13201	1a370493b4e2	가져옴	dc20166	결단코!
 EVTOPTB13201	532986128c11	가져옴	dc20166	$FROMCOUNTRY$은(는) 잠자는 사자다. 그들이 깨어나서는 안된다.
-liberal_rebels_title	98d0d25ba9d1	가져옴	dc20166	자코뱅파 반군
-liberal_rebels_name	ef2ebb982c23	가져옴	dc20166	자코뱅파 반군
+liberal_rebels_title	98d0d25ba9d1	검수	claude-opus	자유주의 반군
+liberal_rebels_name	ef2ebb982c23	기계	claude-opus	$COUNTRY$ 자유주의자
 liberal_rebels_army	73406b62e268	가져옴	dc20166	공화국 수비대
 NOT_ENOUGH_FOR_BRIGADE	afa233616d7f	가져옴	dc20166	여단을 충분히 동원하지 못했습니다.

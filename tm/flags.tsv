@@ -1,1 +1,22 @@
 file	key	reason
+000_HPM_Misc.csv	yes_slavery_desc	영어 잔존
+000_crownsteler_americas.csv	EVTDESC16070	줄바꿈
+00_HPM_Misc.csv	automobile_factory_desc	영어 잔존
+00_HPM_Misc.csv	fertilizer_factory_desc	영어 잔존
+00_HPM_decisions.csv	disable_options_desc	영어 잔존
+00_HPM_decisions.csv	become_negusa_nagast_desc	용어 Negusa Nagast
+00_HPM_decisions.csv	pancasila_desc	영어 잔존
+00_HPM_decisions.csv	turkish_tea_desc	영어 잔존
+00_HPM_decisions.csv	senegal_gambia_border_treaty_desc	영어 잔존
+00_HPM_decisions.csv	brazilian_rubber_boom_desc	영어 잔존
+00_HPM_decisions.csv	greater_syria_desc	용어 Nationalist Party
+00_HPM_decisions.csv	switch_to_order_desc	용어 Naval Units
+00_HPM_decisions.csv	switch_to_productivity_desc	영어 잔존
+00_HPM_decisions.csv	law_of_return_desc	용어 Upper House
+00_HPM_events.csv	EVTDESC19355	용어 less than
+00_HPM_events.csv	EVTDESC37720	용어 Union Party
+00_HPM_events.csv	EVTDESC98206	용어 Battle of
+00_PDM_events.csv	great_game_sindh_desc	용어 Dominion of
+newtext.csv	adopt_die_stem_desc	영어 잔존
+text.csv	EVTDESC18020	용어 Upper House
+text.csv	MODIFIER_RICH_INCOME_MODIFIER	용어 Rich Strata Income

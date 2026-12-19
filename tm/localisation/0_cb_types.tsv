@@ -37,7 +37,7 @@ add_to_sphere_desc	c18e4e1be844	가져옴	dc20166	해당 국가를 §Y영향권�
 add_to_sphere_setup	d4e40e7dc89d	가져옴	dc20166	$RECIPIENT$(을)를 영향권에 편입합니다
 unification_humiliate_cb	411dabb8d758	가져옴	dc20166	패권 주장
 unification_humiliate_cb_short	0d20e76f1aed	가져옴	dc20166	패권 인용
-unification_humiliate_cb_desc	7ecd39cce5a4	가져옴	dc20166	다른 강대국에게서 문화연합의 지휘력을 이양받습니다.
+unification_humiliate_cb_desc	7ecd39cce5a4	기계	claude-opus	다른 열강이 공동 문화권 연합에 대한 우리의 주도권을 인정하도록 강요합니다. 상대국은 이 지역 국가들에 대해 가진 모든 영향력을 잃게 됩니다.
 unification_humiliate_cb_setup	c8bcb7a89504	가져옴	dc20166	다른 강대국에게서 문화연합의 지휘력을 이양받습니다.
 take_from_sphere	0efb0e110613	가져옴	dc20166	영향권 강탈
 take_from_sphere_short	4243ae934ed5	가져옴	dc20166	$THIRD$(을)를  영향권에 편입

@@ -12,7 +12,7 @@ permanent_colonial_claim_desc	f4f513dbcb1d	가져옴	dc20166	강대국 회담에
 permanent_colonial_claim_setup	c6421671e92c	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
 AGRESSION_WAR_NAME_REPARATIONS	027ec9f94a1e	가져옴	dc20166	$ORDER$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
 colonial_conquest	ec21fb120ab3	가져옴	dc20166	제국주의 - 주 요구
-colonial_conquest_desc	3425f818fbb7	가져옴	dc20166	§Y식민지 영유권§W이 있는 §Y비문명국§W의 주를 식민주로 편성합니다. 이는 악명을 §R0.5~2§W 얻을 것이며, 다시 사용하려면 1년에서 5년의 시간이 필요합니다.
+colonial_conquest_desc	3425f818fbb7	기계	claude-opus	우리가 §Y식민지 영유권§W을 주장하는 적의 §Y주§W를 획득합니다. 단, 이로 인해 §R0.5에서 2§W 사이의 무작위 §R악명§W을 얻게 됩니다.
 colonial_conquest_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
 colonial_conquest_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$에게서 $STATE$을(를) 획득합니다.
 war_reparations	2df77aef47df	가져옴	dc20166	전쟁배상금
@@ -54,8 +54,8 @@ AGRESSION_WAR_CONQUEST_ANY_NAME_RUS_DAG	a01e66d9ff70	가져옴	dc20166	$ORDER$�
 NORMAL_WAR_CONQUEST_ANY_NAME_RUS_DAG	a01e66d9ff70	가져옴	dc20166	$ORDER$무리드 전쟁
 AGRESSION_WAR_CONQUEST_ANY_NAME_ENG_PNJ	256d58071348	가져옴	dc20166	$ORDER$영국-펀자브 전쟁
 NORMAL_WAR_CONQUEST_ANY_NAME_ENG_PNJ	256d58071348	가져옴	dc20166	$ORDER$영국-펀자브 전쟁
-NORMAL_CIVIL_WAR_NAME_ARC_ENT	a146d5ada128	가져옴	dc20166	$ORDER$내전
-AGRESSION_CIVIL_WAR_NAME_ARC_ENT	a146d5ada128	가져옴	dc20166	$ORDER$내전
+NORMAL_CIVIL_WAR_NAME_ARC_ENT	a146d5ada128	기계	claude-opus	$ORDER$라플라타 전쟁
+AGRESSION_CIVIL_WAR_NAME_ARC_ENT	a146d5ada128	기계	claude-opus	$ORDER$라플라타 전쟁
 NORMAL_CIVIL_WAR_NAME_SOV_RUS	c9a7a12829ae	가져옴	dc20166	러시아 내전
 AGRESSION_CIVIL_WAR_NAME_SOV_RUS	c9a7a12829ae	가져옴	dc20166	러시아 내전
 NO_ALLOWED_STATES	af27ec053faa	가져옴	dc20166	(적용할 주가 없습니다)
@@ -127,7 +127,7 @@ NORMAL_CIVIL_WAR_NAME_JAP_YZW	089286d19705	가져옴	dc20166	$ORDER$보신 전�
 NORMAL_WAR_RESTORE_ORDER_NAME_ENG_TRN	debb46fe1e67	가져옴	dc20166	$ORDER$보어 전쟁
 NORMAL_WAR_RESTORE_ORDER_NAME_ENG_ORA	debb46fe1e67	가져옴	dc20166	$ORDER$보어 전쟁
 NORMAL_WAR_RESTORE_ORDER_NAME_ENG_NAL	debb46fe1e67	가져옴	dc20166	$ORDER$보어 전쟁
-NORMAL_WAR_PUPPET_NAME_TUR_EGY	0f621e56763c	가져옴	dc20166	$ORDER$동방 위기
+NORMAL_WAR_PUPPET_NAME_TUR_EGY	0f621e56763c	기계	claude-opus	$ORDER$이집트-오스만 전쟁
 AGGRESSION_WAR_PUPPET_NAME_TUR_EGY	0f621e56763c	가져옴	dc20166	$ORDER$이집트-오스만 전쟁
 NORMAL_WAR_EGYPT_OTTOMAN_NAME_EGY_TUR	1158ff1f8d54	가져옴	dc20166	이집트-오스만 전쟁
 AGRESSION_WAR_EGYPT_OTTOMAN_NAME_EGY_TUR	1158ff1f8d54	가져옴	dc20166	이집트-오스만 전쟁
@@ -192,9 +192,9 @@ NORMAL_WAR_PUPPET_NAME_ENG_IRE	979daff0a3a4	가져옴	dc20166	$ORDER$아일랜�
 AGRESSION_WAR_PUPPET_NAME_ENG_IRE	979daff0a3a4	가져옴	dc20166	$ORDER$아일랜드 독립 전쟁
 NORMAL_CIVIL_WAR_NAME_NEJ_HAL	33e5a63e8c6e	가져옴	dc20166	$ORDER$아라비아 패권 전쟁
 NORMAL_CIVIL_WAR_NAME_HAL_NEJ	33e5a63e8c6e	가져옴	dc20166	$ORDER$아라비아 패권 전쟁
-NORMAL_WAR_NAME_ENG_USA	73aba674e76e	가져옴	dc20166	$ORDER$$SECOND_COUNTRY$ 영미전쟁
-NORMAL_WAR_TAKE_NAME_ENG_USA	1c42272fa8bb	가져옴	dc20166	$ORDER$$SECOND_COUNTRY$ 영미전쟁
-NORMAL_WAR_TAKE_CORE_NAME_ENG_USA	f69c5489331c	가져옴	dc20166	$ORDER$$SECOND_COUNTRY$ 영미전쟁
+NORMAL_WAR_NAME_ENG_USA	73aba674e76e	기계	claude-opus	$ORDER$$FIRST$-$SECOND$ 전쟁
+NORMAL_WAR_TAKE_NAME_ENG_USA	1c42272fa8bb	기계	claude-opus	$ORDER$$FIRST$의 $STATE$ 정복전쟁
+NORMAL_WAR_TAKE_CORE_NAME_ENG_USA	f69c5489331c	기계	claude-opus	$ORDER$$FIRST$의 $STATE$ 해방전쟁
 AGRESSION_WAR_ALL_CORES_NAME_USA_MEX	9577693e7f72	가져옴	dc20166	$ORDER$미국-멕시코 전쟁
 NORMAL_WAR_ALL_CORES_NAME_USA_MEX	9577693e7f72	가져옴	dc20166	$ORDER$미국-멕시코 전쟁
 AGRESSION_CIVIL_WAR_NAME_QNG_TPG	a7c67140544d	가져옴	dc20166	$ORDER$태평천국의 난
@@ -329,8 +329,8 @@ claim_colonial_region_full_desc	585d382bb7fe	기계	claude-opus	세력권 원칙
 claim_colonial_region_full_setup	0f85142598c8	기계	claude-opus	세력권 원칙을 규정한 서아프리카 회의 제6장에 따라 $RECIPIENT$을(를) 보호령으로 만듭니다.
 claim_colonial_region_full_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 colonial_conquest_full	14d95ac3243a	가져옴	dc20166	제국주의 - 합병
-colonial_conquest_full_desc	32566e055bc2	가져옴	dc20166	§Y식민지 영유권§W이 있는 §Y비문명국§W을 보호령으로 합병합니다.
-colonial_conquest_full_setup	24b0b8fb0220	가져옴	dc20166	$RECIPIENT$을(를) 합병합니다.
+colonial_conquest_full_desc	32566e055bc2	기계	claude-opus	우리가 §Y식민지 영유권§W을 주장하는 §Y서구화된 국가§W를 강제로 보호국으로 만듭니다. 이로 인해 §R0.5에서 2§W의 악명을 얻게 되며, 제국주의 전쟁 명분을 다시 사용하려면 §Y5년을 기다려야§W 합니다.
+colonial_conquest_full_setup	24b0b8fb0220	기계	claude-opus	$RECIPIENT$을(를) 강제로 보호국으로 만듭니다. 이로 인해 §R0.5에서 2§W의 악명을 얻게 되며, 제국주의 전쟁 명분을 다시 사용하려면 §Y5년을 기다려야§W 합니다.
 colonial_conquest_full_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 annex_africa	0c8f11535bf5	가져옴	dc20166	아프리카 분할 - 주
 annex_africa_desc	67bf153fd8fc	가져옴	dc20166	강대국간의 회담에서 정한 규칙에 따라 §Y비문명국§W에게 주 할양을 요구합니다.
@@ -345,7 +345,7 @@ restore_austrian_empire_desc	38b417dab875	가져옴	dc20166	§Y적국§W에 속�
 restore_austrian_empire_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
 restore_austrian_empire_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$의 코어 획득
 zemene_mesafint	083749b496a3	가져옴	dc20166	판관시대
-zemene_mesafint_desc	9acd3d2a50e1	가져옴	dc20166	판관시대란 에티오피아의 통치자들이 단일 황제 아래 국가를 통합하려 투쟁하는 시대를 가리킵니다.
+zemene_mesafint_desc	9acd3d2a50e1	기계	claude-opus	에티오피아가 §Y전통적으로 통치해 온§W 적의 §Y주§W를 획득합니다.
 zemene_mesafint_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
 zemene_mesafint_setup	54962b565c6f	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 핵심 영토 획득
 guillotine_cb	8f82daaa731f	가져옴	dc20166	자매 공화국 설치

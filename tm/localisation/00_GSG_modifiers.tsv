@@ -18,7 +18,7 @@ caucasian_war_local	cfcbd8ff3be6	가져옴	dc20166	카프카스 전쟁
 caucasian_war_local_desc	48946d2528f5	가져옴	dc20166	현재 진행 중인 카프카스 전쟁은 이들 지역에 불안과 생산성 부족을 초래하고 있습니다.
 caucasian_war_local_title	0043995309c5	가져옴	dc20166	카프카스 전쟁
 caucasian_truce_local	373d00667edf	가져옴	dc20166	카프카스 전쟁-휴전
-caucasian_truce_local_desc	0e2cd182fef5	가져옴	dc20166	카프카스 전쟁은 휴전 상태입니다.
+caucasian_truce_local_desc	0e2cd182fef5	기계	claude-opus	캅카스 전쟁은 당분간 휴전 상태에 있습니다. 현지인들이 러시아 점령자들과 겪는 불안한 긴장은 이전의 전쟁 상태에 비하면 반가운 휴식이지만, 이는 양측의 피로 맺어진 불안한 휴전일 뿐입니다.
 caucasian_truce_local_title	ad36cf3ffb9b	가져옴	dc20166	카프카스 전쟁-휴전
 taras_shevchenko_local	1dbb3ba19e72	가져옴	dc20166	타라스 셰우첸코
 taras_shevchenko_local_desc	a8ddee36e547	가져옴	dc20166	타라스 셰브첸코는 유명세를 타고 있으며, 우크라이나 독립과 국가 건설을 위한 노력에 있어서 우크라이나 국민들에게 영향을 미치고 있습니다.
@@ -83,19 +83,19 @@ pandemic_influenza_immunity_desc	4c155fc26225	가져옴	dc20166	독감이 우리
 social_reformed_nation	6ea79c8914e5	가져옴	dc20166	완전한 복지 국가
 social_reformed_nation_desc	3b8d386258a8	가져옴	dc20166	사회개혁은 모든 사회주의적 요구에 부합합니다. 일부 학자들은 우리를 복지국가라고 부르기도 합니다.
 kiel_canal_dividend	425fd72fdc3d	가져옴	dc20166	킬 운하 배당금
-kiel_canal_dividend_desc	8d4ac87566ff	가져옴	dc20166	킬 운하를 통과한 선박의 영수증을 처리하고 있습니다.
+kiel_canal_dividend_desc	8d4ac87566ff	기계	claude-opus	우리는 덴마크를 돌아 항해할 필요 없이 발트해와 북해를 잇는 킬 운하를 소유하고 있으며, 그 통행료에서 나오는 수익을 받고 있습니다.
 suez_canal_dividend	5604c96ac77e	가져옴	dc20166	수에즈 운하 배당금
-suez_canal_dividend_desc	a2fd94681eb3	가져옴	dc20166	수에즈 운하를 통과한 선박의 영수증을 처리하고 있습니다.
+suez_canal_dividend_desc	a2fd94681eb3	기계	claude-opus	우리는 아프리카를 돌아 항해할 필요 없이 지중해와 홍해를 잇는 수에즈 운하를 소유하고 있으며, 그 통행료에서 나오는 수익과 운하 소유에 따른 영광을 누리고 있습니다.
 panama_canal_dividend	fe151e567068	가져옴	dc20166	파나마 운하 배당금
-panama_canal_dividend_desc	41b3c1c56e89	가져옴	dc20166	파나마 운하를 통과한 선박의 영수증을 처리하고 있습니다.
+panama_canal_dividend_desc	41b3c1c56e89	기계	claude-opus	우리는 태평양과 대서양을 잇는 공학의 위대한 업적인 파나마 운하를 소유하고 있으며, 그 통행료에서 나오는 수익과 운하 소유에 따른 영광을 누리고 있습니다.
 war_encouraged	39a92b68af90	가져옴	dc20166	전쟁 독려
 war_encouraged_desc	cb9822f44e2b	가져옴	dc20166	현재 전쟁에 대한 지지가 약하지만, 약간의 노력으로 선전 캠페인을 시작해 그들을 설득할 수 있습니다.
 political_education	d928a756a5dd	가져옴	dc20166	이념 교육
-political_education_desc	e738ee45dea7	가져옴	dc20166	우리나라의 교육은 이념 교육으로 가득 차 있어 지도자가 바뀔 때마다 심각한 변화를 가져옵니다.
+political_education_desc	e738ee45dea7	기계	claude-opus	우리나라의 교육은 완전한 이념 주입 그 자체이며, 지도자가 바뀔 때마다 극심한 변화를 겪습니다. 따라서 보편적인 공교육이 시행되고 문자 교육이 최우선 과제로 여겨지지만, 그 대가로 자유로운 사고가 희생됩니다.
 cult_of_personality	6657f5fafbe6	가져옴	dc20166	개인 숭배
 cult_of_personality_desc	90480511e597	가져옴	dc20166	개인 숭배는 개인이 대중매체, 선전 또는 다른 방법을 사용하여 이상적이고 영웅적이며 때로는 숭고한 이미지를 만들 때 발생합니다.
 totalitarian_system	99e1aace62cf	가져옴	dc20166	전체주의
-totalitarian_system_desc	6453f5ecbbb0	가져옴	dc20166	전체주의란 국가가 사회에 대한 완전한 권한을 가지고 있으며 가능한 모든 곳에서 공공과 개인 생활의 모든 측면을 통제하려 하는 정치 체제를 가리킵니다.
+totalitarian_system_desc	6453f5ecbbb0	기계	claude-opus	전체주의는 국가가 사회에 대한 전적인 권한을 쥐고 가능한 한 공적·사적 생활의 모든 측면을 통제하려 하는 정치 체제입니다. 정부의 절대적 권위에 반대하는 자는 누구든 숨어 지내야 하며, 그렇지 않으면 감옥이나 심지어 굴라그/강제 수용소에서 처벌을 받게 됩니다. 전 국민이 자의든 타의든 국가의 우선 과제를 위해 동원됩니다.
 the_terror	44817adceb97	가져옴	dc20166	테러
 the_terror_desc	08fa4f1ebfac	가져옴	dc20166	우리의 적을 극복하기 위해서 우리는 우리 자신의 군국주의를 가져야 합니다. 우리는 우리나라 전체 인구 중 90%를 감당해야 하며 나머지는 절멸되어야 합니다.
 the_hedeselskab	7ebe32414700	가져옴	dc20166	히스협회
@@ -103,7 +103,7 @@ the_hedeselskab_desc	1afea8d95172	가져옴	dc20166	덴마크 무어 회사 재�
 building_suez_canal	6e78b7b642c3	가져옴	dc20166	수에즈 운하 건설 중
 building_suez_canal_desc	0e912a8527b4	가져옴	dc20166	수에즈 운하를 건설하고 있습니다. 각 단계가 완료될 때마다 진행 상황을 알리는 사건이 발생합니다. 건설에는 약 10년이 소요됩니다.
 building_panama_canal	5535f22b6a67	가져옴	dc20166	파나마 운하 건설 중
-building_panama_canal_desc	04dc7f24e581	가져옴	dc20166	킬 운하를 건설하고 있습니다. 각 단계가 완료될 때마다 진행 상황을 알리는 사건이 발생합니다. 건설에는 약 12.5년이 소요됩니다.
+building_panama_canal_desc	04dc7f24e581	기계	claude-opus	파나마 운하가 현재 건설 중입니다. 각 단계가 완료될 때마다 진행 상황을 알려 주는 이벤트가 발생합니다. 건설에는 약 12.5년이 소요됩니다.
 building_kiel_canal	a16376d88a48	가져옴	dc20166	킬 운하 건설 중
 building_kiel_canal_desc	4ddd58554302	가져옴	dc20166	킬 운하를 건설하고 있습니다. 각 단계가 완료될 때마다 진행 상황을 알리는 사건이 발생합니다. 건설에는 약 8년이 소요됩니다.
 building_suez_canal_revolt	115e0cffe86b	가져옴	dc20166	스에즈 운하 노동자 폭동
