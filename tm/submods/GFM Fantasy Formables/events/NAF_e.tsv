@@ -4,14 +4,14 @@ key	hash	status	source	ko
 4413218:title:1	b5932b9de138	기계	claude-opus	아프리카계 미국인의 민족자결?
 4413218:opt:1	8170de4ef7c8	기계	claude-opus	민족자결은 곧 인종 분리다!
 4413218:opt:2	17b3ac56ea46	기계	claude-opus	아프리카계 미국인은 스스로 운명을 정할 자격이 있다.
-44132189:title:1	f36e18f561f9	기계	claude-opus	뉴아프리카의 범위는?
+44132189:title:1	f36e18f561f9	검수	claude-opus	신아프리카의 범위는?
 44132189:opt:1	ea86f1ed7dc9	기계	claude-opus	루이지애나와 미시시피. §G악명 2 감소§W
 44132189:opt:2	15776dc4a21e	기계	claude-opus	루이지애나, 미시시피, 앨라배마, 서플로리다. §G악명 5 감소§W
-44132189:opt:3	1185734655c4	검수	claude-opus	뉴아프리카는 최남부 전체를 아우를 것이다! §G악명 10 감소§W
-4413220:title:1	a42205f41bf1	기계	claude-opus	뉴아프리카의 수립
+44132189:opt:3	1185734655c4	검수	claude-opus	신아프리카는 최남부 전체를 아우를 것이다! §G악명 10 감소§W
+4413220:title:1	a42205f41bf1	검수	claude-opus	신아프리카의 수립
 4413220:opt:1	ddf1f0a4d5de	기계	claude-opus	연방에 새날이 밝았다.
 4413220:opt:2	709b94604534	기계	claude-opus	공산주의의 북극성을 따르라!
-4413221:title:1	bea5f31d5e7c	기계	claude-opus	뉴아프리카의 명백한 운명
+4413221:title:1	bea5f31d5e7c	검수	claude-opus	신아프리카의 명백한 운명
 4413221:opt:1	66680779241d	기계	claude-opus	카리브해로! §R악명 10 증가§W
 4413221:opt:2	8dd422deb478	기계	claude-opus	남부는 우리 땅이다! §R악명 15 증가§W
 4413221:opt:3	594177b72b6e	기계	claude-opus	카리브해와 남부 모두! §R악명 25 증가§W
@@ -22,7 +22,7 @@ key	hash	status	source	ko
 44132224:title:1	aa7909098bea	기계	claude-opus	국립 지하 철도 연구소
 44132223:opt:1	f95160f8cfac	기계	claude-opus	우리는 안내자들의 나라다.
 44132224:opt:1	52599fe7b577	기계	claude-opus	연구소의 업적은 잊히지 않을 것이다.
-44132225:title:1	6f7681668f70	기계	claude-opus	뉴아프리카의 인종 갈등
+44132225:title:1	6f7681668f70	검수	claude-opus	신아프리카의 인종 갈등
 44132225:opt:1	53d9c022348c	기계	claude-opus	격동의 나라로군.
 44132226:title:1	20ac1984eb48	기계	claude-opus	$PROVINCENAME$에서 인종 갈등 폭발
 44132226:opt:1	4aaa44aa25d3	기계	claude-opus	우리는 극복할 것이다.
@@ -73,7 +73,7 @@ key	hash	status	source	ko
 44132215:opt:1	bf44998b0f01	기계	claude-opus	혁명가들에게 보급품을!
 44132216:opt:1	bf44998b0f01	기계	claude-opus	혁명가들에게 보급품을!
 44132217:opt:1	bf44998b0f01	기계	claude-opus	혁명가들에게 보급품을!
-44132218:title:1	5923fa1b1bde	기계	claude-opus	뉴아프리카의 수도
+44132218:title:1	5923fa1b1bde	검수	claude-opus	신아프리카의 수도
 44132218:opt:1	1ae7332d59b9	기계	claude-opus	뉴올리언스.
 44132218:opt:2	28ccd53d4b6e	기계	claude-opus	몽고메리.
 44132218:opt:3	6055ead3fd7a	검수	claude-opus	애틀랜타.
@@ -83,4 +83,4 @@ key	hash	status	source	ko
 44132219:opt:2	8199e820fc57	기계	claude-opus	영웅은 기억되어야 한다.
 44132219:opt:3	48e595abf525	기계	claude-opus	우리 역사에는 폭력보다 더 많은 것이 있다.
 44132220:title:1	cf9c753d513b	기계	claude-opus	$CAPITAL$ 르네상스
-44132220:opt:1	b55908b3fcfb	기계	claude-opus	뉴아프리카가 유행하던 시절.
+44132220:opt:1	b55908b3fcfb	검수	claude-opus	신아프리카가 유행하던 시절.
