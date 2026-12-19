@@ -154,7 +154,7 @@ PROV693	290125ef9fc2	기계	claude-opus	부베섬
 PROV696	538cf2e7aba6	기계	claude-opus	산타바르바라
 PROV702	ecf30b68bbb9	기계	claude-opus	렘베르크
 PROV704	17a710685aae	기계	claude-opus	노이잔데츠
-PROV711	1ddde79e8269	기계	claude-opus	루블린
+PROV711	1ddde79e8269	검수	claude-opus	류블린
 PROV713	fb0537f13b31	가져옴	dc20166	라돔
 PROV715	d001e8f585ec	기계	claude-opus	홀름
 PROV716	9274f96cf9aa	가져옴	dc20166	키엘체
@@ -1002,7 +1002,7 @@ ARG_2377	4b275dd8654b	기계	claude-opus	차코아우스트랄
 ARG_2366	06764796683b	기계	claude-opus	차코센트랄
 edo_culture	e736bbb411b1	가져옴	dc20166	에도어파
 RUS_1052	71008ed11b31	기계	claude-opus	다게스탄
-RUS_3390	8cb5e678b7e6	기계	claude-opus	북코카서스
+RUS_3390	8cb5e678b7e6	검수	claude-opus	북캅카스
 HDJ_1155	03effb8c6b6a	가져옴	dc20166	아시르
 YEM_1173	17d42ec020cc	기계	claude-opus	하드라마우트
 FRA_1787	e7e86663f934	가져옴	dc20166	졸로프

@@ -98,11 +98,11 @@ independence_of_norway_short	4b0efebc241c	가져옴	dc20166	노르웨이 독립
 independence_of_norway_setup	4b0efebc241c	가져옴	dc20166	노르웨이 독립
 independence_of_norway_desc	876c8bed7395	가져옴	dc20166	스웨덴-노르웨이 동군연합은 막다른 골목에 다다랐습니다. 노르웨이를 해방하는 것이 유일한 해결책인 것 같습니다.
 independence_of_norway_title	4b0efebc241c	가져옴	dc20166	노르웨이 독립
-restart_the_caucasian_war	4fe4b5b49486	가져옴	dc20166	카프카스 전쟁 재개
-restart_the_caucasian_war_short	4fe4b5b49486	가져옴	dc20166	카프카스 전쟁을 재개
-restart_the_caucasian_war_setup	4fe4b5b49486	가져옴	dc20166	카프카스 전쟁을 재개합니다
+restart_the_caucasian_war	4fe4b5b49486	검수	dc20166	캅카스 전쟁 재개
+restart_the_caucasian_war_short	4fe4b5b49486	검수	dc20166	캅카스 전쟁을 재개
+restart_the_caucasian_war_setup	4fe4b5b49486	검수	dc20166	캅카스 전쟁을 재개합니다
 restart_the_caucasian_war_desc	826b04ac6216	기계	claude-opus	러시아는 페르시아 및 오스만 제국과 전쟁을 치르는 동안 캅카스 전쟁을 잠시 중단했지만, 이제 체면을 회복하고 캅카스에 대한 패권을 확고히 할 기회를 맞았습니다. 이 전쟁은 1763년 이래 이런저런 형태로 계속 이어져 왔으므로, 가볍게 내릴 결정이 아닙니다.
-restart_the_caucasian_war_title	4fe4b5b49486	가져옴	dc20166	카프카스 전쟁 재개
+restart_the_caucasian_war_title	4fe4b5b49486	검수	dc20166	캅카스 전쟁 재개
 remove_undesireables	7d6e0e15aa3e	가져옴	dc20166	원치 않는 자 제거
 remove_undesireables_short	7d6e0e15aa3e	가져옴	dc20166	원치 않는 자 제거
 remove_undesireables_setup	7d6e0e15aa3e	가져옴	dc20166	원치 않는 자 제거
@@ -331,8 +331,8 @@ claim_arabian_peninsula_tur_title	d382d8578a68	가져옴	dc20166	아라비아 �
 claim_arabian_peninsula_tur_desc	d3c95b2cfb81	가져옴	dc20166	모든 아랍인을 우리 통치 아래 계속 통합하기 위해, 우리는 휴전 국가들, 오만, 예멘을 포함한 아라비아 반도 전체에 대한 영유권을 주장해야 합니다.
 claim_persian_lands_title	374552490281	가져옴	dc20166	페르시아 영토 수복
 claim_persian_lands_desc	22f6fa211b55	검수	dc20166	§R악명 5 증가§! 지난 수세기 동안 오스만 제국과 페르시아는 영토를 두고 수많은 갈등을 빚었으며, 이는 종종 전쟁으로 이어졌습니다. 이제 우리는 타브리즈와 루리스탄을 재정복할 힘을 갖췄습니다.
-claim_caucasus_tur_title	5778cacbfae7	가져옴	dc20166	코카서스 수복
-claim_caucasus_tur_desc	07330c065a21	검수	dc20166	§R악명 10 증가§! 중동에서의 권력을 안정시켰으니, 이제 러시아로부터 잃어버린 영토를 되찾을 때입니다. 첫 번째 단계는 천연 방어 국경을 확보하기 위해 코카서스를 영구히 수복하는 것이어야 합니다.\n§R조지아, 아르메니아, 아제르바이잔을 점령하면 아제르바이잔인을 수용할 수 있게 됩니다!§W
+claim_caucasus_tur_title	5778cacbfae7	검수	dc20166	캅카스 수복
+claim_caucasus_tur_desc	07330c065a21	검수	dc20166	§R악명 10 증가§! 중동에서의 권력을 안정시켰으니, 이제 러시아로부터 잃어버린 영토를 되찾을 때입니다. 첫 번째 단계는 천연 방어 국경을 확보하기 위해 캅카스를 영구히 수복하는 것이어야 합니다.\n§R조지아, 아르메니아, 아제르바이잔을 점령하면 아제르바이잔인을 수용할 수 있게 됩니다!§W
 falangist_doctrine_ibr_title	e51e2427b010	가져옴	dc20166	팔랑헤주의 교리
 falangist_doctrine_ibr_desc	62d8afb0b33b	가져옴	dc20166	팔랑헤당이 권력을 잡아 이베리아에서 혁명을 추진했습니다. 이제 가장 극단적인 단원들은 혁명 목표의 완성을 요구하고 있습니다. 즉, 프랑스 피레네 산맥의 구 스페인 영토를 병합하여 카탈루냐와 바스크 형제들을 통합하는 것입니다.
 organise_kamchatka_title	e8d1cc952d5c	가져옴	dc20166	캄차카 조직화

@@ -14,12 +14,12 @@ first_riel_rebellion_title	49467e94c65d	가져옴	dc20166	제1차 리엘 반란 
 metis_twilight	df1cf27a7027	가져옴	dc20166	메티스의 황혼
 metis_twilight_desc	b24ec0c1d8d8	가져옴	dc20166	제2차 리엘 반란은 최악의 방법으로 끝났고, 따라서 메티스는 캐나다에서 소외되었습니다.
 metis_twilight_title	44bb82a85c9d	가져옴	dc20166	메티스의 황혼
-caucasian_war_local	cfcbd8ff3be6	가져옴	dc20166	카프카스 전쟁
-caucasian_war_local_desc	48946d2528f5	가져옴	dc20166	현재 진행 중인 카프카스 전쟁은 이들 지역에 불안과 생산성 부족을 초래하고 있습니다.
-caucasian_war_local_title	0043995309c5	가져옴	dc20166	카프카스 전쟁
-caucasian_truce_local	373d00667edf	가져옴	dc20166	카프카스 전쟁-휴전
+caucasian_war_local	cfcbd8ff3be6	검수	dc20166	캅카스 전쟁
+caucasian_war_local_desc	48946d2528f5	검수	dc20166	현재 진행 중인 캅카스 전쟁은 이들 지역에 불안과 생산성 부족을 초래하고 있습니다.
+caucasian_war_local_title	0043995309c5	검수	dc20166	캅카스 전쟁
+caucasian_truce_local	373d00667edf	검수	dc20166	캅카스 전쟁-휴전
 caucasian_truce_local_desc	0e2cd182fef5	기계	claude-opus	캅카스 전쟁은 당분간 휴전 상태에 있습니다. 현지인들이 러시아 점령자들과 겪는 불안한 긴장은 이전의 전쟁 상태에 비하면 반가운 휴식이지만, 이는 양측의 피로 맺어진 불안한 휴전일 뿐입니다.
-caucasian_truce_local_title	ad36cf3ffb9b	가져옴	dc20166	카프카스 전쟁-휴전
+caucasian_truce_local_title	ad36cf3ffb9b	검수	dc20166	캅카스 전쟁-휴전
 taras_shevchenko_local	1dbb3ba19e72	가져옴	dc20166	타라스 셰우첸코
 taras_shevchenko_local_desc	a8ddee36e547	가져옴	dc20166	타라스 셰브첸코는 유명세를 타고 있으며, 우크라이나 독립과 국가 건설을 위한 노력에 있어서 우크라이나 국민들에게 영향을 미치고 있습니다.
 taras_shevchenko_local_title	1dbb3ba19e72	가져옴	dc20166	타라스 셰우첸코

@@ -2175,8 +2175,8 @@ TAS_reactionary	6471ae7e69aa	기계	claude-opus	급진 민족주의파
 TAS_reactionary_2	81e4c28959a9	가져옴	dc20166	국가 태즈메이니아
 TAS_radical	bcdbea4c96d0	기계	claude-opus	급진 자유주의파
 TAS_fascist	28a7aae505e1	기계	claude-opus	파시스트당
-TCA	ec18f7c22755	가져옴	dc20166	트랜스코카서스
-TCA_ADJ	bbbcd19378c3	가져옴	dc20166	트랜스코카서스령
+TCA	ec18f7c22755	검수	dc20166	트랜스캅카스
+TCA_ADJ	bbbcd19378c3	검수	dc20166	트랜스캅카스령
 TKG_reactionary	129cda09a14d	기계	claude-opus	도쿠가와씨
 TKS	552e2fb999eb	가져옴	dc20166	투르키스탄
 TKS_ADJ	12f7ce52d326	기계	claude-opus	튀르크령
@@ -4309,9 +4309,9 @@ DAG_hms_government	c902f25acf2f	기계	claude-opus	다게스탄 에미르국
 DAG_absolute_empire	5123e9520a24	기계	claude-opus	북캅카스 에미르국
 DAG_semi_constitutional_empire	5123e9520a24	기계	claude-opus	북캅카스 에미르국
 DAG_constitutional_empire	5123e9520a24	기계	claude-opus	북캅카스 에미르국
-DAG_absolute_empire_ADJ	76cb5a41ee63	기계	claude-opus	북카프카스령
-DAG_semi_constitutional_empire_ADJ	76cb5a41ee63	기계	claude-opus	북카프카스령
-DAG_constitutional_empire_ADJ	76cb5a41ee63	기계	claude-opus	북카프카스령
+DAG_absolute_empire_ADJ	76cb5a41ee63	검수	claude-opus	북캅카스령
+DAG_semi_constitutional_empire_ADJ	76cb5a41ee63	검수	claude-opus	북캅카스령
+DAG_constitutional_empire_ADJ	76cb5a41ee63	검수	claude-opus	북캅카스령
 DAG_democracy_ADJ	e0988463d295	기계	claude-opus	산악민령
 DAG_theocracy_ADJ	fd894a1c930a	기계	claude-opus	이맘령
 DAG_presidential_dictatorship_ADJ	e0988463d295	기계	claude-opus	산악민령

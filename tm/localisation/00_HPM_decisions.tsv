@@ -158,7 +158,7 @@ authorize_bulgarian_exarchate_desc	f8603be7a9f2	가져옴	dc20166	불가리아 �
 release_bukovina_title	7570c0cf2168	가져옴	dc20166	부코비나 해방
 release_bukovina_desc	63f37f226fd1	가져옴	dc20166	최근 부코비나인의 거주지가 형성됨에 따라, 그들에게 더 큰 자치권을 줄 수 밖에 없습니다.
 occupy_countryside_title	1c765f60f1c7	가져옴	dc20166	라이베리아의 내륙 점령
-occupy_countryside_desc	f6daac9bc47e	가져옴	dc20166	라이베리아의 초기에는 상아해안과 시에라리온의 다른 식민지 세력들과의 끊임없는 국경 문제가 있었습니다. 그들은 영유권을 주장한 모든 해안 지역을 통제할 수도 없었읍에도 영토를 내륙으로 확대하려고 했습니다. 아프리카 내륙을 향한 진격의 여파로 라이베리아 내륙의 원주민들과 몇 가지 거래가 이루어졌는데, 이에 따라 그들은 그 땅을 점유하고 소유권을 주장할 수 있었습니다.
+occupy_countryside_desc	f6daac9bc47e	검수	dc20166	라이베리아의 초기에는 상아 해안과 시에라리온의 다른 식민지 세력들과의 끊임없는 국경 문제가 있었습니다. 그들은 영유권을 주장한 모든 해안 지역을 통제할 수도 없었음에도 영토를 내륙으로 확대하려고 했습니다. 아프리카 내륙을 향한 진격의 여파로 라이베리아 내륙의 원주민들과 몇 가지 거래가 이루어졌는데, 이에 따라 그들은 그 땅을 점유하고 소유권을 주장할 수 있었습니다.
 treaty_of_bata_title	4fada46a28c9	가져옴	dc20166	무니강 영유권 주장
 treaty_of_bata_desc	5307df29cbc9	가져옴	dc20166	우리가 비아프라 만에 대한 역사적 권리를 가지고 있는 동안, 다른 식민지 세력들도 이 지역에 대한 관심을 높이고 있습니다. 효과적인 점령의 원칙은 우리가 이 지역 전체를 잃을 수도 있다는 것을 의미하지만, 우리는 바타에 있는 땅을 확보하기 위해 다른 식민지 국가들과 거래를 할 수 있습니다.
 colonization_of_fernando_po_title	459d44eaab39	검수	dc20166	비오코의 식민지화
@@ -790,7 +790,7 @@ make_abkhazia_sunni_title	31969309a5e0	가져옴	dc20166	압하지야 수니파 
 make_abkhazia_sunni_desc	475e6e21a300	가져옴	dc20166	압하지야의 수니파 신자들은 오랫동안 탄압을 받았습니다. 이제 우리의 힘을 발휘하여 그들의 종교를 우리와 같게 만들어야 합니다.
 greater_finland_title	91e74b08227d	가져옴	dc20166	대핀란드
 greater_finland_desc	236fde633d2d	가져옴	dc20166	무시할 수 없는 힘을 가졌으니 빼앗긴 영토를 되찾아야 합니다!
-establish_caucasus_viceroyalty_title	a6a15c91895d	가져옴	dc20166	카프카스 총독 폐지
+establish_caucasus_viceroyalty_title	a6a15c91895d	검수	dc20166	캅카스 총독 폐지
 establish_caucasus_viceroyalty_desc	b9b0e6bbf01b	기계	claude-opus	캅카스 나메스트니크직은 1801년 러시아가 그루지야를 병합한 뒤 설치되었으며, 이후 관할 범위가 동아르메니아와 카스피 해 서쪽 연안에 접한 지역까지 확대되었습니다. 카를 폰 크노링 장군이 처음으로 이 직위에 올랐으며, 공식 직함은 그루지야 총사령관 겸 티플리스 총독이었습니다. 이후 총독부는 러시아가 오스만 제국, 페르시아, 현지 캅카스 민족들과의 일련의 전쟁을 통해 획득한 영토까지 포괄하도록 확장되었습니다. 티플리스(그루지야 트빌리시)에 본부를 둔 총독들은 사실상 인접국에 대한 대사이자 군 총사령관, 그리고 최고 민정 당국의 역할을 했으며, 대체로 차르에게만 책임을 졌습니다.
 russify_baltic_states_title	9460d6d88526	가져옴	dc20166	발트국 러시아화
 russify_baltic_states_desc	5560420978ae	가져옴	dc20166	러시아 언론은 발트 지방의 독일의 영향력을 다루었습니다. 1860년대 초기 범슬라브파들은 발트 지역 자치권의 종식을 요구했습니다. 독일의 통일과 발전은 수도 상트페테르부르그의 안보와 직결되어 러시아 제국에게 심각한 문제가 되었고, 수도의 코앞에 위치한 에스토니아와 라트비아의 군사적 전략적 중요성 또한 크게 증가시켰습니다. 그리고 러시아 정부는 독일이 에스토니아인들과 라트비아인들을 독일화함으로써 독일인들이 발트해 연안을 장악하지는 않을지 고심했습니다.
@@ -798,12 +798,12 @@ expel_the_poles_GLM_title	806d319e9755	가져옴	dc20166	폴란드인구 교환
 expel_the_poles_GLM_desc	0d3f232cabcb	가져옴	dc20166	폴란드와 우크라이나가 동시에 갈리치아-로도메리아에 영유권을 주장하고 있어 영토 분쟁이 우려됩니다. 필요한 경우 폴란드인들을 본국으로 추방해 폴란드의 영유권 주장을 무력화할 수 있습니다.
 claim_eastern_poland_title	5dac82f10204	가져옴	dc20166	동부 영토 영유권 주장
 claim_eastern_poland_desc	6afca0b7d061	가져옴	dc20166	유럽 동부의 일부 영토는 한때 폴란드 것이었습니다. 그렇기 때문에 이곳들은 다시 한번 폴란드 영토가 되어야 합니다.
-make_transcaucasia_sunni_title	d34722fcdfca	가져옴	dc20166	트란스카프카스 수니파 공인
-make_transcaucasia_sunni_desc	123a229f1b0e	가져옴	dc20166	트란스카프카스의 수니파 신자들은 오랫동안 탄압을 받았습니다. 이제 우리의 힘을 발휘하여 그들의 종교를 우리와 같게 만들어야 합니다.
-make_transcaucasia_shiite_title	5ec5526a3e51	가져옴	dc20166	트란스카프카스 시아파 공인
-make_transcaucasia_shiite_desc	c588bbe9eddf	가져옴	dc20166	트란스카프카스의 시아파 신자들은 오랫동안 탄압을 받았습니다. 이제 우리의 힘을 발휘하여 그들의 종교를 우리와 같게 만들어야 합니다.
-make_transcaucasia_orthodox_title	878db4ac9faa	가져옴	dc20166	트란스카프카스 정교회 공인
-make_transcaucasia_orthodox_desc	48453ceca225	가져옴	dc20166	트란스카프카스의 정교회 신자들은 오랫동안 탄압을 받았습니다. 이제 우리의 힘을 발휘하여 그들의 종교를 우리와 같게 만들어야 합니다.
+make_transcaucasia_sunni_title	d34722fcdfca	검수	dc20166	트랜스캅카스 수니파 공인
+make_transcaucasia_sunni_desc	123a229f1b0e	검수	dc20166	트랜스캅카스의 수니파 신자들은 오랫동안 탄압을 받았습니다. 이제 우리의 힘을 발휘하여 그들의 종교를 우리와 같게 만들어야 합니다.
+make_transcaucasia_shiite_title	5ec5526a3e51	검수	dc20166	트랜스캅카스 시아파 공인
+make_transcaucasia_shiite_desc	c588bbe9eddf	검수	dc20166	트랜스캅카스의 시아파 신자들은 오랫동안 탄압을 받았습니다. 이제 우리의 힘을 발휘하여 그들의 종교를 우리와 같게 만들어야 합니다.
+make_transcaucasia_orthodox_title	878db4ac9faa	검수	dc20166	트랜스캅카스 정교회 공인
+make_transcaucasia_orthodox_desc	48453ceca225	검수	dc20166	트랜스캅카스의 정교회 신자들은 오랫동안 탄압을 받았습니다. 이제 우리의 힘을 발휘하여 그들의 종교를 우리와 같게 만들어야 합니다.
 fatherland_altar_title	57d326343d1a	가져옴	dc20166	조국을 위한 제단 건설
 fatherland_altar_desc	4200b7759b16	기계	claude-opus	내각에서 통일 이탈리아의 주역을 기리는 조국의 제단(비토리오 에마누엘레 2세 기념관)을 로마의 베네치아 광장과 카피톨리노 언덕 사이 부지에 건설하자는 제안이 나왔습니다. 수석 건축가 주세페 사코니는 대리석으로 된 기념관에 우리 영웅들의 거대한 청동상과 모든 이탈리아인을 위한 통일 이탈리아의 도래를 알리는 콰드리가를 세우는 구상을 하고 있습니다. 우리는 이 사업을 맡아 기념관을 건설하여 모든 나라가 우리 위대한 국가의 영광을 볼 수 있도록 해야 합니다.
 build_belo_horizonte_title	4baf2fa86f60	가져옴	dc20166	벨로리존테 건설
@@ -818,8 +818,8 @@ yemeni_sultanates_conquest_title	af1c3ef62ad4	가져옴	dc20166	예멘 술탄국
 yemeni_sultanates_conquest_desc	ba2637328e4e	가져옴	dc20166	예멘 지방에는 각각 국가 역할을 하는 독립적인 술탄국들이 할거하고 있습니다. 이 술탄국들을 우리 통제하에 통합하는 것이 좋을 것 같습니다.
 conquer_montenegro_title	ebdb7263ae7a	가져옴	dc20166	몬테네그로의 영유권
 conquer_montenegro_desc	e7b56ea429f2	가져옴	dc20166	몬테네그로는 과거에 우리 제국을 상대로 반란을 일으켰었고, 국경 근처에서 몇 번의 교전이 있기도 했습니다. 우리는 결코 그들의 독립을인정하지 않으며, 이 반란 또한 끝낼 필요가 있습니다.
-unite_the_caucasus_title	db3a048623cb	가져옴	dc20166	카프카스 무슬림 통일
-unite_the_caucasus_desc	32e7a4564b10	가져옴	dc20166	카프카스의 이슬람교도들은 역사적으로 정교회를 믿는 러시아인들의 표적이 되어왔습니다. 이맘 샤밀은 우리 국민들을 단결시켜 러시아인들을 물리치는데 성공했습니다. 만약 고국에 머물면서 러시아의 야망을 피하고 싶다면, 러시아에 맞서 다시 한번 단결해야 합니다.
+unite_the_caucasus_title	db3a048623cb	검수	dc20166	캅카스 무슬림 통일
+unite_the_caucasus_desc	32e7a4564b10	검수	dc20166	캅카스의 이슬람교도들은 역사적으로 정교회를 믿는 러시아인들의 표적이 되어왔습니다. 이맘 샤밀은 우리 국민들을 단결시켜 러시아인들을 물리치는데 성공했습니다. 만약 고국에 머물면서 러시아의 야망을 피하고 싶다면, 러시아에 맞서 다시 한번 단결해야 합니다.
 embrace_the_boer_title	66a979b8afae	가져옴	dc20166	보어인에 배상
 embrace_the_boer_desc	b4704e4aca06	가져옴	dc20166	네덜란드 동인도 회사의 남아프리카 지배는 폭압적이었습니다. 그들은 자유이민에 대항하여 식민지를 폐쇄했고, 무역을 규제했으며, 3권분립을 이행하지 않았고, 농부들에게 특정 작물을 강요했고, 생산물의 일정 부분을 요구하였습니다. 다행히 식민지의 주인이 바뀌었지만, 그럼에도 많은 보어 농민들은 영국의 지배에 만족하지 못하는 것 같습니다. 보어 농부들에게 보상금을 지불하고 식민지를 직접 관리함으로써 보어들이 우리의 통치를 받아들이도록 합시다.
 communist_abolish_child_labor_title	a67d13c16112	가져옴	dc20166	아동 노동 금지
@@ -993,12 +993,12 @@ unite_la_plata_title	a9a34ffe9ac2	가져옴	dc20166	라플라타 통일
 unite_la_plata_desc	1402ea9b3bb9	가져옴	dc20166	한때 라플라타 왕국의 일부였던 국가들을 다시 한번 같은 깃발 아래 통일해야 합니다.
 form_maghreb_title	10489d289da4	가져옴	dc20166	마그레브 통일
 form_maghreb_desc	423a7d9f9a7e	가져옴	dc20166	서아프리카의 마그레브 문화에 속한 이들은 모두 같은 깃발 아래 뭉쳐야 합니다.
-form_transcaucasia_title	73d6de50ef55	가져옴	dc20166	트란스카프카스 통일
-form_transcaucasia_desc	f08f77b46185	가져옴	dc20166	카프카스 산맥 남쪽의 국가들은 러시아 식민주의에 맞서 힘을 합쳐야 합니다.
-create_transcaucasia_title	504bd259bb44	가져옴	dc20166	트란스카프카스 창설
-create_transcaucasia_desc	3d648925aa2b	가져옴	dc20166	트란스카프카스의 국가들을 통합해야 합니다. 그렇게 한다면 그들이 우리나라의 충성스럽고 강력한 동맹국이 되어줄 것입니다.
-claim_north_caucasus_title	f0745e910130	가져옴	dc20166	북카프카스 영유권 주장
-claim_north_caucasus_desc	bfcbea8461db	가져옴	dc20166	북카프카스 지방은 다른 지방들과 마찬가지로 우리나라의 일부분입니다.
+form_transcaucasia_title	73d6de50ef55	검수	dc20166	트랜스캅카스 통일
+form_transcaucasia_desc	f08f77b46185	검수	dc20166	캅카스 산맥 남쪽의 국가들은 러시아 식민주의에 맞서 힘을 합쳐야 합니다.
+create_transcaucasia_title	504bd259bb44	검수	dc20166	트랜스캅카스 창설
+create_transcaucasia_desc	3d648925aa2b	검수	dc20166	트랜스캅카스의 국가들을 통합해야 합니다. 그렇게 한다면 그들이 우리나라의 충성스럽고 강력한 동맹국이 되어줄 것입니다.
+claim_north_caucasus_title	f0745e910130	검수	dc20166	북캅카스 영유권 주장
+claim_north_caucasus_desc	bfcbea8461db	검수	dc20166	북캅카스 지방은 다른 지방들과 마찬가지로 우리나라의 일부분입니다.
 form_china_title	ad420834e1a3	가져옴	dc20166	중국 결성
 form_china_desc	3f3dd9ab50a1	기계	claude-opus	이제 북쪽 수도를 손에 넣었으니, 온 중국을 하나의 깃발 아래 통일할 때가 왔습니다.
 become_holstein_title	42d499624566	가져옴	dc20166	홀슈타인 결성
@@ -1164,9 +1164,9 @@ treaty_of_simulambuko_desc	8dd4503b4730	가져옴	dc20166	유럽의 식민제국
 education_decree_1863_title	e2766dce439f	가져옴	dc20166	필리핀 교육령
 education_decree_1863_desc	18f6c915fce8	기계	claude-opus	$YEAR$년 교육령을 통해 정부는 스페인어로 가르치는 무상 공립학교 제도를 필리핀에 세웠으며, 이를 통해 교육받은 필리핀인이 점점 늘어나기를 기대하고 있습니다. 이는 앞으로 이어질 여러 식민지 정책 가운데 첫걸음이 될 것이며, 이로써 필리핀은 식민 통치 아래에서 눈에 띄는 발전과 번영을 이루었다고 확실히 말할 수 있는 세계에서 몇 안 되는 곳이 될 것입니다.
 treaty_of_paris_1898_title	4337162384cd	검수	dc20166	파리 조약
-treaty_of_paris_1898_desc	3119d6da1183	가져옴	dc20166	에스파냐는 카리브해와 태평양 식민지를 보유할 수 없다는 사실을 인정해야 합니다. 만약 에스파냐 정부와 평화협상을 한다면, 그들의 식민지를 대가로 이 전쟁을 끝낼 수 있습니다. 어떤 이들은 이것을 미국 식민주의의 시작이라고 여기겠지만, 우리 정부에게는 단순히 미국이 세계 강대국의 됐다는 것 뿐입니다.
+treaty_of_paris_1898_desc	3119d6da1183	검수	dc20166	§R악명 5 획득§! 에스파냐는 카리브해와 태평양 식민지를 보유할 수 없다는 사실을 인정해야 합니다. 만약 에스파냐 정부와 평화협상을 한다면, 그들의 식민지를 대가로 이 전쟁을 끝낼 수 있습니다. 어떤 이들은 이것을 미국 식민주의의 시작이라고 여기겠지만, 우리 정부에게는 단순히 미국이 세계 강대국이 됐음을 인정받는 것일 뿐입니다.
 treaty_of_paris_1898_victory_title	4337162384cd	가져옴	dc20166	파리 조약
-treaty_of_paris_1898_victory_desc	6043999b60dd	가져옴	dc20166	에스파냐과의 전쟁에서 이겼으며, 쿠바는 해방됐습니다. 에스파냐 정부는 북미와 태평양 식민지를 유지할 힘이 없다는 사실을 깨달아야 합니다. 이 사실을 깨닫는다면 그들에개 식민지의 양도를 요구해야 합니다. 누군가는 이 행동을 미국 제국주의라며 비난을 하겠지만, 이 식민지들에게는 민주주의 강대국에게 맡겨지는 것이 최선의 운명이라고 자부합니다.
+treaty_of_paris_1898_victory_desc	6043999b60dd	검수	dc20166	§R악명 5 획득§! 에스파냐와의 전쟁에서 이겼으며, 쿠바는 해방됐습니다. 에스파냐 정부는 북미와 태평양 식민지를 유지할 힘이 없다는 사실을 깨달아야 합니다. 이 사실을 깨닫는다면 그들에게 식민지의 양도를 요구해야 합니다. 누군가는 이 행동을 미국 제국주의라며 비난을 하겠지만, 이 식민지들에게는 민주주의 강대국에게 맡겨지는 것이 최선의 운명이라고 자부합니다.
 moret_law_title	11f6da1ebec3	가져옴	dc20166	모레법
 moret_law_desc	e0247ab8a6cf	가져옴	dc20166	모레법은 1868년 이후에 태어난 푸에르토리코의 노예들에게 자유를 주었습니다. 에스파냐 군대에서 복무한 노예들, 60세 이상의 노예들, 그리고 에스파냐 정부에 소속된 노예들이 그 대상이었습니다. 이 법은 다른 에스파냐 식민지에서 노예제도가 폐지되기 훨씬 전 푸에르토리코의 노예제를 끝내는 일련의 개혁 중 첫 번째였습니다.
 claim_schleswig_title	73971fbc615d	가져옴	dc20166	슐레스비히 영유권 주장
@@ -1723,7 +1723,7 @@ rejoin_usa_desc	c10173b0f41b	가져옴	dc20166	미국 정부가 민주주의로 
 france_protector_of_eastern_christians_title	ceeff169f025	가져옴	dc20166	기독교도의 보호자 주장
 france_protector_of_eastern_christians_desc	9dd86c2ddb85	기계	claude-opus	지금까지 러시아는 성지의 기독교인들에 대한 주권적 권한을 유지해 왔습니다. 그러나 그 권한은 마땅히 로마 천주교회에 속하는 것입니다. 이제 이를 바꿀 때입니다. 게다가 성지 문제는 1848~49년의 정치적 분열 이후 프랑스를 다시 하나로 묶는 수단이 될 수 있습니다. 혁명적 좌파는 '유럽의 헌병'에 맞서 자유를 위한 애국적 투쟁에 나선다면 화합할 수 있을 것이며, 천주교 우파는 기독교 세계와 프랑스의 서구화를 위협한다고 여긴 정교회에 맞선 십자군을 오래전부터 촉구해 왔습니다.
 treaty_of_paris_1856_title	4337162384cd	가져옴	dc20166	파리 조약
-treaty_of_paris_1856_desc	388c9f327a21	가져옴	dc20166	러시아는 터기에 대한 자신들의 지위를 주장하는데 실패했습니다. 이제 파리에서 그 문제를 해결할 때입니다.
+treaty_of_paris_1856_desc	388c9f327a21	검수	dc20166	러시아는 터키에 대한 자신들의 지위를 주장하는데 실패했습니다. 이제 파리에서 그 문제를 해결할 때입니다.
 treaty_of_paris_russia_title	4337162384cd	가져옴	dc20166	파리 조약
 treaty_of_paris_russia_desc	126266484b59	가져옴	dc20166	터키에 대한 지위를 성공적으로 주장했습니다. 이제 파리에서 그 문제를 해결할 때입니다.
 protect_eastern_christians_desc	8ffde11b343c	기계	claude-opus	동방 기독교인의 수호자라는 지위를 지키려면 지금 당장 행동하여 튀르크와 그 동맹국들에 전쟁을 선포해야 합니다. 우리는 물러서지 않을 것입니다!

@@ -267,7 +267,7 @@ IS_NOT_SUBSTATE_OF	a9f23c609b9b	가져옴	dc20166	 종주국 아님:
 public_illumination	11c0fe5edfd7	가져옴	dc20166	공공 조명
 IS_NOT_IN_A_SPHERE	9d02db7df4f5	가져옴	dc20166	 영향권 밖
 NATIONALIZE_INDUSTRY_EFFECT	ddf394b158c9	가져옴	dc20166	 국유화를 수행합니다.
-2nd_caucasian_war	a3bd97155744	가져옴	dc20166	2차 카프카스 전쟁
+2nd_caucasian_war	a3bd97155744	검수	dc20166	2차 캅카스 전쟁
 RELEASE	6688fa0e59fb	가져옴	dc20166	 §Y$WHO$§W(을)를 해방합니다.\n
 modern_central_bank_system_invented	be7f3448b4cc	가져옴	dc20166	현대 중앙 은행 체계가 발명되었습니다.
 administrative_efficiency_modifier	ad653327c7d6	가져옴	dc20166	행정 효율
@@ -660,10 +660,10 @@ EVTNAME370000002	47553e4e81da	가져옴	dc20166	긴 업무 시간
 EVTDESC370000002	a8f562807877	가져옴	dc20166	'공장들은 경제적이고 거대한 감옥처럼, 공장을 측면으로 확장시킵니다. 그리고 내부는 가스 때문에 불이 붙고, 자신의 노동의 소리에 귀가 먼 채, 수천 명의 노동자들이 느릿느릿 일하고, 펜으로 글을 쓰고, 대오를 맞춰 손은 활동적이지만 발은 움직이지 않은채 하루종일 기계적으로 기계를 작동시킵니다. 도시 노동자들의 힘든 일은 많은 사람들을 화나게 했고, 힘든 노동환경을 다루는 위원회를 결성하게 했습니다.
 EVTOPTA370000002	defefd4b12e4	가져옴	dc20166	이를 바꿀 법을 고려해야 한다..
 EVTOPTB370000002	beff61ad67ac	가져옴	dc20166	힘든 일은 훌륭한 도덕성의 근간이다.
-NORMAL_WAR_TAKE_NAME_RUS_CIR	b058c2120914	가져옴	dc20166	$ORDER$카프카스 전쟁
-NORMAL_WAR_TAKE_CORE_NAME_RUS_CIR	b058c2120914	가져옴	dc20166	$ORDER$카프카스 전쟁
-NORMAL_WAR_TAKE_NAME_RUS_DAG	b058c2120914	가져옴	dc20166	$ORDER$카프카스 전쟁
-NORMAL_WAR_TAKE_CORE_NAME_RUS_DAG	b058c2120914	가져옴	dc20166	$ORDER$카프카스 전쟁
+NORMAL_WAR_TAKE_NAME_RUS_CIR	b058c2120914	검수	dc20166	$ORDER$캅카스 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_RUS_CIR	b058c2120914	검수	dc20166	$ORDER$캅카스 전쟁
+NORMAL_WAR_TAKE_NAME_RUS_DAG	b058c2120914	검수	dc20166	$ORDER$캅카스 전쟁
+NORMAL_WAR_TAKE_CORE_NAME_RUS_DAG	b058c2120914	검수	dc20166	$ORDER$캅카스 전쟁
 no_schools	e1c9b9edf23e	가져옴	dc20166	교육제도 없음
 low_schools	cee42be45703	가져옴	dc20166	기본적인 교육제도
 acceptable_schools	3b3d8a626119	가져옴	dc20166	적당한 교육제도
