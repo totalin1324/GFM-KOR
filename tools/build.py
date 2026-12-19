@@ -237,12 +237,16 @@ report.append(f'폰트: 디시 {len(dc_fonts)}개 파일 복사, core.gfx bitmap
               f'(디시 매핑 {len(dc_map)}개, 현재 GFM에 없는 이름: {sorted(set(dc_map) - set(m[2] for m in block.finditer(gfx)))})')
 # 이벤트 창 본문: 디시 vic_18_kor는 12 크기(Arial12_kor와 같은 파일)라 작다 → 15 크기 vic_22_kor를 쓰는 vic_22_black (세션 18 사용자 확정)
 desc_font = re.compile(r'(name\s*=\s*"Description"(?:(?!name\s*=).)*?font\s*=\s*")vic_18_black(")', re.I | re.S)
+# 이벤트 제목: 한글 old_english_kor는 글자가 칸 맨 위(yoffset 1~2)에서 시작하고 영어(yoffset 7, 더 큼)보다 작아 위로 붙어 보임 → 15 내림 (세션 22)
+title_pos = re.compile(r'(name\s*=\s*"Title"\s*position\s*=\s*\{\s*x\s*=\s*-?\d+\s*y\s*=\s*)(-?\d+)', re.I)
 for g in ['event_country_window', 'event_election_window', 'event_major_window', 'event_province_window']:
     p = os.path.join(MOD, 'interface', g + '.gui')
     s, n = desc_font.subn(r'\1vic_22_black\2', open(p, 'rb').read().decode('cp1252'))
     assert n == 1, (g, n)
+    s, n = title_pos.subn(lambda m: m[1] + str(int(m[2]) + 15), s)
+    assert n == 1, (g, n)
     open(p, 'wb').write(s.encode('cp1252'))
-report.append('이벤트 본문 폰트: 창 4개 vic_18_black → vic_22_black')
+report.append('이벤트 본문 폰트: 창 4개 vic_18_black → vic_22_black, 제목 15 내림')
 
 # 보고
 report.append('\n악센트 → ASCII 대응 (원래 → 바뀐: 개수):')
