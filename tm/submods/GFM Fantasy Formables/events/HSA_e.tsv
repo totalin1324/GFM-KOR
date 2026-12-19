@@ -1,0 +1,30 @@
+key	hash	status	source	ko
+4206971:title:1	3a16de915f42	기계	reuse	새 수도는 어디로 할 것인가?
+4206971:desc:1	336b9c340f8b	기계	reuse	통합이 완료되었으니, 이제 새 수도를 정할 때입니다.
+4206971:opt:5	5307c2415fb7	기계	reuse	지금 수도로 충분하다.
+42069711:title:1	3a16de915f42	기계	reuse	새 수도는 어디로 할 것인가?
+42069711:desc:1	336b9c340f8b	기계	reuse	통합이 완료되었으니, 이제 새 수도를 정할 때입니다.
+42069711:opt:6	5307c2415fb7	기계	reuse	지금 수도로 충분하다.
+4206977:opt:1	81286c349f61	기계	reuse	그들의 요구를 수락한다.
+4207085:opt:1	81286c349f61	기계	reuse	그들의 요구를 수락한다.
+4207017:title:1	79d881263bb2	기계	claude-opus	또 하나의 토르데시야스
+4207017:opt:1	882e7c26b86d	기계	claude-opus	우리는 아마존과 마투그로수만 원한다. §R악명 5 증가§W
+4207017:opt:2	c610e3751742	기계	claude-opus	카나네이아까지 밀어붙여라! §R악명 10 증가§W
+4206969:opt:1	ff4952ef89fc	기계	claude-opus	연합에 참여한다
+4206969:opt:2	03f6d4295ac2	기계	claude-opus	우리는 독립을 유지하겠다!
+4206933:opt:1	ab37a2851650	기계	claude-opus	그 땅을 넘겨줘라.
+4206970:opt:1	ab37a2851650	기계	claude-opus	그 땅을 넘겨줘라.
+4206933:opt:2	95936ffa4894	기계	claude-opus	그 땅은 정당한 우리의 것이다!
+4206970:opt:2	95936ffa4894	기계	claude-opus	그 땅은 정당한 우리의 것이다!
+4206971:opt:1	2d970fb1db40	기계	claude-opus	수도는 북 안데스 지역에 둔다.
+42069711:opt:1	2d970fb1db40	기계	claude-opus	수도는 북 안데스 지역에 둔다.
+4206971:opt:2	d53fd405638b	기계	claude-opus	수도는 남 안데스 지역에 둔다.
+42069711:opt:2	d53fd405638b	기계	claude-opus	수도는 남 안데스 지역에 둔다.
+4206971:opt:3	3163b08e4fcd	검수	claude-opus	수도는 남미 남부 지역에 둔다.
+42069711:opt:3	3163b08e4fcd	검수	claude-opus	수도는 남미 남부 지역에 둔다.
+4206971:opt:4	088248e466ef	기계	claude-opus	수도는 중앙아메리카에 둔다.
+42069711:opt:4	088248e466ef	기계	claude-opus	수도는 중앙아메리카에 둔다.
+42069711:opt:5	08f2fe084a59	기계	claude-opus	수도는 카리브 지역에 둔다.
+4206976:title:1	f38ced2f3aa4	기계	claude-opus	히스패닉 연합 선언
+4206976:desc:1	3d615c6474c0	기계	claude-opus	$FROMCOUNTRY$이(가) 모든 히스패닉 아메리카 국가의 연합을 제안했습니다. 하지만 연방 체제라 하더라도 결국 그들의 현 정부가 모든 것 위에 군림하리라는 것은 분명합니다. 참으로 흥미로운 구상이지만, 우리의 주권을 직접적으로 위협하고 있습니다.
+4206976:opt:1	e8bbcddafc8e	기계	claude-opus	흥미로운 구상이군. 하지만 주도권을 쥐어야 할 것은 우리 정부다!

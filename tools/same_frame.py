@@ -1,6 +1,6 @@
 """같은 틀 문장 검사: 영어가 이름·숫자만 다른 이벤트 문장끼리 한글 표현이 갈린 묶음을 찾는다.
 
-사용: python3 tools/same_frame.py [events/<파일>.txt ...]   (없으면 tm/events 전부)
+사용: python3 tools/same_frame.py [[<서브모드 폴더>/]events/<파일>.txt ...]   (없으면 tm/events·서브모드 전부)
   영어에서 대문자로 시작하는 낱말·숫자를 가린 틀이 같은 줄(소문자 낱말 4개 이상)을 묶는다.
   묶음에서 가장 흔한 한글을 대표로, 대표와의 한글 어절 차이가 영어 낱말 차이보다 큰 줄을 의심으로 낸다.
   이름이 여러 어절이거나 영어 자체가 다른 줄도 잡히니 결과는 사람이 읽고 판단한다(세션 21).
@@ -11,7 +11,7 @@ import os
 import re
 import sys
 
-from loc import TM
+from loc import SUBMODS, mod_tm, script_arg
 from translate import event_texts
 
 NAME = re.compile(r"(?:\b(?:(?:al-)?[A-Z][\w'\-]*|\d[\d,.]*)\b[\s,]*)+")  # 대문자로 시작하는 낱말·숫자 연속
@@ -44,13 +44,15 @@ def suspects(rows):
 
 
 def main():
-    names = [a.split('/', 1)[1] for a in sys.argv[1:]] or \
-        sorted(n[:-4] + '.txt' for n in os.listdir(os.path.join(TM, 'events')))
+    args = sys.argv[1:] or [(m + '/' if m != 'GFM' else '') + 'events/' + n[:-4] + '.txt' for m in ['GFM', *SUBMODS]
+                            if os.path.isdir(os.path.join(mod_tm(m), 'events')) for n in sorted(os.listdir(os.path.join(mod_tm(m), 'events')))]
     rows = []
-    for name in names:
-        lines = open(os.path.join(TM, 'events', name[:-4] + '.tsv'), encoding='utf-8').read().splitlines()[1:]
+    for arg in args:
+        mod, _, name = script_arg(arg)
+        lines = open(os.path.join(mod_tm(mod), 'events', name[:-4] + '.tsv'), encoding='utf-8').read().splitlines()[1:]
         ko = {c[0]: c[4] for c in (l.split('\t') for l in lines)}
-        rows += [(name, k, en.decode('cp1252'), ko[k]) for k, en in event_texts(name) if k in ko]
+        label = name if mod == 'GFM' else f'{mod}/{name}'
+        rows += [(label, k, en.decode('cp1252'), ko[k]) for k, en in event_texts(name, mod) if k in ko]
     out = suspects(rows)
     print(f'의심 묶음 {len(out)}개, 의심 줄 {sum(len(o[3]) for o in out)}개')
     for f, ben, base, bad in out:

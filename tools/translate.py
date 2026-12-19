@@ -1,6 +1,6 @@
 """5단계 번역 도구: GFM CSV 하나의 번역 안 된 줄(저장소에 없음·영어 바뀜)을 `claude -p`로 번역 + 자동 검사.
 
-사용: python3 tools/translate.py <CSV 이름 | events/<파일>.txt> [--model sonnet|opus] [--out 폴더]
+사용: python3 tools/translate.py <CSV 이름 | [<서브모드 폴더>/]events/<파일>.txt> [--model sonnet|opus] [--out 폴더]
   --out 없으면 tm/localisation/<이름>.tsv(스크립트는 tm/events/<이름>.tsv)에 status `기계`로 쓰고 의심 줄은 tm/flags.tsv에.
   --out 있으면 저장소는 건드리지 않고 <폴더>/<이름>.tsv, flags.tsv, usage.txt에 쓴다 (모델 비교용).
   events/<파일>.txt: 이벤트 제목·설명·선택지(6단계). 묶음은 이벤트 단위, 같은 영어는 한 번만 번역하고
@@ -19,7 +19,7 @@ import subprocess
 import sys
 import time
 
-from loc import GFM, TM, en_hash, first_read, is_blank, ko_encode, read_tm, write_tm
+from loc import GFM, TM, en_hash, first_read, is_blank, ko_encode, mod_tm, read_tm, script_arg, write_tm
 from script import targets
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -124,17 +124,19 @@ def main():
     ap.add_argument('--out')
     a = ap.parse_args()
 
-    if a.csv.startswith('events/'):
-        name, rules = a.csv[len('events/'):], RULES_SCRIPT
-        tm_path = os.path.join(TM, 'events', name[:-4] + '.tsv')
+    if a.csv.endswith('.txt'):
+        mod, folder, name = script_arg(a.csv)
+        assert folder == 'events', a.csv
+        rules = RULES_SCRIPT
+        tm_path = os.path.join(mod_tm(mod), 'events', name[:-4] + '.tsv')
         tm = {r['key']: r for r in read_tm(tm_path)} if os.path.exists(tm_path) else {}
-        found = event_texts(name)
+        found = event_texts(name, mod)
         hashes = {k: en_hash(en) for k, en in found}
         todo = {k: english(en) for k, en in found
                 if re.search(r'[A-Za-z]', VAR.sub('', english(en))) and (k not in tm or tm[k]['hash'] != hashes[k])}
         # 다른 파일 저장소에 같은 영어(해시)의 문장 번역이 있으면 그대로 씀
         known = {}
-        for p in glob.glob(os.path.join(TM, 'events', '*.tsv')):
+        for p in glob.glob(os.path.join(TM, 'events', '*.tsv')) + glob.glob(os.path.join(TM, 'submods', '*', 'events', '*.tsv')):
             for r in read_tm(p):
                 if r['key'].split(':')[1] in ('title', 'desc', 'opt') and r['status'] in ('기계', '검수'):
                     known.setdefault(r['hash'], r['ko'])
@@ -209,6 +211,13 @@ def main():
         if out_dir:
             write_tm(res_path, list(results.values()))
         else:
+            os.makedirs(os.path.dirname(tm_path), exist_ok=True)
+            write_tm(tm_path, list(tm.values()))
+    if reuse and not usage:  # 재사용만 있으면 위 묶음 저장이 안 돌았음
+        if out_dir:
+            write_tm(res_path, list(results.values()))
+        else:
+            os.makedirs(os.path.dirname(tm_path), exist_ok=True)
             write_tm(tm_path, list(tm.values()))
 
     if not out_dir:
@@ -230,9 +239,9 @@ def main():
         open(os.path.join(out_dir, 'usage.txt'), 'w', encoding='utf-8').write(summary + '\n')
 
 
-def event_texts(name):
-    """events/<name>의 이벤트 제목·설명·선택지 [(키, 영어 바이트)] (파일 안 순서)."""
-    src = os.path.join(GFM, 'GFM', 'events', name)
+def event_texts(name, mod='GFM'):
+    """<mod>/events/<name>의 이벤트 제목·설명·선택지 [(키, 영어 바이트)] (파일 안 순서). 키 값은 GFM 본편 CSV로 가림"""
+    src = os.path.join(GFM, mod, 'events', name)
     assert os.path.exists(src), name
     loc = os.path.join(GFM, 'GFM', 'localisation')
     loc_keys = {k.lower() for _, k in first_read({n: open(os.path.join(loc, n), 'rb').read()

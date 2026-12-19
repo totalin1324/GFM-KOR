@@ -1,0 +1,11 @@
+key	hash	status	source	ko
+123593:title:1	d3bd114f119d	기계	reuse	영국이 동의하다
+123593:opt:1	5331306226c6	기계	reuse	만세!
+123594:title:1	55258cd4311e	기계	reuse	영국의 거절
+123594:opt:1	398451e2db12	기계	reuse	유감이군.
+123592:title:1	b3c501a3b16f	기계	claude-opus	프랑스의 협상 제안
+123592:desc:1	cb7e355e64c5	기계	claude-opus	프랑스는 우리가 함께 거둔 수많은 승리와 오랜 우호 관계를 들어, 영불 협상이라는 동맹을 맺자고 제안해 왔습니다.
+123592:opt:1	df4bebca0488	기계	claude-opus	단결이 곧 힘이다!
+123592:opt:2	6374862ad17a	기계	claude-opus	브리타니아는 외교에서 자유로이 행동하기를 원한다고 전하라.
+123593:desc:1	856f629fce64	기계	claude-opus	영국이 협상 체결에 동의했습니다.
+123594:desc:1	cf5d7ea7d09f	기계	claude-opus	영국이 우리의 동맹 요청을 거절했습니다.

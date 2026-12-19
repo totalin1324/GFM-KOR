@@ -1,0 +1,86 @@
+key	hash	status	source	ko
+44132227:opt:1	5cb6d1cd2a40	기계	reuse	마침내 평화다.
+44132233:opt:2	78e1c4a1b4cd	기계	reuse	우리는 절대 항복하지 않는다!
+4413218:title:1	b5932b9de138	기계	claude-opus	아프리카계 미국인의 민족자결?
+4413218:opt:1	8170de4ef7c8	기계	claude-opus	민족자결은 곧 인종 분리다!
+4413218:opt:2	17b3ac56ea46	기계	claude-opus	아프리카계 미국인은 스스로 운명을 정할 자격이 있다.
+44132189:title:1	f36e18f561f9	기계	claude-opus	뉴아프리카의 범위는?
+44132189:opt:1	ea86f1ed7dc9	기계	claude-opus	루이지애나와 미시시피. §G악명 2 감소§W
+44132189:opt:2	15776dc4a21e	기계	claude-opus	루이지애나, 미시시피, 앨라배마, 서플로리다. §G악명 5 감소§W
+44132189:opt:3	1185734655c4	검수	claude-opus	뉴아프리카는 최남부 전체를 아우를 것이다! §G악명 10 감소§W
+4413220:title:1	a42205f41bf1	기계	claude-opus	뉴아프리카의 수립
+4413220:opt:1	ddf1f0a4d5de	기계	claude-opus	연방에 새날이 밝았다.
+4413220:opt:2	709b94604534	기계	claude-opus	공산주의의 북극성을 따르라!
+4413221:title:1	bea5f31d5e7c	기계	claude-opus	뉴아프리카의 명백한 운명
+4413221:opt:1	66680779241d	기계	claude-opus	카리브해로! §R악명 10 증가§W
+4413221:opt:2	8dd422deb478	기계	claude-opus	남부는 우리 땅이다! §R악명 15 증가§W
+4413221:opt:3	594177b72b6e	기계	claude-opus	카리브해와 남부 모두! §R악명 25 증가§W
+4413222:title:1	a5edeee34a40	기계	claude-opus	백인 미국인의 통합
+4413222:opt:1	4a645cb6c8fe	기계	claude-opus	제한적 통합
+4413222:opt:2	b1ae9c023c70	기계	claude-opus	완전한 통합
+44132223:title:1	aa7909098bea	기계	claude-opus	국립 지하 철도 연구소
+44132224:title:1	aa7909098bea	기계	claude-opus	국립 지하 철도 연구소
+44132223:opt:1	f95160f8cfac	기계	claude-opus	우리는 안내자들의 나라다.
+44132224:opt:1	52599fe7b577	기계	claude-opus	연구소의 업적은 잊히지 않을 것이다.
+44132225:title:1	6f7681668f70	기계	claude-opus	뉴아프리카의 인종 갈등
+44132225:opt:1	53d9c022348c	기계	claude-opus	격동의 나라로군.
+44132226:title:1	20ac1984eb48	기계	claude-opus	$PROVINCENAME$에서 인종 갈등 폭발
+44132226:opt:1	4aaa44aa25d3	기계	claude-opus	우리는 극복할 것이다.
+44132227:title:1	e2e5d4bebd0a	기계	claude-opus	$PROVINCENAME$의 인종 갈등 진정
+44132228:title:1	cf98c1eb943e	기계	claude-opus	존 호스
+44132228:opt:1	1dd609053f6f	기계	claude-opus	그의 도움을 환영한다.
+44132229:title:1	af77af3d7339	기계	claude-opus	크리올호 사건
+44132229:opt:1	a368b1f40fa4	기계	claude-opus	그들의 상륙을 환영하라.
+44132229:opt:2	98c89894cbe3	기계	claude-opus	미국의 분노를 살 위험을 무릅쓸 수는 없다.
+44132230:title:1	be3b998d6721	기계	claude-opus	《리머스 아저씨》 출간
+44132230:opt:1	be2c5d8a7539	기계	claude-opus	책이 유통되도록 허용하라.
+44132230:opt:2	8dd421c3b519	기계	claude-opus	배포를 제한하라.
+44132231:title:1	7a4075ddb6d1	기계	claude-opus	프레더릭 더글러스
+44132231:opt:1	ffca3bdc6609	기계	claude-opus	위대한 사상을 지닌 사람이군...
+44132231:opt:2	74d44d62c25e	기계	claude-opus	...하지만 너무 멀리 가지는 말자.
+44132232:title:1	b8169d5b8e17	기계	claude-opus	존 헨리의 전설
+44132232:opt:1	bb8afee11269	기계	claude-opus	저기 강철을 박던 사나이가 잠들어 있다.
+44132232:opt:2	3fdf9aed18e4	기계	claude-opus	그저 이야기일 뿐이다.
+44132233:title:1	dbfb41db1575	기계	claude-opus	$CAPITAL$ 타협
+44132233:opt:1	d8b73e01ea84	기계	claude-opus	공정한 타협이다.
+44132234:title:1	9a6b0b89fd85	기계	claude-opus	노예 반란 자금 지원
+44132234:opt:1	92e52dc66b44	기계	claude-opus	노예 반란에 크게 투자하라.
+44132234:opt:2	87e2d8bb79f5	기계	claude-opus	적당한 금액을 투자하라.
+44132234:opt:3	b0a06cd628ab	기계	claude-opus	소액을 투자하라.
+4413225:title:1	2b48b290a505	기계	claude-opus	남부 연합의 노예제 폐지
+4413225:opt:1	ee8e20db982e	기계	claude-opus	유혈 없는 진보다.
+4413226:opt:1	ee8e20db982e	기계	claude-opus	유혈 없는 진보다.
+4413226:title:1	70a62c15a0f7	기계	claude-opus	미국의 노예제 폐지
+4413227:title:1	cf2499540569	기계	claude-opus	노예 음모 저지
+4413227:opt:1	a2ebea55fa7b	기계	claude-opus	빌어먹을 북부 선동가들 같으니.
+4413228:title:1	ef2f4ee22fa3	기계	claude-opus	노예 반란 실패
+4413228:opt:1	6d7c23ebd8ae	기계	claude-opus	적어도 시도는 했다. §R악명 2 증가§W
+4413229:title:1	2792aab652e3	기계	claude-opus	소규모 노예 반란
+4413229:opt:1	aba9905df64e	기계	claude-opus	군대를 보내라.
+44132211:opt:1	aba9905df64e	기계	claude-opus	군대를 보내라.
+44132210:title:1	d3e7e9bf8c07	기계	claude-opus	$FROMCOUNTRY$의 소규모 노예 반란
+44132210:opt:1	f61ba4a59b49	기계	claude-opus	모두에게 자유를!
+44132212:opt:1	f61ba4a59b49	기계	claude-opus	모두에게 자유를!
+44132211:title:1	b1d315f94baa	기계	claude-opus	대규모 노예 반란
+44132212:title:1	b527261a9898	기계	claude-opus	$FROMCOUNTRY$의 대대적인 노예 반란
+44132213:title:1	d3ca9e8ac1b5	기계	claude-opus	노예 반란 확산
+44132213:opt:1	62bc3f235924	기계	claude-opus	혁명이 퍼져 나간다!
+44132214:title:1	14509614e94c	기계	claude-opus	$PROVINCENAME$(으)로 번지는 반란
+44132214:opt:1	719f73b38c7c	기계	claude-opus	이 폭력 사태를 진압해야 한다.
+44132215:title:1	6558356a8a13	기계	claude-opus	북부에서 온 보급품
+44132216:title:1	6558356a8a13	기계	claude-opus	북부에서 온 보급품
+44132217:title:1	6558356a8a13	기계	claude-opus	북부에서 온 보급품
+44132215:opt:1	bf44998b0f01	기계	claude-opus	혁명가들에게 보급품을!
+44132216:opt:1	bf44998b0f01	기계	claude-opus	혁명가들에게 보급품을!
+44132217:opt:1	bf44998b0f01	기계	claude-opus	혁명가들에게 보급품을!
+44132218:title:1	5923fa1b1bde	기계	claude-opus	뉴아프리카의 수도
+44132218:opt:1	1ae7332d59b9	기계	claude-opus	뉴올리언스.
+44132218:opt:2	28ccd53d4b6e	기계	claude-opus	몽고메리.
+44132218:opt:3	6055ead3fd7a	검수	claude-opus	애틀랜타.
+44132218:opt:4	ad1dba35f1b5	기계	claude-opus	수도를 바꾸지 않는다.
+44132219:title:1	73ee74df49ec	기계	claude-opus	냇 터너의 반란 100주년
+44132219:opt:1	8301b5de620e	기계	claude-opus	영웅은 기려야 한다!
+44132219:opt:2	8199e820fc57	기계	claude-opus	영웅은 기억되어야 한다.
+44132219:opt:3	48e595abf525	기계	claude-opus	우리 역사에는 폭력보다 더 많은 것이 있다.
+44132220:title:1	cf9c753d513b	기계	claude-opus	$CAPITAL$ 르네상스
+44132220:opt:1	b55908b3fcfb	기계	claude-opus	뉴아프리카가 유행하던 시절.

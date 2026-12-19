@@ -1,6 +1,6 @@
 """5단계 2차 검토(결정 9 ②): 번역한 모델과 다른 모델이 기계 번역 줄을 읽고 의심 줄만 표시.
 
-사용: python3 tools/review.py <CSV 이름 | events/<파일>.txt> [--model sonnet] [--tm 번역.tsv] [--out flags.tsv]
+사용: python3 tools/review.py <CSV 이름 | [<서브모드 폴더>/]events/<파일>.txt> [--model sonnet] [--tm 번역.tsv] [--out flags.tsv]
   events/: 이벤트 제목·설명·선택지를 이벤트 단위로 묶어 검토(저장소 tm/events/<이름>.tsv).
   대상은 저장소(또는 --tm)의 status `기계` 줄. 의심 줄은 tm/flags.tsv에 사유 `검토: …`로 (그 파일의 이전 `검토:` 줄은 교체).
   --out 있으면 저장소 flags는 건드리지 않고 그 파일에 쓴다 (측정용).
@@ -10,7 +10,7 @@ import csv
 import itertools
 import os
 
-from loc import GFM, TM, first_read, read_tm
+from loc import GFM, TM, first_read, mod_tm, read_tm, script_arg
 from translate import BATCH_CHARS, BATCH_LINES, call, english, event_texts, load_glossary, terms_for
 
 RULES = """You review Korean translations of English text from the Victoria II mod "Greater Flavor Mod".
@@ -39,10 +39,12 @@ def main():
     ap.add_argument('--out')
     a = ap.parse_args()
 
-    if a.csv.startswith('events/'):
-        name, rules = a.csv[len('events/'):], RULES_EVENTS
-        en = {k: english(v) for k, v in event_texts(name)}
-        tm_path = os.path.join(TM, 'events', name[:-4] + '.tsv')
+    if a.csv.endswith('.txt'):
+        mod, folder, name = script_arg(a.csv)
+        assert folder == 'events', a.csv
+        rules = RULES_EVENTS
+        en = {k: english(v) for k, v in event_texts(name, mod)}
+        tm_path = os.path.join(mod_tm(mod), 'events', name[:-4] + '.tsv')
     else:
         rules = RULES
         loc = os.path.join(GFM, 'GFM', 'localisation')

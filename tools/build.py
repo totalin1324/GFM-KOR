@@ -1,7 +1,7 @@
 """GFM_KOR 모드 빌드: GFM 사본 + tm/ 한글 CSV + 악센트 ASCII화(결정 7) + 디시 폰트·폰트 연결(결정 11).
 
 사용: python3 tools/build.py [출력 폴더, 기본 build/]
-결과: <출력>/GFM_KOR/, <출력>/GFM_KOR.mod, <출력>/report.txt. 게임 폴더에는 쓰지 않는다.
+결과: <출력>/GFM_KOR/, <출력>/GFM_KOR.mod, 서브모드 사본 <출력>/GFM_KOR <이름>/·.mod, <출력>/report.txt. 게임 폴더에는 쓰지 않는다.
 """
 import collections
 import glob
@@ -12,7 +12,7 @@ import subprocess
 import sys
 import zipfile
 
-from loc import GFM, TM, en_hash, entries, first_read, fold, is_blank, ko_decode, ko_encode, read_tm
+from loc import GFM, SUBMODS, TM, en_hash, entries, first_read, fold, is_blank, ko_decode, ko_encode, mod_tm, read_tm
 from script import targets as script_targets, walk as script_walk
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -70,7 +70,7 @@ def english(b):
 
 # 1. GFM 사본
 head = subprocess.run(['git', '-C', GFM, 'rev-parse', '--short=8', 'HEAD'], capture_output=True, text=True).stdout.strip()
-dirty = subprocess.run(['git', '-C', GFM, 'status', '--porcelain', 'GFM'], capture_output=True, text=True).stdout
+dirty = subprocess.run(['git', '-C', GFM, 'status', '--porcelain', 'GFM', *SUBMODS], capture_output=True, text=True).stdout
 assert not dirty, f'GFM 작업 트리에 변경 있음:\n{dirty}'
 shutil.rmtree(MOD, ignore_errors=True)
 shutil.copytree(SRC, MOD)
@@ -136,67 +136,95 @@ def plain(b):
 
 
 loc_keys = {k.lower() for _, k in check}
-script_tm = {(folder, os.path.basename(p)[:-4] + '.txt'): {r['key']: r for r in read_tm(p)}
-             for folder in ('events', 'decisions') for p in glob.glob(os.path.join(TM, folder, '*.tsv'))}
-found = {}
-for folder in ('events', 'decisions'):
-    for p in sorted(glob.glob(os.path.join(MOD, folder, '*.txt'))):
-        data = open(p, 'rb').read()
-        found[(folder, os.path.basename(p))] = (p, data, script_targets(data, folder, loc_keys))
-missing = [(f, k) for f, rows in script_tm.items() for k in rows
-           if f not in found or k not in {t[0] for t in found[f][2]}]
-assert not missing, f'tm에 있는데 GFM 스크립트에 없는 (파일, 키): {missing[:5]}'
-id_files = collections.defaultdict(set)  # 이벤트 id가 여러 파일에 있으면 CSV 키에 파일 해시를 붙임
-for (folder, name), (_, _, ts) in found.items():
-    for key, *_ in ts:
-        if folder == 'events':
-            id_files[key.split(':')[0]].add(name)
 
-script_csv, script_ko, scount, changed = [], {}, collections.Counter(), 0
-for (folder, name), (p, data, ts) in found.items():
-    rows, out, last = script_tm.get((folder, name), {}), [], 0
-    for key, en, s, e in ts:
-        r = rows.get(key)
-        if not r:
-            scount['영어 (번역 없음)'] += 1
+
+def scripts(root, tm_root, csv_name, prefix):
+    """root(사본 폴더)의 events·decisions를 tm_root 저장소 번역으로 바꾸고, 문장 한글은 root/localisation/csv_name에 새 키로.
+    돌려줌: (다시 쓴 파일 수, 필드별 개수, 새 CSV 키들)"""
+    script_tm = {(folder, os.path.basename(p)[:-4] + '.txt'): {r['key']: r for r in read_tm(p)}
+                 for folder in ('events', 'decisions') for p in glob.glob(os.path.join(tm_root, folder, '*.tsv'))}
+    found = {}
+    for folder in ('events', 'decisions'):
+        for p in sorted(glob.glob(os.path.join(root, folder, '*.txt'))):
+            data = open(p, 'rb').read()
+            found[(folder, os.path.basename(p))] = (p, data, script_targets(data, folder, loc_keys))
+    missing = [(f, k) for f, rows in script_tm.items() for k in rows
+               if f not in found or k not in {t[0] for t in found[f][2]}]
+    assert not missing, f'tm에 있는데 {root} 스크립트에 없는 (파일, 키): {missing[:5]}'
+    id_files = collections.defaultdict(set)  # 이벤트 id가 여러 파일에 있으면 CSV 키에 파일 해시를 붙임
+    for (folder, name), (_, _, ts) in found.items():
+        for key, *_ in ts:
+            if folder == 'events':
+                id_files[key.split(':')[0]].add(name)
+
+    script_csv, script_ko, scount, changed = [], {}, collections.Counter(), 0
+    for (folder, name), (p, data, ts) in found.items():
+        rows, out, last = script_tm.get((folder, name), {}), [], 0
+        for key, en, s, e in ts:
+            r = rows.get(key)
+            if not r:
+                scount['영어 (번역 없음)'] += 1
+                continue
+            if r['hash'] != en_hash(en):
+                scount['변경됨 (영어 그대로)'] += 1
+                continue
+            bid, field, n = key.split(':')
+            if field in ('prov', 'state'):
+                new = enc(fold(r['ko'], folded))
+            else:
+                ck = f'{prefix}_{re.sub(r"[^A-Za-z0-9]", "_", bid)}_{field[0].upper()}{n}'
+                if len(id_files[bid]) > 1:
+                    ck += '_' + en_hash(name.encode())[:4]
+                assert ';' not in r['ko'] and ck not in script_ko, (name, key)
+                script_ko[ck] = r['ko']
+                script_csv.append(ck.encode() + b';' + enc(fold(r['ko'], folded)) + b';' * 13)
+                new = ck.encode()
+            assert b'"' not in new, (name, key)
+            out += [plain(data[last:s]), b'"' + new + b'"']
+            last = e
+            scount[field] += 1
+        if not out and not re.search(rb'[\x80-\xff]', data):
             continue
-        if r['hash'] != en_hash(en):
-            scount['변경됨 (영어 그대로)'] += 1
-            continue
-        bid, field, n = key.split(':')
-        if field in ('prov', 'state'):
-            new = enc(fold(r['ko'], folded))
-        else:
-            ck = f'KOE_{re.sub(r"[^A-Za-z0-9]", "_", bid)}_{field[0].upper()}{n}'
-            if len(id_files[bid]) > 1:
-                ck += '_' + en_hash(name.encode())[:4]
-            assert ';' not in r['ko'] and ck not in script_ko, (name, key)
-            script_ko[ck] = r['ko']
-            script_csv.append(ck.encode() + b';' + enc(fold(r['ko'], folded)) + b';' * 13)
-            new = ck.encode()
-        assert b'"' not in new, (name, key)
-        out += [plain(data[last:s]), b'"' + new + b'"']
-        last = e
-        scount[field] += 1
-    if not out and not re.search(rb'[\x80-\xff]', data):
-        continue
-    new_data = b''.join(out) + plain(data[last:])
-    # 자기 검사: 바꾼 뒤에도 스크립트 구조(키 순서)가 같음
-    assert [x[1] for x in script_walk(data)] == [x[1] for x in script_walk(new_data)], name
-    open(p, 'wb').write(new_data)
-    changed += 1
-if script_csv:
-    csv_path = os.path.join(loc_dir, 'gfmkor_script.csv')  # 첫 줄은 게임이 무시
-    open(csv_path, 'wb').write(b'\n'.join([b'#GFM_KOR script text;' + b';' * 13] + script_csv) + b'\n')
-    back = {k: ko_decode(v).translate(UNALIAS) for k, v in entries(open(csv_path, 'rb').read())}
-    assert back == {k: fold(v) for k, v in script_ko.items()}, '스크립트 CSV가 tm과 다름'
-    assert not {k.lower() for k in back} & loc_keys, '새 키가 GFM 키와 겹침'
+        new_data = b''.join(out) + plain(data[last:])
+        # 자기 검사: 바꾼 뒤에도 스크립트 구조(키 순서)가 같음
+        assert [x[1] for x in script_walk(data)] == [x[1] for x in script_walk(new_data)], name
+        open(p, 'wb').write(new_data)
+        changed += 1
+    if script_csv:
+        csv_dir = os.path.join(root, 'localisation')
+        os.makedirs(csv_dir, exist_ok=True)
+        csv_path = os.path.join(csv_dir, csv_name)  # 첫 줄은 게임이 무시
+        open(csv_path, 'wb').write(b'\n'.join([b'#GFM_KOR script text;' + b';' * 13] + script_csv) + b'\n')
+        back = {k: ko_decode(v).translate(UNALIAS) for k, v in entries(open(csv_path, 'rb').read())}
+        assert back == {k: fold(v) for k, v in script_ko.items()}, '스크립트 CSV가 tm과 다름'
+        assert not {k.lower() for k in back} & loc_keys, '새 키가 GFM 키와 겹침'
+    return changed, scount, set(script_ko)
+
+
+changed, scount, gfm_keys = scripts(MOD, TM, 'gfmkor_script.csv', 'KOE')
 # 화면 파일(province_interface.gui)이 키로 찾는데 GFM·바닐라 어디에도 없어 키 글자가 그대로 보이는 것 (세션 16 사용자 확정)
 UI_EXTRA = {'Culture': '문화'}
 assert not {k.lower() for k in UI_EXTRA} & loc_keys, 'UI_EXTRA 키가 GFM 키와 겹침'
 open(os.path.join(loc_dir, 'gfmkor_ui.csv'), 'wb').write(
     b'\n'.join([b'#GFM_KOR ui;' + b';' * 13] + [k.encode() + b';' + enc(v) + b';' * 13 for k, v in UI_EXTRA.items()]) + b'\n')
 report.append(f'events·decisions: 다시 쓴 파일 {changed}개, ' + ', '.join(f'{k} {v}' for k, v in scount.most_common()))
+
+# 7단계: 서브모드 사본(결정 4·12). 폴더·.mod·name의 'GFM' → 'GFM_KOR', dependencies → "GFM_KOR".
+# 문장 CSV는 서브모드 자기 localisation에 다른 파일 이름·키 머리로(같은 이름이면 GFM_KOR 파일을 덮음)
+for sub, short in SUBMODS.items():
+    kor = sub.replace('GFM', 'GFM_KOR', 1)
+    dst = os.path.join(OUT, kor)
+    shutil.rmtree(dst, ignore_errors=True)
+    shutil.copytree(os.path.join(GFM, sub), dst)
+    m = open(os.path.join(GFM, sub + '.mod'), encoding='ascii').read()
+    m, n1 = re.subn(r'name = "GFM ', 'name = "GFM_KOR ', m, count=1)
+    m, n2 = re.subn(r'path = ".*"', f'path = "mod/{kor}"', m, count=1)
+    m, n3 = re.subn(r'dependencies = \{ "Greater Flavor Mod" \}', 'dependencies = { "GFM_KOR" }', m)
+    assert (n1, n2, n3) == (1, 1, 1), (sub, n1, n2, n3)
+    open(os.path.join(OUT, kor + '.mod'), 'w', encoding='ascii', newline='').write(m)
+    c, sc, keys = scripts(dst, mod_tm(sub), f'gfmkor_{short.lower()}_script.csv', 'KO' + short)
+    assert not {k.lower() for k in keys} & {k.lower() for k in gfm_keys}, sub
+    report.append(f'서브모드 {kor}: 다시 쓴 파일 {c}개, ' + ', '.join(f'{k} {v}' for k, v in sc.most_common()))
 
 # 4. 폰트: 디시 폰트 전부 gfx/fonts/로, core.gfx는 bitmapfont 이름 기준으로 디시 폰트를 쓰는 것만 fontname 교체
 with zipfile.ZipFile(DC_ZIP) as z:

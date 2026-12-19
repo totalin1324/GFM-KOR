@@ -4,6 +4,7 @@ GFM 원본 파일 하나당 TSV 하나(UTF-8, 탭 구분, 첫 줄 머리줄). �
 
 - `tm/localisation/<CSV 이름>.tsv`: `key` = CSV 키
 - `tm/events/<이벤트 파일 이름>.tsv` (6단계, 아직 없음): `key` = `<이벤트 id>:<필드>:<순번>`
+- `tm/submods/<서브모드 폴더>/events·decisions/*.tsv` (7단계): 서브모드(`tools/loc.py` SUBMODS) 스크립트, 키는 위와 같음
 
 | 칸 | 뜻 |
 |---|---|

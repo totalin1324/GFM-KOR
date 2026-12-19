@@ -1,0 +1,25 @@
+key	hash	status	source	ko
+4207087:desc:1	17e8e6cf31fe	기계	reuse	다음 중 어느 곳을 우리의 수도로 삼아야 하겠습니까?
+4207087:opt:1	1afd6649dd4c	기계	reuse	수도는 멕시코시티로 한다!
+4207088:desc:1	17e8e6cf31fe	기계	reuse	다음 중 어느 곳을 우리의 수도로 삼아야 하겠습니까?
+4207089:desc:1	17e8e6cf31fe	기계	reuse	다음 중 어느 곳을 우리의 수도로 삼아야 하겠습니까?
+4207086:title:1	3a16de915f42	기계	claude-opus	새 수도는 어디로 할 것인가?
+4207086:desc:1	336b9c340f8b	기계	claude-opus	통합이 완료되었으니, 이제 새 수도를 정할 때입니다.
+4207086:opt:1	ad123d98b245	기계	claude-opus	수도는 멕시코에 둔다.
+4207086:opt:2	7d780cabce7e	기계	claude-opus	수도는 미국에 둔다.
+4207086:opt:3	8d2bbcb3c2b8	기계	claude-opus	수도는 캐나다에 둔다.
+4207086:opt:4	5307c2415fb7	기계	claude-opus	지금 수도로 충분하다.
+4207087:title:1	bbe4573fcf7d	기계	claude-opus	멕시코의 어느 도시를 수도로 할 것인가?
+4207087:opt:2	32dbb4a39598	기계	claude-opus	메리다를 수도로 하라!
+4207087:opt:3	b099d6a9f0c6	기계	claude-opus	몬테레이를 수도로 하라!
+4207087:opt:4	79b436806692	기계	claude-opus	과달라하라를 수도로 하라!
+4207088:title:1	f7e0100793ca	기계	claude-opus	미국의 어느 도시를 수도로 할 것인가?
+4207088:opt:1	a6bd6522bd6c	기계	claude-opus	뉴욕을 수도로 하라!
+4207088:opt:2	dedd585940d1	기계	claude-opus	워싱턴 DC를 수도로 하라!
+4207088:opt:3	0bce239ae6dc	기계	claude-opus	로스엔젤레스를 수도로 하라!
+4207088:opt:4	365f0c6fdf6d	기계	claude-opus	샌프란시스코를 수도로 하라!
+4207088:opt:5	d772007f3ab1	기계	claude-opus	뉴올리언스를 수도로 하라!
+4207089:title:1	cb6c905f220a	기계	claude-opus	캐나다의 어느 도시를 수도로 할 것인가?
+4207089:opt:1	e63ec0ad17e6	기계	claude-opus	밴쿠버를 수도로 하라!
+4207089:opt:2	f6804547d0f4	기계	claude-opus	오타와를 수도로 하라!
+4207089:opt:3	ea3e20ca92f3	기계	claude-opus	퀘벡을 수도로 하라!

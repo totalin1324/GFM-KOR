@@ -1,7 +1,7 @@
 """지명 검사: 문장에 나온 지방 영어 이름의 지도 한글이 번역에 없는 줄을 찾는다.
 
 사용: python3 tools/place_names.py [events | loc]   (없으면 둘 다)
-  events: 이벤트 제목·설명·선택지(tm/events). loc: localisation CSV 문장(지방 이름 줄 제외), 디시전 줄은 [디시전] 표시.
+  events: 이벤트 제목·설명·선택지(tm/events, 서브모드 tm/submods/*/events). loc: localisation CSV 문장(지방 이름 줄 제외), 디시전 줄은 [디시전] 표시.
   지도 이름 = PROV 키(먼저 읽히는 파일 기준)의 저장소 한글. 공백을 빼고 비교한다.
   일반 낱말·인물 이름과 겹쳐 잘못 걸리는 줄도 나오니 사람이 읽고 판단한다(세션 21: 이벤트 219줄 중 약 40줄).
   지도 이름이 틀린 경우도 있다(세션 21: Essequibo 에스퀴보 → 에세키보). 이벤트를 지도에 맞추기 전에 지도 이름도 본다.
@@ -11,7 +11,7 @@ import os
 import re
 import sys
 
-from loc import GFM, TM, first_read
+from loc import GFM, SUBMODS, TM, first_read, mod_tm
 from translate import event_texts
 
 LOC = os.path.join(GFM, 'GFM', 'localisation')
@@ -19,10 +19,10 @@ LOC = os.path.join(GFM, 'GFM', 'localisation')
 STOP = {'Island', 'Man', 'Say', 'Providence', 'Highlands', 'Ascension', 'Rote', 'Duba'}
 
 
-def tm_ko(folder):
+def tm_ko(folder, root=TM):
     out = {}
-    for t in os.listdir(os.path.join(TM, folder)):
-        for line in open(os.path.join(TM, folder, t), encoding='utf-8').read().splitlines()[1:]:
+    for t in os.listdir(os.path.join(root, folder)):
+        for line in open(os.path.join(root, folder, t), encoding='utf-8').read().splitlines()[1:]:
             c = line.split('\t')
             out[(t[:-4], c[0])] = c[4]
     return out
@@ -77,10 +77,14 @@ def main():
     names = map_names(en, ko)
     rows = []
     if 'events' in what:
-        eko = tm_ko('events')
-        for f in sorted({f for f, _ in eko}):
-            rows += [(f'events/{f}', k, e.decode('cp1252'), eko[(f, k)])
-                     for k, e in event_texts(f + '.txt') if (f, k) in eko]
+        for mod in ['GFM', *SUBMODS]:
+            if not os.path.isdir(os.path.join(mod_tm(mod), 'events')):
+                continue
+            eko = tm_ko('events', mod_tm(mod))
+            pre = '' if mod == 'GFM' else mod + '/'
+            for f in sorted({f for f, _ in eko}):
+                rows += [(f'{pre}events/{f}', k, e.decode('cp1252'), eko[(f, k)])
+                         for k, e in event_texts(f + '.txt', mod) if (f, k) in eko]
     if 'loc' in what:
         dec = decision_names()
         for (f, k), e in en.items():

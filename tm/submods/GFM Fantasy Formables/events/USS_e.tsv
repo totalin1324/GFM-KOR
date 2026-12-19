@@ -1,0 +1,50 @@
+key	hash	status	source	ko
+8773762:opt:1	1688f401a180	기계	reuse	협상을 거부한다.
+8773762:opt:2	71ab585c52f1	기계	reuse	요구를 수락한다.
+6595090:opt:1	c23aaf3c0f26	기계	reuse	좋다.
+2101676:opt:1	c23aaf3c0f26	기계	reuse	좋다.
+8165067:opt:1	2468fac80527	기계	reuse	무기를 들어라!
+1033676:opt:1	69109594b529	기계	reuse	이것이 최선이다.
+6018206:title:1	472ca1daefb5	기계	claude-opus	남아메리카의 중앙아메리카 재통합
+6018206:opt:1	f78e311501c9	기계	claude-opus	용납할 수 없다! 전쟁이다!
+6018206:opt:2	4c8e466f4ba3	기계	claude-opus	행동해야 하지만 지금은 아니다.
+6018206:opt:3	5d67acacdf21	기계	claude-opus	이 일은 우리 관계에 오점을 남길 것이다.
+5730318:title:1	9c92e85d7e2e	기계	claude-opus	남아메리카의 보호?
+5730318:opt:1	eacfc46c39a5	기계	claude-opus	굴복해야 한다.
+5730318:opt:2	f8899e8cd959	기계	claude-opus	굳건히 버텨야 한다.
+4115722:title:1	a65186e90407	기계	claude-opus	멕시코의 보호 수락
+4115722:opt:1	99ee67b420ff	기계	claude-opus	또 하나의 승리다!
+9496491:title:1	21cb74d8de1b	기계	claude-opus	멕시코의 보호 거부
+9496491:opt:1	ade24696ac74	기계	claude-opus	주권보다 연대다!
+8787882:title:1	2366fd197dd6	기계	claude-opus	남아메리카의 멕시코 괴뢰화
+8787882:opt:1	3b8f321b74aa	기계	claude-opus	우리 뒷마당을 지켜야 한다.
+8787882:opt:2	064d5a74c7d0	기계	claude-opus	우리가 상관할 일이 아니다.
+3403075:opt:2	064d5a74c7d0	기계	claude-opus	우리가 상관할 일이 아니다.
+2187159:title:1	457a2323d8ea	기계	claude-opus	미국에 기댈 것인가?
+2187159:opt:1	0a978d4de02b	기계	claude-opus	그들의 도움이 필요하다.
+2187159:opt:2	a990f3c084e2	기계	claude-opus	우리의 존엄을 희생해서는 안 된다.
+3403075:title:1	37d4fb84bd32	기계	claude-opus	멕시코, 남아메리카에 맞서 도움을 요청하다!
+3403075:opt:1	d4e780672734	기계	claude-opus	멕시코를 지켜라!
+8430867:title:1	ff929eda4491	기계	claude-opus	멕시코에 평화가!
+8430867:opt:1	644af1f52cd6	기계	claude-opus	라틴 아메리카가 더욱 강해진다!
+3591929:title:1	f475387486eb	기계	claude-opus	볼리바르의 꿈이 현실이 되다!
+3591929:opt:1	8e41e8455629	기계	claude-opus	대아메리카여!
+8773762:title:1	470ba331f3dc	기계	claude-opus	쿠스코 회의
+1804935:title:1	05e3e134abf8	기계	claude-opus	쿠스코 회의를 존중하다
+6595090:title:1	05e3e134abf8	기계	claude-opus	쿠스코 회의를 존중하다
+1804935:opt:1	35ad97bca95a	검수	claude-opus	코어를 요구하라.
+8485586:opt:1	35ad97bca95a	검수	claude-opus	코어를 요구하라.
+8485586:title:1	5ac01196d143	기계	claude-opus	브라질 연회를 존중하다
+2101676:title:1	5ac01196d143	기계	claude-opus	브라질 연회를 존중하다
+8165067:title:1	ba5367da010b	기계	claude-opus	아메리카 전쟁
+3755286:title:1	cf8eb293fe95	기계	claude-opus	제2차 과달루페이달고 조약
+5084910:title:1	cf8eb293fe95	기계	claude-opus	제2차 과달루페이달고 조약
+4102182:title:1	cf8eb293fe95	기계	claude-opus	제2차 과달루페이달고 조약
+3755286:opt:1	a3abe9375545	기계	claude-opus	어떻게 이런 일이 일어나도록 내버려 두었단 말인가?
+4102182:opt:1	4f499e03d1cc	기계	claude-opus	남아메리카 만세!
+1033676:title:1	5f4d98088b07	기계	claude-opus	연합의 종말?
+8075754:title:1	d01928562d43	기계	claude-opus	마이애미 조약
+5596858:title:1	d01928562d43	기계	claude-opus	마이애미 조약
+6261783:title:1	d01928562d43	기계	claude-opus	마이애미 조약
+8075754:opt:1	523e60c26a51	기계	claude-opus	꿈은 끝났다.
+6261783:opt:1	a7eb3d0ba072	기계	claude-opus	남은 조각을 수습한다.

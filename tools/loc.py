@@ -10,6 +10,20 @@ GFM = os.path.expanduser('~/projects/Greater-Flavor-Mod')
 TM = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'tm')
 TM_FIELDS = ['key', 'hash', 'status', 'source', 'ko']
 HANGUL = re.compile(rb'[\xb0-\xc8][\xa1-\xfe]')  # KS X 1001 한글 (관대 디코딩 금지)
+# 7단계: 한글 사본을 함께 만드는 서브모드(GFM 저장소 안 폴더) → 짧은 이름(빌드의 스크립트 CSV 키 머리 KO<짧은 이름>_)
+SUBMODS = {'GFM Fantasy Formables': 'FF', 'GFM Fluff Decisions': 'FD'}
+
+
+def mod_tm(mod):
+    """모드 폴더의 저장소 뿌리: GFM 본편은 tm/, 서브모드는 tm/submods/<폴더>/"""
+    return TM if mod == 'GFM' else os.path.join(TM, 'submods', mod)
+
+
+def script_arg(arg):
+    """'events/X.txt' 또는 '<서브모드 폴더>/events/X.txt' → (모드 폴더, 'events', 'X.txt')"""
+    *mod, folder, name = arg.split('/')
+    assert len(mod) <= 1 and (not mod or mod[0] in SUBMODS), arg
+    return (mod[0] if mod else 'GFM'), folder, name
 
 
 def git_files(commit, folder='GFM/localisation'):

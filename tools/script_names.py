@@ -7,6 +7,7 @@
 사용:
   python3 tools/script_names.py <제안.tsv>          # 판정 → 제안 파일 (저장소는 안 건드림)
   python3 tools/script_names.py --apply <제안.tsv>  # 사용자 확인 후: tm/events|decisions/*.tsv에 status `기계`로
+서브모드(loc.SUBMODS)도 함께 본다: folder 칸 `<서브모드 폴더>/decisions`, 저장소 tm/submods/<폴더>/
 """
 import collections
 import csv
@@ -16,7 +17,7 @@ import os
 import re
 import sys
 
-from loc import GFM, TM, en_hash, first_read, fold, read_tm, write_tm
+from loc import GFM, SUBMODS, TM, en_hash, first_read, fold, mod_tm, read_tm, write_tm
 from script import targets, walk
 from translate import call, english
 
@@ -62,10 +63,10 @@ def collect():
     for k, e in en.items():
         if (re.fullmatch(r'PROV\d+', k) or re.fullmatch(r'[A-Z][A-Z0-9]{2}_\d+', k)) and k in ko and ko[k]:
             names[norm(e)].add(ko[k])
-    done = {(f, n[:-4] + '.txt'): {r['key']: r for r in read_tm(p)} for f in ('events', 'decisions') for p in glob.glob(os.path.join(TM, f, '*.tsv')) for n in [os.path.basename(p)]}
     rows = []
-    for folder in ('events', 'decisions'):
-        for p in sorted(glob.glob(os.path.join(G, folder, '*.txt'))):
+    for mod, folder in [(m, f) for m in ['GFM', *SUBMODS] for f in ('events', 'decisions')]:
+        done = {os.path.basename(p)[:-4] + '.txt': {r['key']: r for r in read_tm(p)} for p in glob.glob(os.path.join(mod_tm(mod), folder, '*.tsv'))}
+        for p in sorted(glob.glob(os.path.join(GFM, mod, folder, '*.txt'))):
             name, data = os.path.basename(p), open(p, 'rb').read()
             pid_at = {}  # 값 시작 위치 → 바깥 블록 중 가장 가까운 지방 번호
             for stack, k, v, s, e in walk(data):
@@ -75,12 +76,12 @@ def collect():
                 field = key.split(':')[1]
                 if field not in ('prov', 'state'):
                     continue
-                r = done.get((folder, name), {}).get(key)
+                r = done.get(name, {}).get(key)
                 if r and r['hash'] == en_hash(v):
                     continue  # 이미 저장소에 있음 (시험 번역 등)
                 new, pid = english(v).strip(), pid_at[s]
                 cur = ('PROV' + pid if field == 'prov' else region.get(pid)) if pid else None
-                row = {'folder': folder, 'file': name, 'key': key, 'hash': en_hash(v), 'en': new, 'step': '', 'ko': '',
+                row = {'folder': folder if mod == 'GFM' else f'{mod}/{folder}', 'file': name, 'key': key, 'hash': en_hash(v), 'en': new, 'step': '', 'ko': '',
                        'context': f"{field} {pid or '?'} now: {en.get(cur, '?')} / {ko.get(cur, '?')}"}
                 cands = names.get(norm(new), set())
                 if cur and norm(en.get(cur, '')) == norm(new) and ko.get(cur):
@@ -132,7 +133,8 @@ def apply(path):
     for r in rows:
         by[(r['folder'], r['file'])].append(r)
     for (folder, name), rs in by.items():
-        p = os.path.join(TM, folder, name[:-4] + '.tsv')
+        *mod, f = folder.split('/')
+        p = os.path.join(mod_tm(mod[0] if mod else 'GFM'), f, name[:-4] + '.tsv')
         tm = {t['key']: t for t in read_tm(p)} if os.path.exists(p) else {}
         for r in rs:
             tm[r['key']] = {'key': r['key'], 'hash': r['hash'], 'status': '기계',
