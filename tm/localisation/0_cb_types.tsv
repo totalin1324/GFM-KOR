@@ -53,23 +53,23 @@ free_peoples_lategame_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$가 $STATE$를
 free_peoples_lategame_desc	a604c0b8d2b2	가져옴	dc20166	§Y국가§W를 억압자로부터 해방시키기
 free_peoples_lategame_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$로부터 $STATE$를 $THIRD$에게 반환하기
 release_puppet_no_infamy	822042a36b8f	가져옴	dc20166	속국 해방
-release_puppet_no_infamy_short	05f24f1863c0	가져옴	dc20166	$THIRD$가 해방됨
+release_puppet_no_infamy_short	05f24f1863c0	검수	dc20166	$THIRD$이(가) 해방됨
 release_puppet_no_infamy_desc	a11f56403b59	가져옴	dc20166	§Y국가§W를 주권 국가로부터 해방시키기
-release_puppet_no_infamy_setup	67edab803007	가져옴	dc20166	$RECIPIENT$로부터 $THIRD$를 해방시키기
+release_puppet_no_infamy_setup	67edab803007	검수	dc20166	$RECIPIENT$(으)로부터 $THIRD$을(를) 해방시키기
 release_puppet	822042a36b8f	가져옴	dc20166	괴뢰국 해방
 release_puppet_short	cc088f15c325	가져옴	dc20166	$THIRD$ 해방
 release_puppet_desc	a11f56403b59	가져옴	dc20166	적국에 속한 §Y괴뢰국§W을 주권국으로 해방합니다.
 release_puppet_setup	3adb825abc1f	가져옴	dc20166	$RECIPIENT$에 속한 $THIRD$을(를) 해방합니다.
 release_puppet_small	eaee4f809348	가져옴	dc20166	소규모 속국 해방
-release_puppet_small_short	cc088f15c325	가져옴	dc20166	$RECIPIENT$가 해방됨
+release_puppet_small_short	cc088f15c325	검수	dc20166	$RECIPIENT$이(가) 해방됨
 release_puppet_small_desc	07c69b494e49	가져옴	dc20166	작은 §Y국가§W를 주권 국가로부터 해방시키기
 release_puppet_small_setup	3adb825abc1f	가져옴	dc20166	$RECIPIENT$ 해방
 release_puppet_tiny	ac3f9dacbd40	가져옴	dc20166	초소형 속국 해방
-release_puppet_tiny_short	cc088f15c325	가져옴	dc20166	$RECIPIENT$가 해방됨
+release_puppet_tiny_short	cc088f15c325	검수	dc20166	$RECIPIENT$이(가) 해방됨
 release_puppet_tiny_desc	b135883bd89b	가져옴	dc20166	아주 작은 §Y국가§W를 주권 국가로부터 해방시키기
 release_puppet_tiny_setup	3adb825abc1f	가져옴	dc20166	$RECIPIENT$ 해방
 release_puppet_minuscule	374ffca20268	가져옴	dc20166	극소형 속국 해방
-release_puppet_minuscule_short	cc088f15c325	가져옴	dc20166	$RECIPIENT$가 해방됨
+release_puppet_minuscule_short	cc088f15c325	검수	dc20166	$RECIPIENT$이(가) 해방됨
 release_puppet_minuscule_desc	1f083fc5e5fa	가져옴	dc20166	극소형 §Y국가§W를 주권 국가로부터 해방시키기
 release_puppet_minuscule_setup	3adb825abc1f	가져옴	dc20166	$RECIPIENT$ 해방
 cut_down_to_size	bd61874c9961	가져옴	dc20166	군비 제한
@@ -207,21 +207,21 @@ demand_concession_capital_early_casus_belli_short	cd40df0d96ea	가져옴	dc20166
 demand_concession_capital_early_short	ee3e2d3cef75	가져옴	dc20166	$RECIPIENT$의 수도를 점령하라
 acquire_core_substate_region	7057dfef1038	가져옴	dc20166	핵심 하위 주 지역 획득
 acquire_core_substate_region_desc	452d1a2eb754	가져옴	dc20166	적 §Y하위 주§W로부터 당신의 핵심 지역 중 하나를 획득하라
-acquire_core_substate_region_short	1c67c48b1c4a	가져옴	dc20166	$STATE$를 획득하라
-acquire_core_substate_region_setup	b838435364c0	가져옴	dc20166	$RECIPIENT$로부터 당신의 핵심 $STATE$를 획득하라
+acquire_core_substate_region_short	1c67c48b1c4a	검수	dc20166	$STATE$ 주를 획득하라
+acquire_core_substate_region_setup	b838435364c0	검수	dc20166	$RECIPIENT$(으)로부터 당신의 핵심 $STATE$ 주를 획득하라
 conquest_tiny	7a501ccfdbad	가져옴	dc20166	소규모 정복
 conquest_tiny_desc	fb0dd7082cf7	가져옴	dc20166	작고 인구가 적은 국가를 정복하여 합병하라
-conquest_tiny_setup	ae4693edfff1	가져옴	dc20166	$RECIPIENT$라는 소규모 국가를 합병하라
-conquest_tiny_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$를 합병하라
+conquest_tiny_setup	ae4693edfff1	검수	dc20166	$RECIPIENT$(이)라는 소규모 국가를 합병하라
+conquest_tiny_short	64a1a289129e	검수	dc20166	$RECIPIENT$을(를) 합병하라
 conquest_minuscule	ff7fc40b55b4	가져옴	dc20166	극소규모 정복
 conquest_minuscule_desc	fb0dd7082cf7	가져옴	dc20166	작고 인구가 매우 적은 국가를 정복하여 합병하라
-conquest_minuscule_setup	9dd6e23c151b	가져옴	dc20166	$RECIPIENT$라는 극소규모 국가를 합병하라
-conquest_minuscule_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$를 합병하라
+conquest_minuscule_setup	9dd6e23c151b	검수	dc20166	$RECIPIENT$(이)라는 극소규모 국가를 합병하라
+conquest_minuscule_short	64a1a289129e	검수	dc20166	$RECIPIENT$을(를) 합병하라
 demand_concession_casus_belli_no_infamy	fcbc67f5503d	가져옴	dc20166	영토 양도 요구
-demand_concession_casus_belli_no_infamy_short	69e7554bd001	가져옴	dc20166	$STATE$를 요구하라
+demand_concession_casus_belli_no_infamy_short	69e7554bd001	검수	dc20166	$STATE$ 주를 요구하라
 demand_concession_casus_belli_no_infamy_desc	a5201cdc36d1	가져옴	dc20166	§Y서구화된 국가§W가 영토를 양도하여 식민지 조차지를 형성하도록 강요하라.
 demand_concession_casus_belli_no_infamy_setup	1d64b9421ba9	가져옴	dc20166	$RECIPIENT$에게 영토를 양도하여 식민지 조차지를 형성할 것을 요구하라.
 establish_protectorate_casus_belli_no_infamy	316bff54ec05	가져옴	dc20166	보호국 수립
-establish_protectorate_casus_belli_no_infamy_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$를 합병하라
+establish_protectorate_casus_belli_no_infamy_short	64a1a289129e	검수	dc20166	$RECIPIENT$을(를) 합병하라
 establish_protectorate_casus_belli_no_infamy_desc	17c44747215e	가져옴	dc20166	§Y서구화된 국가§W를 보호국으로 만들어 강제로 합병하라.
-establish_protectorate_casus_belli_no_infamy_setup	bde05ea83071	가져옴	dc20166	보호국 수립을 통해 $RECIPIENT$를 합병하라.
+establish_protectorate_casus_belli_no_infamy_setup	bde05ea83071	검수	dc20166	보호국 수립을 통해 $RECIPIENT$을(를) 합병하라.

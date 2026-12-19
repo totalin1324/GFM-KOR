@@ -4,13 +4,13 @@ EVTDESC190451	9cd897b3dd5d	가져옴	dc20166	우리 발굴팀이 발견한 일�
 EVTOPTA190451	5eed3ca0e844	가져옴	dc20166	젠장!
 EVTOPTA190461	724c303fc616	가져옴	dc20166	압도적이다...!
 EVTNAME1904012	5c0087ccd188	가져옴	dc20166	미노아 발굴
-EVTDESC1904012	561d062524e4	가져옴	dc20166	$FROMCOUNTRY$가 고대 크레타 유적 발굴 원정을 허가해 달라고 요청해 왔습니다.\n\n어떤 조치를 취하시겠습니까?
+EVTDESC1904012	561d062524e4	검수	dc20166	$FROMCOUNTRY$ 정부가 고대 크레타 유적 발굴 원정을 허가해 달라고 요청해 왔습니다.\n\n어떤 조치를 취하시겠습니까?
 EVTOPTA1904012	7b48b75ba62a	가져옴	dc20166	$FROMCOUNTRY$에 발굴 허가를 내준다
 EVTOPTB1904012	82d4cfedb929	가져옴	dc20166	절대 안 된다!
-EVTNAME1904112	eb793ff17d9a	가져옴	dc20166	$FROMCOUNTRY$가 발굴 허가를 내주다
+EVTNAME1904112	eb793ff17d9a	검수	dc20166	$FROMCOUNTRY$ 정부가 발굴 허가를 내주다
 EVTDESC1904112	c12a7852aacf	가져옴	dc20166	$FROMCOUNTRY$ 정부가 크노소스 고대 유적 발굴 및 조사에 대한 독점 권리를 우리에게 부여했습니다. 그곳에서의 잠재적 발견은 우리 과학적 명성을 세계적으로 높일 엄청난 기회가 될 것입니다.
-EVTNAME1904212	f1a1f932b168	가져옴	dc20166	$FROMCOUNTRY$가 발굴 허가를 거부하다
-EVTDESC1904212	8dbc4cd3c1f5	가져옴	dc20166	$FROMCOUNTRY$ 정부가 크노소스 발굴 권한을 허락하지 않았습니다. 이로 인해 우리의 국제적 위신이 떨어졌으며, $FROMCOUNTRY$와의 관계도 악화되었습니다.
+EVTNAME1904212	f1a1f932b168	검수	dc20166	$FROMCOUNTRY$ 정부가 발굴 허가를 거부하다
+EVTDESC1904212	8dbc4cd3c1f5	검수	dc20166	$FROMCOUNTRY$ 정부가 크노소스 발굴 권한을 허락하지 않았습니다. 이로 인해 우리의 국제적 위신이 떨어졌으며, $FROMCOUNTRY$와(과)의 관계도 악화되었습니다.
 EVTNAME1904312	258dad55cfea	가져옴	dc20166	법적 문제
 EVTDESC1904312	193b5bbd0d22	가져옴	dc20166	우리 발굴팀이 크레타에서 불행한 법적 혐의에 연루되었습니다...
 EVTOPTA1904312	7b12ee7ad7ce	가져옴	dc20166	약간의 돈이 도움이 될까?

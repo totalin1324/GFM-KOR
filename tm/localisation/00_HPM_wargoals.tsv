@@ -72,7 +72,7 @@ treaty_port_casus_belli_short	20ff7f311914	가져옴	dc20166	$RECIPIENT$에게 �
 treaty_port_casus_belli_setup	18268fdb2d0c	가져옴	dc20166	$RECIPIENT$에게 조약항 할양과 불평등조약을 요구합니다.
 island_casus_belli	6a550f066382	가져옴	dc20166	도서 강탈
 island_casus_belli_desc	628a16f8f480	가져옴	dc20166	섬을 획득합니다
-island_casus_belli_short	284b1ba9e4dc	가져옴	dc20166	$RECIPIENT$로부터 섬을 획득합니다
+island_casus_belli_short	284b1ba9e4dc	검수	dc20166	$RECIPIENT$(으)로부터 섬을 획득합니다
 island_casus_belli_setup	b41863a178d8	가져옴	dc20166	적국의 §Y섬§W을 획득합니다
 NORMAL_WAR_CONQUEST_NAME_HAI_DOM	1af72c07ab3c	가져옴	dc20166	$ORDER$도미니카 독립 전쟁
 AGRESSION_WAR_CONQUEST_NAME_HAI_DOM	1af72c07ab3c	가져옴	dc20166	$ORDER$도미니카 독립 전쟁
@@ -294,8 +294,8 @@ free_allied_cores_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$ $STATE$ 회복
 free_allied_cores_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) $THIRD$에게 반환합니다.
 free_allied_cores_no_infamy	ba5b6661e9f0	가져옴	dc20166	동맹 핵심 해방
 free_allied_cores_no_infamy_desc	6405b3eb325f	가져옴	dc20166	당신의 영향권 내 §Y동맹국§W의 핵심 지역 해방하기
-free_allied_cores_no_infamy_short	0c4e62bdfdf4	가져옴	dc20166	$THIRD$가 $STATE$를 획득함
-free_allied_cores_no_infamy_setup	c003c281a1a0	가져옴	dc20166	$RECIPIENT$로부터 $STATE$를 $THIRD$에게 반환하기
+free_allied_cores_no_infamy_short	0c4e62bdfdf4	검수	dc20166	$THIRD$이(가) $STATE$ 주를 획득함
+free_allied_cores_no_infamy_setup	c003c281a1a0	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 주를 $THIRD$에게 반환하기
 release_puppet_AI	822042a36b8f	가져옴	dc20166	괴뢰국 해방
 release_puppet_AI_short	05f24f1863c0	가져옴	dc20166	$THIRD$ 해방
 release_puppet_AI_setup	67edab803007	가져옴	dc20166	$RECIPIENT$에 속한 $THIRD$을(를) 해방합니다.
@@ -347,7 +347,7 @@ restore_austrian_empire_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$에 속�
 zemene_mesafint	083749b496a3	가져옴	dc20166	판관시대
 zemene_mesafint_desc	9acd3d2a50e1	가져옴	dc20166	판관시대란 에티오피아의 통치자들이 단일 황제 아래 국가를 통합하려 투쟁하는 시대를 가리킵니다.
 zemene_mesafint_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
-zemene_mesafint_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 핵심 영토 획득
+zemene_mesafint_setup	54962b565c6f	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 핵심 영토 획득
 guillotine_cb	8f82daaa731f	가져옴	dc20166	자매 공화국 설치
 guillotine_cb_desc	75a0d0714ad3	가져옴	dc20166	적국의 §Y정부§W를 §Y급진 공화국§W으로 교체합니다.
 guillotine_cb_short	674e0f880626	가져옴	dc20166	정권 전복
@@ -419,11 +419,11 @@ NORMAL_LIBERATE_PUPPET_NO_INFAMY_WAR_NAME	b8553b82d536	가져옴	dc20166	$ORDER$
 AGRESSION_LIBERATE_PUPPET_NO_INFAMY_WAR_NAME	2aa7b6f9dcb3	가져옴	dc20166	$ORDER$$FIRST$ $COUNTRY$ 해방 전쟁
 liberate_puppet_no_infamy	1da559379117	가져옴	dc20166	국가 해방 및 괴뢰화
 liberate_puppet_no_infamy_desc	337137020e74	가져옴	dc20166	억압자로부터 §Y전국§W 해방 및 괴뢰화\n\n§Y주의: §R존재하지 않는 국가에 대해 일반 자유민 또는 국가 해방 CB와 함께 사용하지 마십시오.§W
-liberate_puppet_no_infamy_short	47df01b2cdde	가져옴	dc20166	$THIRD$가 $STATE$를 획득하고 괴뢰국이 됨
-liberate_puppet_no_infamy_setup	6cbc90ba21b8	가져옴	dc20166	$RECIPIENT$로부터 $STATE$를 $THIRD$에 괴뢰로 반환
+liberate_puppet_no_infamy_short	47df01b2cdde	검수	dc20166	$THIRD$이(가) $STATE$ 주를 획득하고 괴뢰국이 됨
+liberate_puppet_no_infamy_setup	6cbc90ba21b8	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 주를 $THIRD$에 괴뢰로 반환
 abolish_sound_dues_cb	73254d2f2cd0	가져옴	dc20166	사운드 관세 폐지
 abolish_sound_dues_cb_desc	de23a77157ee	가져옴	dc20166	Øresund의 §Y사운드 관세§W 강제 폐지
-abolish_sound_dues_cb_short	d503fef77c89	가져옴	dc20166	$RECIPIENT$가 사운드 관세 폐지
+abolish_sound_dues_cb_short	d503fef77c89	검수	dc20166	$RECIPIENT$ 정부가 사운드 관세 폐지
 abolish_sound_dues_cb_setup	dc7bf257a2e4	가져옴	dc20166	$RECIPIENT$에게 사운드 관세 폐지 강요
 NORMAL_ABOLISH_SOUND_DUES_CB_WAR_NAME	7a9bb2c3ef11	가져옴	dc20166	$ORDER$$FIRST$ 사운드 관세 폐지 전쟁
 AGRESSION_ABOLISH_SOUND_DUES_CB_WAR_NAME	7a9bb2c3ef11	가져옴	dc20166	$ORDER$$FIRST$ 사운드 관세 폐지 전쟁

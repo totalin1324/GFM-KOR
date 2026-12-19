@@ -165,7 +165,7 @@ AGRESSION_WAR_PUPPET_NAME_ENG_AFG	ed1397fc85a2	가져옴	dc20166	$ORDER$앵글�
 acquire_substate_core_region	00e1838e5733	가져옴	dc20166	속령 핵심 지역 획득
 acquire_substate_core_region_desc	9ed56b804a5d	가져옴	dc20166	적 §Y속령§W에서 핵심 지역 획득
 acquire_substate_core_region_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
-acquire_substate_core_region_setup	d14410e80317	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 획득
+acquire_substate_core_region_setup	d14410e80317	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 획득
 NORMAL_WAR_RESTORE_ORDER_NAME_MEX_YUC	2936c3661f4d	가져옴	dc20166	$ORDER$유카탄 독립 전쟁
 AGRESSION_WAR_RESTORE_ORDER_NAME__YUC	2936c3661f4d	가져옴	dc20166	$ORDER$유카탄 독립 전쟁
 NORMAL_WAR_CONQUEST_NAME_MEX_RGR	ca9c0844fbec	가져옴	dc20166	$ORDER$리오그란데 반란

@@ -5,7 +5,7 @@ minor_conquest_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 병합
 make_puppet_small	d64d9f6d9049	가져옴	dc20166	소규모 괴뢰국 만들기
 make_puppet_small_desc	f6c32af91c40	가져옴	dc20166	작고 인구가 적은 §Y국가§W를 침략하여 괴뢰국으로 만들기
 make_puppet_small_setup	dbd35d9655ad	가져옴	dc20166	$RECIPIENT$의 소국을 괴뢰국으로 만들기
-make_puppet_small_short	377c8d2a4802	가져옴	dc20166	$RECIPIENT$를 괴뢰국으로 만들기
+make_puppet_small_short	377c8d2a4802	검수	dc20166	$RECIPIENT$을(를) 괴뢰국으로 만들기
 make_puppet_large	0937336ede26	가져옴	dc20166	대규모 괴뢰국 만들기
 make_puppet_large_desc	37802da6ec13	가져옴	dc20166	상당한 규모와 인구를 가진 §Y국가§W를 침략하여 괴뢰국으로 만들기
 make_puppet_large_setup	563b50564a99	가져옴	dc20166	$RECIPIENT$ 국가를 괴뢰국으로 만들기

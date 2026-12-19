@@ -270,7 +270,7 @@ culture_tech_school	31e6a626c830	가져옴	dc20166	전위예술가 지식인
 commerce_tech_school	db0564f766b3	가져옴	dc20166	경영대학원과 공룡자본주의
 prussian_tech_school	9f4c33e5935e	가져옴	dc20166	융커, 국방군, 그루프
 EVTNAME14730	03dfec985e56	가져옴	dc20166	반식민지주의연맹
-EVTDESC14730	0daa45ac2e9d	가져옴	dc20166	"""식민지에서 $COUNTRY$의 관료주의에 의해 행해지고 있는 불의를 생각하면 다른 나라의 많은 $COUNTRY$이(가) 도둑이나 살인자의 대명사가 되고 있다는 것은 그닥 놀랍지도 않습니다. 오늘 우리가 이 자리에서 표명하는 의견은 명확합니다. $COUNTRY$이여 식민지 주의를 버려야 합니다!"" 반식민지 주의 연맹은 $COUNTRY$의 과격파로 구성되어 있습니다. 표면상 이 조직은 식민지의 독립에 대해 논의하는 지식인들이 주도하고 있습니다. 그러나 비밀경찰의 보고에 의하면 연맹이 사회주의 인터내셔널과 깊은 관계를 가지고 있다는 것이 명백합니다."
+EVTDESC14730	0daa45ac2e9d	검수	dc20166	"""식민지에서 $COUNTRY$의 관료주의에 의해 행해지고 있는 불의를 생각하면 다른 나라의 많은 $COUNTRY$이(가) 도둑이나 살인자의 대명사가 되고 있다는 것은 그닥 놀랍지도 않습니다. 오늘 우리가 이 자리에서 표명하는 의견은 명확합니다. $COUNTRY$(이)여 식민지 주의를 버려야 합니다!"" 반식민지 주의 연맹은 $COUNTRY$의 과격파로 구성되어 있습니다. 표면상 이 조직은 식민지의 독립에 대해 논의하는 지식인들이 주도하고 있습니다. 그러나 비밀경찰의 보고에 의하면 연맹이 사회주의 인터내셔널과 깊은 관계를 가지고 있다는 것이 명백합니다."
 EVTOPTA14730	b1c68f0bbc6e	가져옴	dc20166	탄압하라.
 EVTOPTB14730	74b2fb7919e1	가져옴	dc20166	무시하라.
 EVTOPTC14730	46423b159cde	가져옴	dc20166	지원하라.
@@ -647,7 +647,7 @@ female_suffrage	aceb3608a5b2	가져옴	dc20166	여성의 참정권
 female_suffrage_desc	4e0510b0025f	가져옴	dc20166	여성과 남성의 법적 평등, 총선에서의 투표권 등을 합의하고 있습니다.
 support_ruhr_industrialism_desc	f643c04dcce1	가져옴	dc20166	현재 산업화가 거의 완료된 루르 지방에서 독특한 군사산업단지가 나타나고 있습니다. 루르 지방은 크루프 가문 출신의 몇몇 주요 산업자들이 프로이센 육군 및 정부 관리들과 협력해 국가적 이념 및 군사/산업 역량과 일치하도록 발전시키고 있습니다. 볼테르는 프로이센에 대해 나라를 가진 군대라고 평했는데, 이 말이 루르만큼이나 더 사실적인 곳은 없습니다.
 EVTNAME17020	60c4070004a1	가져옴	dc20166	세계반노예제집회
-EVTDESC17020	5c1af39fe91a	가져옴	dc20166	여성참정권에 관한 주제는 바로 전날 $CAPITAL$, $COUNTRY$에서 개최한 $CAPITAL$ 반노예제협약에서 전국적으로 초점이 맞춰졌습니다. 국제대표단 몇 명이 참석한 가운데, 일부 여성대표들은 회의장 앞에서 들어야 함에도 회의장에서 채택할 결의안에 대한 투표권은 궁극적으로 거부해야 한다는 제안이 있었습니다. $COUNTRY$와 서구 전역의 여성들이 점점 더 공개적인 담론과 토론에 참여하려 노력한다는 사실이 점점 더 분명해지고 있습니다.
+EVTDESC17020	5c1af39fe91a	검수	dc20166	여성참정권에 관한 주제는 바로 전날 $CAPITAL$, $COUNTRY$에서 개최한 $CAPITAL$ 반노예제협약에서 전국적으로 초점이 맞춰졌습니다. 국제대표단 몇 명이 참석한 가운데, 일부 여성대표들은 회의장 앞에서 들어야 함에도 회의장에서 채택할 결의안에 대한 투표권은 궁극적으로 거부해야 한다는 제안이 있었습니다. $COUNTRY$와(과) 서구 전역의 여성들이 점점 더 공개적인 담론과 토론에 참여하려 노력한다는 사실이 점점 더 분명해지고 있습니다.
 EVTOPTA17020	99ce93d8f440	가져옴	dc20166	이러한 노골적인 차별은 어리석은 행위다.
 EVTOPTB17020	3858753f21d6	가져옴	dc20166	국가기관에서 여성 발언권을 인정하는 것이야말로 어리석은 행위다.
 HAVE_INDUSTRIAL_SCORE_MORE_THAN	1af151a16134	가져옴	dc20166	 산업력 > 
@@ -848,7 +848,7 @@ EVTOPTA2540	82b2d705d7fc	가져옴	dc20166	말도 안돼! 단호한 조치를 �
 EVTNAME2550	7562cfecc973	가져옴	dc20166	전쟁의 북소리
 EVTDESC2550	abe4f605a161	가져옴	dc20166	외국인들이 우리나라 해안에 당도한지 오랜 세월이 흘렀습니다. 그러나 그들 대다수는 우리 종교 지도자나 군인들이 출국을 요청/강제하지 않는다면 국내에서 떠나려고 하지 않습니다. 한편 몇차례에 걸친 최고평의회에서는 유럽인들이 조국에 대한 파괴적 개발을 중지할 뜻이 없음이 분명해졌습니다.
 EVTOPTA2550	08fa0a8cd94a	가져옴	dc20166	대가를 치룰 것이다.
-EVTOPTA2560	b77095ad63a8	가져옴	dc20166	$COUNTRY$이여 영원하라!
+EVTOPTA2560	b77095ad63a8	검수	dc20166	$COUNTRY$(이)여 영원하라!
 EVTOPTA2570	7c87f849d880	가져옴	dc20166	실행해라!
 academic_confusion	09606a2ea24c	가져옴	dc20166	학계의 혼란
 academic_confusion_desc	113fd2159d99	가져옴	dc20166	학계가 학계 내부의 대규모 개편으로 인해 혼란 상태에 빠졌습니다. 이와 같은 혼란 상태는 위신과 연구에 방해를 줍니다.
@@ -863,7 +863,7 @@ switch_to_industry_tech_title	e64e6e429b92	가져옴	dc20166	공업기업군
 declare_republic_of_neuchatel_title	2c02c9c60d09	가져옴	dc20166	뇌샤텔 공화국
 declare_republic_of_neuchatel_desc	4d74634842ac	가져옴	dc20166	1707년 뇌샤텔은 오라녜-나사우 가문과의 모계 혈연 관계 덕분에 프로이센의 프리드리히 대왕의 영지가 되었고, 이로써 공국은 사실상 프로이센 왕국 및 호엔촐레른 가문과 동군연합 상태에 들어갔습니다. 나폴레옹 전쟁 기간 동안 프로이센은 나폴레옹에 패배한 후 뇌샤텔을 양도했습니다. 나폴레옹 전쟁 후 뇌샤텔은 프로이센의 프리드리히 빌헬름 3세의 제안에 따라 스위스의 21번째 주로 가입되었으며, 동시에 프로이센의 형식상 공국으로도 남았습니다. 1848년 이 주는 군주제 과거를 떨쳐버리고 스위스 연방 내의 공화국으로 선포되었습니다. 프로이센의 권리는 1857년에 공평하게 포기되었습니다.
 switch_to_industry_tech_desc	96a5ef868e6e	가져옴	dc20166	우리나라의 자본가와 정부는 최근 개인적인 만남을 기반으로 양측의 관계를 더욱 밀접하게 연결하기 위해 노력해왔다. 그 결과, 지금 상호의존적 공생관계가 구축되고 있다. 이런 관계를 더욱 돈독히 함으로써 우리나라는 공업기술 발전속도는 더욱 빨라질 것이다. 다만 이로 인해 다른 분야의 발전은 늦춰지게 된다.
-TECH_MONTHLY_RESEARCHPOINTS_TOOLTIP	602bd7be71e2	가져옴	dc20166	§Y$POPTYPE$§W의 문해율이 $LITERACY$이기 때문에 연구점을 §Y$VALUE$ 획득합니다.
+TECH_MONTHLY_RESEARCHPOINTS_TOOLTIP	602bd7be71e2	검수	dc20166	§Y$POPTYPE$§W의 문해율이 $LITERACY$(이)기 때문에 연구점을 §Y$VALUE$ 획득합니다.
 TECH_MONTHLY_RESEARCHPOINTS_BASE_TOOLTIP	83ea58776883	가져옴	dc20166	매달 기초 연구점: §Y$VALUE$§W
 TECH_MONTHLY_RESEARCHPOINTS_TOTAL_TOOLTIP	e0ac5e1ce233	가져옴	dc20166	매달 연구점: §G+$VALUE$§W
 TECH_MONTHLY_RESEARCHPOINTS_UNCIVILIZED	2b4a8d16adc2	가져옴	dc20166	비문명국: 
@@ -1136,7 +1136,7 @@ CANCELGIVEMILITARYACCESS_WE_ACCEPT_BTN1	9ce3bd4224c8	가져옴	dc20166	확인
 CANCELGIVEMILITARYACCESS_WE_ACCEPT_BTN2	9ce3bd4224c8	가져옴	dc20166	확인
 CANCELGIVEMILITARYACCESS_WE_ACCEPT_BTN3	8a68d90802fa	가져옴	dc20166	참조
 CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_HEADER	28b9610bb1ba	가져옴	dc20166	외무부 장관 보고서
-CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_2	bca22ce8378c	가져옴	dc20166	$MONARCHTITLE$이여
+CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_2	bca22ce8378c	검수	dc20166	$MONARCHTITLE$(이)여
 CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_3	90c9fc47a11a	가져옴	dc20166	§Y$ACTOR$§W이(가)
 CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_4	dfa579da21c5	가져옴	dc20166	§Y$RECIPIENT$§W의 군사통행권을
 CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_5	1b34ada77f07	가져옴	dc20166	취소했습니다.§Y$RECIPIENT$§W

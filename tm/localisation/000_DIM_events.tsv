@@ -25,7 +25,7 @@ DIM_landverhuurstelsel_desc	e10726aabb73	가져옴	dc20166	네덜란드인들이
 DIM_landverhuurstelsel_aban_title	cd113abe208e	가져옴	dc20166	토지 임대 제도 폐지
 DIM_landverhuurstelsel_aban_desc	eeaa8eede7a4	가져옴	dc20166	이제 네덜란드의 멍에에서 벗어났으니, 그들과의 경제적 관계도 재고해야 합니다. 토지 임대 제도는 우리에게 강요된 것이며 민중 사이에서 매우 인기가 없으므로, 여기서부터 시작해야 합니다.
 DIM_cultuurstelsel_newconquered_title	7cf72ad83647	가져옴	dc20166	강제 재배 제도 확장
-DIM_cultuurstelsel_newconquered_desc	e6a2006dd7be	가져옴	dc20166	동인도에서의 $COUNTRY$ 통치가 확장되었습니다. 우리 식민지 관리들이 $PROVINCENAME$을 우리 식민지 체제에 통합하고 있으며, 강제 재배 제도 또한 시행되고 있습니다.
+DIM_cultuurstelsel_newconquered_desc	e6a2006dd7be	검수	dc20166	동인도에서의 $COUNTRY$ 통치가 확장되었습니다. 우리 식민지 관리들이 $PROVINCENAME$ 지방을 우리 식민지 체제에 통합하고 있으며, 강제 재배 제도 또한 시행되고 있습니다.
 DIM_regeringsregelement_title	38d332c1d732	가져옴	dc20166	인도 통치 규정(Indisch Regeringsregelement)
 DIM_regeringsregelement_desc	56f90b3cee7c	가져옴	dc20166	§G악명 1 감소§! 동인도는 오랫동안 총독이 '왕'의 역할을 수행하는 사실상의 절대 군주제로 통치되어 왔습니다. 이는 오랫동안 자유주의자들에게 논쟁의 대상이었습니다. \n\n통치 규정은 동인도 정부를 의회의 감시 아래 두는 것을 목표로 합니다. 나아가 강제 재배 제도를 개혁하고 제한하며(원주민들의 고통을 덜기 위해), 부역(Herendienst)에 제한을 두고, 종교의 자유를 제공하며, 인종 문제를 해결하고, 동부의 노예제를 종식할 것을 약속합니다.
 DIM_koelie_contracten_title	8ac5214edc72	가져옴	dc20166	쿨리 계약(Koelie Contracten)
@@ -72,9 +72,9 @@ EVTOPTB211414	e5736142e776	가져옴	dc20166	칼뱅파를 선호하십시오.
 EVTOPTC211414	be964671b4ba	가져옴	dc20166	가톨릭을 선호하십시오.
 EVTOPTD211414	854f4e4e3418	가져옴	dc20166	선교 활동을 전면 금지하십시오.
 DIM_cultuurstelsel_landverhuur_title	a44bd2e04661	가져옴	dc20166	$PROVINCENAME$의 토지 임대 제도(Landverhuurstelsel)
-DIM_cultuurstelsel_landverhuur_desc	3244bf8d8f26	가져옴	dc20166	$PROVINCENAME$의 우리 시민들은 수익의 일부를 대가로 플랜테이션을 운영할 수 있는 치외법권적 권리를 누려왔습니다. 이제 우리가 $PROVINCENAME$을 완전히 통제하게 되었으므로, 이 제도는 불필요해졌습니다. 우리는 이 제도를 현재의 경제 정책으로 대체해야 합니다.
-DIM_cultuurstelsel_escape_title	1a0e154143c7	가져옴	dc20166	$PROVINCENAME$로부터의 이주
-DIM_cultuurstelsel_escape_desc	00bb9f4c8d1f	가져옴	dc20166	강제 재배 제도(Cultuurstelsel)의 강점 중 하나는 현지 정치 체제에 적응할 수 있다는 점입니다. 재배 수수료(Cultuurprocenten)를 제공함으로써 현지 지도자들을 제도에 포함시키면 그들의 이해관계가 우리와 일치하게 됩니다. 따라서 그들의 영향력과 조정 능력을 최대한 활용하여 강제 재배 제도를 성공으로 이끌 수 있습니다. 이는 또한 이 제도가 대체로 모든 지역에 적용될 수 있으며, 현지 지도자들이 자신의 특정 상황에 맞게 조정할 수 있음을 의미합니다. 따라서 제도에는 약간의 지역적 차이가 존재합니다. $PROVINCENAME$의 강제 재배 제도는 특히 효율적인 변형입니다. 그러나 현지 주민들은 이에 동의하지 않으며, 더 자유로운 제도를 찾아 $PROVINCENAME$을 떠나기 시작했습니다.
+DIM_cultuurstelsel_landverhuur_desc	3244bf8d8f26	검수	dc20166	$PROVINCENAME$의 우리 시민들은 수익의 일부를 대가로 플랜테이션을 운영할 수 있는 치외법권적 권리를 누려왔습니다. 이제 우리가 $PROVINCENAME$ 지방을 완전히 통제하게 되었으므로, 이 제도는 불필요해졌습니다. 우리는 이 제도를 현재의 경제 정책으로 대체해야 합니다.
+DIM_cultuurstelsel_escape_title	1a0e154143c7	검수	dc20166	$PROVINCENAME$ 지방으로부터의 이주
+DIM_cultuurstelsel_escape_desc	00bb9f4c8d1f	검수	dc20166	강제 재배 제도(Cultuurstelsel)의 강점 중 하나는 현지 정치 체제에 적응할 수 있다는 점입니다. 재배 수수료(Cultuurprocenten)를 제공함으로써 현지 지도자들을 제도에 포함시키면 그들의 이해관계가 우리와 일치하게 됩니다. 따라서 그들의 영향력과 조정 능력을 최대한 활용하여 강제 재배 제도를 성공으로 이끌 수 있습니다. 이는 또한 이 제도가 대체로 모든 지역에 적용될 수 있으며, 현지 지도자들이 자신의 특정 상황에 맞게 조정할 수 있음을 의미합니다. 따라서 제도에는 약간의 지역적 차이가 존재합니다. $PROVINCENAME$의 강제 재배 제도는 특히 효율적인 변형입니다. 그러나 현지 주민들은 이에 동의하지 않으며, 더 자유로운 제도를 찾아 $PROVINCENAME$ 지방을 떠나기 시작했습니다.
 EVTOPTA211418	ec5e54dd3991	가져옴	dc20166	그들을 탓할 수 있을까?
 DIM_koelie_ordonnantie_title	185559233a11	가져옴	dc20166	쿨리 조례(Koelie Ordonnantie)
 DIM_koelie_ordonnantie_desc	85ae39c17874	가져옴	dc20166	우리는 수년간 메단 주변의 플랜테이션에서 일할 계약 노동자인 쿨리를 수입해 왔습니다. 그러나 현지 농장주들은 노동자들이 게으르고 의욕이 없다며 불만을 표해왔습니다.\n\n게다가 쿨리들은 계약에 따른 의무를 제대로 이해하지 못하는 것 같습니다. 그들은 종종 허가 없이 불특정 기간 동안 플랜테이션을 떠나며, 때로는 영영 돌아오지 않기도 합니다. 농장주들은 우리에게 사법 체계를 개혁하여 노동자를 징계하고, 그들이 인지하는 모든 위반 행위에 대해 원하는 방식으로 대처할 수 있는 광범위한 권리를 부여해 달라고 요구하고 있습니다.

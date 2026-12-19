@@ -293,7 +293,7 @@ acquire_treaty_port_setup	8499538f9361	가져옴	dc20166	$RECIPIENT$로부터 $S
 acquire_treaty_port_short	f6a0a1637cb3	가져옴	dc20166	$STATE$의 조계를 확보합니다
 conquest_low	d36242ec694e	가져옴	dc20166	소규모 정복
 conquest_low_desc	fb0dd7082cf7	가져옴	dc20166	정복을 통해 인구와 규모가 작은 국가를 합병합니다
-conquest_low_setup	f115ce39e0d5	가져옴	dc20166	소국인 $RECIPIENT$를 합병합니다
+conquest_low_setup	f115ce39e0d5	검수	dc20166	소국인 $RECIPIENT$을(를) 합병합니다
 conquest_low_short	64a1a289129e	가져옴	dc20166	$RECIPIENT$ 합병
 establish_colonial_protectorate_casus_belli	f64d4bd1165d	가져옴	dc20166	아프리카 국가 합병
 establish_colonial_protectorate_casus_belli_desc	608689abfa0b	가져옴	dc20166	초기 합병이 차단된 아프리카 국가에 보호령을 수립합니다
@@ -314,8 +314,8 @@ colonial_70	537f1e11f6d8	가져옴	dc20166	1870년까지 출입 제한
 colonial_75	3f5b68df2c25	가져옴	dc20166	1875년까지 출입 제한
 negotiated_transfer	8660d700378f	가져옴	dc20166	협상된 양도
 negotiated_transfer_desc	d649ad308b17	가져옴	dc20166	악명, 위신 또는 주전론에 영향 없이 주 또는 식민지 지역을 다른 국가로 양도합니다
-negotiated_transfer_short	9c87b14ebcba	가져옴	dc20166	$RECIPIENT$가 우리로부터 $STATE$를 받습니다
-negotiated_transfer_setup	37e9ce04d527	가져옴	dc20166	$STATE$를 우리 국가에서 $RECIPIENT$로 양도합니다
+negotiated_transfer_short	9c87b14ebcba	검수	dc20166	$RECIPIENT$이(가) 우리로부터 $STATE$ 주를 받습니다
+negotiated_transfer_setup	37e9ce04d527	검수	dc20166	$STATE$ 주를 우리 국가에서 $RECIPIENT$(으)로 양도합니다
 NORMAL_WAR_NEGOTIATE_NAME	ffb9457e2609	가져옴	dc20166	$ORDER$$SECOND$ $FIRST_COUNTRY$로의 $STATE$ 양도
 AGRESSION_WAR_NEGOTIATE_NAME	ffb9457e2609	가져옴	dc20166	$ORDER$$SECOND$ $FIRST_COUNTRY$로의 $STATE$ 양도
 demand_for_allies	08063e379701	가져옴	dc20166	동맹국을 위한 요구

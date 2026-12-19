@@ -52,11 +52,11 @@ EVTNAME666608	17a6073b2b6e	가져옴	dc20166	우리는 일본과 러시아에 �
 EVTDESC666608	7ac17b727459	가져옴	dc20166	이는 실제 전쟁에서의 상황이었다. 우리도 이를 따를 것이다.
 EVTNAME666609	6618d0e47cf5	가져옴	dc20166	군사 통행권을 취소한 것을 알겠다.
 EVTDESC666609	4c6cc0ae5f03	가져옴	dc20166	그건 좀 아니지. 돌려줘라.
-EVTNAME666610	dd277fbc4910	가져옴	dc20166	$FROMCOUNTRY$가 우리에게 군사 통행권을 허용했다
-EVTDESC666610	6d64d1cb7c0b	가져옴	dc20166	한반도와 북중국의 세력권을 두고 싸우는 중이므로, $FROMCOUNTRY$가 이 전쟁 동안 우리에게 군사 통행권을 주는 것은 당연하다.
+EVTNAME666610	dd277fbc4910	검수	dc20166	$FROMCOUNTRY$ 정부가 우리에게 군사 통행권을 허용했다
+EVTDESC666610	6d64d1cb7c0b	검수	dc20166	한반도와 북중국의 세력권을 두고 싸우는 중이므로, $FROMCOUNTRY$ 정부가 이 전쟁 동안 우리에게 군사 통행권을 주는 것은 당연하다.
 remove_jap_and_rus_military_access_title	09cbf6edd7d2	가져옴	dc20166	일본과 러시아의 군사 통행권 취소
 remove_jap_and_rus_military_access_desc	90e6454be6eb	가져옴	dc20166	러일 전쟁이 끝났다. 이제 러시아와 일본 군대는 각자의 국경으로 돌아가야 할 때다.
-EVTNAME666611	43ca63125773	가져옴	dc20166	$FROMCOUNTRY$가 우리 군사 통행권을 취소했다
+EVTNAME666611	43ca63125773	검수	dc20166	$FROMCOUNTRY$ 정부가 우리 군사 통행권을 취소했다
 EVTDESC666611	bf1a800e87fa	가져옴	dc20166	전쟁이 끝나 우리는 귀환해야 한다. $FROMCOUNTRY$에서의 우리 군사 통행권이 취소되었다.
 annex_manchuria_title	1688cddabd58	가져옴	dc20166	만주 합병
 annex_manchuria_desc	bc1a62acc7fa	가져옴	dc20166	만주 침공에 성공했다. 영토 합병 절차를 시작할 수 있다.

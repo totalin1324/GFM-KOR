@@ -1905,8 +1905,8 @@ imperial_reconquest_desc	c4cc560f989d	가져옴	dc20166	우리 제국이 §Y전�
 imperial_reconquest_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 확보
 imperial_reconquest_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부터 핵심 지역 $STATE$ 확보
 reparations	2c8380699c04	가져옴	dc20166	배상금 지불
-reparations_short	6e252ff5dc23	가져옴	dc20166	$RECIPIENT$로부터 배상금 지불 강제
-reparations_setup	6e252ff5dc23	가져옴	dc20166	$RECIPIENT$로부터 배상금 지불 강제
+reparations_short	6e252ff5dc23	검수	dc20166	$RECIPIENT$ 정부로부터 배상금 지불 강제
+reparations_setup	6e252ff5dc23	검수	dc20166	$RECIPIENT$ 정부로부터 배상금 지불 강제
 reparations_desc	faedd328c68c	가져옴	dc20166	§Y국가§W가 배상금을 지불하도록 강제합니다.
 demand_african_port_casus_belli	a3056fbb6904	가져옴	dc20166	아프리카 항구 요구
 demand_african_port_casus_belli_short	994307b7a4ec	가져옴	dc20166	$RECIPIENT$에게 항구 요구
@@ -1931,7 +1931,7 @@ restore_natural_borders_setup	54962b565c6f	가져옴	dc20166	$RECIPIENT$로부�
 liberate_puppet	1da559379117	가져옴	dc20166	해방 및 괴뢰화
 liberate_puppet_desc	337137020e74	가져옴	dc20166	압제자로부터 §Y국가 전체§W를 해방시키고 괴뢰국으로 만듭니다\n\n§Y참고: §R존재하지 않는 다른 국가를 위한 일반적인 민족 해방이나 국가 해방 전쟁 명분과 함께 사용하지 마십시오.§W
 liberate_puppet_short	47df01b2cdde	가져옴	dc20166	$THIRD$ 가 $STATE$ 를 확보하고 괴뢰국이 됨
-liberate_puppet_setup	6cbc90ba21b8	가져옴	dc20166	$RECIPIENT$로부터 $STATE$ 를 $THIRD$ 에게 돌려주고 괴뢰국으로 만듭니다.
+liberate_puppet_setup	6cbc90ba21b8	검수	dc20166	$RECIPIENT$(으)로부터 $STATE$ 를 $THIRD$ 에게 돌려주고 괴뢰국으로 만듭니다.
 dismantle_factories_desc	e68e42fc9846	가져옴	dc20166	공장을 해체하고 모든 건설 및 모집을 취소합니다.\n\n§Y참고: §R코드상의 한계로 인해 이 전쟁 명분은 한 번에 한 국가에만 적용되므로, 여러 국가에 추가하려는 경우 반드시 개별적으로 평화 협상을 하십시오.§W
 dismantle_factories	ad6c11150886	가져옴	dc20166	산업 해체
 dismantle_factories_short	bc268462850e	가져옴	dc20166	$STATE$ 의 산업 해체
@@ -2143,7 +2143,7 @@ EVTDESC190401	c81387c1ebb1	가져옴	dc20166	$FROMCOUNTRY$ 가 미케네 그리�
 EVTOPTA190401	59d7de0b60d8	가져옴	dc20166	해보십시오!
 EVTOPTB190401	748eafc07b93	가져옴	dc20166	이것은 $COUNTRY$령 주권에 대한 침해입니다
 EVTDESC190411	474acd3465d4	가져옴	dc20166	$FROMCOUNTRY$ 정부가 미케네 그리스의 고대 유적을 발굴하고 조사할 권리를 우리에게 부여했습니다. 그곳에서의 잠재적인 발견은 우리가 세계에서 과학적 명성을 높일 수 있는 엄청난 기회가 될 것입니다.
-EVTDESC190421	ee46666b25b9	가져옴	dc20166	$FROMCOUNTRY$ 정부가 미케네 그리스에서의 발굴권을 거부했습니다. 그 결과 우리의 국제적 위신이 낮아졌고, $FROMCOUNTRY$와의 관계도 악화되었습니다.
+EVTDESC190421	ee46666b25b9	검수	dc20166	$FROMCOUNTRY$ 정부가 미케네 그리스에서의 발굴권을 거부했습니다. 그 결과 우리의 국제적 위신이 낮아졌고, $FROMCOUNTRY$와(과)의 관계도 악화되었습니다.
 EVTNAME190431	373fa557d8ff	가져옴	dc20166	미케네 발굴 법적 문제
 EVTDESC190431	7e6f0b2375fb	가져옴	dc20166	$COUNTRY$령 발굴 팀의 특정 행동에 대한 안타까운 혐의가 제기되었습니다...
 EVTOPTA190431	7b12ee7ad7ce	가져옴	dc20166	약간의 돈이 도움이 될까요?

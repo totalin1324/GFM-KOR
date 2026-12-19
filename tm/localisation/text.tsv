@@ -525,7 +525,7 @@ REMOVE_GC_DESC	350caa5475c3	가져옴	dc20166	워털루의 들판에 먼지가 �
 BUILDING_NO_TECH	95ddb34b54cd	가져옴	dc20166	§Y$TECH$§W이(가) 발명되었습니다
 BUILDING_AT_MAX	5c1c3cab01ef	가져옴	dc20166	$CURR$ 등급(최대 $MAX$)
 BUILDING_PORT_PROVINCE	2018e02598f2	가져옴	dc20166	항구 지역
-BUILDING_BLOCKED_BY	d217b0bc6c60	가져옴	dc20166	$OTHER$가 해안을 봉쇄했습니다
+BUILDING_BLOCKED_BY	d217b0bc6c60	검수	dc20166	$OTHER$이(가) 해안을 봉쇄했습니다
 BUILDING_MUST_HAVE	6de6f2f30f10	가져옴	dc20166	$OTHER$(이)가 필요합니다
 BUILDING_NO_RAILWAYS	b9343f1552fd	가져옴	dc20166	현재의 경제 정책 하에서는 건설 가능합니다
 BUILDING_ANOTHER	55832c288c13	가져옴	dc20166	다른 공사가 진행 중입니다 
@@ -1666,9 +1666,9 @@ ALLIANCE_OTHER_DECLINE_LOG	1f07d383f813	가져옴	dc20166	$RECIPIENT$(은)는 $A
 ALLIANCE_DESC	d2c3d5f4e89f	가져옴	dc20166	동맹을 맺는다면 우리나라가 전쟁에 돌입했을 때 지원해 줄 것입니다.
 ALLIANCE_BUTTON	2e126c919428	가져옴	dc20166	동맹 요청
 ALLIANCE_OFFER	3b680951b2a1	가져옴	dc20166	$ACTOR$(이)가 우리나라에게 동맹을 제안해왔습니다. 요청을 받아들이면 전시에 함께 싸울 것을 약속합니다.
-CANCELALLIANCE_THEY_ACCEPT_LOG	26f72656bc57	가져옴	dc20166	$RECIPIENT$와의 동맹을 파기했습니다.
+CANCELALLIANCE_THEY_ACCEPT_LOG	26f72656bc57	검수	dc20166	$RECIPIENT$와(과)의 동맹을 파기했습니다.
 CANCELALLIANCE_WE_ACCEPT_LOG	5f7c38ff03e4	가져옴	dc20166	$ACTOR$(은)는 우리나라와의 동맹을 파기했습니다.
-CANCELALLIANCE_OTHER_ACCEPT_LOG	13805d581527	가져옴	dc20166	$ACTOR$(은)는 $RECIPIENT$와의 동맹을 파기했습니다.
+CANCELALLIANCE_OTHER_ACCEPT_LOG	13805d581527	검수	dc20166	$ACTOR$(은)는 $RECIPIENT$와(과)의 동맹을 파기했습니다.
 CANCELALLIANCE_DESC	29e9f1444931	가져옴	dc20166	이 나라와의 동맹 관계를 파기합니다. 양국의 관계가 낮아집니다.
 CANCELALLIANCE_BUTTON	d5c5b3007095	가져옴	dc20166	동맹 파기
 CALLALLY_THEY_ACCEPT_LOG	dda234df92cd	가져옴	dc20166	$RECIPIENT$(은)는 우리나라의 참전 요청을 받아들였습니다.
@@ -1704,14 +1704,14 @@ BANEMBASSY_WE_ACCEPT_LOG	8216c2bf4145	가져옴	dc20166	$ACTOR$(이)가 $TARGET$
 BANEMBASSY_OTHER_ACCEPT_LOG	525a3ee4938f	가져옴	dc20166	$ACTOR$(이)가 $TARGET$에게 $RECIPIENT$ 대사를 추방하도록 설득했습니다.
 BANEMBASSY_DESC	ca50aba22b93	가져옴	dc20166	이 나라에 대한 해당 강대국의 모든 영향력을 제거합니다. §Y$DAYS$§W일 지속되며 훼방 효과도 제거합니다.
 BANEMBASSY_BUTTON	656d9eda8b9c	가져옴	dc20166	대사 추방
-INCREASEOPINION_THEY_ACCEPT_LOG	eb97cdd9e77f	가져옴	dc20166	$RECIPIENT$에 대한 우리 영향력이 $OPINION$으로 높아졌습니다.
-INCREASEOPINION_WE_ACCEPT_LOG	1dcdd6ce2db4	가져옴	dc20166	$ACTOR$에 대한 우리 영향력이 $OPINION$으로 높아졌습니다.
-INCREASEOPINION_OTHER_ACCEPT_LOG	ca01f9c2c5cb	가져옴	dc20166	$RECIPIENT$에 대한 $ACTOR$ 영향력이 $OPINION$으로 높아졌습니다.
+INCREASEOPINION_THEY_ACCEPT_LOG	eb97cdd9e77f	검수	dc20166	$RECIPIENT$에 대한 우리 영향력이 $OPINION$(으)로 높아졌습니다.
+INCREASEOPINION_WE_ACCEPT_LOG	1dcdd6ce2db4	검수	dc20166	$ACTOR$에 대한 우리 영향력이 $OPINION$(으)로 높아졌습니다.
+INCREASEOPINION_OTHER_ACCEPT_LOG	ca01f9c2c5cb	검수	dc20166	$RECIPIENT$에 대한 $ACTOR$ 영향력이 $OPINION$(으)로 높아졌습니다.
 INCREASEOPINION_DESC	2cbebddd4d6d	가져옴	dc20166	이 나라에서의 영향력을 높힙니다.
 INCREASEOPINION_BUTTON	0a89f3ea15ea	가져옴	dc20166	영향력 증가
-DECREASEOPINION_THEY_ACCEPT_LOG	7ce60aef60fa	가져옴	dc20166	$TARGET$에 대한 $RECIPIENT$의 영향력이 $OPINION$으로 낮아졌습니다.
-DECREASEOPINION_WE_ACCEPT_LOG	e68aa423b9bd	가져옴	dc20166	$ACTOR$(이)가 $TARGET$에서의 우리 영향력을 $OPINION$으로 낮췄습니다..
-DECREASEOPINION_OTHER_ACCEPT_LOG	c6824183fb07	가져옴	dc20166	$ACTOR$(이)가$TARGET$에서의 $RECIPIENT$의 영향력을 $OPINION$으로 낮췄습니다.
+DECREASEOPINION_THEY_ACCEPT_LOG	7ce60aef60fa	검수	dc20166	$TARGET$에 대한 $RECIPIENT$의 영향력이 $OPINION$(으)로 낮아졌습니다.
+DECREASEOPINION_WE_ACCEPT_LOG	e68aa423b9bd	검수	dc20166	$ACTOR$(이)가 $TARGET$에서의 우리 영향력을 $OPINION$(으)로 낮췄습니다..
+DECREASEOPINION_OTHER_ACCEPT_LOG	c6824183fb07	검수	dc20166	$ACTOR$(이)가$TARGET$에서의 $RECIPIENT$의 영향력을 $OPINION$(으)로 낮췄습니다.
 DECREASEOPINION_DESC	1bcd94d1198d	가져옴	dc20166	이 국가에서의 다른 강대국의 영향력을 낮춥니다.
 DECREASEOPINION_BUTTON	c3e1f19a18de	가져옴	dc20166	영향력 감소
 ADDTOSPHERE_THEY_ACCEPT_LOG	48230bf03bfd	가져옴	dc20166	우리나라가 $RECIPIENT$(을)를 영향권에 편입했습니다.
@@ -1744,7 +1744,7 @@ protect_minor_setup	8856fa970c6a	가져옴	dc20166	$THIRD$(이)가 $RECIPIENT$�
 WETARGET_DISCREDIT_LOG	050935e547b7	가져옴	dc20166	$ACTOR$(이)가 우리나라의 신용을 실추시켰습니다! $RECIPIENT$에 대한 영향력이 저하됩니다.
 WETARGET_EXPELADVISORS_LOG	6f59d9e56815	가져옴	dc20166	$ACTOR$(이)가 $RECIPIENT$(을)를 설득해 우리나라의 고문들을 모두 추방했습니다!
 WETARGET_BANEMBASSY_LOG	d723962b2b44	가져옴	dc20166	$ACTOR$(이)가 $RECIPIENT$(을)를 설득해 우리나라의 대사를 추방했습니다!
-WETARGET_DECREASEOPINION_LOG	f74ddb2aa87c	가져옴	dc20166	$ACTOR$(이)가 $RECIPIENT$에 대한 우리나라의 영향력을 $OPINION$으로 낮췄습니다!
+WETARGET_DECREASEOPINION_LOG	f74ddb2aa87c	검수	dc20166	$ACTOR$(이)가 $RECIPIENT$에 대한 우리나라의 영향력을 $OPINION$(으)로 낮췄습니다!
 WETARGET_REMOVEFROMSPHERE_LOG	16bf785528d5	가져옴	dc20166	$ACTOR$(이)가 $RECIPIENT$(을)를 우리나라의 영향권에서 이탈시켰습니다!
 DIPL_AT_WAR	3d4c0e49ceb9	가져옴	dc20166	전쟁 중에는 인정되지 않습니다
 CW_WARNINSPHERE_SHORT	7c428694d8f5	가져옴	dc20166	이 국가는 $COUNTRY$ 영향권 안에 있습니다
@@ -2493,7 +2493,7 @@ ALLYTAKEOVER_SETUP	28663b5f0ee5	가져옴	dc20166	우리나라의 전쟁을 동�
 ALLYTAKEOVER_HEADER	28b9610bb1ba	가져옴	dc20166	외무장관 보고서
 ALLYTAKEOVER_2	79b8cf778e9c	가져옴	dc20166	그 나라는 뛰어난 군사력과 
 ALLYTAKEOVER_3	5492adbd9af8	가져옴	dc20166	풍부한 실전 경험을 가지고 있기때문에
-ALLYTAKEOVER_4	b51c31d9cefe	가져옴	dc20166	$TARGETLIST$와의 전쟁에서
+ALLYTAKEOVER_4	b51c31d9cefe	검수	dc20166	$TARGETLIST$와(과)의 전쟁에서
 ALLYTAKEOVER_5	d623116fb2ad	가져옴	dc20166	전쟁 주도국을 맡으며 우리나라에 연락해왔습니다.
 ALLYTAKEOVER_6	55a619cda6e9	가져옴	dc20166	향후, 그 나라가 이 전쟁에 대한 모든 협상을 맡습니다.
 ALLYTAKEOVER_LOG	02b559b3ab47	가져옴	dc20166	$ACTOR$(이)가 우리나라와 $TARGETLIST$(과)와의 전쟁에서 전쟁 주도국을 맡았습니다.
@@ -2504,7 +2504,7 @@ ALLYTAKEOVERWE_SETUP	ec8323ee07b6	가져옴	dc20166	우리나라가 전쟁 주�
 ALLYTAKEOVERWE_1	28b9610bb1ba	가져옴	dc20166	외무장관 보고서
 ALLYTAKEOVERWE_2	8cabc78e6c09	가져옴	dc20166	우리나라는 뛰어난 군사력과
 ALLYTAKEOVERWE_3	5492adbd9af8	가져옴	dc20166	탁월한 통솔력을 가지고 있으므로
-ALLYTAKEOVERWE_4	b51c31d9cefe	가져옴	dc20166	$TARGETLIST$와의 전쟁에서
+ALLYTAKEOVERWE_4	b51c31d9cefe	검수	dc20166	$TARGETLIST$와(과)의 전쟁에서
 ALLYTAKEOVERWE_5	d623116fb2ad	가져옴	dc20166	전쟁 주도국을 맡았습니다.
 ALLYTAKEOVERWE_6	8b3fdb7c0ea8	가져옴	dc20166	앞으로는 우리나라가 이 전쟁에 관한 모든 협상을 맡습니다.
 ALLYTAKEOVERWE_LOG	9cb5b4308766	가져옴	dc20166	우리나라가 $TARGETLIST$(과)와의 전쟁에서 전쟁 주도국을 맡았습니다.
@@ -2995,7 +2995,7 @@ REMOVE_EVTNAME2070	43ecc00b97b6	가져옴	dc20166	대규모 귀화
 REMOVE_EVTDESC2070	8a30bbffb0db	가져옴	dc20166	$PROVINCENAME$(으)로 도착한 이민자들은 폭군을 피해 도망쳐 왔으며 가능한 한 빨리 국가에 동화되어야 합니다. 포괄적인 귀화 제안이 승인되었으며 국가는 이민자들을 두 팔 벌려 환영합니다.
 REMOVE_EVTOPTA2070	4371ac3060a8	가져옴	dc20166	좋다.
 REMOVE_EVTNAME2080	a137201b6ccd	가져옴	dc20166	시민권 박탈
-REMOVE_EVTDESC2080	ad42537c70fc	가져옴	dc20166	귀하는 이 나라의 시민권을 가질 자격이 없다고 판단되었습니다. 30일 이내에 $COUNTRY$를 떠나십시오. 그렇지 않으면 최대 4년의 징역형에 처할 수 있습니다.'\n\n판사는 엄격했지만 공정했습니다. 그 남자가 국가에 저지른 범죄는 투옥될 만큼 심각하지는 않았지만, 시민권을 박탈하고 추방하기에는 충분했습니다.
+REMOVE_EVTDESC2080	ad42537c70fc	검수	dc20166	귀하는 이 나라의 시민권을 가질 자격이 없다고 판단되었습니다. 30일 이내에 $COUNTRY$을(를) 떠나십시오. 그렇지 않으면 최대 4년의 징역형에 처할 수 있습니다.'\n\n판사는 엄격했지만 공정했습니다. 그 남자가 국가에 저지른 범죄는 투옥될 만큼 심각하지는 않았지만, 시민권을 박탈하고 추방하기에는 충분했습니다.
 REMOVE_EVTOPTA2080	d5445583efac	가져옴	dc20166	알겠다.
 REMOVE_EVTNAME2090	4fa6b1c0ffb7	가져옴	dc20166	분리 정책
 REMOVE_EVTDESC2090	131f446e0ba7	가져옴	dc20166	학교도, 상점도, 심지어 화장실까지 분리되었습니다. 이민자와 시민 사이의 분리 정책이 새로운 단계에 접어들면서 짜증과 불만이 커지고 있습니다.
@@ -3623,7 +3623,7 @@ EVTDESC10250	ed935aab8f29	가져옴	dc20166	'우리의 노동자와 농부들은
 EVTOPTA10250	2f1b95aeb82e	가져옴	dc20166	무시합니다.
 EVTOPTB10250	daa29ae79082	가져옴	dc20166	기회주의자들을 체포하라!
 REMOVE_EVTNAME11100	d767b89401a4	가져옴	dc20166	$CULTURE_GROUP_UNION$의 만세삼창!
-REMOVE_EVTDESC11100	f6631e352fea	가져옴	dc20166	$COUNTRY$주변에서, 승리감에 넘치는 군중들이 $FROMCOUNTRY$에서 들려온  that $FROMRULER$(이)가 $CULTURE_GROUP_UNION$(을)를 모두 해방했다는 소식에 $CULTURE_GROUP_UNION$깃발을 흔들며 거기를 배회하고 있습니다.\n\n'너무 오랫동안, 우리는 외국의 힘이 우리나라 메커니즘에 손쓰는것에 대해 방관해왔다. 그러나 오늘 이곳 -- 고대때부터 우리의 집이었던 -- 이 땅을 완벽한 연합으로 결합시키는데 성공했다. $CULTURE_GROUP_UNION$을 위해 만세삼창을 하라!'\n\n이러한 변화에 저항하는 것들은 목적을 이루기 불가능할것이다!
+REMOVE_EVTDESC11100	f6631e352fea	검수	dc20166	$COUNTRY$주변에서, 승리감에 넘치는 군중들이 $FROMCOUNTRY$에서 들려온  that $FROMRULER$(이)가 $CULTURE_GROUP_UNION$(을)를 모두 해방했다는 소식에 $CULTURE_GROUP_UNION$깃발을 흔들며 거기를 배회하고 있습니다.\n\n'너무 오랫동안, 우리는 외국의 힘이 우리나라 메커니즘에 손쓰는것에 대해 방관해왔다. 그러나 오늘 이곳 -- 고대때부터 우리의 집이었던 -- 이 땅을 완벽한 연합으로 결합시키는데 성공했다. $CULTURE_GROUP_UNION$을(를) 위해 만세삼창을 하라!'\n\n이러한 변화에 저항하는 것들은 목적을 이루기 불가능할것이다!
 REMOVE_EVTOPTA11100	8a65d7b64593	가져옴	dc20166	만세!
 REMOVE_EVTOPTB11100	5b142bf0bf5e	가져옴	dc20166	내 조상의 권리는 뭘까?
 EVTNAME12000	da3dce44c9e2	가져옴	dc20166	탄광사고!
@@ -3782,7 +3782,7 @@ EVTDESC13260	c4ff459a2013	가져옴	dc20166	"""귀국의 무역규제는 세계�
 EVTOPTA13260	c25f94475425	가져옴	dc20166	갈대는 바람에 구부러지지만 부러지지는 않는다
 EVTOPTB13260	e3a03d1c5538	가져옴	dc20166	무례한 놈! 어디한번 할 수 있으면 해보시지!
 EVTNAME13270	b3253de66fb9	가져옴	dc20166	$COUNTRY$ 아편전쟁
-EVTDESC13270	14f98c26b161	가져옴	dc20166	18 세기 후반부터 $FROMCOUNTRY$와 강대국 제국 간의 무역마찰 문제가 계속 피어오르고 있었다. $YEAR$년 $MONTH$ , 아편 판매금지 철폐를 포함한 완전한 무역 자유화를 추구한 $COUNTRY$의 요청을 $FROMCOUNTRY$ 정부가 거부 함 으로써, 그 긴장은 마침내 정점에 도달했다. 이미 대립 자세를 분명히 한 $COUNTRY$ 정부는 선전 포고 이외에는 선택할 것이 없었다. 이렇게, $COUNTRY$ - $FROMCOUNTRY$ 아편전쟁이 발발했다.
+EVTDESC13270	14f98c26b161	검수	dc20166	18 세기 후반부터 $FROMCOUNTRY$와(과) 강대국 제국 간의 무역마찰 문제가 계속 피어오르고 있었다. $YEAR$년 $MONTH$ , 아편 판매금지 철폐를 포함한 완전한 무역 자유화를 추구한 $COUNTRY$의 요청을 $FROMCOUNTRY$ 정부가 거부 함 으로써, 그 긴장은 마침내 정점에 도달했다. 이미 대립 자세를 분명히 한 $COUNTRY$ 정부는 선전 포고 이외에는 선택할 것이 없었다. 이렇게, $COUNTRY$ - $FROMCOUNTRY$ 아편전쟁이 발발했다.
 EVTOPTA13270	5331306226c6	가져옴	dc20166	좋다! 박살내주마!
 EVTNAME13280	1a42f7934400	가져옴	dc20166	귀족계급의 분노
 EVTOPTA13280	5eed3ca0e844	가져옴	dc20166	제기랄!
@@ -3882,7 +3882,7 @@ REMOVE_EVTOPTC14090	63cb857dc2ff	가져옴	dc20166	이것은 날 위한 소식�
 REMOVE_EVTOPTD14090	840b0f6d6c81	가져옴	dc20166	우리는 이것을 다시 생각해봐야 할지도 모른다. 
 REMOVE_EVTOPTE14090	0c0200b4e619	가져옴	dc20166	우리는 이것을 바꿀 것이다. 
 REMOVE_EVTNAME14100	9a4622d3570f	가져옴	dc20166	누굴 위해서 무엇을 생산할 것이며, 어디서 생산할 것이며, 비용은 얼마나 들며 어디로 통해있는가? 
-REMOVE_EVTDESC14100	6f4b8ce59afc	가져옴	dc20166	$PROVINCENAME$은 계획 경제에 대해서 '국가의 경제 계획자들은 소비자 선호, 부족과 과잉에 대해 정확히 알아낼 수 없었으므로 효율적으로 생산을 조정할 수 없었다'라고 비난받았고, $PROVINCENAME$의 주민들은 불안에 휩싸였다. 
+REMOVE_EVTDESC14100	6f4b8ce59afc	검수	dc20166	$PROVINCENAME$ 지방은 계획 경제에 대해서 '국가의 경제 계획자들은 소비자 선호, 부족과 과잉에 대해 정확히 알아낼 수 없었으므로 효율적으로 생산을 조정할 수 없었다'라고 비난받았고, $PROVINCENAME$의 주민들은 불안에 휩싸였다. 
 REMOVE_EVTOPTA14100	7e42f10e6552	가져옴	dc20166	정말 끔찍하군! 
 REMOVE_EVTOPTB14100	5295d6925098	가져옴	dc20166	경제 계획자들은 자신들의 일을 알고 있습니다. 
 REMOVE_EVTOPTC14100	1d14cc2133cd	가져옴	dc20166	우리는 이 일에 주목할 것이다. 
@@ -3978,7 +3978,7 @@ EVTOPTC14510	dd3ad87d40b4	가져옴	dc20166	상원의 보수주의자들이 식�
 EVTNAME14520	fb9fb421ea31	가져옴	dc20166	새 공장 설립 
 EVTDESC14520	f0b5579343e7	가져옴	dc20166	식민지 특권 기업은 우리에게 우리 식민지 중 한 곳에 새로운 식민지 공장 설립를 요구했다. 비록 그 공장은 지역 생산의 효율성을 증가시킬 것이나, 원주민에 속한 수천 아크레의 토지들을 충당할 계획이 있어야 합니다. 생산의 증가와 강탈에 반대하는 원주민의 분노를 비교해 봐야할 것이다. 
 EVTOPTA14520	ebd44b2b6346	가져옴	dc20166	당연히 새로운 공장은 좋은 것이다. 
-EVTOPTB14520	40cf45c6ce27	가져옴	dc20166	야만스럽게 힘으로 그들의 땅을 빼앗고 싶은가? $COUNTRY$는 그렇게 하지 않을 것이다! 
+EVTOPTB14520	40cf45c6ce27	검수	dc20166	야만스럽게 힘으로 그들의 땅을 빼앗고 싶은가? $COUNTRY$은(는) 그렇게 하지 않을 것이다! 
 EVTNAME14530	e276e2b27dbc	가져옴	dc20166	식민지 위기 
 EVTDESC14530	218a2ca0dc64	가져옴	dc20166	'... 그리고 나는 현재 식민지에서의 현지 불안의 부활은 우리 공무원들이 원주민에게 지운 무자비한 그릇된 관리가 지속되는 한, 반복될 것이라고 주장합니다. 그토록 매달린 식민지에서의 우리 존재의 목적이 만약 현지의 향상과 교육을 위한 것이라면, 우리의 실패는 반대자들의 요구를 받아들였을 때, 가장 최악일 것이다. '\n\n, 우리 식민지들 중 한 곳에서의 현지 불만도가 상승하고 있으며, 식민지의 잘못된 경영으로 인한 몇몇 사건으로 폭력이 급증했다는 공식 보고가 $CAPITAL$에 닿았다. 우리는 식민부에서 희생양을 찾아 문제를 해결할 수 있으나, 행복한 관료들은 신에게 버림받은 식민지의 행복한 원주민보다 더 중요할 지도 모른다.
 EVTOPTA14530	1156276ee151	가져옴	dc20166	우리는 효율적이고 정직하며 근면한 행정을 모색해야만 합니다. 
@@ -4030,7 +4030,7 @@ EVTDESC14650	064ebc09584d	가져옴	dc20166	사자, 코끼리, 기린, 물소, �
 EVTOPTA14650	e6fa751a5022	가져옴	dc20166	사자는 정글에서 잠을 자도록 내버려두자. 
 EVTOPTB14650	ff249c6a2400	가져옴	dc20166	사냥은 생명의 순환의 일부다. 
 EVTNAME14660	1d3312358804	가져옴	dc20166	하이야 사파리! 
-EVTDESC14660	90b56980a280	가져옴	dc20166	하이야 사파리(Heia Safari)! $PROVINCENAME$에선 미개지가 너무 많이 보이며, 그곳을 보기 위해 사냥 여행을 떠나는 것보다 좋은 방법이 있을까? 토피를 신고 안장을 얹어라. 왜냐하면 오늘 우리는 더위에 의존하여 해질녘 혹은 동틀녘까지 타야하기 때문이다. $PROVINCENAME$는 전적으로 근대적인 기선이 절대 가져다 주지 못할, 아름다운 경험과 아프리카의 마법을 직접 체험하기 원하는 부유한 유럽인들을 위한 작은 자석이 되었다.  물론 현지 동물상은 최근 야생 생물의 새로운 종-유럽 사냥여행자들을 수여받았다. 
+EVTDESC14660	90b56980a280	검수	dc20166	하이야 사파리(Heia Safari)! $PROVINCENAME$에선 미개지가 너무 많이 보이며, 그곳을 보기 위해 사냥 여행을 떠나는 것보다 좋은 방법이 있을까? 토피를 신고 안장을 얹어라. 왜냐하면 오늘 우리는 더위에 의존하여 해질녘 혹은 동틀녘까지 타야하기 때문이다. $PROVINCENAME$ 지방은 전적으로 근대적인 기선이 절대 가져다 주지 못할, 아름다운 경험과 아프리카의 마법을 직접 체험하기 원하는 부유한 유럽인들을 위한 작은 자석이 되었다.  물론 현지 동물상은 최근 야생 생물의 새로운 종-유럽 사냥여행자들을 수여받았다. 
 EVTOPTA14660	82a898ee48c1	가져옴	dc20166	이것은 우리를 아름답게 비출것이다! 
 EVTOPTB14660	c98a13b9ab29	가져옴	dc20166	대사들을 초대하자.... what was his name?
 EVTNAME14680	74725c4de5aa	가져옴	dc20166	식민지를 위한 사람들! 
@@ -4038,7 +4038,7 @@ EVTDESC14680	9adb95626989	가져옴	dc20166	'토지! 자유! 노동!' \n\n, 식�
 EVTOPTA14680	a63fdc3aacca	가져옴	dc20166	나는 그 생각을 전폭적으로 지지합니다. 
 EVTOPTB14680	8428ac732106	가져옴	dc20166	나는 국내 문제부터 해결해야 합니다고 생각합니다. 
 EVTNAME14690	ed21d5f664bf	가져옴	dc20166	구르카인, 아스카리 그리고 척후병 
-EVTDESC14690	09709e21211b	가져옴	dc20166	'$COUNTRY$의 통치 아래에서 태어났다. 내 모든 인생에서, 나는 $COUNTRY$의 의복을 입었으며, $COUNTRY$의 언어를 배웠고 말했다. 내가 나의 나라를 위해 죽으려 합니다는 것에 대해 놀라워할 사람은 없을 것이다.' \n\n, $COUNTRY$을 지지하는 전통과 $COUNTRY$의 규율은 우리 식민지들 중 한 곳에서 특히 강했고, 몇몇 현지인들은 식민지의 질서를 위해 현지 군사 연대를 창설합니다는, 언젠가 식민부에서 떠올랐던 생각에 대해 지지했다. 
+EVTDESC14690	09709e21211b	검수	dc20166	'$COUNTRY$의 통치 아래에서 태어났다. 내 모든 인생에서, 나는 $COUNTRY$의 의복을 입었으며, $COUNTRY$의 언어를 배웠고 말했다. 내가 나의 나라를 위해 죽으려 합니다는 것에 대해 놀라워할 사람은 없을 것이다.' \n\n, $COUNTRY$을(를) 지지하는 전통과 $COUNTRY$의 규율은 우리 식민지들 중 한 곳에서 특히 강했고, 몇몇 현지인들은 식민지의 질서를 위해 현지 군사 연대를 창설합니다는, 언젠가 식민부에서 떠올랐던 생각에 대해 지지했다. 
 EVTOPTA14690	20b5fe870c35	가져옴	dc20166	나의 충성스러운 가신이여, 집 안에서 자신의 나라에 봉사하거라! 
 EVTOPTB14690	d7f56a52d474	가져옴	dc20166	시행하는데 전혀 비용이 들지않는 좋은 생각이다. 
 EVTNAME14700	1dbb8aee5b3a	가져옴	dc20166	바나나 화물 
@@ -4053,7 +4053,7 @@ EVTDESC14720	f791c60202c6	가져옴	dc20166	'그리고 나는 우리 정부가 �
 EVTOPTA14720	dc466757303a	가져옴	dc20166	식민지들은 국가에 매우 중요한 요소이다. 
 EVTOPTB14720	c3e03f1aac1f	가져옴	dc20166	우리는 그들에게 국가적인 캠페인을 이해시켜야 합니다. 
 REMOVE_EVTNAME14730	2966a19a02b2	가져옴	dc20166	반군의 제거
-REMOVE_EVTDESC14730	a7d9d1c0701a	가져옴	dc20166	얼마 안남은 반군들만이 남았고 당신의 병사들 반군과 협상을 하고 싶어합니다. $PROVINCENAME$은 2개의 연대로 쉽게 회복할 수 있을 것입니다.\n\n그때 한 남자가 당신에게 다가와선 당신의 식민지 회복에 도움이 될만한 정보를 제공하는 대가로 금화 50개를 요구했습니다.
+REMOVE_EVTDESC14730	a7d9d1c0701a	검수	dc20166	얼마 안남은 반군들만이 남았고 당신의 병사들 반군과 협상을 하고 싶어합니다. $PROVINCENAME$ 지방은 2개의 연대로 쉽게 회복할 수 있을 것입니다.\n\n그때 한 남자가 당신에게 다가와선 당신의 식민지 회복에 도움이 될만한 정보를 제공하는 대가로 금화 50개를 요구했습니다.
 REMOVE_EVTOPTA14730	d41b8a0069d0	가져옴	dc20166	내가 직접 해결하겠다!
 REMOVE_EVTOPTB14730	67843c599437	가져옴	dc20166	좋은 조건이군!
 REMOVE_EVTNAME14740	da333d858d91	가져옴	dc20166	식민지의 평화
@@ -4087,7 +4087,7 @@ REMOVE_EVTOPTA14810	3e4c6802a775	가져옴	dc20166	그렇게 하도록 하자.
 REMOVE_EVTOPTB14810	8644df2fd626	가져옴	dc20166	왜 그렇게 해야하지?
 EVTNAME15000	d2b50e3d398b	가져옴	dc20166	$PROVINCECULTURE$ 소년이 경찰에 의해 살해되다! 
 EVTDESC15000	9c9bca78971c	가져옴	dc20166	$PROVINCECULTURE$ 사이에서, 때때로 $PROVINCENAME$의 사람에게서 불만이 증가하고 있으며, 현지 경찰이 공공 집회 금지를 어긴 군중들을 해산시키려 한 이후, 현재 이 긴장은 폭발 일보 직전의 상황까지 닿게 만들고 있습니다. 상황은 양 측의 폭력이 확대되는 쪽으로 돌아갔고, 경찰이 총기에 의지했을 때, 어린 남자 아이가 살해되었다. 
-EVTOPTA15000	c2530ab71e68	가져옴	dc20166	$COUNTRY$는 현재 다른 곳의 일로 바쁘다. 
+EVTOPTA15000	c2530ab71e68	검수	dc20166	$COUNTRY$ 정부는 현재 다른 곳의 일로 바쁘다. 
 EVTOPTB15000	4f9140f5416b	가져옴	dc20166	이 일에 대해 철저한 조사를 시행합니다. 
 EVTNAME15010	f3c9689b506f	가져옴	dc20166	지역들의 무역에 대한 지시 
 EVTDESC15010	66e480be9415	가져옴	dc20166	우리 정부의 공민권 정책의 일부로서, 국내군의 병사들은 $COUNTRYCULTURE$ 무역업자들의 상품만을 구입하도록 명령받았다. 이는 $PROVINCENAME$ 내에 있던 긴장을 이미 호전적으로 확대하기 시작했으며, $PROVINCECULTURE$ 현지 무역업자들은 정부의 차별 정책의 효과를 느끼고 있습니다. 
@@ -4103,7 +4103,7 @@ EVTOPTA15030	7291314f1c44	가져옴	dc20166	정책을 조금만 완화하자.
 EVTOPTB15030	3ebbe62be29a	가져옴	dc20166	그들을 계속 무시합니다. 
 EVTNAME15050	c879737f7e4a	가져옴	dc20166	지하 신문 
 EVTDESC15050	c12f385a5473	가져옴	dc20166	독립을 위한 신문이 $PROVINCENAME$의 소수인 $PROVINCECULTURE$사이에서 돌기 시작했다. 약간 애매한 언론법을 사용하여 그것을 막을 수 있지만, 우리의 손은 노골적일 것이기에 그 과정을 건너뛰는 것이 합리적일 것으로 보인다. 
-EVTOPTA15050	e44618a28451	가져옴	dc20166	그들은 $PROVINCECULTURE$이다! 우리는 두려움에 떨 필요가 없다. 
+EVTOPTA15050	e44618a28451	검수	dc20166	그들은 $PROVINCECULTURE$(이)다! 우리는 두려움에 떨 필요가 없다. 
 EVTOPTB15050	d4bfd815e744	가져옴	dc20166	더 악화되기 전에 저지합니다. 
 REMOVE_EVTNAME15060	fdae02fdb54d	가져옴	dc20166	$PROVINCENAME$의 첫번째 농민 은행 
 EVTDESC15060	b8c0d366be74	가져옴	dc20166	$PROVINCENAME$의 첫번째 농민 은행이 $PROVINCECULTURE$의 저항의 일부라는 것은 공공연한 비밀이다. 그 지역에서의 우리의 통치와 $COUNTRYCULTURE$의 정착에 대한 반대는 관습 내에서 확고하며, 은행은 비$PROVINCECULTURE$(이)가 매입할 것을 방지하기 위해 토지를 어느정도 경매에 붙였다. 지역 정부 사람들 사이에서 그 은행을 국유화하자는 주장이 나왔지만, 중앙 정부에 관련된 문제를 일으킬 반응에 대한 공포가 있습니다. 우리는 어떤 조치를 취할 것인가? 
@@ -4141,7 +4141,7 @@ EVTOPTA15140	a3d288ffd6e1	가져옴	dc20166	슬프게도, 그들을 만날 시�
 EVTOPTB15140	3e5bbaf4afad	가져옴	dc20166	자본가를 지지
 EVTOPTC15140	aaeddfb2f47f	가져옴	dc20166	장인을 지지
 EVTNAME15150	ee55dc83fcd9	가져옴	dc20166	문화 투쟁
-EVTDESC15150	a21359150968	가져옴	dc20166	만약 $PROVINCENAME$이 환상 활극의 주인공이었다면, 폭풍이나 전쟁을 예감하는 먹구름이 지평선에서 이쪽을 향해 서려오고 있는 듯한 장면일 것입니다. $PROVINCENAME$에서 $PROVINCECULTURE$계 주민과 소수파의 $COUNTRY$계 주민 사이의 갈등이 과열되고 있습니다. 상황의 악화로 현지에서 $CAPITAL$에 대해 중앙 정부의 개입을 요구하는 요청을 보낼 정도입니다. 우리에게는 두가지 선택 사항이 있습니다. 하나는 사태 개입으로 $PROVINCECULTURE$계 주민의 조직에 대해 단호한 조치를 취하는 것입니다. 다른 하나는 사태가 자연스레 해결되기를 기대하면서 추이를 지켜보는 것입니다.
+EVTDESC15150	a21359150968	검수	dc20166	만약 $PROVINCENAME$ 지방이 환상 활극의 주인공이었다면, 폭풍이나 전쟁을 예감하는 먹구름이 지평선에서 이쪽을 향해 서려오고 있는 듯한 장면일 것입니다. $PROVINCENAME$에서 $PROVINCECULTURE$계 주민과 소수파의 $COUNTRY$계 주민 사이의 갈등이 과열되고 있습니다. 상황의 악화로 현지에서 $CAPITAL$에 대해 중앙 정부의 개입을 요구하는 요청을 보낼 정도입니다. 우리에게는 두가지 선택 사항이 있습니다. 하나는 사태 개입으로 $PROVINCECULTURE$계 주민의 조직에 대해 단호한 조치를 취하는 것입니다. 다른 하나는 사태가 자연스레 해결되기를 기대하면서 추이를 지켜보는 것입니다.
 EVTOPTA15150	1c5ec6fedc3d	가져옴	dc20166	단호하게 조치합니다.
 EVTOPTB15150	37dc498911c7	가져옴	dc20166	때를 기다린다.
 EVTNAME15160	fa3ed90cb41a	가져옴	dc20166	$PROVINCECULTURE$계의 무장화
@@ -4182,7 +4182,7 @@ EVTDESC15240	77551a36fc58	가져옴	dc20166	$PROVINCECULTURE$ 애국위원회는
 EVTOPTA15240	0173ed001124	가져옴	dc20166	방치합니다
 EVTOPTB15240	21a837425a05	가져옴	dc20166	해산시켜!
 EVTNAME15260	b1c27f50bf3e	가져옴	dc20166	소수 문화에 대한 건축 규제
-EVTDESC15260	f4995802ee9b	가져옴	dc20166	우리나라 $PROVINCECULTURE$계 여러 주의, $COUNTRY$에 동화를 한층 더 촉진시키기 위한 방법으로 어느 한 관리가 좋은 방법을 생각해 냈습니다. 그 방법은 $PROVINCECULTURE$을 비롯한 소수 문화의 토지 소유 및 건물 건설에 관한 권리를 제한하는 것입니다. 이 방법은 소수 문화 사이에 매우 큰 불만의 씨를 뿌리게 되는 것입니다. 하지만 그 대신, 우리 민족으로의 동화를 빠르게 진행할 수 있습니다.  건축 규제를 실시할까요?
+EVTDESC15260	f4995802ee9b	검수	dc20166	우리나라 $PROVINCECULTURE$계 여러 주의, $COUNTRY$에 동화를 한층 더 촉진시키기 위한 방법으로 어느 한 관리가 좋은 방법을 생각해 냈습니다. 그 방법은 $PROVINCECULTURE$을(를) 비롯한 소수 문화의 토지 소유 및 건물 건설에 관한 권리를 제한하는 것입니다. 이 방법은 소수 문화 사이에 매우 큰 불만의 씨를 뿌리게 되는 것입니다. 하지만 그 대신, 우리 민족으로의 동화를 빠르게 진행할 수 있습니다.  건축 규제를 실시할까요?
 EVTOPTA15260	69451086a55d	가져옴	dc20166	당연하지!
 EVTOPTB15260	13fa20c05c82	가져옴	dc20166	바보같은 것들!
 EVTNAME15270	66bdb46e1d5a	가져옴	dc20166	드라이즈말라의 마차
@@ -4190,7 +4190,7 @@ EVTDESC15270	d2f6cef0a358	가져옴	dc20166	"$COUNTRY$ 정부의 건축 금지�
 EVTOPTA15270	ca51db067a4e	가져옴	dc20166	건축 금지령을 파기하라! 
 EVTOPTB15270	87739912b541	가져옴	dc20166	어차피 노인 한 사람이다
 EVTNAME15274	440b762e6fa5	가져옴	dc20166	드라이즈말라의 근원지를 방문한 손님
-EVTDESC15274	095016e2469c	가져옴	dc20166	외국 언론인이 드라이즈말라 노인이 사는 짐마차를 방문해 $COUNTRY$ 정부가 제정한 소수 문화 차별법 때문에 짐마차에서 살고있는 이 $PROVINCECULTURE$계 노인의 집에 관한 기사를 쓰기 했습니다. 이 기사는 각국에서 상당한 주목을 받고 $PROVINCECULTURE$을 비롯한 소수 문화에 대해 우리나라가 행하고 있는 차별 정책에 관한 세계의 이목을 집중시키고 있는 것 같습니다.
+EVTDESC15274	095016e2469c	검수	dc20166	외국 언론인이 드라이즈말라 노인이 사는 짐마차를 방문해 $COUNTRY$ 정부가 제정한 소수 문화 차별법 때문에 짐마차에서 살고있는 이 $PROVINCECULTURE$계 노인의 집에 관한 기사를 쓰기 했습니다. 이 기사는 각국에서 상당한 주목을 받고 $PROVINCECULTURE$을(를) 비롯한 소수 문화에 대해 우리나라가 행하고 있는 차별 정책에 관한 세계의 이목을 집중시키고 있는 것 같습니다.
 EVTOPTA15274	5637465bb039	가져옴	dc20166	건축 금지령을 파기하라!
 EVTOPTB15274	438ef995bc51	가져옴	dc20166	단지 노인에 불과할 뿐이야
 EVTNAME15280	4c47e291cec0	가져옴	dc20166	$COUNTRY$인 학교
@@ -4409,8 +4409,8 @@ REMOVE_EVTOPTB17610	b8b9f1367ad6	가져옴	dc20166	아니오.
 REMOVE_EVTNAME17620	dfce1ade94a2	가져옴	dc20166	검은 셔츠단
 REMOVE_EVTDESC17620	39c72161657e	가져옴	dc20166	검은 제복을 입어 검은 셔츠단이라 불리는 악명 높은 벤 무솔이 이끄는 소규모 게릴라 부대가 귀하의 군대를 도발하여 비전략적인 공격을 유도하고 있습니다. 이로 인해 병사들 사이에서 심각한 손실과 불만이 발생하고 있습니다.
 REMOVE_EVTOPTA17620	706d2be7d090	가져옴	dc20166	부대를 더 배치하라!
-REMOVE_EVTNAME17630	67492203c24e	가져옴	dc20166	$CAPITAL$로의 진군
-REMOVE_EVTDESC17630	928dcde228d2	가져옴	dc20166	벤 무솔이 이끄는 검은 셔츠단이 $CAPITAL$를 향해 진군하며 가는 곳마다 혼란을 일으키고 있습니다.
+REMOVE_EVTNAME17630	67492203c24e	검수	dc20166	$CAPITAL$(으)로의 진군
+REMOVE_EVTDESC17630	928dcde228d2	검수	dc20166	벤 무솔이 이끄는 검은 셔츠단이 $CAPITAL$을(를) 향해 진군하며 가는 곳마다 혼란을 일으키고 있습니다.
 REMOVE_EVTOPTA17630	c6701aa19618	가져옴	dc20166	공격하라!
 REMOVE_EVTOPTB17630	39ad9d41f00c	가져옴	dc20166	전진하라!
 REMOVE_EVTNAME17640	2fc1ddde3495	가져옴	dc20166	자유 군단
@@ -4567,7 +4567,7 @@ EVTDESC19020	2d1837ec9fab	가져옴	dc20166	$PROVINCENAME$의 식물 종류 중�
 EVTOPTA19020	5fd0c7ceabb0	가져옴	dc20166	조사단을 보내자!
 EVTOPTB19020	3e761553ccb9	가져옴	dc20166	다른 할 일이 많다
 EVTNAME19022	99b02be1d214	가져옴	dc20166	$FROMPROVINCE$ 식물 조사대?
-EVTDESC19022	587c78db9f3e	가져옴	dc20166	$FROMCOUNTRY$(이)가 $FROMPROVINCE$에 식물 조사대를 파견했다는 소문이 식물학회에서 퍼지고 있습니다.    그 소문에 따르면, $FROMPROVINCE$의 식물 종류는 매우 풍부하고, 아름다움과 다양성을 겸비하고 있다라는 것입니다. $FROMPROVINCE$는 $FROMCOUNTRY$의 식민지입니다.  하지만 우리나라도 그 땅에 자체 조사단을 파견하는 것은 가능합니다.   조사단 파견은 이웃 나라의 빈축을 살 수도 있습니다.하지만 우리나라가 어떤 새로운 발견을 합니다면 다른 나라의 특별한 관심을 불러 일으킬 것입니다.
+EVTDESC19022	587c78db9f3e	검수	dc20166	$FROMCOUNTRY$(이)가 $FROMPROVINCE$에 식물 조사대를 파견했다는 소문이 식물학회에서 퍼지고 있습니다.    그 소문에 따르면, $FROMPROVINCE$의 식물 종류는 매우 풍부하고, 아름다움과 다양성을 겸비하고 있다라는 것입니다. $FROMPROVINCE$ 지방은 $FROMCOUNTRY$의 식민지입니다.  하지만 우리나라도 그 땅에 자체 조사단을 파견하는 것은 가능합니다.   조사단 파견은 이웃 나라의 빈축을 살 수도 있습니다.하지만 우리나라가 어떤 새로운 발견을 합니다면 다른 나라의 특별한 관심을 불러 일으킬 것입니다.
 EVTOPTA19022	ec8357638f4a	가져옴	dc20166	$COUNTRY$ 조사단을 보내자!
 EVTOPTB19022	8f4c543f3866	가져옴	dc20166	$FROMCOUNTRY$령에 손을 대는 것은 삼가하자
 EVTNAME19023	281a11eaf2bb	가져옴	dc20166	발이 묶인 식물 조사대
@@ -4589,7 +4589,7 @@ EVTNAME19027	d75fd0648583	가져옴	dc20166	"""$COUNTRY$의 여제"""
 EVTDESC19027	0c5ad6c05ff6	가져옴	dc20166	"비교할 수 없는 광택을 띤 거대하고 하얀 화관이 빛나고 있습니다. 우리나라가 파견한 식물조사단이 최근 새로 발견한 꽃을 다시 가져왔습니다. 성인 주먹만한 크기의 그 꽃은 유럽 대륙의 원예가가 재배하고 싶어하는 등 순식간에 유럽 전역에서 화제가 되었습니다. 우리나라가 조사대에 거액의 자본을 지원한 것을 기념해, 이 꽃은 ""$COUNTRY$의 여제""라는 이름이 붙여졌습니다.  우리나라의 이 과학적 발견에 대해 세계는 선망의 시선을 보내고 있습니다."
 EVTOPTA19027	80519cae3a2f	가져옴	dc20166	훌륭하도다!
 EVTNAME19028	fa20226966b5	가져옴	dc20166	식물조사대의 귀환
-EVTDESC19028	4813e5c1fc89	가져옴	dc20166	"$FROMCOUNTRY$는 ""$FROMCOUNTRY$의 여제'로 명명된 새로운 흰 꽃을 발견했다고 오늘 발표했습니다.   이 꽃의 발견은 전 세계에 곧장 큰 화제가 되고 있는 것 같습니다. 이에 대해 우리나라가 파견한 식물조사대는 $FROMCOUNTRY$(이)가 완수한 결과와 비교하면 극히 제한적 성과라는 생각밖에 들지않습니다. 유감스럽지만, 제한적 성공이라고 밖에 평가할 수 없습니다."
+EVTDESC19028	4813e5c1fc89	검수	dc20166	"$FROMCOUNTRY$ 정부는 ""$FROMCOUNTRY$의 여제'로 명명된 새로운 흰 꽃을 발견했다고 오늘 발표했습니다.   이 꽃의 발견은 전 세계에 곧장 큰 화제가 되고 있는 것 같습니다. 이에 대해 우리나라가 파견한 식물조사대는 $FROMCOUNTRY$(이)가 완수한 결과와 비교하면 극히 제한적 성과라는 생각밖에 들지않습니다. 유감스럽지만, 제한적 성공이라고 밖에 평가할 수 없습니다."
 EVTOPTA19028	5eed3ca0e844	가져옴	dc20166	젠장!
 EVTNAME19029	2261125fe079	가져옴	dc20166	식물조사대의 귀환
 EVTDESC19029	bc1442ea3810	가져옴	dc20166	귀국한 $YEAR$ 년도 식물조사단을 환영, 칭송하기 위해 $CAPITAL$의 거리는 온통 봄꽃으로 가득합니다.조사단은 식민지의 식물상에 대한 100종이 넘는 신종 식물을 목록에 추가하는 등 매우 큰 성과를 거두었습니다. 우리나라는 식물학의 새로운 발견과 그에 따른 새로운 과학 발전 모두에 크게 공헌한 것을 자랑으로 여길수 있습니다!
@@ -4599,21 +4599,21 @@ EVTDESC19030	e2fcf260f788	가져옴	dc20166	"오스만 제국은 강대국으로
 EVTOPTA19030	0722f454b8d2	가져옴	dc20166	$FROMCOUNTRY$의 행동을 인정할 수 없다
 EVTOPTB19030	42382a913727	가져옴	dc20166	다른, 더 중요한 문제가 있다
 EVTNAME19031	b49929e8a12b	가져옴	dc20166	우리나라의 명분이 부인되다!
-EVTDESC19031	cb5e150c83ad	가져옴	dc20166	"$FROMCOUNTRY$는 우리나라가 내거는 ""오스만 제국의 정교회 신자의 수호자'와 '주권'등의 합법적 명분을 부인했습니다. $FROMCOUNTRY$(이)가 항의에도 불구하고, 우리는 기존의 명분을 그대로 유지할 수 있습니다. 그러나 그 경우 우리나라가 $FROMCOUNTRY$ 측에 정당한 개전 사유를 주었다고 세계는 볼 것입니다. 또한 우리나라가 그들과의 전쟁에서 패한 경우에도 우리나라가 내건 이 새로운 명분은 손실됩니다."
+EVTDESC19031	cb5e150c83ad	검수	dc20166	"$FROMCOUNTRY$ 정부는 우리나라가 내거는 ""오스만 제국의 정교회 신자의 수호자'와 '주권'등의 합법적 명분을 부인했습니다. $FROMCOUNTRY$(이)가 항의에도 불구하고, 우리는 기존의 명분을 그대로 유지할 수 있습니다. 그러나 그 경우 우리나라가 $FROMCOUNTRY$ 측에 정당한 개전 사유를 주었다고 세계는 볼 것입니다. 또한 우리나라가 그들과의 전쟁에서 패한 경우에도 우리나라가 내건 이 새로운 명분은 손실됩니다."
 EVTOPTA19031	bd553f70517f	가져옴	dc20166	정의는 나의 것!
 EVTOPTB19031	f3c7bfe675fa	가져옴	dc20166	포기하지 않을 수 없겠는데!
 EVTNAME19032	d8d8de16a58b	가져옴	dc20166	거절!
-EVTDESC19032	ae25b7c272b0	가져옴	dc20166	"$FROMCOUNTRY$는 ""오스만 제국의 정교회 신자의 수호자'라는 자신의 주장을 파기할 것을 거부했습니다.   이를 통해 우리나라는 이들에 대한 정당한 개전 사유를 손에 넣었습니다. 그들과의 전쟁에서 승리한 경우, 그들의 명분을 상실시킬 수 있습니다."
+EVTDESC19032	ae25b7c272b0	검수	dc20166	"$FROMCOUNTRY$ 정부는 ""오스만 제국의 정교회 신자의 수호자'라는 자신의 주장을 파기할 것을 거부했습니다.   이를 통해 우리나라는 이들에 대한 정당한 개전 사유를 손에 넣었습니다. 그들과의 전쟁에서 승리한 경우, 그들의 명분을 상실시킬 수 있습니다."
 EVTOPTA19032	bafb0947837d	가져옴	dc20166	무리의 기세를 꺾는다
 EVTNAME19033	9072408a3e7a	가져옴	dc20166	승락!
-EVTDESC19033	2b7b8d4ae57f	가져옴	dc20166	"$FROMCOUNTRY$는 ""오스만 제국의 정교회 신자의 수호자'라는 자신의 주장을 파기할 것을 수락했습니다. 이것으로, 잘하면 이 문제가 전쟁으로 발전하는 것을 방지할 수 있을지도 모릅니다."
+EVTDESC19033	2b7b8d4ae57f	검수	dc20166	"$FROMCOUNTRY$ 정부는 ""오스만 제국의 정교회 신자의 수호자'라는 자신의 주장을 파기할 것을 수락했습니다. 이것으로, 잘하면 이 문제가 전쟁으로 발전하는 것을 방지할 수 있을지도 모릅니다."
 EVTOPTA19033	22d985fea501	가져옴	dc20166	다행이로군
 REMOVE_EVTNAME19034	4bf5ac321ce4	가져옴	dc20166	동방 전쟁 협상?
 REMOVE_EVTDESC19034	b28ccd66a0e7	가져옴	dc20166	동방 문제를 둘러싼 긴장이 고조되고, 오스만 제국 내 기독교의 정당한 수호자가 누구인가에 대한 의문이 제기되는 가운데, 우리는 이 문제를 두고 다른 열강들과 동맹을 맺을 선택지가 있습니다. 그렇게 하시겠습니까?
 REMOVE_EVTOPTA19034	c53c562dab4b	가져옴	dc20166	그렇다.
 REMOVE_EVTOPTB19034	9aae781302eb	가져옴	dc20166	우리는 스스로 해결할 수 있다.
 REMOVE_EVTNAME19035	c2bf84add18e	가져옴	dc20166	협상 제안
-REMOVE_EVTDESC19035	ad4b51ed0afa	가져옴	dc20166	$FROMCOUNTRY$이 오스만 제국의 영토 침해를 방어하기 위한 대동맹을 제안했습니다. 동맹에 가입하는 것은 곧 전쟁을 의미할 수도 있습니다. 우리의 입장은 무엇입니까?
+REMOVE_EVTDESC19035	ad4b51ed0afa	검수	dc20166	$FROMCOUNTRY$ 정부가 오스만 제국의 영토 침해를 방어하기 위한 대동맹을 제안했습니다. 동맹에 가입하는 것은 곧 전쟁을 의미할 수도 있습니다. 우리의 입장은 무엇입니까?
 REMOVE_EVTOPTA19035	2c830aa418a0	가져옴	dc20166	물론 참여하겠습니다!
 REMOVE_EVTOPTB19035	7145273ddd4d	가져옴	dc20166	아니오, 우리 스스로 해결할 수 있습니다.
 EVTNAME19043	736fa21786c4	가져옴	dc20166	관리 매수
@@ -5670,7 +5670,7 @@ WE_NO_LONGER_GREAT_POWER_MAP	6a6ca0d0fe88	가져옴	dc20166	이제 강대국이 
 THEY_NO_LONGER_GREAT_POWER_SETUP	073e4b87622a	가져옴	dc20166	다른 나라가 강대국에서 탈락했을 때
 THEY_NO_LONGER_GREAT_POWER_2	6f7e2a7d0393	가져옴	dc20166	(은)는 더이상 강대국이 아닙니다.
 REMOVE_THEY_NO_LONGER_GREAT_POWER_3	0f3bcf66d690	가져옴	dc20166	그리고 열강의 지위를 상실했습니다. 상대는
-THEY_NO_LONGER_GREAT_POWER_LOG	6d427fd1fd07	가져옴	dc20166	$OLDCOUNTRY$는 이미 강대국이 아닙니다.
+THEY_NO_LONGER_GREAT_POWER_LOG	6d427fd1fd07	검수	dc20166	$OLDCOUNTRY$은(는) 이미 강대국이 아닙니다.
 THEY_NO_LONGER_GREAT_POWER_BTN1	b0a98216a324	가져옴	dc20166	예
 THEY_NO_LONGER_GREAT_POWER_MAP	6a6ca0d0fe88	가져옴	dc20166	이제 강대국이 아닙니다.
 COLONY_SUCCESS_HEADER	db6966dcd671	가져옴	dc20166	우리나라가 식민화에 성공했을 때
@@ -5831,13 +5831,13 @@ ALLIANCETITLE	168ca51dc92e	가져옴	dc20166	동맹 제안
 CANCELALIANCETITLE	4ce2a5d2daad	가져옴	dc20166	동맹 취소
 ALLIANCENEWDESC	65923d2a3788	가져옴	dc20166	$COUNTRY$에 동맹을 제안합니다. 동맹이 성립될 경우 전쟁발발시 상호지원의 의무가 생깁니다.
 BREAKALLIANCENEWDESC	61f72a1070a6	가져옴	dc20166	$COUNTRY$(과)와의 동맹을 취소합니다. 이는 상대국을 분노케 할 수 있습니다.
-ALLIANCEREQDESC	3b680951b2a1	가져옴	dc20166	$ACTOR$이 우리나라에게 동맹을 제안했다. 제안을 받아들인다면 우리나라는 전쟁발발시 상호지원의 의무가 생깁니다.
+ALLIANCEREQDESC	3b680951b2a1	검수	dc20166	$ACTOR$ 정부가 우리나라에게 동맹을 제안했다. 제안을 받아들인다면 우리나라는 전쟁발발시 상호지원의 의무가 생깁니다.
 GUARANTTITLE	ec5378309b3a	가져옴	dc20166	독립 보장
 GUARANTNEWDESC	d29e53578098	가져옴	dc20166	$COUNTRY$의 독립을 보장합니다. 독립을 보장할 경우 상대국이 공격받을 때 참전할 수 있습니다.
 GUARANTDESC	32647da4ed4f	가져옴	dc20166	독립을 보장하면 상대국을 침략국에게서 보호할 의무가 생깁니다.
 HASGUARANT	f103f015fb26	가져옴	dc20166	이미 상대국의 독립을 보장하고 있습니다.
 CALLTITLE	ddf5c1e0022c	가져옴	dc20166	참전 요청!
-CALLREQDESC	c552616ae906	가져옴	dc20166	충실한 동맹국인 $COUNTRY$이 대$LIST$전쟁에 참전을 요청했다.
+CALLREQDESC	c552616ae906	검수	dc20166	충실한 동맹국인 $COUNTRY$이(가) 대$LIST$전쟁에 참전을 요청했다.
 CALLDESC	9a9e19b19ee3	가져옴	dc20166	동맹국에 참전을 요청합니다.
 CALLNEWDESC	8805fa34ebe3	가져옴	dc20166	이번 전쟁에 동맹국의 참전을 요청합니다.
 WARTITLE	e5de22f7af75	가져옴	dc20166	선전 포고
@@ -5850,11 +5850,11 @@ NAPTITLE	e9ee2801dcdf	가져옴	dc20166	불가침조약
 CANCELNAPTITLE	2d951c74c50b	가져옴	dc20166	불가침조약 파기
 NAPNEWDESC	bd1305c50336	가져옴	dc20166	$COUNTRY$(과)와 불가침조약을 맺는다.
 BREAKNAPNEWDESC	19a781aaf777	가져옴	dc20166	$COUNTRY$(과)와 불가침조약을 파기합니다.
-NAPREQDESC	3d5acf5a7ed6	가져옴	dc20166	$ACTOR$이 우리나라에게 불가침조약을 제안했다. 제안을 받아들인다면 양측은 조약이 파기될 때까지 서로를 공격할 수 없다.
+NAPREQDESC	3d5acf5a7ed6	검수	dc20166	$ACTOR$ 정부가 우리나라에게 불가침조약을 제안했다. 제안을 받아들인다면 양측은 조약이 파기될 때까지 서로를 공격할 수 없다.
 MILACCTITLE	75af20aa2eb4	가져옴	dc20166	군사통행권 요청
 MILACCNEWDESC	a0243a4856ef	가져옴	dc20166	우리나라의 군대가 $COUNTRY$의 영내를 통행할 수 있도록 군사통행권을 요청합니다.
 MILACCDESC	e07b6bbb4af8	가져옴	dc20166	그들의 영내를 지나갈 수 있도록 요청합니다.
-MILACCREQDESC	221fead8fc35	가져옴	dc20166	$COUNTRY$이 우리나라에게 군사통행권을 요청했다. 요청을 받아들인다면 상대국 군대는 우리 영내를 통행할 수 있게 된다.
+MILACCREQDESC	221fead8fc35	검수	dc20166	$COUNTRY$ 정부가 우리나라에게 군사통행권을 요청했다. 요청을 받아들인다면 상대국 군대는 우리 영내를 통행할 수 있게 된다.
 CANCELMILACCDESC	d7b70b116989	가져옴	dc20166	상대국이 허락한 군사통행권을 반환합니다.
 CANCELMILACCTITLE	b4d9c483c2f8	가져옴	dc20166	군사통행권 반환
 OFFERMILACCTITLE	20564d18a605	가져옴	dc20166	군사통행권 제안
@@ -5863,7 +5863,7 @@ OFFERMILACCDESC	4076d1d07620	가져옴	dc20166	우리 영내에 상대국  군�
 REVOKEMILACCTITLE	bde61f4d919f	가져옴	dc20166	군사통행권 취소
 REVOKEMILACCNEWDESC	65b05685c8eb	가져옴	dc20166	$COUNTRY$의 군사통행권을 취소합니다. 취소할 경우 상대국 군대는 우리 영내에 주둔이 불가능해진다.
 REVOKEMILACCDESC	be790b6adccf	가져옴	dc20166	우리 영내에 상대국 군대가 주둔할 수 없게 된다
-CANCELMILACCNEWDESC	eef2618f91e2	가져옴	dc20166	$COUNTRY$이 허락한 군사통행권을 반환합니다. 반환합니다면 아군대는 더 이상 그들 영내에 주둔이 불가능해진다.
+CANCELMILACCNEWDESC	eef2618f91e2	검수	dc20166	$COUNTRY$ 정부가 허락한 군사통행권을 반환합니다. 반환합니다면 아군대는 더 이상 그들 영내에 주둔이 불가능해진다.
 CANCELMILACCDESC_NOPES_TROOPS	a01bac28126e	가져옴	dc20166	우리나라의 군대가 상대국 영내에 주둔하고 있는 동안에는 군사통행권 반환이 불가능합니다.
 TRADETITLE	541ab2ddbe0e	가져옴	dc20166	무역협정 제안
 CANCELTRADETITLE	e5b9577284dd	가져옴	dc20166	무역협정 파기
@@ -5871,7 +5871,7 @@ TRADENEWDESC	085c2a1c9f49	가져옴	dc20166	§Y$COUNTRY$§W에게 매일 $SELL$(
 CANCELTRADENEWDESC	85a7179e0c40	가져옴	dc20166	$COUNTRY$(과)와의 무역협정을 파기합니다.\n이 협정의 거래내용은 $SELL$(을)를 $BUY$(으)로 구입하는 것이다.
 TRADEDESC	3e2ea006a097	가져옴	dc20166	자원판매에 관한 교섭을 실시합니다.
 CANCELTRADEDESC	52e7b9a8df74	가져옴	dc20166	무역협정을 파기합니다.
-TRADEREQDESC	060e56957f65	가져옴	dc20166	$COUNTRY$이 우리나라에게 무역협정을 제안했다.\n이 협정이 맺어진다면 우리나라는 하루마다 $TO$(을)를 매각 또는 교환하여 $FROM$(을)를 얻게 된다.
+TRADEREQDESC	060e56957f65	검수	dc20166	$COUNTRY$ 정부가 우리나라에게 무역협정을 제안했다.\n이 협정이 맺어진다면 우리나라는 하루마다 $TO$(을)를 매각 또는 교환하여 $FROM$(을)를 얻게 된다.
 TRADE_DAY	e2731d099eda	가져옴	dc20166	$VAL$/일
 TRADE_NOTHING	4481948392a8	가져옴	dc20166	없음
 NO_TRADE_RULE	523b73df5d95	가져옴	dc20166	거래를 맺는 양국이 모두 $RULE$ 정권일 경우 자원의 물물교환이 가능합니다.
@@ -5886,7 +5886,7 @@ RESENDEXPEDDESC	d27a7e984591	가져옴	dc20166	파견군을 소속국에 반환�
 EXPEDNEWDESC_ARMY	a36bb6936348	가져옴	dc20166	\n현재 §Y$UNIT$§W를 선택하였으며 이 부대에는 총$NUM$개 사단이 소속되어 있습니다.\n현재 §Y$PROV$§W에 주둔중이다.
 EXPEDNEWDESC_NAVY	afad8c1f8331	가져옴	dc20166	\n현재 §Y$UNIT$§W를 선택하였으며 이 함대에는 총 $NUM$척이 소속되어 있습니다.\n현재 §Y$PROV$§W에 주둔중이다.
 EXPEDNEWDESC_AIR	77a8ec3b74e1	가져옴	dc20166	\n현재 §Y$UNIT$§W를 선택하였으며 이 함대에는 총 $NUM$개 항공단이 소속되어 있습니다.\n현재 §Y$PROV$§W에 주둔중이다.
-ASKEXPEDITIONREQDESC	20962a218e49	가져옴	dc20166	§Y$ACTOR$§W이 우리나라에게 §G$UNIT$§W를 파견군으로 보내겠다고 제안했다. \n §G$UNIT$§W에는 $NUM$개 $TYPE$이 소속되어 있습니다. 파견기간중에는 우리나라가 자유롭게 운용할 수 있습니다.\n$UNIT$는 현재 $PROV$에 주둔중이다.
+ASKEXPEDITIONREQDESC	20962a218e49	검수	dc20166	§Y$ACTOR$§W이 우리나라에게 §G$UNIT$§W를 파견군으로 보내겠다고 제안했다. \n §G$UNIT$§W에는 $NUM$개 $TYPE$이(가) 소속되어 있습니다. 파견기간중에는 우리나라가 자유롭게 운용할 수 있습니다.\n$UNIT$은(는) 현재 $PROV$에 주둔중이다.
 EXP_DIVISION	bbbec4441626	가져옴	dc20166	사단
 EXP_SQUADRON	2af580fdccec	가져옴	dc20166	항공단
 EXP_SHIP	b8a54799be1f	가져옴	dc20166	함대
@@ -5916,7 +5916,7 @@ PEACENEWPROVUS	f9fc13ed85a9	가져옴	dc20166	§Y$NATION$§W는 다음의 영토
 PEACENEWPROVTHEM	54b76f7eaeec	가져옴	dc20166	§Y$NATION$§W는 다음의 영토를 할양합니다: §G
 PEACETO	a62f9893bf4e	가져옴	dc20166	§Y$REC$§W에게
 PEACENONE	35ce69ff87db	가져옴	dc20166	영토 없음
-PEACEREQDESC	53b1c41c7d12	가져옴	dc20166	$COUNTRY$이 적대관계를 끝낼 것을 제안했다. 이 제안을 받아들일 경우 전쟁은 끝나게 된다.\n$RESULT$\n이 제안을 받아 들이 시겠습니까?
+PEACEREQDESC	53b1c41c7d12	검수	dc20166	$COUNTRY$ 정부가 적대관계를 끝낼 것을 제안했다. 이 제안을 받아들일 경우 전쟁은 끝나게 된다.\n$RESULT$\n이 제안을 받아 들이 시겠습니까?
 TRADENO_PORTS	6e3b30a795d5	가져옴	dc20166	양국이 무역항을 가지고 있지 않다면 해상무역은 불가능합니다.
 PEACE_NOT_LEADER	5af41a6c984a	가져옴	dc20166	적진영의 주도국하고만 교섭을 진행합니다.
 STOPNFLDESC	7ce3046c5d9c	가져옴	dc20166	관계개선을 중지합니다.
@@ -6029,7 +6029,7 @@ LOSE	44cae1f1117d	가져옴	dc20166	감소
 SM_COUNTERS	4aa2294ca33d	가져옴	dc20166	보병 사용
 NO_COMMANDER	84c0db6f0381	가져옴	dc20166	(지휘관 없음)
 MORALE	6c37e68def22	가져옴	dc20166	사기
-Owned by $owner$, but currently occupied by $control$	b22df4226cb4	가져옴	dc20166	$owner$ 소유이지만 현재 $control$이 통치하고 있습니다
+Owned by $owner$, but currently occupied by $control$	b22df4226cb4	검수	dc20166	$owner$ 소유이지만 현재 $control$이(가) 통치하고 있습니다
 Owned by $owner$.	f3101d41b21c	가져옴	dc20166	$owner$(이)가 소유하고 있습니다.
 NO_LEADER	ebcd4eb37acc	가져옴	dc20166	(지휘관 없음)
 CV_RULEDBY	cdb128b5c708	가져옴	dc20166	원수: $NAME$
@@ -6368,7 +6368,7 @@ IS_SUBJECT	325c62127913	가져옴	dc20166	다음 국가의 속국입니다:
 DEFINE_RULER_EFFECT	b07924e082f3	가져옴	dc20166	 §Y$NAME$§W(이)가 통치자가 됩니다.\n
 friendly_regiments	60390f7bdc76	가져옴	dc20166	아군 부대
 CANT_SEE_UNDER_FOW	98b15be0439d	가져옴	dc20166	새로운 접촉이 없으면,이 지역에 판정 할 수 없습니다.
-VASSAL_TIMER	22f8e6df9018	가져옴	dc20166	$DATE$이 넘도록이 제안을 할 수 없습니다.
+VASSAL_TIMER	22f8e6df9018	검수	dc20166	$DATE$이(가) 넘도록이 제안을 할 수 없습니다.
 INDEF	f4e790f2588b	가져옴	dc20166	끝
 MISS_DIST_CAPITAL	bd8ccdddd06f	가져옴	dc20166	수도에서의 거리 
 FE_NUM_PLAYERS	71fb9e92ca0f	가져옴	dc20166	플레이어 수: $NUM$
@@ -7738,7 +7738,7 @@ SOCREFORM_1	7785c70d6d83	가져옴	dc20166	$COUNTRY$의 사회 개혁
 SOCREFORM_2	7d8b6e2695e4	가져옴	dc20166	$MONARCHTITLE$, 우리나라는 $CATEGORY$에
 SOCREFORM_3	9dc02c254b81	가져옴	dc20166	개혁을 실시하고
 SOCREFORM_4	af10ef20dd90	가져옴	dc20166	$ISSUE$(으)로 변경하였습니다.
-SOCREFORM_LOG	bb61e0b845c4	가져옴	dc20166	우리나라는 $CATEGORY$에 대해 $ISSUE$으로 개혁했습니다.
+SOCREFORM_LOG	bb61e0b845c4	검수	dc20166	우리나라는 $CATEGORY$에 대해 $ISSUE$(으)로 개혁했습니다.
 SOCREFORM_BTN1	9ce3bd4224c8	가져옴	dc20166	예
 SOCREFORM_BTN2	9ce3bd4224c8	가져옴	dc20166	예
 SOCREFORM_BTN3	0a9ffc4a328e	가져옴	dc20166	그곳으로 이동
@@ -8020,11 +8020,11 @@ DECISIONUS_BTN2	9ce3bd4224c8	가져옴	dc20166	예
 INDEPENDANCE_SETUP	84910cff7444	가져옴	dc20166	어느 나라가 독립을 선언했을 때
 INDEPENDANCE_HEADER	28b9610bb1ba	가져옴	dc20166	외무장관 보고서
 INDEPENDANCE_1	41f36586dea4	가져옴	dc20166	$ACTOR$(이)가
-INDEPENDANCE_2	d83b65206df5	가져옴	dc20166	$OPRESSOR$으로부터
+INDEPENDANCE_2	d83b65206df5	검수	dc20166	$OPRESSOR$(으)로부터
 INDEPENDANCE_3	0c6b4886777f	가져옴	dc20166	독립을 선언했습니다.
 INDEPENDANCE_4	353bb6dfe2cf	가져옴	dc20166	현재 그 나라는
 INDEPENDANCE_5	6099f4e9a7ea	가져옴	dc20166	자유를 구가하고 있습니다.
-INDEPENDANCE_LOG	dc357cd807fd	가져옴	dc20166	$ACTOR$(이)가 $OPRESSOR$으로부터 독립을 선언했습니다.
+INDEPENDANCE_LOG	dc357cd807fd	검수	dc20166	$ACTOR$(이)가 $OPRESSOR$(으)로부터 독립을 선언했습니다.
 INDEPENDANCE_BTN1	9ce3bd4224c8	가져옴	dc20166	예
 INDEPENDANCE_BTN2	9ce3bd4224c8	가져옴	dc20166	예
 INDEPENDANCE_BTN3	8a68d90802fa	가져옴	dc20166	그곳으로 이동
@@ -11857,8 +11857,8 @@ IS_NOT_MOBILIZED_TR	19b5de2347af	가져옴	dc20166	동원하지 않고 있습니
 IS_MOBILIZED_TR	874c7bdb09f0	가져옴	dc20166	(은)는 동원되고 있습니다.\n
 MOB_SIZE_LESS_TR	24a086e84bbb	가져옴	dc20166	동원 기준이 노동 인구의 §Y$VALUE$§W%보다 낮습니다.
 MOB_SIZE_AT_LEAST_TR	fa0821b99dbf	가져옴	dc20166	동원 기준이 노동 인구의 §Y$VALUE$§W%보다 높습니다.
-GEN_POP_HAVE	d405ca51ee6c	가져옴	dc20166	$WHAT$이어야 합니다
-GEN_POP_NOT_HAVE	83e2279b7843	가져옴	dc20166	$WHAT$이면 안됩니다
+GEN_POP_HAVE	d405ca51ee6c	검수	dc20166	$WHAT$(이)어야 합니다
+GEN_POP_NOT_HAVE	83e2279b7843	검수	dc20166	$WHAT$(이)면 안됩니다
 POP_OF_CULTURE	bda2763ff76e	가져옴	dc20166	$WHAT$에 속합니다.
 POP_OF_RELIGION	bda2763ff76e	가져옴	dc20166	$WHAT$(을)를 믿습니다.
 COMBAT_TRIUMPH	d1808c6fc5dd	가져옴	dc20166	승리
@@ -11958,7 +11958,7 @@ LANDBATTLEOVER_HEADER	6e0d4ec38eae	가져옴	dc20166	참모 본부보고에 따�
 LANDBATTLEOVER_2	8558055fc261	가져옴	dc20166	$MONARCHTITLE$, 아군은 $RESULT$
 LANDBATTLEOVER_3	c0ab059008b9	가져옴	dc20166	$NAME$입니다！
 LANDBATTLEOVER_4	70fa8f227125	가져옴	dc20166	이 전투에서 아군은 $USNUM$명 중 $USLOSS$명이 전사했습니다.
-LANDBATTLEOVER_5	6627a6d88e16	가져옴	dc20166	$OTHER$는 전투에서
+LANDBATTLEOVER_5	6627a6d88e16	검수	dc20166	$OTHER$은(는) 전투에서
 LANDBATTLEOVER_6	8cbcad1c4b68	가져옴	dc20166	$OTHERRESULT$ 그 군은 $THEIRNUM$ 명중, $THEIRLOST$명이 전사했습니다.
 LANDBATTLEOVER_LOG	a640695ca0d1	가져옴	dc20166	아군은 $NAME$에 $RESULT$.
 LANDBATTLEOVER_BTN1	9ce3bd4224c8	가져옴	dc20166	예
