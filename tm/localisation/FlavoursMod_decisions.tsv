@@ -795,8 +795,8 @@ QUE_revolt_title	e41498cf5b0f	기계	claude-opus	퀘벡의 반란 지원
 QUE_revolt_desc	215956fb2b33	기계	claude-opus	아이티 사람들은 프랑스인을 그다지 좋아하지 않지만, 퀘벡 사람들은 너무나 오랫동안 영국의 억압을 받아 왔으며 우리의 반식민주의 운동에는 그들도 포함됩니다.
 NAF_revolt_title	dce27fa319cc	기계	claude-opus	남부의 노예 반란 지원
 NAF_revolt_desc	23545d7ec1a2	기계	claude-opus	미국의 아프리카계 미국인들은 '자유를 믿는다'는 나라에서 너무나 오랫동안 노예로 살아왔습니다. 그들이 평화적으로 노예들에게 자유를 주지 않겠다면, 우리가 무력으로 그렇게 할 것입니다. 뉴아프리카 만세!
-claim_glp_mtq_title	cf2f6a9caa23	기계	claude-opus	과달루페와 마르티니크에 대한 영유권 주장
-claim_glp_mtq_desc	9886c87aab90	기계	claude-opus	§R악명 5 획득§! 과달루페와 마르티니크는 아이티 사람들과 문화적으로 비슷하므로, 우리가 그들을 프랑스의 지배에서 완전히 해방하는 것은 지극히 마땅한 일입니다.
+claim_glp_mtq_title	cf2f6a9caa23	검수	claude-opus	과들루프와 마르티니크에 대한 영유권 주장
+claim_glp_mtq_desc	9886c87aab90	검수	claude-opus	§R악명 5 획득§! 과들루프와 마르티니크는 아이티 사람들과 문화적으로 비슷하므로, 우리가 그들을 프랑스의 지배에서 완전히 해방하는 것은 지극히 마땅한 일입니다.
 claim_ULA_title	f6548403458f	기계	claude-opus	루이지애나 준주에 대한 영유권 행사
 claim_ULA_desc	fa72c1534803	기계	claude-opus	§R악명 25 획득§! 투생 루베르튀르와 샤를 르클레르 사이의 강화 협상에서 양측은 투생이 프랑스에서 나폴레옹의 장군 중 한 명이 되고 아이티가 루이지애나 준주를 병합하기로 합의했습니다. 그러나 그 약속은 끝내 지켜지지 않았으므로, 우리는 무력으로 미국에 우리의 영유권을 관철해야 합니다.
 create_new_poland_title	792946b1a965	기계	claude-opus	누벨 폴로뉴 건설

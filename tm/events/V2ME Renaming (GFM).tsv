@@ -3568,7 +3568,7 @@ key	hash	status	source	ko
 566777744:state:511	5d404cd1aafb	기계	reuse	로렌
 566777744:prov:3057	767d1352567e	기계	reuse	에피날
 566777744:prov:3058	2ca59dd6a624	기계	reuse	베르댕
-566777744:prov:3059	a2f2f9c8f386	기계	reuse	샤를르빌
+566777744:prov:3059	a2f2f9c8f386	검수	reuse	샤를빌
 566777744:prov:3060	62916fb0d335	기계	reuse	심페로폴
 566777744:state:512	d0583b3fad39	기계	reuse	타우리다
 566777744:prov:3061	73b112ae92f9	기계	reuse	케르치
@@ -4297,7 +4297,7 @@ key	hash	status	source	ko
 566777744:prov:3693	ac4fc0690680	기계	claude-opus	슬라그마르카
 566777744:prov:3694	fbf49d902c4d	기계	claude-opus	글라스클뢰프타
 566777744:prov:3695	7c2b62195b6d	기계	claude-opus	크라트포르테
-566777744:prov:3696	ea3774da1363	기계	reuse	에딘버러
+566777744:prov:3696	ea3774da1363	검수	reuse	에든버러
 566777744:prov:3697	ca3b24e7d7c2	기계	reuse	스털링
 566777744:prov:3698	c097936e0811	기계	reuse	글래스고
 566777744:prov:3699	c346b5086f9b	기계	reuse	덤프리스
@@ -4795,8 +4795,8 @@ key	hash	status	source	ko
 566777744:prov:4105	ea9f858a8001	기계	reuse	데이턴
 566777744:prov:4106	418fddca387d	기계	claude-opus	신시내티
 566777744:prov:4107	a4596e4bdc77	기계	reuse	마리에타
-566777744:prov:4108	23b1bcb69bb9	기계	reuse	클리브랜드
-566777744:prov:4109	b5be924cb69b	기계	reuse	에리호
+566777744:prov:4108	23b1bcb69bb9	검수	reuse	클리블랜드
+566777744:prov:4109	b5be924cb69b	검수	reuse	이리호
 566777744:prov:4110	181bf6cf8eca	기계	claude-opus	테칸야테리토
 566777744:state:690	bc809859fb7b	기계	claude-opus	에리엘호난
 566777744:prov:4111	00312653b716	기계	claude-opus	손더스티
@@ -4868,7 +4868,7 @@ key	hash	status	source	ko
 566777744:state:702	84ab0d67038f	기계	claude-opus	커노와
 566777744:prov:4166	770a687f171a	기계	claude-opus	위흘링크
 566777744:prov:4167	0eff957f4dfc	기계	reuse	피츠버그
-566777744:prov:4168	fa35c7db041d	기계	reuse	이어리
+566777744:prov:4168	fa35c7db041d	검수	reuse	이리
 566777744:prov:4169	5cd9c74cccbd	기계	reuse	카우더스포트
 566777744:prov:4170	b24bf4db877f	기계	claude-opus	마우그와와메
 566777744:prov:4171	89a6a69a6017	기계	claude-opus	오넹게
@@ -4974,8 +4974,8 @@ key	hash	status	source	ko
 566777744:prov:4256	ea9f858a8001	기계	reuse	데이턴
 566777744:prov:4257	418fddca387d	기계	claude-opus	신시내티
 566777744:prov:4258	a4596e4bdc77	기계	reuse	마리에타
-566777744:prov:4259	23b1bcb69bb9	기계	reuse	클리브랜드
-566777744:prov:4260	b5be924cb69b	기계	reuse	에리호
+566777744:prov:4259	23b1bcb69bb9	검수	reuse	클리블랜드
+566777744:prov:4260	b5be924cb69b	검수	reuse	이리호
 566777744:prov:4261	181bf6cf8eca	기계	claude-opus	테칸야테리토
 566777744:state:718	bc809859fb7b	기계	claude-opus	에리엘호난
 566777744:prov:4262	00312653b716	기계	claude-opus	손더스티
@@ -5047,7 +5047,7 @@ key	hash	status	source	ko
 566777744:state:730	84ab0d67038f	기계	claude-opus	커노와
 566777744:prov:4317	770a687f171a	기계	claude-opus	위흘링크
 566777744:prov:4318	0eff957f4dfc	기계	reuse	피츠버그
-566777744:prov:4319	fa35c7db041d	기계	reuse	이어리
+566777744:prov:4319	fa35c7db041d	검수	reuse	이리
 566777744:prov:4320	5cd9c74cccbd	기계	reuse	카우더스포트
 566777744:prov:4321	b24bf4db877f	기계	claude-opus	마우그와와메
 566777744:prov:4322	89a6a69a6017	기계	claude-opus	오넹게

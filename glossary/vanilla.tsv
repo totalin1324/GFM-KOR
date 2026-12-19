@@ -888,7 +888,7 @@ Belgrade	베오그라드	바닐라		0	PROV794
 Belize	벨리즈	바닐라		2	PROV2190
 Belize Bay	벨리즈 만	바닐라		0	PROV2966
 Belozersk	벨로제르스크	바닐라		1	PROV992
-Belém	벨렘	바닐라		1	PROV2410
+Belém	벨렝	검수		1	PROV2410
 Benares	베나레스	바닐라		1	PROV1245
 Bencoolen	벵쿨루	바닐라		1	PROV1410
 Bengali	벵갈	바닐라		4	bengali
@@ -1344,7 +1344,7 @@ Chapada	샤파다	바닐라		1	PROV2425
 Charismatic	카리스마적인	바닐라		1	charismatic
 Charleroi	샤를루아	바닐라		1	PROV394
 Charleston	찰스턴	바닐라		1	PROV205
-Charleville	샤를르빌(1: PROV405) / 찰레빌(1: PROV2490)	둘다맞음	샤를르빌(1: PROV405) / 찰레빌(1: PROV2490)	2	PROV405 PROV2490
+Charleville	샤를빌(1: PROV405) / 찰레빌(1: PROV2490)	둘다맞음	샤를빌(1: PROV405) / 찰레빌(1: PROV2490)	2	PROV405 PROV2490
 Charlotte	샬럿	바닐라		1	PROV209
 Chartres	샤르트르	바닐라		1	PROV426
 Chat	채팅	바닐라		1	MS_CHAT
@@ -1376,7 +1376,7 @@ Chester	체스터	바닐라		1	PROV285
 Chewa	체와	바닐라		0	chewa
 Cheyenne	체이옌	바닐라		2	PROV110
 Chhatarpur	차타르푸르	바닐라		1	PROV1273
-Chiba	치바	바닐라		1	PROV1650
+Chiba	지바	검수		1	PROV1650
 Chicago	시카고	바닐라		1	PROV163
 Chickenhearted	겁 많은	바닐라		0	chickenhearted
 Chicoutimi	시쿠투미	바닐라		1	PROV61
@@ -1445,7 +1445,7 @@ Clerk	사무원	바닐라		1	clerk
 Clerks	사무원	바닐라		1	clerks
 Clermont	클러먼트	바닐라		1	PROV2485
 Clermont-Ferrand	클레르몽페랑	바닐라		1	PROV448
-Cleveland	클리브랜드	바닐라		1	PROV178
+Cleveland	클리블랜드	검수		1	PROV178
 Clever	영리한	바닐라		1	clever
 Cleves	클레베	바닐라		0	PROV577
 Clipper Convoys	범선	바닐라		1	clipper_convoy
@@ -2062,7 +2062,7 @@ Ecuador	에콰도르	바닐라		2	ECU_2279
 Eden	에덴	바닐라		1	PROV2472
 Edessa	에데사	바닐라		0	PROV821
 Edgardo Mortara	에드가르도 모르타라	바닐라		1	the_case_of_edgardo_mortara_title
-Edinburgh	에딘버러	바닐라		1	PROV269
+Edinburgh	에든버러	검수		1	PROV269
 Edirne	에디르네	바닐라		0	PROV828
 Edison Light Bulb	에디슨식 전구	바닐라		1	edison_light_bulb
 Edistyspuolue	국민진보당	바닐라		2	FIN_liberal_2
@@ -2159,7 +2159,7 @@ Equateur	에콰퇴르	바닐라		1	BEL_1992
 Equatoria	에콰토리아	바닐라		2	ENG_1843
 Equia	에키아	바닐라		0	PROV2371
 Erfurt	에르푸르트	바닐라		1	PROV554
-Erie	이어리	바닐라		1	PROV228
+Erie	이리	검수		1	PROV228
 Eritrea	에리트레아	바닐라		1	ENG_1848
 Erivan	예레반	바닐라		3	PROV1098
 Error!	에러 발생!	바닐라		2	MICRO_ERROR_TITLE
@@ -2615,7 +2615,7 @@ Grozny	그로즈니	바닐라		1	PROV1055
 Gründerzeit' Architecture	그륀더차이트 건축 양식	바닐라		2	the_grunderzeit_title
 Gua	근위대	바닐라		1	guard_short
 Guadalajara	과달라하라	바닐라		1	PROV2166
-Guadeloupe	과달루페	바닐라		7	PROV2230
+Guadeloupe	과들루프	검수		7	PROV2230
 Guajiro	과히로	바닐라		0	guajiro
 Guam	괌	바닐라		0	PROV2517
 Guanajuato	과나후아토	바닐라		1	PROV2167
@@ -4216,7 +4216,7 @@ Monthly War Exhaustion	염전도의 월간 증가율	바닐라		1	WAR_EXHAUSTION
 Months	달	바닐라		1	MONTHS
 Montpellier	몽펠리에	바닐라		1	PROV461
 Montreal	몬트리올	바닐라		1	PROV58
-Montserrat	몬트세렛	바닐라		3	PROV2225
+Montserrat	몬트세랫	검수		3	PROV2225
 Monzo	몬조	바닐라		1	PROV2015
 Monárquicos	군주정파	바닐라		1	POR_reactionary
 Moonless Seamounts	문리스 해산	바닐라		1	PROV3141
@@ -6071,7 +6071,7 @@ South Sandwich Islands	사우스샌드위치 제도	바닐라		1	PROV3060
 South Slavic	남부 슬라브	바닐라		1	south_slavic
 South Tirol	남 티롤	바닐라		1	AUS_734
 South West England	사우스웨스트 잉글랜드	바닐라		1	ENG_296
-Southampton	사우스햄턴	바닐라		1	PROV303
+Southampton	사우샘프턴	검수		1	PROV303
 Southeast Asian	동남 아시아	바닐라		1	southeast_asian
 Southeast Pacific Basin	남서 태평양 해분	바닐라		1	PROV3243
 Southern African	남부 아프리카	바닐라		1	southern_african
