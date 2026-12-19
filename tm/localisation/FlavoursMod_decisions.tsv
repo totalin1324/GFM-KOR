@@ -269,8 +269,8 @@ southern_transylvania_rename_rom_title	0e92ff7ea960	기계	claude-opus	남부 �
 southern_transylvania_rename_rom_desc	af9b4205c523	기계	claude-opus	남부 트란실바니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
 southern_transylvania_rename_aus_title	0e92ff7ea960	기계	claude-opus	남부 트란실바니아 지명 변경
 southern_transylvania_rename_aus_desc	af9b4205c523	기계	claude-opus	남부 트란실바니아는 정당한 $COUNTRY$의 영토이므로, $COUNTRY$의 지명을 사용해야 합니다.
-qeshm_treaty_port_alternate_title	731d0995c24c	기계	claude-opus	케심 조약항
-qeshm_treaty_port_alternate_desc	eacbbf28bc4b	기계	claude-opus	§G악명 3 감소§! 호르무즈 해협의 중심부에 자리한 케심 섬과 도시는 인도, 동아프리카, 페르시아로 이어지는 중요한 항로이자 교역 거점입니다. 페르시아 만에서의 위치 덕분에 이곳은 호르무즈 해협을 통제하는 데 핵심적인 곳입니다.
+qeshm_treaty_port_alternate_title	731d0995c24c	검수	claude-opus	케슘 조약항
+qeshm_treaty_port_alternate_desc	eacbbf28bc4b	검수	claude-opus	§G악명 3 감소§! 호르무즈 해협의 중심부에 자리한 케슘 섬과 도시는 인도, 동아프리카, 페르시아로 이어지는 중요한 항로이자 교역 거점입니다. 페르시아 만에서의 위치 덕분에 이곳은 호르무즈 해협을 통제하는 데 핵심적인 곳입니다.
 monte_carlo_casino_title	5a85d28d1ba0	기계	claude-opus	몬테카를로 카지노
 monte_carlo_casino_desc	e0f6a2862c2b	기계	claude-opus	모나코에 도박 카지노를 열자는 구상은 플로레스탕 1세 대공의 영리하고 사업 수완이 뛰어난 배우자 카롤린 대공비에게서 나왔습니다. 이 사업에서 나올 수입으로 그리말디 가문을 파산에서 구할 생각이었습니다. 지배 가문의 고질적인 재정 문제는 1848년 모나코로부터 독립을 선언하고 그리말디 가문이 부과한 올리브유와 과일 세금의 납부를 거부한 두 도시, 망통과 로크브륀의 세수를 잃은 뒤 특히 심각해졌습니다. \n1854년, 플로레스탕의 아들이자 훗날 모나코 대공이 되는 샤를은 작가 알베르 오베르와 사업가 나폴레옹 랑글루아로 이루어진 프랑스인들을 모아 개발 계획을 세우고 투자 설명서를 작성하게 했습니다. 이는 각종 질병 치료를 위한 온천, 바트홈부르크 카지노를 본뜬 도박 카지노, 그리고 영국식 별장을 짓는 데 필요한 400만 프랑을 유치하기 위한 것이었습니다.
 demanded_access_bur_title	f77e20e1213f	기계	claude-opus	AI: 버마 통행권 요구
