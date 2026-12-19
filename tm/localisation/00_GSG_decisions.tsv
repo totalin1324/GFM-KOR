@@ -271,7 +271,7 @@ abolish_slavery1_desc	b2293ecbab0c	가져옴	dc20166	점점 더 많은 사람이
 atlantic_slave_trade_reinstate_title	1dc124edade4	가져옴	dc20166	대서양 노예 무역 재개
 atlantic_slave_trade_reinstate_desc	f27f18e5271e	검수	dc20166	§R악명 15 증가§! $COUNTRY$ 국력은 이제 유럽 열강들에 도전할 만큼 충분하며, 이제 그들은 아프리카 대륙과 무역할 우리의 권리를 막을 수 없습니다. 그들은 우리의 권리를 부정했으나, 이제 우리는 노예 무역을 금지했던 법률들을 뒤집고 우리 국가가 전례 없이 번영하도록 할 수 있습니다.
 annex_cuba_title	6b93b352a43c	가져옴	dc20166	쿠바 병합
-annex_cuba_desc	d04b33cb725d	가져옴	dc20166	쿠바의 독립은 황금원의 심장부인 하바나를 우리가 통제할 수 있게 해주므로 우리의 최선의 이익에 부합합니다. 국민들이 승인하지 않을 수도 있지만, 남부 연합의 영광을 위해 쿠바에 대한 통제권을 장악해야 합니다!
+annex_cuba_desc	d04b33cb725d	검수	dc20166	쿠바의 독립은 황금원의 심장부인 아바나를 우리가 통제할 수 있게 해주므로 우리의 최선의 이익에 부합합니다. 국민들이 승인하지 않을 수도 있지만, 남부 연합의 영광을 위해 쿠바에 대한 통제권을 장악해야 합니다!
 annex_puerto_rico_title	a314fd923f47	가져옴	dc20166	푸에르토리코 병합
 annex_puerto_rico_desc	929a54e3c9b3	가져옴	dc20166	일부 남부 주들이 스페인 왕실의 지배 하에 있었던 것처럼, 푸에르토리코 또한 그러했습니다. 우리는 이것이 우리 국가들을 하나로 묶어준다고 그들을 설득했으며, 이제 그들은 우리 국가의 일원이 되기를 원합니다.
 annex_haiti_title	d1f5e2338ace	가져옴	dc20166	아이티 병합
@@ -280,8 +280,8 @@ enlist_coloured_troops_title	439ada8d9510	가져옴	dc20166	유색인 부대로 
 enlist_coloured_troops_desc	5ff30f4c1fb9	가져옴	dc20166	전쟁이 우리 국가를 불태우고 있으며, 곧 국민들이 우리에게 항복을 강요할 것입니다. 우리는 거절합니다! 우리의 핵심 신념에 어긋날지 모르지만, 이 갈등에서 승리하기 위해 우리는 노예들이 자발적으로 병사로 입대하는 한 그들의 해방을 허용해야 합니다. 이는 무거운 대가일 수 있지만, 이 어두운 시기에 우리가 치러야 할 대가입니다.
 cuba_pri_purchase_title	ee159fe3008c	가져옴	dc20166	쿠바 및 푸에르토리코 매입
 cuba_pri_purchase_desc	a5874379da53	가져옴	dc20166	한때 세계 최대의 식민 강대국이었던 스페인은 이제 간신히 2류 국가 수준이며, 우리의 영향권에 들어왔습니다. 이제 우리는 그들의 해외 부담을 덜어주기 위한 거래를 할 수 있으며, 거액을 들여 그들로부터 쿠바와 푸에르토리코를 매입할 수 있습니다.
-move_capital_to_havana_title	2be8a4c87502	가져옴	dc20166	수도를 하바나로 이전
-move_capital_to_havana_desc	88b923ab1cc6	가져옴	dc20166	황금원 기사단의 위대한 목표가 거의 달성되었습니다. 수도를 쿠바 섬의 하바나로 옮김으로써, 우리는 카리브해에 대한 패권을 단번에 확립할 것입니다. 딕시와 황금원을 위하여!
+move_capital_to_havana_title	2be8a4c87502	검수	dc20166	수도를 아바나로 이전
+move_capital_to_havana_desc	88b923ab1cc6	검수	dc20166	황금원 기사단의 위대한 목표가 거의 달성되었습니다. 수도를 쿠바 섬의 아바나로 옮김으로써, 우리는 카리브해에 대한 패권을 단번에 확립할 것입니다. 딕시와 황금원을 위하여!
 burn_the_white_house_title	7897e9f48b81	가져옴	dc20166	백악관 방화
 burn_the_white_house_desc	9b322a4ce3f3	가져옴	dc20166	미국의 권력과 위신의 상징인 이 건물은 우리에게 아무런 의미가 없습니다. 그러나 이 상징을 모독하는 것은 미국인들의 의지를 꺾을 것이며, 미국의 국제적 위상에 확실히 타격을 줄 것입니다.
 sell_france_haiti_title	a5bc95d2a2e2	가져옴	dc20166	아이티를 프랑스에 매각
@@ -439,8 +439,8 @@ form_caribbean_federation_title	962b453461fb	가져옴	dc20166	카리브 연방 
 form_caribbean_federation_desc	d7693e363674	가져옴	dc20166	우리는 서인도 제도를 통합하여 우리 통치 하의 단일 통합 국가를 만들어야 합니다. 이것이 우리의 독립을 보존하고 카리브해를 외국 세력으로부터 자유롭게 유지하며, 물론 이 지역에 대한 통제권을 얻는 유일한 방법입니다.
 organize_west_indies_title	5e845c9b8d2a	가져옴	dc20166	서인도 연방 조직화
 organize_west_indies_desc	c485ab6c958a	가져옴	dc20166	현지 구조를 더 잘 반영하고 자치 통치의 가능성을 마련하기 위해 카리브 식민지를 조직해야 합니다. 물론 우리의 자비로운 식민지 행정관들이 주도권을 쥐고 말이죠.
-nanking_roc_capital_title	5a4bacc6d9ba	가져옴	dc20166	수도를 남징으로 이전
-nanking_roc_capital_desc	6c53acb3ebb8	가져옴	dc20166	남징은 상징적이고 전략적으로 중요합니다. 명나라가 남징을 수도로 삼았고, 1912년 공화국이 그곳에서 수립되었으며, 쑨원의 임시 정부도 그곳에 있었습니다. 우리는 남징을 수도로 선포하고 쑨원의 유해를 가져와 웅장한 묘소에 안치함으로써 우리의 정당성을 공고히 해야 합니다.
+nanking_roc_capital_title	5a4bacc6d9ba	검수	dc20166	수도를 난징으로 이전
+nanking_roc_capital_desc	6c53acb3ebb8	검수	dc20166	난징은 상징적이고 전략적으로 중요합니다. 명나라가 난징을 수도로 삼았고, 1912년 공화국이 그곳에서 수립되었으며, 쑨원의 임시 정부도 그곳에 있었습니다. 우리는 난징을 수도로 선포하고 쑨원의 유해를 가져와 웅장한 묘소에 안치함으로써 우리의 정당성을 공고히 해야 합니다.
 make_sofia_capital_title	3b653dc83c4e	가져옴	dc20166	소피아를 수도로 지정
 make_sofia_capital_desc	f411aaac411f	가져옴	dc20166	소피아는 불가리아에서 전략적인 위치에 있으며, 작은 정착지임에도 불구하고 우리 수도를 위한 완벽한 장소가 될 것입니다.
 make_budapest_capital_title	41a2c6fc3803	가져옴	dc20166	부다페스트를 수도로 지정
@@ -451,7 +451,7 @@ embrace_francophonie_title	a8a2d978162c	가져옴	dc20166	프랑스어권 수용
 embrace_francophonie_desc	4e122afad2da	가져옴	dc20166	연합 네덜란드는 수 세대 동안 남부의 프랑스어 사용 민족들을 통치해 왔습니다. 새로운 정치 운동은 현재 네덜란드어 다수가 누리고 있는 권리를 저지대 국가들의 프랑스어권 문화권으로 확대할 것을 제안합니다.
 rename_uruguay_title	98681c9711eb	가져옴	dc20166	시스플라티나 회복
 rename_uruguay_desc	3db91c1b60cc	가져옴	dc20166	우루과이가 우리 손에 들어왔으니 전통적인 이름인 시스플라티나로 바꿔야 합니다.
-restore_uruguay_title	658b98abbebf	가져옴	dc20166	우구롸이 복원
+restore_uruguay_title	658b98abbebf	검수	dc20166	우루과이 복원
 restore_uruguay_desc	d9b6b79829ac	가져옴	dc20166	우루과이인들을 브라질의 통치에서 해방했습니다. 다시 독립국다운 이름으로 바꿔야 합니다.
 embrace_wallonians_title	9aa2e7a7585d	가져옴	dc20166	왈롱인 수용
 embrace_wallonians_desc	c7ebbbe0c407	가져옴	dc20166	왈롱인은 프랑스와 역사적 유대가 깊은 가톨릭 중심의 프랑스어권 민족입니다. 우리는 그들을 우리의 시민 및 정치 기관에 온전히 포함시키고 함께 더 강한 프랑스를 건설해야 합니다.
@@ -627,9 +627,9 @@ organize_morocco_title	bd4752cd44b3	가져옴	dc20166	모로코 조직화
 organize_morocco_desc	52a31c48c3ab	가져옴	dc20166	현지 구조를 더 잘 반영하고 자치 통치의 가능성을 마련하기 위해 아프리카 식민지를 조직해야 합니다. 물론 우리의 자비로운 식민지 행정관들이 주도권을 쥐고 말이죠.
 reorganize_morocco_title	35cdf30530e4	가져옴	dc20166	모로코 영유권 주장
 reorganize_morocco_desc	020e2d3e11fc	가져옴	dc20166	이 아프리카 식민지를 점유했으니, 이곳을 진정으로 우리의 더 큰 식민지 행정부의 일부로 만들기 위해 그 구조를 재조직해야 합니다.
-organize_tunis_title	cc4f862b40c6	가져옴	dc20166	튜니스 조직화
+organize_tunis_title	cc4f862b40c6	검수	dc20166	튀니스 조직화
 organize_tunis_desc	52a31c48c3ab	가져옴	dc20166	현지 구조를 더 잘 반영하고 자치 통치의 가능성을 마련하기 위해 아프리카 식민지를 조직해야 합니다. 물론 우리의 자비로운 식민지 행정관들이 주도권을 쥐고 말이죠.
-reorganize_tunis_title	b2b64f482e9c	가져옴	dc20166	튜니스 영유권 주장
+reorganize_tunis_title	b2b64f482e9c	검수	dc20166	튀니스 영유권 주장
 reorganize_tunis_desc	020e2d3e11fc	가져옴	dc20166	이 아프리카 식민지를 점유했으니, 이곳을 진정으로 우리의 더 큰 식민지 행정부의 일부로 만들기 위해 그 구조를 재조직해야 합니다.
 organize_egypt_title	5da4730903dc	가져옴	dc20166	이집트 조직화
 organize_egypt_desc	52a31c48c3ab	가져옴	dc20166	현지 구조를 더 잘 반영하고 자치 통치의 가능성을 마련하기 위해 아프리카 식민지를 조직해야 합니다. 물론 우리의 자비로운 식민지 행정관들이 주도권을 쥐고 말이죠.

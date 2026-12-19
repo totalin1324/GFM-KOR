@@ -412,7 +412,7 @@ abolish_slavery_title	ee6159cae045	가져옴	dc20166	노예제 폐지
 abolish_slavery_desc	50607fcf59a6	가져옴	dc20166	"우리나라에서 노예제가 합법적이지만, 정작 우리 땅에는 노예가 없습니다. 노예제도가 세계에서 드물고 드물어짐에 따라, 상원에서 법안을 통과시킬 수 있는 충분한 힘을 얻을 수 있을 것입니다. ""이 낡은 제도를 우리 나라에서 없애면 문명화된 국가들의 눈에 우리 사회가 발전할 것입니다."" $MONARCHTITLE$, 조금만 더 밀어붙이면 이 새로운 법이 현실이 될 수 있습니다."
 international_african_association_title	c8fdaec603ff	가져옴	dc20166	국제 아프리카 협회 수립
 international_african_association_desc	f1933d4eddbd	가져옴	dc20166	"콩고 탐험과 문명을 위한 국제 아프리카 협회라고도 알려진 국제 아프리카 협회와 같은 기관들의 설립은 콩고에서 우리의 이익을 증진시키기 위한 첫 번째 단계가 될 것입니다. 우리는 많은 유명한 전문가들을 초대할 것입니다. 그들은 주로 지리학 교육을 받거나 부유한 자선가입니다. 우리는 국제 아프리카 협회 본부를 위해 $CAPITAL$의 공간을 자원봉사할 수 있고 국제 위원회와 국제 위원회를 설립할 수 있습니다. 이 단체의 목표는 대체로 미개척된 콩고를 발굴하고 토착민들을 문명화하는 것입니다. 하지만 이면에서는 $COUNTRY$ $MONARCHTITLE$이(가) ""나는 위험을 감수하고 싶지 않습니다. 이 훌륭한 아프리카 케이크의 한 조각을 안전하게 지킬 수 있는 좋은 기회를 잃었습니다."" 이러한 연관성을 통해 우리는 콩고 유역을 탐사할 수 있으며, 이 계획은 결국 $COUNTRY$로 통제되는 콩고 식민지를 건설하는 길을 열어줄 수 있습니다."
-the_confederation_is_legitime	2d37f1c13f90	가져옴	dc20166	라파즈 조약 발표
+the_confederation_is_legitime	2d37f1c13f90	검수	dc20166	라파스 조약 발표
 organize_indian_territory_title	350237086c57	가져옴	dc20166	원주민 보호구역 조직
 organize_indian_territory_desc	4f326288e553	가져옴	dc20166	원주민 제거법의 통과와 그에 따른 재결성으로, 그 지역의 원주민들의 안정과 자치를 증진시키는 방법으로 그 지역을 구성하는 것은 우리의 책임입니다.
 EVT45104OPTA	1a7119c5d80e	가져옴	dc20166	히스파니올라 섬은 뭉쳐야 한다!Hispaniola must be united!
@@ -691,7 +691,7 @@ alexander_reforms_desc	4e9809cfca66	가져옴	dc20166	경제가 괴멸적인 타
 found_suez_canal_company_title	70e455696a6e	가져옴	dc20166	수에즈 운하 회사 수립
 found_suez_canal_company_desc	290a89812b28	가져옴	dc20166	수에즈 운하 건설에 대한 전망은 그 지역과 그것이 가져올 잠재적 이익에 대해 엄청난 관심을 불러일으켰습니다. 우리는 $COUNTRY$ 운하 회사를 설립함으로써 이집트에서의 우리의 지배권을 주장할 수 있으며, 운하 건설에 한 걸음 더 가까이 나아갈 수 있습니다.
 vassalize_trucial_states_title	dfb55677ece1	가져옴	dc20166	트루시알 조약
-vassalize_trucial_states_desc	6fb24967dea9	가져옴	dc20166	다른 강대국들의 야망이 커짐에 따라 우리도 영향력을 강화해야 합니다. 새로운 조약에 따라, 셰이크들은 $COUNTRY$의 동의 없이는 다른 어떤 외국 정부와도 관계를 맺지 않기로 합의했습니다. 그 대가로, $COUNTRY$은(는) 해양에 의한 모든 공격으로부터 그들을 보호하고 육지가 공격받는 경우 도움을 주기로 약속했습니다. 이 조약은 아부다비, 두바이, 샤자, 라스알카이마, 움알콰인 등이 서명할 예정입니다.
+vassalize_trucial_states_desc	6fb24967dea9	검수	dc20166	다른 강대국들의 야망이 커짐에 따라 우리도 영향력을 강화해야 합니다. 새로운 조약에 따라, 셰이크들은 $COUNTRY$의 동의 없이는 다른 어떤 외국 정부와도 관계를 맺지 않기로 합의했습니다. 그 대가로, $COUNTRY$은(는) 해양에 의한 모든 공격으로부터 그들을 보호하고 육지가 공격받는 경우 도움을 주기로 약속했습니다. 이 조약은 아부다비, 두바이, 샤르자, 라스알카이마, 움알콰인 등이 서명할 예정입니다.
 claim_bahrain_qatar_peninsula_title	8afe8053e4c5	가져옴	dc20166	바레인-카타르 영유권 주장
 claim_bahrain_qatar_peninsula_desc	1eab47c193b9	가져옴	dc20166	바레인과 도하가 위치한 페르시아만의 작은 반도는 오랫동안 아랍 국가들이 지배해왔습니다. 우리나라 통치자들 또한 이 지역에 영유권을 주장한 적이 많으므로, 이 작은 반도를 손에 넣을 때입니다.
 integrate_bahrain_trucial_states_title	89da02922628	가져옴	dc20166	바레인 통합
@@ -1163,7 +1163,7 @@ treaty_of_simulambuko_title	a312e50c3ceb	가져옴	dc20166	시물람부코 조�
 treaty_of_simulambuko_desc	8dd4503b4730	가져옴	dc20166	유럽의 식민제국들이 아프리카 대륙을 질서있게 분할하러 콩고 회의에서 만났습니다. 포르투갈은 우리가 원하는 땅을 차지하려 압박을 가하고 있습니다. 우리 외교관들은 카빈다의 왕자들과 긴밀한 접촉을 해왔고, 또한 콩고인들에게 우리의 앙골라 영유권 주장을 포기하도록 강요하는 조약을 체결해야 한다고 추가적으로 촉구해왔습니다.
 education_decree_1863_title	e2766dce439f	가져옴	dc20166	필리핀 교육령
 education_decree_1863_desc	18f6c915fce8	가져옴	dc20166	1863년 교육령을 통해 이사벨 2세는 필리핀에 에스파냐어를 사용하는 공립학교들을 설립하기로 결정했고, 이로인해 교육을 받은 필리핀인들의 수가 증가했습니다.
-treaty_of_paris_1898_title	4337162384cd	가져옴	dc20166	에스파냐령 식민지 요구
+treaty_of_paris_1898_title	4337162384cd	검수	dc20166	파리 조약
 treaty_of_paris_1898_desc	3119d6da1183	가져옴	dc20166	에스파냐는 카리브해와 태평양 식민지를 보유할 수 없다는 사실을 인정해야 합니다. 만약 에스파냐 정부와 평화협상을 한다면, 그들의 식민지를 대가로 이 전쟁을 끝낼 수 있습니다. 어떤 이들은 이것을 미국 식민주의의 시작이라고 여기겠지만, 우리 정부에게는 단순히 미국이 세계 강대국의 됐다는 것 뿐입니다.
 treaty_of_paris_1898_victory_title	4337162384cd	가져옴	dc20166	파리 조약
 treaty_of_paris_1898_victory_desc	6043999b60dd	가져옴	dc20166	에스파냐과의 전쟁에서 이겼으며, 쿠바는 해방됐습니다. 에스파냐 정부는 북미와 태평양 식민지를 유지할 힘이 없다는 사실을 깨달아야 합니다. 이 사실을 깨닫는다면 그들에개 식민지의 양도를 요구해야 합니다. 누군가는 이 행동을 미국 제국주의라며 비난을 하겠지만, 이 식민지들에게는 민주주의 강대국에게 맡겨지는 것이 최선의 운명이라고 자부합니다.
@@ -1297,9 +1297,9 @@ end_of_transcaucasia_AZB_desc	f1bb45a77e9c	가져옴	dc20166	트랜스코카시�
 end_of_transcaucasia_ARM_title	6b69f4d4696e	가져옴	dc20166	트랜스코카시아의 종말
 end_of_transcaucasia_ARM_desc	f1bb45a77e9c	가져옴	dc20166	트랜스코카시아 연합이 찢겨졌습니다. 이제 이를 끝낼 때입니다.
 become_uzbekistan_khiva_title	685c9449a577	가져옴	dc20166	우즈베키스탄 결성
-become_uzbekistan_khiva_desc	6b69333a2366	가져옴	dc20166	모든 우즈베크인들을 하나의 근대 국가로 통합해야 합니다. 우즈베키스탄의 통치하에, 튀르케스탄의 모든 것이 하나되어야 합니다!
+become_uzbekistan_khiva_desc	6b69333a2366	검수	dc20166	모든 우즈베크인들을 하나의 근대 국가로 통합해야 합니다. 우즈베키스탄의 통치하에, 투르키스탄의 모든 것이 하나되어야 합니다!
 become_kyrgyzstan_title	e9e64ee15e92	가져옴	dc20166	키르키즈스탄 결성
-become_kyrgyzstan_desc	7a34caf9279c	가져옴	dc20166	모든 키르기즈인들을 하나의 근대 국가로 통합해야 합니다. 키르기즈스탄의 통치하에, 튀르케스탄의 모든 것이 하나되어야 합니다!
+become_kyrgyzstan_desc	7a34caf9279c	검수	dc20166	모든 키르기즈인들을 하나의 근대 국가로 통합해야 합니다. 키르기즈스탄의 통치하에, 투르키스탄의 모든 것이 하나되어야 합니다!
 unite_turkestan_title	a1a5e393c837	검수	dc20166	투르키스탄 통일
 unite_turkestan_desc	eabf06dbd353	검수	dc20166	우리의 주도하에 모든 투르크멘인, 키르기스인, 타지크인, 우즈베크인들을 투르키스탄으로 통일할 수 있습니다. 만약 이 꿈이 실현된다면, 세상은 우리의 힘 앞에서 흔들릴 것입니다!
 organize_nigeria_title	2fece65eb72d	가져옴	dc20166	나이지리아 편성
