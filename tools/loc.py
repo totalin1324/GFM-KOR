@@ -11,7 +11,7 @@ TM = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), '
 TM_FIELDS = ['key', 'hash', 'status', 'source', 'ko']
 HANGUL = re.compile(rb'[\xb0-\xc8][\xa1-\xfe]')  # KS X 1001 한글 (관대 디코딩 금지)
 # 7단계: 한글 사본을 함께 만드는 서브모드(GFM 저장소 안 폴더) → 짧은 이름(빌드의 스크립트 CSV 키 머리 KO<짧은 이름>_)
-SUBMODS = {'GFM Fantasy Formables': 'FF', 'GFM Fluff Decisions': 'FD'}
+SUBMODS = {'GFM Fantasy Formables': 'FF', 'GFM Fluff Decisions': 'FD', 'GFM Patch v3.05': 'UP'}
 
 
 def mod_tm(mod):
@@ -20,7 +20,7 @@ def mod_tm(mod):
 
 
 def script_arg(arg):
-    """'events/X.txt' 또는 '<서브모드 폴더>/events/X.txt' → (모드 폴더, 'events', 'X.txt')"""
+    """'events/X.txt' 또는 '<서브모드 폴더>/<events|localisation>/X' → (모드 폴더, 폴더, 'X')"""
     *mod, folder, name = arg.split('/')
     assert len(mod) <= 1 and (not mod or mod[0] in SUBMODS), arg
     return (mod[0] if mod else 'GFM'), folder, name

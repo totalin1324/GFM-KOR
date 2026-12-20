@@ -1,6 +1,6 @@
 """5단계 번역 도구: GFM CSV 하나의 번역 안 된 줄(저장소에 없음·영어 바뀜)을 `claude -p`로 번역 + 자동 검사.
 
-사용: python3 tools/translate.py <CSV 이름 | [<서브모드 폴더>/]events/<파일>.txt> [--model sonnet|opus] [--out 폴더]
+사용: python3 tools/translate.py <[<서브모드 폴더>/localisation/]CSV 이름 | [<서브모드 폴더>/]events/<파일>.txt> [--model sonnet|opus] [--out 폴더]
   --out 없으면 tm/localisation/<이름>.tsv(스크립트는 tm/events/<이름>.tsv)에 status `기계`로 쓰고 의심 줄은 tm/flags.tsv에.
   --out 있으면 저장소는 건드리지 않고 <폴더>/<이름>.tsv, flags.tsv, usage.txt에 쓴다 (모델 비교용).
   events/<파일>.txt: 이벤트 제목·설명·선택지(6단계). 묶음은 이벤트 단위, 같은 영어는 한 번만 번역하고
@@ -155,16 +155,18 @@ def main():
         print(f'{a.csv}: 번역 대상 {len(todo)}곳 (다른 파일 재사용 {len(reuse)}, 같은 영어 {len(todo) - len(reuse) - len(send)}곳 생략 → '
               f'보낼 {len(send)}줄, 이벤트 {len(units)}개), 모델 {a.model}')
     else:
-        name, rules = a.csv, RULES
-        loc = os.path.join(GFM, 'GFM', 'localisation')
+        mod, folder, name = script_arg(a.csv) if '/' in a.csv else ('GFM', 'localisation', a.csv)
+        assert folder == 'localisation', a.csv
+        rules = RULES
+        loc = os.path.join(GFM, mod, 'localisation')
         files = {n: open(os.path.join(loc, n), 'rb').read() for n in os.listdir(loc) if n.endswith('.csv')}
-        assert a.csv in files, a.csv
-        tm_path = os.path.join(TM, 'localisation', a.csv[:-4] + '.tsv')
+        assert name in files, a.csv
+        tm_path = os.path.join(mod_tm(mod), 'localisation', name[:-4] + '.tsv')
         tm = {r['key']: r for r in read_tm(tm_path)} if os.path.exists(tm_path) else {}
         todo = {k: english(en) for (n, k), en in first_read(files).items()
-                if n == a.csv and not is_blank(en) and re.search(rb'[A-Za-z]', re.sub(rb'\$[^$]+\$', b'', en))  # 글자 없음·변수만 있는 줄은 영어 그대로
+                if n == name and not is_blank(en) and re.search(rb'[A-Za-z]', re.sub(rb'\$[^$]+\$', b'', en))  # 글자 없음·변수만 있는 줄은 영어 그대로
                 and (k not in tm or tm[k]['hash'] != en_hash(en))}
-        hashes = {k: en_hash(en) for (n, k), en in first_read(files).items() if n == a.csv}
+        hashes = {k: en_hash(en) for (n, k), en in first_read(files).items() if n == name}
         reuse, copies, units = {}, {}, [[k] for k in todo]
         print(f'{a.csv}: 번역 대상 {len(todo)}줄, 모델 {a.model}')
 

@@ -1,0 +1,35 @@
+key	hash	status	source	ko
+TRUE_EXIT	cbd0990e3038	검수	claude-opus	게임 재시작
+PRIMARY_CULTURE_ONLY_RECRUITMENT	a0d5cf221267	검수	claude-opus	핵심 문화만
+ACCEPTED_CULTURE_ONLY_RECRUITMENT	ef8cdd86b358	검수	claude-opus	수용 문화만
+NON_ACCEPTED_ONLY_RECRUITMENT	e99fd10205cd	검수	claude-opus	소수 문화만
+COLONIAL_ONLY_RECRUITMENT	0e1420be83a0	검수	claude-opus	식민주민만
+NON_COLONIAL_ONLY_RECRUITMENT	9a7fbf096715	검수	claude-opus	비식민주민만
+MOVE_POP_AMOUNT_EFFECT	971c54dc45af	검수	claude-opus	인구의 §Y$AMOUNT$§!을(를) §Y$WHERE$§W(으)로 이주시킵니다.
+PROV_NON_ACC_MIL_MODIFIER	3ab77b504199	검수	claude-opus	지역 소수 문화 불만도
+PROV_NON_ACC_CON_MODIFIER	ecff9cd2cdf4	검수	claude-opus	지역 소수 문화 의식도
+PROV_PRIMARY_MIL_MODIFIER	0c051bf7d02d	검수	claude-opus	지역 핵심 문화 불만도
+PROV_PRIMARY_CON_MODIFIER	2952f12a7306	검수	claude-opus	지역 핵심 문화 의식도
+PROV_ACC_MIL_MODIFIER	52db58d6d57a	검수	claude-opus	지역 수용 문화 불만도
+PROV_ACC_CON_MODIFIER	ee77f1d5d192	검수	claude-opus	지역 수용 문화 의식도
+PRIMARY_POP_MILITANCY_MODIFIER	a914acc5ab85	검수	claude-opus	핵심 문화 불만도
+PRIMARY_POP_CONSCIOUSNESS_MODIFIER	ba0db6f0fde0	검수	claude-opus	핵심 문화 의식도
+ACCEPTED_POP_MILITANCY_MODIFIER	aa253aed2858	검수	claude-opus	수용 문화 불만도
+ACCEPTED_POP_CONSCIOUSNESS_MODIFIER	6086f664ec8a	검수	claude-opus	수용 문화 의식도
+COLONIAL_POP_MILITANCY_MODIFIER	5e2a3e86b66e	검수	claude-opus	식민주민 불만도
+COLONIAL_POP_CONSCIOUSNESS_MODIFIER	78a5cb09f48f	검수	claude-opus	식민주민 의식도
+CC_COUNTRY_RELIGION_IS	597739c7dc48	검수	claude-opus	국교: 
+CC_COUNTRY_RELIGION_IS_NOT	d33212504482	검수	claude-opus	국교가 아님: 
+ASSIMILATE_CULTURE_EFFECT	f9469b61f08d	검수	claude-opus	인구의 §Y$AMOUNT$§!을(를) $CULTURE$ 문화로 변경
+ASSIMILATE_RELIGION_EFFECT	902f08e3adda	검수	claude-opus	인구의 §Y$AMOUNT$§!을(를) $RELIGION$ 신앙으로 개종
+DISABLE_UNIT_TECH	2d1e7ea67302	검수	claude-opus	다음 유닛의 생산 불가: 
+ACTIVATE_UNIT_EFFECT	ed81d692f9f5	검수	claude-opus	$UNIT$ 생산 가능
+ACTIVATE_INVENTION_EFFECT	fc6b9d7a12ba	검수	claude-opus	발명 활성화: §Y$NAME$§!
+DEACTIVATE_UNIT_EFFECT	417130d5c654	검수	claude-opus	$UNIT$ 생산 불가
+UNIT_ENABLED_IS	cd629ecb784d	검수	claude-opus	유닛 사용 가능: 
+UNIT_ENABLED_NOT	0710e99a2a9b	검수	claude-opus	유닛 사용 불가: 
+UNIT_WILL_BE_DEACTIVATED_BY_SOURCE	189ba600de21	검수	claude-opus	§Y$SOURCE$§!을(를) 발견하면 더 이상 §Y$UNIT$§!을(를) 징집할 수 없습니다
+CREATE_SUBSTATE_EFFECT	951c1b5d1bba	검수	claude-opus	§Y$TARGET_COUNTRY$§W이(가) §Y$COUNTRY$§W의 자치 종속국이 됩니다.\n
+JOIN_WAR_SIDE_LINE	b93efa4a6f0f	검수	claude-opus	$COUNTRY$ 편에서 참전
+JOIN_WAR_AGAINST_LINE	ef9e53487013	검수	claude-opus	$COUNTRY$에 맞서 참전
+DEACTIVATE_INVENTION_EFFECT	48e322d33b8d	검수	claude-opus	발명 비활성화: §Y$NAME$§!

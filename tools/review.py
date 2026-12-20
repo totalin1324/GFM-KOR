@@ -1,6 +1,6 @@
 """5단계 2차 검토(결정 9 ②): 번역한 모델과 다른 모델이 기계 번역 줄을 읽고 의심 줄만 표시.
 
-사용: python3 tools/review.py <CSV 이름 | [<서브모드 폴더>/]events/<파일>.txt> [--model sonnet] [--tm 번역.tsv] [--out flags.tsv]
+사용: python3 tools/review.py <[<서브모드 폴더>/localisation/]CSV 이름 | [<서브모드 폴더>/]events/<파일>.txt> [--model sonnet] [--tm 번역.tsv] [--out flags.tsv]
   events/: 이벤트 제목·설명·선택지를 이벤트 단위로 묶어 검토(저장소 tm/events/<이름>.tsv).
   대상은 저장소(또는 --tm)의 status `기계` 줄. 의심 줄은 tm/flags.tsv에 사유 `검토: …`로 (그 파일의 이전 `검토:` 줄은 교체).
   --out 있으면 저장소 flags는 건드리지 않고 그 파일에 쓴다 (측정용).
@@ -46,12 +46,14 @@ def main():
         en = {k: english(v) for k, v in event_texts(name, mod)}
         tm_path = os.path.join(mod_tm(mod), 'events', name[:-4] + '.tsv')
     else:
+        mod, folder, name = script_arg(a.csv) if '/' in a.csv else ('GFM', 'localisation', a.csv)
+        assert folder == 'localisation', a.csv
         rules = RULES
-        loc = os.path.join(GFM, 'GFM', 'localisation')
+        loc = os.path.join(GFM, mod, 'localisation')
         files = {n: open(os.path.join(loc, n), 'rb').read() for n in os.listdir(loc) if n.endswith('.csv')}
-        assert a.csv in files, a.csv
-        en = {k: english(v) for (n, k), v in first_read(files).items() if n == a.csv}
-        tm_path = os.path.join(TM, 'localisation', a.csv[:-4] + '.tsv')
+        assert name in files, a.csv
+        en = {k: english(v) for (n, k), v in first_read(files).items() if n == name}
+        tm_path = os.path.join(mod_tm(mod), 'localisation', name[:-4] + '.tsv')
     rows = read_tm(a.tm or tm_path)
     todo = {r['key']: {'en': en[r['key']], 'ko': r['ko']} for r in rows if r['status'] == '기계' and r['key'] in en}
     print(f'{a.csv}: 검토 대상 {len(todo)}줄, 모델 {a.model}')

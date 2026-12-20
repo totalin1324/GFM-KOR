@@ -83,53 +83,60 @@ open(os.path.join(OUT, 'GFM_KOR.mod'), 'w', encoding='ascii', newline='').write(
 report.append(f'GFM 커밋: {head}')
 
 # 2. localisation: 먼저 읽힌 (파일, 키)의 영어 칸만 바꾼다. 첫 줄·주석·중복 키 줄·나머지 칸은 원래 바이트 그대로
+def localisation(root, tm_root, label=''):
+    """root/localisation CSV에 tm_root/localisation 번역을 넣는다. 돌려줌: 다시 읽은 {(파일, 키): 바이트}"""
+    loc_dir = os.path.join(root, 'localisation')
+    files = {n: open(os.path.join(loc_dir, n), 'rb').read() for n in os.listdir(loc_dir) if n.endswith('.csv')}
+    targets = first_read(files)
+    tm, hashes = {}, {}
+    for p in glob.glob(os.path.join(tm_root, 'localisation', '*.tsv')):
+        name = os.path.basename(p)[:-4] + '.csv'
+        for r in read_tm(p):
+            if (name, r['key']) in LOADING_EN:
+                continue
+            tm[(name, r['key'])] = r['ko']
+            hashes[(name, r['key'])] = r['hash']
+    assert not [k for k, ko in tm.items() if '~' in ko], '한글에 ~ (게임이 거기서 문장을 끊음, 세션 28)'
+    missing = [k for k in tm if k not in targets]
+    assert not missing, f'tm에 있는데 GFM에 없는 (파일, 키): {missing[:5]}'
+    stale = sum(h != en_hash(targets[k]) for k, h in hashes.items())
+
+    count = collections.Counter()
+    for name, data in files.items():
+        lines = data.split(b'\n')
+        for i, line in enumerate(lines[1:], 1):
+            cr = line.endswith(b'\r')
+            body = line[:-1] if cr else line
+            if not body or body.startswith(b'#') or b';' not in body:
+                continue
+            key, rest = body.split(b';', 1)
+            k = key.decode('latin-1')
+            if (name, k) not in targets or targets[(name, k)] is None:
+                continue
+            targets[(name, k)] = None  # 같은 파일 안 중복 키: 첫 줄만
+            col, sep, tail = rest.partition(b';')
+            if (name, k) in tm:
+                new = enc(fold(tm[(name, k)], folded))
+                count['한글'] += 1
+            elif is_blank(col):
+                continue
+            else:
+                new = english(col)
+                count['영어 (바뀜)' if new != col else '영어 (그대로)'] += 1
+            lines[i] = key + b';' + new + sep + tail + (b'\r' if cr else b'')
+        open(os.path.join(loc_dir, name), 'wb').write(b'\n'.join(lines))
+    report.append(f'{label}CSV {len(files)}개: ' + ', '.join(f'{k} {v}' for k, v in count.most_common()))
+    report.append(f'{label}변경됨 {stale}줄 (영어가 바뀌었는데 옛 한글 사용 — 0이 아니면 배포 전 5단계 필요)')
+
+    # 자기 검사: 빌드한 CSV를 다시 읽어 tm 한글과 같은지
+    check = first_read({n: open(os.path.join(loc_dir, n), 'rb').read() for n in files})
+    wrong = [k for k, ko in tm.items() if ko_decode(check[k]).translate(UNALIAS) != fold(ko)]
+    assert not wrong, f'빌드 결과가 tm과 다름: {wrong[:5]}'
+    return check
+
+
+check = localisation(MOD, TM)
 loc_dir = os.path.join(MOD, 'localisation')
-files = {n: open(os.path.join(loc_dir, n), 'rb').read() for n in os.listdir(loc_dir) if n.endswith('.csv')}
-targets = first_read(files)
-tm, hashes = {}, {}
-for p in glob.glob(os.path.join(TM, 'localisation', '*.tsv')):
-    name = os.path.basename(p)[:-4] + '.csv'
-    for r in read_tm(p):
-        if (name, r['key']) in LOADING_EN:
-            continue
-        tm[(name, r['key'])] = r['ko']
-        hashes[(name, r['key'])] = r['hash']
-assert not [k for k, ko in tm.items() if '~' in ko], '한글에 ~ (게임이 거기서 문장을 끊음, 세션 28)'
-missing = [k for k in tm if k not in targets]
-assert not missing, f'tm에 있는데 GFM에 없는 (파일, 키): {missing[:5]}'
-stale = sum(h != en_hash(targets[k]) for k, h in hashes.items())
-
-count = collections.Counter()
-for name, data in files.items():
-    lines = data.split(b'\n')
-    for i, line in enumerate(lines[1:], 1):
-        cr = line.endswith(b'\r')
-        body = line[:-1] if cr else line
-        if not body or body.startswith(b'#') or b';' not in body:
-            continue
-        key, rest = body.split(b';', 1)
-        k = key.decode('latin-1')
-        if (name, k) not in targets or targets[(name, k)] is None:
-            continue
-        targets[(name, k)] = None  # 같은 파일 안 중복 키: 첫 줄만
-        col, sep, tail = rest.partition(b';')
-        if (name, k) in tm:
-            new = enc(fold(tm[(name, k)], folded))
-            count['한글'] += 1
-        elif is_blank(col):
-            continue
-        else:
-            new = english(col)
-            count['영어 (바뀜)' if new != col else '영어 (그대로)'] += 1
-        lines[i] = key + b';' + new + sep + tail + (b'\r' if cr else b'')
-    open(os.path.join(loc_dir, name), 'wb').write(b'\n'.join(lines))
-report.append(f'CSV {len(files)}개: ' + ', '.join(f'{k} {v}' for k, v in count.most_common()))
-report.append(f'변경됨 {stale}줄 (영어가 바뀌었는데 옛 한글 사용 — 0이 아니면 배포 전 5단계 필요)')
-
-# 자기 검사: 빌드한 CSV를 다시 읽어 tm 한글과 같은지
-check = first_read({n: open(os.path.join(loc_dir, n), 'rb').read() for n in files})
-wrong = [k for k, ko in tm.items() if ko_decode(check[k]).translate(UNALIAS) != fold(ko)]
-assert not wrong, f'빌드 결과가 tm과 다름: {wrong[:5]}'
 
 # 3. events·decisions (6단계, docs/step6-design.md): 저장소 번역이 있고 해시가 맞는 곳만 바꾼다
 #    문장 → 새 ASCII 키 + 한글은 새 CSV / 지방·주 이름 → CP949 한글 직접. 나머지는 비 ASCII가 든 파일만 악센트 ASCII화
@@ -214,12 +221,21 @@ report.append(f'events·decisions: 다시 쓴 파일 {changed}개, ' + ', '.join
 
 # 7단계: 서브모드 사본(결정 4·12). 폴더·.mod·name의 'GFM' → 'GFM_KOR', dependencies → "GFM_KOR".
 # 문장 CSV는 서브모드 자기 localisation에 다른 파일 이름·키 머리로(같은 이름이면 GFM_KOR 파일을 덮음)
+def mod_file(sub):
+    """서브모드 폴더의 .mod. 파일 이름이 폴더와 다를 수 있어 path로 찾는다(GFM Patch v3.05 → GFM Patch v3.0.5.mod)"""
+    found = [p for p in glob.glob(os.path.join(GFM, '*.mod')) if f'path = "mod/{sub}"' in open(p, encoding='latin-1').read()]
+    assert len(found) == 1, (sub, found)
+    return found[0]
+
+
 for sub, short in SUBMODS.items():
     kor = sub.replace('GFM', 'GFM_KOR', 1)
     dst = os.path.join(OUT, kor)
     shutil.rmtree(dst, ignore_errors=True)
     shutil.copytree(os.path.join(GFM, sub), dst)
-    m = open(os.path.join(GFM, sub + '.mod'), encoding='ascii').read()
+    if os.path.isdir(os.path.join(dst, 'localisation')):  # 글 파일이 있는 서브모드(GFM Patch v3.05)
+        localisation(dst, mod_tm(sub), f'서브모드 {kor} ')
+    m = open(mod_file(sub), encoding='ascii').read()
     m, n1 = re.subn(r'name = "GFM ', 'name = "GFM_KOR ', m, count=1)
     m, n2 = re.subn(r'path = ".*"', f'path = "mod/{kor}"', m, count=1)
     m, n3 = re.subn(r'dependencies = \{ "Greater Flavor Mod" \}', 'dependencies = { "GFM_KOR" }', m)
@@ -303,7 +319,7 @@ open(os.path.join(OUT, 'GFM_Korean.mod'), 'w', encoding='ascii', newline='').wri
 for sub in SUBMODS:
     ko = sub.replace('GFM', 'GFM Korean', 1)
     overlay(os.path.join(OUT, sub.replace('GFM', 'GFM_KOR', 1)), os.path.join(GFM, sub), ko)
-    orig_name = re.search(r'name = "(.*)"', open(os.path.join(GFM, sub + '.mod'), encoding='ascii').read())[1]
+    orig_name = re.search(r'name = "(.*)"', open(mod_file(sub), encoding='ascii').read())[1]
     assert orig_name.startswith('GFM '), orig_name
     open(os.path.join(OUT, ko + '.mod'), 'w', encoding='ascii', newline='').write(
         f'name = "{orig_name.replace("GFM", "GFM Korean", 1)}"\npath = "mod/{ko}"\n'

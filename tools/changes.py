@@ -48,19 +48,30 @@ def collect(old=None):
             return '공백·문장부호만'
         return '바뀜'
 
-    # localisation (본편만: 서브모드에는 CSV가 없음)
-    for p in sorted(glob.glob(os.path.join(loc.TM, 'localisation', '*.tsv'))):
-        name = os.path.basename(p)[:-4] + '.csv'
-        for r in read_tm(p):
-            if (name, r['key']) not in cur:
-                moved = where.get(r['key'])
-                stale.append((p, r['key'], f'{moved}로 옮겨 감' if moved else 'GFM에서 사라짐'))
-    rows = {(os.path.basename(p)[:-4] + '.csv', r['key']): r
-            for p in glob.glob(os.path.join(loc.TM, 'localisation', '*.tsv')) for r in read_tm(p)}
-    for (n, k), en in cur.items():
-        r = rows.get((n, k))
-        if has_text(en) and (not r or r['hash'] != en_hash(en)):
-            todo[('translate.py', n)].append((k, kind(r, en, prev.get((n, k)))))
+    # localisation (본편 + 글 파일이 있는 서브모드)
+    for mod in ['GFM', *SUBMODS]:
+        if mod != 'GFM':
+            src = os.path.join(loc.GFM, mod, 'localisation')
+            if not os.path.isdir(src):
+                continue
+            cur_m = first_read({n: open(os.path.join(src, n), 'rb').read() for n in os.listdir(src) if n.endswith('.csv')})
+            prev_m = first_read(git_files(old, f'{mod}/localisation')) if old and old_file(old, f'{mod}/localisation') else {}
+            where_m = {k: n for n, k in cur_m}
+        else:
+            cur_m, prev_m, where_m = cur, prev, where
+        tm_files = glob.glob(os.path.join(mod_tm(mod), 'localisation', '*.tsv'))
+        for p in sorted(tm_files):
+            name = os.path.basename(p)[:-4] + '.csv'
+            for r in read_tm(p):
+                if (name, r['key']) not in cur_m:
+                    moved = where_m.get(r['key'])
+                    stale.append((p, r['key'], f'{moved}로 옮겨 감' if moved else 'GFM에서 사라짐'))
+        rows = {(os.path.basename(p)[:-4] + '.csv', r['key']): r for p in tm_files for r in read_tm(p)}
+        for (n, k), en in cur_m.items():
+            r = rows.get((n, k))
+            if has_text(en) and (not r or r['hash'] != en_hash(en)):
+                arg = n if mod == 'GFM' else f'{mod}/localisation/{n}'
+                todo[('translate.py', arg)].append((k, kind(r, en, prev_m.get((n, k)))))
 
     # events·decisions (본편 + 서브모드)
     loc_keys = {k.lower() for _, k in cur}
