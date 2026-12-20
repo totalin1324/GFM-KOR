@@ -3,7 +3,7 @@
 Victoria II 모드 [Greater Flavor Mod](https://github.com/Historical-Expansion-Mod/Greater-Flavor-Mod)(GFM)의 한국어 번역입니다. 원본 GFM 위에 얹어 쓰는 모드로, 원본과 달라진 파일만 담습니다.
 
 - 기준 원본: GFM 커밋 `20497340`
-- 서브모드 Fantasy Formables, Fluff Decisions도 한글판이 따로 있습니다
+- 서브모드 Fantasy Formables, Fluff Decisions, Unofficial Patch도 한글판이 따로 있습니다
 
 > 내려받기: [Releases](https://github.com/totalin1324/GFM-KOR/releases)에서 zip을 받습니다(본편 `GFM_Korean.zip`, 서브모드를 쓰면 그 한글판 zip도).
 
@@ -21,8 +21,9 @@ zip을 게임 폴더의 `mod/`에 풀면 아래가 들어갑니다.
 | 본편 | `GFM_Korean/`, `GFM_Korean.mod` | GFM Korean | Greater Flavor Mod |
 | Fantasy Formables | `GFM Korean Fantasy Formables/`, `.mod` | GFM Korean Fantasy Formables Submod | 원본 GFM, 원본 Fantasy Formables, GFM Korean |
 | Fluff Decisions | `GFM Korean Fluff Decisions/`, `.mod` | GFM Korean Fluff Decisions Submod | 원본 GFM, 원본 Fluff Decisions, GFM Korean |
+| Unofficial Patch | `GFM Korean Patch v3.05/`, `.mod` | GFM Korean Unofficial Patch | 원본 GFM, 원본 GFM Unofficial Patch, GFM Korean |
 
-런처에서 원본 "Greater Flavor Mod"와 "GFM Korean"을 함께 켭니다. 서브모드는 원본 서브모드와 그 한글판을 같이 켭니다. 세이브는 원본과 같은 `GFM` 폴더를 씁니다.
+런처에서 원본 "Greater Flavor Mod"와 "GFM Korean"을 함께 켭니다. 서브모드는 원본 서브모드와 그 한글판을 같이 켭니다. 세이브는 원본과 같은 `GFM` 폴더를 씁니다. Unofficial Patch 한글판은 비공식 패치 3.05(게임 폴더의 `dinput8.dll` 등)를 깐 경우에만 씁니다.
 
 ## 출처
 

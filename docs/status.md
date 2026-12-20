@@ -132,7 +132,7 @@
 - (미룸) 툴팁 지방 이름 깨짐: event 32513 툴팁 "캅카스 부왕령이(가) 시야젠에 코어를 얻습니다"가 "젠??"으로 보임(세션 26 게임). 빌드 바이트 `BD C3 BE DF C1 A8`(시야젠)은 정상, 첫 바이트 0xBD가 빠지면 "첸??"처럼 밀림 → 이 툴팁(`NEW_CORE_EFFECT_TAG2`·지방 넘김) 경로에서 0xBD가 빠지는 것으로 추정. 같은 툴팁의 "블라디캅카스"(다른 경로)는 정상. 원본 디시 빌드("GFM KO Test")에서도 그런지, 다른 "시·스" 든 지방도 그런지 확인 필요
 - (넘김, 세션 29) 뒤집힌 조건문 4줄(`HAVE_LESS_MANPOWER_THAN`·`HAVE_MORE_MANPOWER_THAN`·`IS_LAW_TRIGGER`·`IS_NOT_LAW_TRIGGER`): 바닐라 한패를 따름. 그 조건 든 디시전을 보게 되면 확인
 - (미룸) 모델 검사가 잡은 엔진 메시지 조각 28줄(`WARGOAL_THEY_ACCEPT_3`, `TECH_ONCE_1` 등)은 어순 때문에 조각을 옮겨 둔 것으로 보고 그대로 둠. 이상하면 게임 알림 문장으로 확인
-- (다음 세션 첫 작업, 세션 29 사용자) **GFM Unofficial Patch** (`GFM Patch v3.05`): 비공식 패치 3.05(moddb·nexusmods, 게임 루트에 `dinput8.dll`)와 함께 쓰는 서브모드. 사용자가 마음에 들어 함(세션 25). 지금은 게임에 그 패치가 없어 1차 범위에서 뺌. 순서: ① 비공식 패치를 게임 폴더에 깔고 "GFM_KOR" + 패치 서브모드로 한글 깨짐·튕김 시험(한패 DLL과 같이 도는지) ② 괜찮으면 `creatinecore.csv` 34줄 번역 + `loc.SUBMODS`에 넣어 사본 빌드. 원본에서 12/5 처음 들어와 12/18·12/19에 연달아 고치는 중
+- (완료, 세션 31) **GFM Unofficial Patch** (`GFM Patch v3.05`): 비공식 패치 3.05를 게임에 깔고 "Greater Flavor Mod" + "GFM Unofficial Patch" + "GFM Korean"으로 시험, 전부 정상(사용자). `creatinecore.csv` 34줄 번역·검수, `loc.SUBMODS`에 넣어 사본 `GFM_KOR Patch v3.05`·얹는 모드 `GFM Korean Patch v3.05`(런처 "GFM Korean Unofficial Patch") 빌드. 첫 줄 `PRODUCTION_HIDE_COLONIAL_STATES`(Show/hide colonies)는 게임이 무시하는 첫 줄이라 번역 안 함. 원본이 자주 바뀌니 갱신 때 `changes.py`가 잡음. 게임 폴더 덮어쓰기는 아직
 - (그대로 둠, 세션 28 사용자) 디시전 설명 파란 글씨(`§B`) 8줄(북미 연합·파트리아 그란데 각 둘, 발칸 연방, 메갈리 이데아, 아랍 연합, 새 수도): 디시전 창 설명 칸(`decision_desc`, 높이 130, 이미 최소 폰트 Arial12_kor)에서 "…"로 잘리고, 마우스 설명 창(어두운 빨강)에서는 파란 글씨가 안 보임. 원본 영어도 파란색. 감안하고 둠
 - (미룸) 화면 파일(.gui)에 직접 적힌 영어 중 "Culture" 말고 더 있는지 세기
 - (미룸) 드문 글자 남은 `square_set_timbering_desc`("rock뾦n")
