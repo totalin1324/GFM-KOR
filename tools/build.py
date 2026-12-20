@@ -94,6 +94,7 @@ for p in glob.glob(os.path.join(TM, 'localisation', '*.tsv')):
             continue
         tm[(name, r['key'])] = r['ko']
         hashes[(name, r['key'])] = r['hash']
+assert not [k for k, ko in tm.items() if '~' in ko], '한글에 ~ (게임이 거기서 문장을 끊음, 세션 28)'
 missing = [k for k in tm if k not in targets]
 assert not missing, f'tm에 있는데 GFM에 없는 (파일, 키): {missing[:5]}'
 stale = sum(h != en_hash(targets[k]) for k, h in hashes.items())
@@ -144,6 +145,7 @@ def scripts(root, tm_root, csv_name, prefix):
     돌려줌: (다시 쓴 파일 수, 필드별 개수, 새 CSV 키들)"""
     script_tm = {(folder, os.path.basename(p)[:-4] + '.txt'): {r['key']: r for r in read_tm(p)}
                  for folder in ('events', 'decisions') for p in glob.glob(os.path.join(tm_root, folder, '*.tsv'))}
+    assert not [k for rows in script_tm.values() for k, r in rows.items() if '~' in r['ko']], f'{tm_root} 한글에 ~ (세션 28)'
     found = {}
     for folder in ('events', 'decisions'):
         for p in sorted(glob.glob(os.path.join(root, folder, '*.txt'))):

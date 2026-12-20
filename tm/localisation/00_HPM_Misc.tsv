@@ -329,7 +329,7 @@ MODIFIER_NAVAL_ATTACK	5a899b138963	가져옴	dc20166	해군 부대 공격력
 MODIFIER_LAND_DEFENSE	b06a5cb96450	가져옴	dc20166	육군 부대 방어력
 MODIFIER_NAVAL_DEFENSE	f085d9a7693d	가져옴	dc20166	해군 부대 방어력
 PV_CLERGY_LIT_PROVIDES	980e03923fef	가져옴	dc20166	지식인 소재지: $VAL$
-PV_CLERGY_LIT_NUM	84a9369266f6	가져옴	dc20166	국내에 $NUM$명의 지식인이 존재합니다($OPT$명이 최적임). 지식인 비율: $VAL$%
+PV_CLERGY_LIT_NUM	84a9369266f6	검수	dc20166	인구의 $NUM$가 지식인입니다(최적 $OPT$). 지식인 비율: $VAL$
 PV_CLERGY_LIT_DESC1	852216c9cca6	가져옴	dc20166	$NUM$명의 $LOC$ 주민이 지식인입니다.
 POP_CON_CLERGY	afcc8a1e4811	가져옴	dc20166	지식인
 clergymen	afcc8a1e4811	가져옴	dc20166	지식인

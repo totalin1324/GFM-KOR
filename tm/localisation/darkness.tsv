@@ -132,7 +132,7 @@ TENSION_LESS_THAN	8d83b5b2ea4c	가져옴	dc20166	긴장 발화점 <
 TENSION_MORE_THAN	0ac1cb95a2a4	가져옴	dc20166	긴장 발화점 > 
 CRISIS_TEMPERATURE_LESS_THAN	3e451cf9f0e2	가져옴	dc20166	분쟁 강도< 
 CRISIS_TEMPERATURE_MORE_THAN	ccc7e88c37af	가져옴	dc20166	분쟁 강도> 
-FLASHPOINT_TENSION_EFFECT	2b2ae020be5b	가져옴	dc20166	 긴장 발화점: $DIRECTION$ $VALUE$합니다.\n
+FLASHPOINT_TENSION_EFFECT	2b2ae020be5b	검수	dc20166	 긴장 발화점이 $VALUE$ $DIRECTION$합니다.\n
 diplomatic_focus	99d29b46b4d0	가져옴	dc20166	외교
 increase_tension	cd7ef9e4871b	가져옴	dc20166	긴장 고조
 increase_tension_focus_desc	aca61219d74a	가져옴	dc20166	매달마다 긴장 발화점이 §Y$VAL$§W% 증가합니다.
@@ -142,7 +142,7 @@ EXECUTING_HISTORY	0b921a5db57b	가져옴	dc20166	기록 실행 중
 CRISIS_TEMPERATURE	2b01adcf2ec6	가져옴	dc20166	분쟁 강도: §R$VALUE$%§W
 HAS_CRISIS	bf15edce8e3d	가져옴	dc20166	 분쟁 지역
 HAS_NO_CRISIS	eec6ade4aa02	가져옴	dc20166	 비분쟁 지역
-CRISIS_TEMPERATURE_EFFECT	15f57ac8e7e8	가져옴	dc20166	 분쟁 강도: $DIRECTION$ $VALUE$합니다.\n
+CRISIS_TEMPERATURE_EFFECT	15f57ac8e7e8	검수	dc20166	 분쟁 강도가 $VALUE$ $DIRECTION$합니다.\n
 BACKERS_LABEL	1260dc44b29f	가져옴	dc20166	후원국:
 SUPPORT_SIDE	e7a2234ac355	가져옴	dc20166	세력 합류
 ON_THE_FENCE_LABEL	e1c0b629780a	가져옴	dc20166	관망국:

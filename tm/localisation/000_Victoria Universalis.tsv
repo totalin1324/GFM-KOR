@@ -312,7 +312,7 @@ country_recruitment_drive_desc	5ffb5535aaf3	가져옴	dc20166	POP이 군인으�
 state_core_integration_title	32db6d36e7df	가져옴	dc20166	주 범위: 핵심 주 통합
 state_core_integration_desc	db85c3b2c668	가져옴	dc20166	선택한 주에 핵심 주 지위를 부여합니다. POP은 핵심 주가 아닌 지역에 거주할 경우 동화되지 않습니다.
 state_literacy_campaign_title	a636d61dd01e	가져옴	dc20166	주 범위: 문해력 향상
-state_literacy_campaign_desc	5d152b5f45bb	가져옴	dc20166	선택한 주의 문해력을 15% 증가시킵니다. 인구 규모가 35만 미만, 35만~100만, 100만 이상인 주에 대해 각각 250, 375, 500 행정력을 환급합니다. 동일한 주에는 15년에 한 번만 사용할 수 있습니다.
+state_literacy_campaign_desc	5d152b5f45bb	검수	dc20166	선택한 주의 문해력을 15% 증가시킵니다. 인구 규모가 35만 미만, 35만-100만, 100만 이상인 주에 대해 각각 250, 375, 500 행정력을 환급합니다. 동일한 주에는 15년에 한 번만 사용할 수 있습니다.
 state_assimilation_title	b7edee0a944c	가져옴	dc20166	주 범위: 동화
 state_assimilation_desc	a42483d48d0d	가져옴	dc20166	10년 동안 해당 주에 300%의 동화 속도 보너스를 추가합니다. 식민지 주에는 사용할 수 없습니다. 동화 속도와 동화 확률은 서로 다른 변수이며, POP의 동화 확률이 0이면 동화되지 않습니다. 인구 탭에서 POP의 국적 위에 마우스를 올리면 개별 동화 확률을 확인할 수 있습니다.
 state_suppression_title	6a0e0658a4b6	가져옴	dc20166	주 범위: 탄압
