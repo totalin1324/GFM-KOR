@@ -25,8 +25,12 @@
 - (제안) any_land_province "육지:"(영어 "Land:")를 "모든 육지 지방:"으로 풀지
 
 ## 바로 다음 할 일
-- GFM 디스코드에 짧은 질문 보내기(사용자), 답에 따라 파일 구성 답변. 보내기 전 디시전 30개 바뀐 내용 확인. 그 뒤 디시 글쓴이·유캎 한패 허락 → 저장소 공개·배포 파일·라이선스
-- 추천 effort: **low** (디시전 확인·초안 손질 정도)
+- **비공식 패치 3.05(CreatineCore) + 한글 패치 같이 도는지 시험**(사용자 지정 첫 작업). 원본 서브모드 "GFM Unofficial Patch"(폴더 `GFM Patch v3.05`, "Greater Flavor Mod"에만 의존, 글은 `creatinecore.csv` 34줄, "GFM Korean"과 겹치는 파일 없음)
+  1. 사용자: 비공식 패치(moddb·nexusmods)를 받아 `dinput8.dll`·`dgVoodoo.config`·`z_CreatineCore`를 게임 폴더(`v2game.exe` 있는 곳)에 넣음. 되돌리기는 셋을 지우면 됨. 넣은 파일을 먼저 읽어 봄(`z_CreatineCore`에 영어 글이 더 있는지)
+  2. "Greater Flavor Mod" + "GFM Unofficial Patch" + "GFM Korean"으로 튕김·한글(메뉴·이벤트·툴팁)·패치 기능(생산 화면 "Show/hide colonies" 등) 확인. 걸리는 곳: 한글 DLL(`lua51.dll`)과 `dinput8.dll` 충돌, dgVoodoo가 글자 표시에 주는 영향
+  3. 괜찮으면 34줄 번역 + 패치 서브모드용 얹는 모드 빌드(FF·Fluff와 같은 방식)
+- 그다음: GFM 디스코드 질문 보내기(사용자, 초안 `docs/permission-drafts.md`). 보내기 전 디시전 30개 바뀐 내용 확인. 그 뒤 디시 글쓴이·유캎 한패 허락 → 저장소 공개·배포 파일·라이선스
+- 추천 effort: **medium** (게임 시험·DLL 충돌 원인 가리기)
 
 ## 참고
 - 폴더: 프로젝트 `~/projects/GFM-KOR`(`sources/` git 제외), GFM 원본 `~/projects/Greater-Flavor-Mod`, 게임 `/mnt/c/Program Files (x86)/Victotria II`(철자 그대로), 시험 모드 `mod/GFM_KO_TEST`(런처 "GFM KO Test", 예전 디시 빌드라 이름이 지금과 다름), 한글판 `mod/GFM_KOR`, 서브모드 사본 `mod/GFM_KOR Fantasy Formables`·`mod/GFM_KOR Fluff Decisions`, 배포용 얹는 모드 `mod/GFM_Korean`·`mod/GFM Korean Fantasy Formables`·`mod/GFM Korean Fluff Decisions`
