@@ -32,7 +32,7 @@ ICL_socialist	c173ced3262f	기계	claude-opus	인민당
 ICL_communist	83e37bb169b9	가져옴	dc20166	아이슬란드 공산당
 ICL_fascist	ef0294683e68	기계	claude-opus	민족주의당
 ANY_CORE_LIMITED	82b663c2bf61	가져옴	dc20166	 임의 코어\n
-ANY_CORE_NORMAL	3f4c2e0497c3	가져옴	dc20166	 임의 코어 지역은 앞으로\n
+ANY_CORE_NORMAL	3f4c2e0497c3	검수	dc20166	 모든 코어 지역:\n
 POLITICS_NOT_BEFORE	6b1aa834d6d2	가져옴	dc20166	§Y$DATE$§W 전까지는 여당을 변경할 수 없습니다.
 POLITICS_NOT_ACCEPTED	3a9c6763433d	가져옴	dc20166	§Y$WHICH$§W 정당을 허용하지 않는 체제입니다.
 RELEASE_PRESTIGE	bd5fb60b5edd	가져옴	dc20166	위신: 
