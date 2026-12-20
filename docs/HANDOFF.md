@@ -12,7 +12,7 @@
 - GFM `856a1727` pull(이탈리아 디시전 조건만, 번역할 곳 0) → 빌드
 - 도구 코드만 MIT(`LICENSE`), README 면책 문구. README 기준 원본에 커밋 날짜
 - 첫 배포: GitHub 릴리스 "GFM 한글판 2026-12-20 (GFM 856a1727)"(태그 `v2026.12.20`, zip 4개). 배포 절차는 `docs/plan.md` 갱신 절차 9번(사용자: 갱신마다 날짜 갱신)
-- 공개 전 커밋 기록 다시 씀: 작성자 주소를 GitHub 가림 주소로, 옛 기록에서 초안 문서 하나 뺌 → **문서에 적힌 세션 31 이전 커밋 번호는 지금 저장소와 다름**(옛→새 대응 `sources/commit-map.tsv`)
+- 공개 전 커밋 기록 다시 씀: 작성자 주소를 GitHub 가림 주소로, 옛 기록에서 초안 문서 하나 뺌 → **문서에 적힌 세션 31 이전 커밋 번호는 지금 저장소와 다름**(옛→새 대응 `sources/commit-map.tsv`, 다시 쓰기 전 백업 `sources/backup-before-rewrite.bundle`). GitHub가 옛 커밋을 번호로 계속 보여 줘서 저장소를 지우고 같은 이름으로 다시 만든 뒤 공개(릴리스 다시 올림, 옛 번호 404 확인)
 
 ## 막힌 곳
 - event 32513 툴팁 "시야젠"이 "젠??"으로 보임(빌드 바이트 정상, 게임 쪽 경로로 추정). 배포 안 막아 미룸
@@ -24,7 +24,7 @@
 - (제안) any_land_province "육지:"(영어 "Land:")를 "모든 육지 지방:"으로 풀지
 
 ## 바로 다음 할 일
-- 저장소 공개 뒤 GFM 디스코드 관리자에게 링크 전달(gfm-setup-guide, 사용자)
+- GFM 디스코드 관리자에게 링크 전달(https://github.com/totalin1324/GFM-KOR, gfm-setup-guide, 사용자)
 - 그다음: 원본 갱신 따라가기(`docs/plan.md` 갱신 절차), `docs/status.md` 미룸 항목
 - 추천 effort: **low**
 
