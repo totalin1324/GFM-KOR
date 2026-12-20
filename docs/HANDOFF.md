@@ -29,7 +29,7 @@
   1. 사용자: 비공식 패치(moddb·nexusmods)를 받아 `dinput8.dll`·`dgVoodoo.config`·`z_CreatineCore`를 게임 폴더(`v2game.exe` 있는 곳)에 넣음. 되돌리기는 셋을 지우면 됨. 넣은 파일을 먼저 읽어 봄(`z_CreatineCore`에 영어 글이 더 있는지)
   2. "Greater Flavor Mod" + "GFM Unofficial Patch" + "GFM Korean"으로 튕김·한글(메뉴·이벤트·툴팁)·패치 기능(생산 화면 "Show/hide colonies" 등) 확인. 걸리는 곳: 한글 DLL(`lua51.dll`)과 `dinput8.dll` 충돌, dgVoodoo가 글자 표시에 주는 영향
   3. 괜찮으면 34줄 번역 + 패치 서브모드용 얹는 모드 빌드(FF·Fluff와 같은 방식)
-- 그다음: GFM 디스코드 질문 보내기(사용자, 초안 `docs/permission-drafts.md`). 보내기 전 디시전 30개 바뀐 내용 확인. 그 뒤 디시 글쓴이·유캎 한패 허락 → 저장소 공개·배포 파일·라이선스
+- 그다음: GFM 디스코드는 관리자가 GitHub 공개 허락 + gfm-setup-guide 링크 제안(세션 30). 디시 글쓴이·유캎 한패 허락(사용자, 초안 `docs/permission-drafts.md`) → 저장소 공개·배포 파일(GitHub Releases zip)·라이선스 → 관리자에게 링크
 - 추천 effort: **medium** (게임 시험·DLL 충돌 원인 가리기)
 
 ## 참고
