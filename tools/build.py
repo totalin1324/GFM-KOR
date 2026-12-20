@@ -1,7 +1,7 @@
 """GFM_KOR 모드 빌드: GFM 사본 + tm/ 한글 CSV + 악센트 ASCII화(결정 7) + 디시 폰트·폰트 연결(결정 11).
 
 사용: python3 tools/build.py [출력 폴더, 기본 build/]
-결과: <출력>/GFM_KOR/, <출력>/GFM_KOR.mod, 배포용 얹는 모드 <출력>/GFM_Korean/·.mod, 서브모드 사본 <출력>/GFM_KOR <이름>/·.mod, <출력>/report.txt. 게임 폴더에는 쓰지 않는다.
+결과: <출력>/GFM_KOR/, <출력>/GFM_KOR.mod, 배포용 얹는 모드 <출력>/GFM_Korean/·.mod·<출력>/GFM Korean <서브모드 이름>/·.mod, 서브모드 사본 <출력>/GFM_KOR <이름>/·.mod, <출력>/report.txt. 게임 폴더에는 쓰지 않는다.
 """
 import collections
 import filecmp
@@ -279,22 +279,35 @@ for g in ['event_country_window', 'event_election_window', 'event_major_window',
     open(p, 'wb').write(s.encode('cp1252'))
 report.append('이벤트 본문 폰트: 창 4개 vic_18_black → vic_22_black, 제목 15 내림')
 
-# 9단계: 배포용 얹는 모드(결정 22·25). GFM_KOR 중 원본과 바이트가 다르거나 새로 생긴 파일만 담고 원본 GFM에 의존
-OVL = os.path.join(OUT, 'GFM_Korean')
-shutil.rmtree(OVL, ignore_errors=True)
-n_ovl = collections.Counter()
-for d, _, names in os.walk(MOD):
-    for n in names:
-        rel = os.path.relpath(os.path.join(d, n), MOD)
-        src = os.path.join(SRC, rel)
-        if os.path.exists(src) and filecmp.cmp(os.path.join(MOD, rel), src, shallow=False):
-            continue
-        os.makedirs(os.path.dirname(os.path.join(OVL, rel)), exist_ok=True)
-        shutil.copy2(os.path.join(MOD, rel), os.path.join(OVL, rel))
-        n_ovl[os.path.dirname(rel)] += 1
+# 9단계: 배포용 얹는 모드(결정 22·25). 빌드한 사본 중 원본과 바이트가 다르거나 새로 생긴 파일만 담는다
+def overlay(built, orig, name):
+    dst = os.path.join(OUT, name)
+    shutil.rmtree(dst, ignore_errors=True)
+    n = collections.Counter()
+    for d, _, names in os.walk(built):
+        for f in names:
+            rel = os.path.relpath(os.path.join(d, f), built)
+            src = os.path.join(orig, rel)
+            if os.path.exists(src) and filecmp.cmp(os.path.join(built, rel), src, shallow=False):
+                continue
+            os.makedirs(os.path.dirname(os.path.join(dst, rel)), exist_ok=True)
+            shutil.copy2(os.path.join(built, rel), os.path.join(dst, rel))
+            n[os.path.dirname(rel)] += 1
+    report.append(f'배포용 {name}: {sum(n.values())}개 파일 (' + ', '.join(f'{k} {v}' for k, v in sorted(n.items())) + ')')
+
+
+overlay(MOD, SRC, 'GFM_Korean')
 open(os.path.join(OUT, 'GFM_Korean.mod'), 'w', encoding='ascii', newline='').write(
     'name = "GFM Korean"\npath = "mod/GFM_Korean"\ndependencies = { "Greater Flavor Mod" }\n')
-report.append(f'배포용 GFM_Korean: {sum(n_ovl.values())}개 파일 (' + ', '.join(f'{k} {v}' for k, v in sorted(n_ovl.items())) + ')')
+# 서브모드 얹는 모드(세션 28): 원본 서브모드와 다른 파일만. 원본·원본 서브모드·GFM Korean 셋에 의존해야 셋을 모두 이김(FF Garcia_FF 시험)
+for sub in SUBMODS:
+    ko = sub.replace('GFM', 'GFM Korean', 1)
+    overlay(os.path.join(OUT, sub.replace('GFM', 'GFM_KOR', 1)), os.path.join(GFM, sub), ko)
+    orig_name = re.search(r'name = "(.*)"', open(os.path.join(GFM, sub + '.mod'), encoding='ascii').read())[1]
+    assert orig_name.startswith('GFM '), orig_name
+    open(os.path.join(OUT, ko + '.mod'), 'w', encoding='ascii', newline='').write(
+        f'name = "{orig_name.replace("GFM", "GFM Korean", 1)}"\npath = "mod/{ko}"\n'
+        f'dependencies = {{ "Greater Flavor Mod" "{orig_name}" "GFM Korean" }}\n')
 
 # 보고
 report.append('\n악센트 → ASCII 대응 (원래 → 바뀐: 개수):')

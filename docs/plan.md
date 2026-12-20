@@ -100,6 +100,7 @@ GFM 원본 (git pull로 갱신, 직접 수정 안 함)
 24. 반자동 게임 확인(PowerShell로 실행·캡처·키 입력)은 하지 않는다. 남은 확인이 적고 조건 맞추기가 어려운 디시전이 많아 만드는 품이 더 큼. 게임 확인은 사용자가 직접 (2026-12-20 세션 26 사용자 확정)
 25. 배포용 얹는 모드 이름: 런처 `name = "GFM Korean"`, 폴더 `mod/GFM_Korean`, `.mod`는 포르투갈어판 안내처럼 name·path·`dependencies = { "Greater Flavor Mod" }` 세 줄. `build.py`가 GFM_KOR와 함께 만든다. 서브모드의 얹는 모드는 불러오는 순서 시험과 함께 나중에(본편 먼저) (2026-12-20 세션 27 사용자 확정)
 26. "GFM Korean" `.mod`에 `user_dir`을 넣지 않는다. 세이브는 원본과 같은 `Victoria II/GFM/save games`(게임 내용이 같아 영어·한글 세이브를 서로 이어 함, 원본 서브모드들과 같은 방식) (2026-12-20 세션 28 사용자 확정)
+27. 서브모드 얹는 모드: 런처 이름은 원본 서브모드 이름의 "GFM" → "GFM Korean"("GFM Korean Fantasy Formables Submod"·"GFM Korean Fluff Decisions Submod"), 폴더 `mod/GFM Korean Fantasy Formables`·`mod/GFM Korean Fluff Decisions`. 한글 서브모드 사본 중 원본 서브모드와 다른 파일만 담고 `dependencies = { "Greater Flavor Mod" "<원본 서브모드>" "GFM Korean" }`(셋 모두를 이김, 세션 28 시험). `build.py`가 만듦 (2026-12-20 세션 28 사용자 확정)
 
 ## 미검증 위험
 
