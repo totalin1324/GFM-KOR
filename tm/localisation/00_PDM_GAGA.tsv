@@ -1112,7 +1112,7 @@ military_aviation	8a5f436c5093	가져옴	dc20166	군용항공술
 daimlers_automobile	dc1045c5d0a4	가져옴	dc20166	다임러의 자동차
 wright_n_langleys_aeroplanes	0b4cac0036a5	가져옴	dc20166	라이트와 랭글리의 항공기
 advanced_battleships	76c734513d01	가져옴	dc20166	개량 함대
-WILL_GET	c2c4ecc5d3ba	가져옴	dc20166	앞으로\n
+WILL_GET	c2c4ecc5d3ba	검수	dc20166	[효과]:\n
 POP_DOMINANT_IDEOLOGY_EFFECT	5d7fab8a4f2f	가져옴	dc20166	 주민의 §Y$PERCENTAGE$§W%가 §Y$IDEOLOGY$§W 성향으로 전향합니다.\n
 POP_DOMINANT_ISSUE_EFFECT	daa54eb7fde9	가져옴	dc20166	 주민의 §Y$PERCENTAGE$§W%가 §Y$ISSUE$§W에 관심을 갖습니다.\n
 INHERIT	f64b29e5663e	가져옴	dc20166	 §Y$WHO$§W(을)를 계승합니다.\n
@@ -1218,8 +1218,8 @@ POP_NOT_OF_CULTURE	7d713f0980eb	가져옴	dc20166	$WHAT$에 속하지 않습니�
 POP_NOT_OF_RELIGION	7d713f0980eb	가져옴	dc20166	$WHAT$(을)를 믿지 않습니다.
 MODIFIER_ADDED	9946894348c4	가져옴	dc20166	$WHERE$(은)는 §Y$DATE$§W까지 '§Y$WHAT$§W' 모디파이어를 갖습니다, 해당 모디파이어는 다음의 효과를 가져옵니다:\n$EFFECT$\n\n
 ALL_POPS_IN	c64bd510dc99	가져옴	dc20166	 $LOC$의 모든 인구는 다음 효과를 받습니다
-ALL_POPS_IN_THAT	88a6140d18f6	가져옴	dc20166	 $LOC$의 모든 인구는 다음 효과를 받습니다\n
-ALL_COUNTRIES_THAT_EFF	fa824f297ab7	가져옴	dc20166	 전체 국가:
+ALL_POPS_IN_THAT	88a6140d18f6	검수	dc20166	 §Y$LOC$§W의 인구 중 다음 [조건]에 맞는 모든 인구:
+ALL_COUNTRIES_THAT_EFF	fa824f297ab7	검수	dc20166	 다음 [조건]에 맞는 모든 국가:
 AND_TRIGGER_STARTS	2a95a5cc623d	가져옴	dc20166	다음 조건을 충족 
 OR_TRIGGER_STARTS	7ab87729ec18	가져옴	dc20166	다음 중 하나에 해당하는 경우
 OR_TRIG_SHORT	b1685263465e	가져옴	dc20166	 어느 하나
@@ -1235,7 +1235,7 @@ BADBOY_EFFECT	3d9100592167	가져옴	dc20166	 악명: $DIRECTION$ $VALUE$합니�
 SCHOOL_EFFECT	38c9550e1fa7	가져옴	dc20166	 학파를 §Y$NAME$§W(으)로 변경합니다!\n
 TECHNOLOGYVIEW_ADMINISTRATION	e7342eacdc72	가져옴	dc20166	행정: 
 ENABLE_BUILDING_TECH	67d569dbe5ef	가져옴	dc20166	허용됨:
-ANY_OWNED_LIMITED	91b835b126bd	가져옴	dc20166	 임의 지역\n
+ANY_OWNED_LIMITED	91b835b126bd	검수	dc20166	 다음 [조건]에 맞는 모든 지방:\n
 ACTIVATE_GOODS	6d2432aa82f7	가져옴	dc20166	활성화: 
 INFLUENCE_CHANGE_SHORT	80be7151870e	가져옴	dc20166	 §Y$PASSIVE$§W에게 영향력을 $MUCH$ 투사합니다.\n
 HAVE_DIPLOMATIC_RELATION	78dcbebb22b9	가져옴	dc20166	다음 관계: 

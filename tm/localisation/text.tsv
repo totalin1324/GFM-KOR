@@ -6303,7 +6303,7 @@ HAVE_NOT_THE_LEADER	62e31c2f5629	가져옴	dc20166	다음 지휘관이 없습니
 HAVE_THE_LEADER	4f238d2182bc	가져옴	dc20166	다음 지휘관이 있습니다.: 
 HAVE_ALLIANCE_WITH	98f75de18d85	가져옴	dc20166	다음 국가와 동맹입니다. :
 PROVINCE_IS_NOT	6c3cd957f434	가져옴	dc20166	다음 지역이 아닙니다: 
-PROVINCE_IS	0f2668bb298e	가져옴	dc20166	다음 지역입니다:
+PROVINCE_IS	0f2668bb298e	검수	dc20166	해당 지방: 
 LESS_THAN	8fc2a9b810fd	가져옴	dc20166	다음보다 적습니다: 
 GREATER_THAN	f41b527abf86	가져옴	dc20166	다음보다 많습니다: 
 HAVE_MORE_MANPOWER_THEN_MAXIMUM	03e15a67b384	가져옴	dc20166	최대 인력에 도달했습니다.
