@@ -6343,7 +6343,7 @@ VARIABLE	f69d18c4edf7	가져옴	dc20166	변수
 IS_GREATER_THAN	80c295eab1bb	가져옴	dc20166	다음보다 큽니다: 
 IS_EQUAL_OR_LESS_THAN	2727f475406b	가져옴	dc20166	다음과 같거나 적습니다: 
 RANDOM_EFFECT	c0cba7c172d1	가져옴	dc20166	 §Y$CHANCE$§W%의 확률로
-RANDOM_LIST_EFFECT	7ec5affe1f6a	가져옴	dc20166	 다음 §Y$SIZE$§W개 중 하나가 발생합니다.:\n
+RANDOM_LIST_EFFECT	7ec5affe1f6a	검수	dc20166	 다음 §Y$SIZE$§W개 중 하나가 발생합니다:\n
 ANY_PROVINCE_STARTS	f5722d54bf9c	가져옴	dc20166	소유국 중 하나
 OUR_RULER	c85142538f1d	가져옴	dc20166	우리의 통치자
 THEIR_RULER	d5ab12d3b849	가져옴	dc20166	그들의 통치자

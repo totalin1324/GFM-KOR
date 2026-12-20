@@ -1218,7 +1218,7 @@ POP_NOT_OF_CULTURE	7d713f0980eb	가져옴	dc20166	$WHAT$에 속하지 않습니�
 POP_NOT_OF_RELIGION	7d713f0980eb	가져옴	dc20166	$WHAT$(을)를 믿지 않습니다.
 MODIFIER_ADDED	9946894348c4	가져옴	dc20166	$WHERE$(은)는 §Y$DATE$§W까지 '§Y$WHAT$§W' 모디파이어를 갖습니다, 해당 모디파이어는 다음의 효과를 가져옵니다:\n$EFFECT$\n\n
 ALL_POPS_IN	c64bd510dc99	가져옴	dc20166	 $LOC$의 모든 인구는 다음 효과를 받습니다
-ALL_POPS_IN_THAT	88a6140d18f6	검수	dc20166	 §Y$LOC$§W의 인구 중 다음 [조건]에 맞는 모든 인구:
+ALL_POPS_IN_THAT	88a6140d18f6	검수	dc20166	 §Y$LOC$§W의 인구 중 다음 [조건]에 맞는 모든 인구
 ALL_COUNTRIES_THAT_EFF	fa824f297ab7	검수	dc20166	 다음 [조건]에 맞는 모든 국가:
 AND_TRIGGER_STARTS	2a95a5cc623d	가져옴	dc20166	다음 조건을 충족 
 OR_TRIGGER_STARTS	7ab87729ec18	가져옴	dc20166	다음 중 하나에 해당하는 경우
