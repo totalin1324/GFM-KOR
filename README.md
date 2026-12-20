@@ -2,7 +2,7 @@
 
 Victoria II 모드 [Greater Flavor Mod](https://github.com/Historical-Expansion-Mod/Greater-Flavor-Mod)(GFM)의 한국어 번역입니다. 원본 GFM 위에 얹어 쓰는 모드로, 원본과 달라진 파일만 담습니다.
 
-- 기준 원본: GFM 커밋 `856a1727`
+- 기준 원본: GFM 커밋 `856a1727` (2026-12-20)
 - 서브모드 Fantasy Formables, Fluff Decisions, Unofficial Patch도 한글판이 따로 있습니다
 
 > 내려받기: [Releases](https://github.com/totalin1324/GFM-KOR/releases)에서 zip을 받습니다(본편 `GFM_Korean.zip`, 서브모드를 쓰면 그 한글판 zip도).
