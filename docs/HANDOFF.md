@@ -24,7 +24,9 @@
 - (제안) any_land_province "육지:"(영어 "Land:")를 "모든 육지 지방:"으로 풀지
 
 ## 바로 다음 할 일
-- 원본 갱신 따라가기(`docs/plan.md` 갱신 절차), `docs/status.md` 미룸 항목
+- 원본 갱신 따라가기(`docs/plan.md` 갱신 절차, **2주에 한 번**·2026-12-22 사용자). 2026-12-22 fetch 기준 `856a1727` 뒤 15커밋(`350d97f1`) 대기, 아직 pull 안 함
+- `docs/status.md` 미룸 항목
+- 경제 모드는 별도 저장소 `~/projects/GFM-Economic`(같은 GFM 원본 사본을 씀)
 - 추천 effort: **low**
 
 ## 참고
