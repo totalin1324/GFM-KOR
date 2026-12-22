@@ -2,6 +2,7 @@
 
 ## 세션·계획
 - 세션 시작 시 `~/projects/Greater-Flavor-Mod`에서 `git fetch` 후 새 커밋 유무를 보고. pull은 사용자 확인 후
+- 원본 pull은 2주에 한 번(`docs/plan.md` 갱신 절차). `~/projects/Greater-Flavor-Mod`는 `~/projects/GFM-Economic`도 함께 쓰므로 pull하면 그쪽 기준도 바뀐다
 - pull 뒤 원본에서 지워지거나 다른 파일로 옮겨 간 키는 옛 파일의 저장소 줄을 지운다(남으면 `build.py` 검사가 멈춤)
 - 단계 순서·범위 변경 제안은 `docs/plan.md`의 해당 단계를 읽고 근거로 든다. 가정으로 제안하지 않는다
 - 시험용으로만 정한 결정이 `tools/build.py`에 들어갔는지 확인한다(세션 11: 결정 6이 임시 스크립트에만 있었음)
