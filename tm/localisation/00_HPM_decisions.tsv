@@ -1678,7 +1678,7 @@ fsa_enact_radical_reconstruction_title	2912345a5cd1	가져옴	dc20166	급진적 
 fsa_enact_radical_reconstruction_desc	05368318ebc6	가져옴	dc20166	자유미국과의 전쟁에서 이겼으니 북부의 질서를 회복해야 할 때입니다. 양키의 민족주의를 억압해야 하며 혼돈의 재림을 방지할 정책들 또한 제정해야 합니다.
 restore_the_union_title	f6b4eeea92c4	가져옴	dc20166	미합중국 복원
 restore_the_union_desc	dcca2c1dd600	가져옴	dc20166	한 때 분열됐던 미국을 복구해 건국의 아버지들의 진정한 독립 정신을 이어나가는 것이 지금의 명백한 운명입니다.
-restore_washington_capital_title	e36d965da94c	가져옴	dc20166	워싱턴 D.
+restore_washington_capital_title	e36d965da94c	검수	dc20166	워싱턴으로 천도
 restore_washington_capital_desc	e1698c475e41	기계	claude-opus	미국의 수도는 마땅히 워싱턴 D.C.에 있어야 합니다. 이제 그곳이 우리의 통제 아래 들어왔으니, 그곳을 연방의 중심으로 복원하는 상징적인 조치를 취하여 미국의 힘을 증명해야 합니다.
 restore_richmond_capital_title	8a889c813069	가져옴	dc20166	리치먼드 천도
 restore_richmond_capital_desc	ac77a8a22047	가져옴	dc20166	자유미국의 적법한 수도는 버지니아주 리치먼드입니다. 이제 우리의 통제하에 있는 그곳을 연방의 중심으로 복원함으로서 남부의 힘을 증명해야 합니다.
