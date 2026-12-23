@@ -1472,7 +1472,7 @@ TECHNOLOGYVIEW_SORT_BY_PERCENT	ac556cf5938d	가져옴	dc20166	완료도
 TECHNOLOGYVIEW_SHOW_FOLDER_TOOLTIP	1c3de2eb83f5	가져옴	dc20166	§Y$FOLDER$§W 관련 기술을 열람합니다.
 TECHNOLOGYVIEW_NO_RESEARCH	5a51d5eaa257	가져옴	dc20166	진행 중인 연구가 없습니다
 TECHNOLOGYVIEW_NO_RESEARCH_TOOLTIP	5a51d5eaa257	가져옴	dc20166	진행 중인 연구가 없습니다
-REMOVE_TECHNOLOGYVIEW_RESEARCH_TOOLTIP	a03bd7b24181	검수	dc20166	§Y$TECH$§W 연구가 진행 중입니다.
+REMOVE_TECHNOLOGYVIEW_RESEARCH_TOOLTIP	a03bd7b24181	검수	dc20166	§Y$TECH$§W 연구가 진행 중입니다.\n 현재 지출대로라면 §Y$DATE$§W에 연구가 완료됩니다.
 TECHNOLOGYVIEW_SORT_BY_TYPE_TOOLTIP	332741cc0e83	가져옴	dc20166	발명 가능한 기술을 분야 순으로 정렬합니다
 TECHNOLOGYVIEW_SORT_BY_NAME_TOOLTIP	7432b32682b0	가져옴	dc20166	발명 가능한 기술을 이름 순으로 정렬합니다
 TECHNOLOGYVIEW_SORT_BY_PERCENT_TOOLTIP	c8cb2bd56a95	가져옴	dc20166	발명 가능한 기술을 발명 가능성 순으로 정렬합니다
@@ -5586,7 +5586,7 @@ SOLMP_NO_SOLDIER_POPS	4f6ca59402c1	가져옴	dc20166	징병 가능한 군인 인
 SOLMP_OVER_RECRUITED	08fca5b5abd7	가져옴	dc20166	더 이상 연대를 편제할 수 없습니다.
 SOLMP_DETAILS	fab2f215b0d5	가져옴	dc20166	이 지역의 군인 인구가 편제된 연대는 §Y$CURRENT$§W개 입니다. 편제 가능한 최대 연대 수는 §Y$ALLOWED$§W개입니다.
 PROVTIP_NAVAL_BASE	24cae97ac3cf	가져옴	dc20166	가장 가까운 해군기지 : 
-COLONIZE_LIFE_RATING	13f75d4b3809	가져옴	dc20166	생활 등급: §R$RATE$.§W Current tech allows colonies where liferating is at least: §Y$TECH$§W
+COLONIZE_LIFE_RATING	13f75d4b3809	검수	dc20166	생활 등급: §R$RATE$§W. 현재 기술로는 생활 등급이 §Y$TECH$§W 이상인 곳에 식민지를 세울 수 있습니다.
 COLONIZE_CLOSEST_BASE_TO_FAR	d844dbcb8473	가져옴	dc20166	근처에 해군기지가 없습니다
 CONFIRM_CREATE_STATE_TITLE	cc9ce1ddb05a	가져옴	dc20166	지역을 창설
 CONFIRM_CREATE_STATE_DESC	f7afd70d434a	가져옴	dc20166	이 식민지를 주로 승격시킵니까? \n 승격시킬 경우 이 지역은 일반지역으로 취급됩니다.  주민에게는 다른 지역 주민과 동등한 권리나 특권이 주어집니다.

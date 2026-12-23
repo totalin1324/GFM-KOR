@@ -128,13 +128,12 @@
 ## 다음 할 일
 - (9단계) 저장소 공개·첫 릴리스 `v2026.12.20`(zip 4개) 완료, GFM 디스코드 관리자에게 링크 보냄(gfm-setup-guide, 세션 31). 라이선스: 도구 코드만 MIT(세션 31 사용자), README에 면책 문구
 - (넘김, 세션 29 사용자) 이름·지명 표기 게임 확인(리플랸드스카야·쿠를랸드스카야 현, 빌나, 북캅카스, 바이에른, 실론, 체로키 인디언령, 숌부르크 선, event 36938, 123811 테신, V2ME 해체 선택지), 베르디안스크(같은 지도 폰트로 베이커시티 확인됨), 서브모드 디시전 창(세션 28 확인), 지방 이름 바꾸는 서브모드 디시전(본편 같은 방식 세션 8 확인), 원장·신문(폰트 연결 확인)
-- (미룸) 튜토리얼 `tut_8c_22` 오역("멈출 힘이 없습니다"가 원문과 반대, 끝 문장 깨짐)
+- (완료, 2026-12-24) 글 오류 4줄 고침(`검수`): `tut_8c_22` 오역, `square_set_timbering_desc` 깨진 글자·뒤에 붙은 영어, `COLONIZE_LIFE_RATING` 뒤 문장 영어, `REMOVE_TECHNOLOGYVIEW_RESEARCH_TOOLTIP` 둘째 문장. 번역 저장소만, 게임 폴더 복사와 배포는 다음 갱신 때
 - (미룸) 툴팁 지방 이름 깨짐: event 32513 툴팁 "캅카스 부왕령이(가) 시야젠에 코어를 얻습니다"가 "젠??"으로 보임(세션 26 게임). 빌드 바이트 `BD C3 BE DF C1 A8`(시야젠)은 정상, 첫 바이트 0xBD가 빠지면 "첸??"처럼 밀림 → 이 툴팁(`NEW_CORE_EFFECT_TAG2`·지방 넘김) 경로에서 0xBD가 빠지는 것으로 추정. 같은 툴팁의 "블라디캅카스"(다른 경로)는 정상. 원본 디시 빌드("GFM KO Test")에서도 그런지, 다른 "시·스" 든 지방도 그런지 확인 필요
 - (넘김, 세션 29) 뒤집힌 조건문 4줄(`HAVE_LESS_MANPOWER_THAN`·`HAVE_MORE_MANPOWER_THAN`·`IS_LAW_TRIGGER`·`IS_NOT_LAW_TRIGGER`): 바닐라 한패를 따름. 그 조건 든 디시전을 보게 되면 확인
 - (미룸) 모델 검사가 잡은 엔진 메시지 조각 28줄(`WARGOAL_THEY_ACCEPT_3`, `TECH_ONCE_1` 등)은 어순 때문에 조각을 옮겨 둔 것으로 보고 그대로 둠. 이상하면 게임 알림 문장으로 확인
 - (완료, 세션 31) **GFM Unofficial Patch** (`GFM Patch v3.05`): 비공식 패치 3.05를 게임에 깔고 "Greater Flavor Mod" + "GFM Unofficial Patch" + "GFM Korean"으로 시험, 전부 정상(사용자). `creatinecore.csv` 34줄 번역·검수, `loc.SUBMODS`에 넣어 사본 `GFM_KOR Patch v3.05`·얹는 모드 `GFM Korean Patch v3.05`(런처 "GFM Korean Unofficial Patch") 빌드. 첫 줄 `PRODUCTION_HIDE_COLONIAL_STATES`(Show/hide colonies)는 게임이 무시하는 첫 줄이라 번역 안 함. 원본이 자주 바뀌니 갱신 때 `changes.py`가 잡음. 게임 폴더에 두 모드 복사(diff 일치), Esc 메뉴 "게임 재시작"으로 얹는 모드가 원본 패치 글을 이김 확인(사용자). 기술 툴팁 유닛 문구는 패치 글이 아니라 바닐라 `ENABLE_UNIT_TECH`
 - (그대로 둠, 세션 28 사용자) 디시전 설명 파란 글씨(`§B`) 8줄(북미 연합·파트리아 그란데 각 둘, 발칸 연방, 메갈리 이데아, 아랍 연합, 새 수도): 디시전 창 설명 칸(`decision_desc`, 높이 130, 이미 최소 폰트 Arial12_kor)에서 "…"로 잘리고, 마우스 설명 창(어두운 빨강)에서는 파란 글씨가 안 보임. 원본 영어도 파란색. 감안하고 둠
 - (미룸) 화면 파일(.gui)에 직접 적힌 영어 중 "Culture" 말고 더 있는지 세기
-- (미룸) 드문 글자 남은 `square_set_timbering_desc`("rock뾦n")
-- (미룸) 디시 줄 일부만 번역된 것: `COLONIZE_LIFE_RATING`(뒤 문장 영어), `REMOVE_TECHNOLOGYVIEW_RESEARCH_TOOLTIP`(둘째 문장 빠짐)
+- (미룸) 한글 줄에 영어 문장이 남은 디시 줄 19개(2026-12-24 검색, 영어 단어 12개 이상 이어진 줄): `create_india_desc`, `HAMBACHFEST1`, `tut_1a_27`, `EVTDESC15120` 등
 - (미룸) 용어집 충돌 176줄: 번역 중 해당 용어가 나올 때 결정
