@@ -122,7 +122,7 @@ turkish_oppression_desc	999db526b25a	가져옴	dc20166	우리는 튀르키예인
 core_when_done	f4bf0a5c3a38	가져옴	dc20166	코어 박기 완료
 any_sea_province	58c23f670b1c	가져옴	dc20166	바다
 any_lake_province	7c5c592ba19c	가져옴	dc20166	호수
-any_land_province	d9df90d8002f	가져옴	dc20166	육지
+any_land_province	d9df90d8002f	검수	dc20166	모든 육지 지방
 ally_china_title	74ce69c3d8c4	가져옴	dc20166	중국과 동맹
 ally_china_desc	96c5402ab6f6	가져옴	dc20166	중국은 서구인들에 대한 전반적인 불신이라는 우리와 유사한 외교 정책을 추구합니다. 우리는 식민지화되는 것을 피했지만, 중국은 운이 좋지 않았습니다. 그들의 항구와 해안 주들은 점차 국제적으로 통치되는 신탁 통치지가 되거나 유럽 열강들에 의해 직접 관리되고 있습니다. 하지만 우리가 그들과 동맹을 맺고 그들의 군사적, 사회적 현대화를 돕는다면, 그들은 유럽에 맞설 수 있을 것입니다. 그리고 함께라면 우리는 번영하고 독립적인 동양의 문지기가 될 수 있을 것입니다.
 EVTNAME1931001	3c2050c7946d	가져옴	dc20166	일본이 우리에게 동맹을 제안함
