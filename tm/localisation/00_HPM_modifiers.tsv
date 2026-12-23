@@ -189,11 +189,11 @@ paralyzed_tsardom_desc	30852930d18b	가져옴	dc20166	정부는 국민이 원하
 missionary_activity	f295f8caf2f5	가져옴	dc20166	선교 활동
 missionary_activity_desc	24996e57685b	가져옴	dc20166	우리나라에서 해외 선교사들이 활동하고 있습니다.
 exploiting_the_land	0beb1f105952	가져옴	dc20166	탐험
-desc_exploiting_the_land	dd6093728dfa	가져옴	dc20166	왕자의 시대(Zemene Mesafint)는 힘들고 위험한 시대입니다. 그래서 모든 통치자들은 비용을 줄이고 가능한 한 주민들로부터 많은 돈을 가져가야 합니다.The time of the Zemene Mesafint is an arduous and perilous time, so all rulers are required to cut costs and take as much money from their population as they can.
+desc_exploiting_the_land	dd6093728dfa	검수	dc20166	왕자의 시대(Zemene Mesafint)는 힘들고 위험한 시대입니다. 그래서 모든 통치자들은 비용을 줄이고 가능한 한 주민들로부터 많은 돈을 가져가야 합니다.
 province_small_immigration_boom	68462d7ac808	가져옴	dc20166	지역 이민 붐
 desc_small_immigration_boom	38ef367bbcd0	가져옴	dc20166	이 지방은 사회,경제적 여건 때문에 이민 붐을 겪고 있습니다.
 disunited_country	85fe7a2bb1b9	가져옴	dc20166	분열된 국가
-disunited_country_desc	a282c4593981	가져옴	dc20166	군벌, 지역주의와 범법자들은 우리 나라를 분열시키려 위협합니다. 우리의 인력과 정부의 노력 중 상당 부분은 오로지 우리나라를 유지하기 위한 것입니다. 우리 지배자는 반항적인 군벌에 군사 작전을 자주 벌입니다.Warlords, regionalism and outlaws threaten to rip our country apart. A good part of our manpower and government efforts are directed exclusively to maintain our country together. Our ruler is frequently in campaign against rebellious warlords.
+disunited_country_desc	a282c4593981	검수	dc20166	군벌, 지역주의와 범법자들은 우리 나라를 분열시키려 위협합니다. 우리의 인력과 정부의 노력 중 상당 부분은 오로지 우리나라를 유지하기 위한 것입니다. 우리 지배자는 반항적인 군벌에 군사 작전을 자주 벌입니다.
 tewodros_reforms	aa923b7e4c9b	가져옴	dc20166	카사 하일루
 tewodros_reforms_desc	4da859d3d6c0	가져옴	dc20166	우리의 현 지배자인 카사 하일루는 최근 가장 훌륭한 전략가입니다. 그러나 그는 또한 변덕스러운데다 범법자였고, 이는 다른 사람들의 눈에 우리나라를 낮추었습니다.
 colonial_museum_of_natural_history	7d0a5f4cc32e	가져옴	dc20166	자연사 박물관
@@ -212,7 +212,7 @@ submarine_warfare	11a18655f212	가져옴	dc20166	잠수함 경쟁
 submarine_warfare_desc	1187f89bec20	가져옴	dc20166	우리는 해군의 기술 혁신을 이끌어 적의 심장부에 공포를 불어넣고 있습니다.
 rancho	77f43625f16f	가져옴	dc20166	캘리포니아 오두막집
 reading	cffa2af0a3a6	가져옴	dc20166	독서
-reading_desc	58659b8026f9	가져옴	dc20166	위대한 문학 작품들이 사람들에게 독서의 영감을 불어넣었습니다. 대중은 교육을 받을지도 모릅니다... 끔찍하군요!A great work of literature inspired the people to read. The masses may become educated... The horror!
+reading_desc	58659b8026f9	검수	dc20166	위대한 문학 작품들이 사람들에게 독서의 영감을 불어넣었습니다. 대중은 교육을 받을지도 모릅니다... 끔찍하군요!
 hague_convention	679547f2786c	가져옴	dc20166	만국평화회의 비준
 hague_convention_desc	42da265bd676	가져옴	dc20166	우리는 세계의 평화와 안정의 시대로 나아가기 위해 만국평화회의에 서명했습니다.
 camillo_cavour	10a518aa7c0c	가져옴	dc20166	카밀로 카보우르
@@ -252,7 +252,7 @@ desc_local_distribution_channels_und_electricity	50e391b54b15	가져옴	dc20166	
 freedom_of_religion	c8de3c963e39	가져옴	dc20166	종교의 자유
 freedom_of_religion_desc	a63d440b5a01	가져옴	dc20166	우리나라에서는 그 누구도 종교를 강요받지 않으며, 소수 종교는 보호를 받습니다.
 repatriation	bf1f48ec348c	가져옴	dc20166	송환
-desc_repatriation	f8f136c4e90a	가져옴	dc20166	난민 캠프, 인구 교환, 대량 추방. 이유가 어떻든 간에 우리는 본국으로 송환할 사람들이 많습니다. 때문에 그들을 위해 더 많은 공간을 확보하고 있습니다.Refugee Camps, population exchanges, mass expulsions. Whatever the reason, we have lots of people to repatriate and because of that we are making more space for them.
+desc_repatriation	f8f136c4e90a	검수	dc20166	난민 캠프, 인구 교환, 대량 추방. 이유가 어떻든 간에 우리는 본국으로 송환할 사람들이 많습니다. 때문에 그들을 위해 더 많은 공간을 확보하고 있습니다.
 gaslights	398e518118e8	가져옴	dc20166	가스등
 gaslights_desc	4ca3ef21fa82	가져옴	dc20166	가스등의 도입은 작은 방이나 큰 공장의 작업장과 같은 공간에 대한 선입견을 깨뜨렸다. 이는 사람들인 더이상 태양에 의존하지 않아도 된다는 것을 의미합니다
 local_nitroglycerin_and_machine_tools	0f6e929627a1	가져옴	dc20166	기계화된 채굴
@@ -301,7 +301,7 @@ congo_company_desc	adf58427f685	가져옴	dc20166	콩고 회사는 콩고의 천
 congo_exploitation	9bf3603797e6	가져옴	dc20166	콩고인 착취
 congo_exploitation_desc	e08848411314	기계	claude-opus	모든 흑인은 이 사람을 적도의 악마로 여겼습니다... 들판에서 죽인 모든 시체의 손을 잘라야 했습니다. 그는 병사마다 잘라 온 손의 수를 확인하고 싶어 했고, 병사들은 손을 바구니에 담아 가져와야 했습니다... 고무 공출을 거부한 마을은 완전히 쓸려 나갔습니다. 젊은 시절 저는 당시 보예카 마을을 지키던 [피에베즈의] 병사 몰릴리가 그물을 가져와 붙잡힌 원주민 열 명을 넣고, 그물에 큰 돌을 매단 뒤 강으로 굴려 떨어뜨리는 것을 보았습니다... 고무가 이런 고통을 낳습니다
 philantropic_work	d17b7cca3691	가져옴	dc20166	박애 사업
-philantropic_work_desc	c79799b2f103	가져옴	dc20166	우리는 이 나라를 문명화하고 토착민들을 돕고 있습니다.We are guiding this nation in the principles of civilizing and helping the natives.
+philantropic_work_desc	c79799b2f103	검수	dc20166	우리는 이 나라를 문명화하고 토착민들을 돕고 있습니다.
 refused_gp_deliberation	6b32156153ba	가져옴	dc20166	강대국에 반항
 refused_gp_deliberation_desc	651bc87bcbd0	가져옴	dc20166	우리는 강대국들의 심의에 반대했습니다. 회의에서 내린 결정을 집행하려는 전쟁의 위협이 다가오고 있지만, 만약 우리가 충분한 시간을 버틸 수 있다면, 그들은 우리가 옳다는 것을 인정할지도 모릅니다.
 the_congo_reform_association	14904a33ab92	가져옴	dc20166	콩고개혁협회

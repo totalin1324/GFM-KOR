@@ -6,7 +6,7 @@ AIREASON_TOO_MANY_CRISIS_WARGOALS	c8076bb53e76	가져옴	dc20166	전쟁목표 �
 AIREASON_NOT_OVERLORD	a5b7e14d9604	가져옴	dc20166	종주국 아님
 INFLUENCE_SPHERE_NEIGHBOUR	918206e54701	가져옴	dc20166	영향권에 속한 인접국
 col_liferate_techs	d54a5b615907	가져옴	dc20166	지역 생활등급 향상기술:
-SOIS_HAS_REBELS_WARNING	b276d78acc79	가져옴	dc20166	반란이 발생한 영향권 국가: §Y$LIST$§WRebels have risen against our Sphere members: §Y$LIST$§W
+SOIS_HAS_REBELS_WARNING	b276d78acc79	검수	dc20166	반란이 발생한 영향권 국가: §Y$LIST$§W
 BP_TOOL_ARROW_MEDIUM_1_DASHED	69f305006d24	가져옴	dc20166	중간 점선 화살표 1
 BP_TOOL_ARROW_MEDIUM_2_DASHED	909252d76101	가져옴	dc20166	중간 점선 화살표 2
 BP_TOOL_ARROW_MEDIUM_3_DASHED	dee1677edc39	가져옴	dc20166	중간 점선 화살표 3

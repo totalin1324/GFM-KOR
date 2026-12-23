@@ -90,7 +90,7 @@ PRESTIGE_PENALTY_ON_LEADER_TRANSFER_DESC	1e7786114eab	가져옴	dc20166	전시�
 REORG_PANEL_BALANCE_UNITS	90eef613042c	가져옴	dc20166	균등 분할
 INVEST_PROJECT_NOT_ENOUGH_MONEY	dd2df4b96628	가져옴	dc20166	§R자금이 부족합니다.§W
 INVEST_PROJECT_SHORTCUT_MAX	8d86136701bc	가져옴	dc20166	§R컨트롤 + 마우스 좌클릭§W으로 해당 건설계획에 최대금액(§Y$AMOUNT$§W)을 투자합니다.
-INVEST_PROJECT_SHORTCUT_MAX_ALL	5da3e891f4ae	가져옴	dc20166	§R쉬프트 + 마우스 좌클릭§W으로 모든 건설계획에 최대금액(§Y$AMOUNT$§W)을 투자합니다.§RShift + Left mouse click§W to invest max amount in all projects. (§Y$AMOUNT$§W§W
+INVEST_PROJECT_SHORTCUT_MAX_ALL	5da3e891f4ae	검수	dc20166	§R쉬프트 + 마우스 좌클릭§W으로 모든 건설계획에 최대금액(§Y¤$AMOUNT$§W)을 투자합니다.
 INVEST_PROJECT_CONFIRM	6183529e266c	가져옴	dc20166	투자
 INVEST_PROJECT_MAX	a95e85aed563	가져옴	dc20166	최대금액
 INVEST_PROJECT_TITLE	55c3c7bc1b49	가져옴	dc20166	"§Y$LOC$§W의 ""§Y$PROJ$§W"" 계획 투자"
@@ -304,7 +304,7 @@ EVTNAME90003	6ba39683713a	가져옴	dc20166	$CB_TARGET_NAME$의 폭군
 EVTDESC90003	f88add2a5f53	가져옴	dc20166	$CB_TARGET_NAME$의 악행에 관한 진실된 사실을 밝혔음에도, $CB_TARGET_NAME$은(는) 자국의 영향권에 속한 빈국들을 도울 계획이 없어보입니다.
 EVTOPTA90003	1e2e0c8532e1	가져옴	dc20166	어리석군!
 EVTNAME90004	a9374687c5a3	가져옴	dc20166	$CB_TARGET_NAME$의 보호
-EVTDESC90004	8884c4975c05	가져옴	dc20166	우리와 같은 강대국의 보호가 없다면 $CB_TARGET_NAME$에 아무일도 벌어지지 않을 것입니다. 단기간 동안 그들이 반감을 가질 수도 있겠지만, 그럼에도 그들을 보호하려면 영향권에 편입해야만 합니다. After all, if they any sense they would be Great powers too.
+EVTDESC90004	8884c4975c05	검수	dc20166	우리와 같은 강대국의 보호가 없다면 $CB_TARGET_NAME$에 무슨 일이든 벌어질 수 있습니다. 단기간 동안 그들이 반감을 가질 수도 있겠지만, 그럼에도 그들을 보호하려면 영향권에 편입해야만 합니다. 애초에 분별이 있는 나라였다면 그들도 강대국이 되었을 것입니다.
 EVTOPTA90004	a8751654fc03	가져옴	dc20166	우리가 여기서 당신들을 돕겠소.
 EVTNAME90005	eade084bb59d	가져옴	dc20166	$CB_TARGET_NAME$에서의 낭패
 EVTOPTA90005	b71f0d40afb3	가져옴	dc20166	옳은 결정이다.

@@ -381,7 +381,7 @@ yes_pre_indust	c3cad5087cd7	가져옴	dc20166	산업적 진보
 no_pre_indust_desc	918c0714fb68	가져옴	dc20166	더이상의 산업은 필요없습니다.
 yes_pre_indust_desc	e35026979594	가져옴	dc20166	외국인 고문들의 도움을 받아 기본적인 공장을 일부 건설합니다. 이것이 산업혁명의 시작이 될 수 있을까요?
 industrial_construction	342a6338b1c5	가져옴	dc20166	건설공사
-industrial_construction_l	342a6338b1c5	가져옴	dc20166	건설공사Industrial Construction
+industrial_construction_l	342a6338b1c5	검수	dc20166	건설공사
 no_industrial_construction	7b350f5d592f	가져옴	dc20166	건설공사 없음
 yes_industrial_construction	342a6338b1c5	가져옴	dc20166	건설공사
 no_industrial_construction_desc	55d6a0335f6a	가져옴	dc20166	선진적 공장이 없습니다.

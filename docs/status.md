@@ -135,5 +135,6 @@
 - (완료, 세션 31) **GFM Unofficial Patch** (`GFM Patch v3.05`): 비공식 패치 3.05를 게임에 깔고 "Greater Flavor Mod" + "GFM Unofficial Patch" + "GFM Korean"으로 시험, 전부 정상(사용자). `creatinecore.csv` 34줄 번역·검수, `loc.SUBMODS`에 넣어 사본 `GFM_KOR Patch v3.05`·얹는 모드 `GFM Korean Patch v3.05`(런처 "GFM Korean Unofficial Patch") 빌드. 첫 줄 `PRODUCTION_HIDE_COLONIAL_STATES`(Show/hide colonies)는 게임이 무시하는 첫 줄이라 번역 안 함. 원본이 자주 바뀌니 갱신 때 `changes.py`가 잡음. 게임 폴더에 두 모드 복사(diff 일치), Esc 메뉴 "게임 재시작"으로 얹는 모드가 원본 패치 글을 이김 확인(사용자). 기술 툴팁 유닛 문구는 패치 글이 아니라 바닐라 `ENABLE_UNIT_TECH`
 - (그대로 둠, 세션 28 사용자) 디시전 설명 파란 글씨(`§B`) 8줄(북미 연합·파트리아 그란데 각 둘, 발칸 연방, 메갈리 이데아, 아랍 연합, 새 수도): 디시전 창 설명 칸(`decision_desc`, 높이 130, 이미 최소 폰트 Arial12_kor)에서 "…"로 잘리고, 마우스 설명 창(어두운 빨강)에서는 파란 글씨가 안 보임. 원본 영어도 파란색. 감안하고 둠
 - (미룸) 화면 파일(.gui)에 직접 적힌 영어 중 "Culture" 말고 더 있는지 세기
-- (미룸) 한글 줄에 영어 문장이 남은 디시 줄 19개(2026-12-24 검색, 영어 단어 12개 이상 이어진 줄): `create_india_desc`, `HAMBACHFEST1`, `tut_1a_27`, `EVTDESC15120` 등
+- (완료, 2026-12-24) 한글 줄에 영어 원문이 붙거나 섞인 디시 줄 72개 고침(`검수`). 일부러 둔 원어(함바흐 축제 독일어 인용, 괄호 병기, 노래 제목)는 그대로. 번역 저장소만, 게임 폴더 복사와 배포는 다음 갱신 때
+- (미룸) `restore_washington_capital_title`이 "워싱턴 D."로 잘려 있음(원문 "Move the Capital to Washington")
 - (미룸) 용어집 충돌 176줄: 번역 중 해당 용어가 나올 때 결정

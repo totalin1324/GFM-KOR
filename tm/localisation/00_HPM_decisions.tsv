@@ -58,7 +58,7 @@ revoke_back_to_africa_act_desc	b254f1b79617	가져옴	dc20166	'아프리카 귀�
 meiji_daijokan_ordinances_title	9a0c3aee8371	가져옴	dc20166	태정관 조례 - 토지개혁
 meiji_daijokan_ordinances_desc	c73255a8af73	가져옴	dc20166	$YEAR$년, $COUNTRY$ 정부는 태정관 조례의 일환으로 토지과세제도의 개편을 발표했습니다. 정부는 당초 개별 농가에 대해 토지 규모를 직접 측정해 세금을 계산한 뒤 그 결과를 지방세무관에게 제출하라고 지시했었습니다. 하지만 예산에서 징수한 세금이 예상에 훨씬 못 미치는 것으로 나타나는 등 측정체계의 정직성과 함께 자주 어려움이 발생했습니다. 해당 조례를 통해 일본은 처음으로 사유지 소유권을 통해 토지 소유권을 인정했습니다. 이전의 토지소유 관행은 모든 토지가 천황의 단독 소유하에 있으며 개별 농민들이 봉건 영주에게서 토지를 빌려 경작할 뿐이라고 명시했었습니다. 이 개혁은 옛 토지제도를 폐지하고 토지 소유자가 토지재산을 담보나 다른 투자의 금융자산으로 사용할 수 있도록 했습니다. 이 법은 몇 세기 전에 제정된 영국 법령 퀴아 엠토레스와 유사하게 일본의 자본주의 발전을 향한 첫걸음 중 하나였습니다.
 create_india_title	d10d745619e1	가져옴	dc20166	인도 자치 허용
-create_india_desc	c0ac7fc0afe9	가져옴	dc20166	인도는 직접적인 식민지로 유지하기에는 너무 크고 귀찮아지고 있습니다. $CAPITAL$에서 몇몇 주요 장관들은 인도 민족주의를 달래기 위해 이들에게 자치를 부여할 것을 제안했습니다. 반면 일부 인도 통치자들은 인도를 통합하지 말고 $COUNTRY$의 보호를 계속해나갈 것을 요청했습니다.India is becoming too big and too troublesome to keep as a direct colony. In $CAPITAL$ a few key ministers proposed that we grant them home rule to placate Indian nationalism - while some local Indian rulers asked not to be integrated in India and continue under the protection of $COUNTRY$.
+create_india_desc	c0ac7fc0afe9	검수	dc20166	인도는 직접적인 식민지로 유지하기에는 너무 크고 귀찮아지고 있습니다. $CAPITAL$에서 몇몇 주요 장관들은 인도 민족주의를 달래기 위해 이들에게 자치를 부여할 것을 제안했습니다. 반면 일부 인도 통치자들은 인도를 통합하지 말고 $COUNTRY$의 보호를 계속해나갈 것을 요청했습니다.
 accept_the_maltese_title	dc50ada85c9b	가져옴	dc20166	볼타 수용
 accept_the_maltese_desc	3ab515d7b9e2	가져옴	dc20166	문화적 유대에도 불구하고 몰타는 오랫동안 영국의 지배를 받아왔습니다. 이제 몰타섬을 소유하고 있으므로 몰타인을 위대한 이탈리아의 일부로 만드는 통합을 시작할 수 있습니다.
 flip_colonial_cores_title	829a9cfe1795	가져옴	dc20166	식민지 본국
@@ -76,9 +76,9 @@ insolvent_ai_debt_gone_desc	3a56eb16fd68	가져옴	dc20166	$COUNTRY$의 재정 �
 insolvent_ai_cant_borrow_title	c114d033019d	가져옴	dc20166	긴급 조치
 insolvent_ai_cant_borrow_desc	a5942a910744	가져옴	dc20166	경제 위기를 해결하려면 엄격한 조치를 취해야 합니다.
 cleaning_after_international_zones_title	4e3bf7cefabf	가져옴	dc20166	$COUNTRY$령 국제 지구의 끝
-cleaning_after_international_zones_desc	89091a1580e3	가져옴	dc20166	우리가 더 많은 영토를 확보한 이후, 우리 나라의 국제 지구는 점점 더 인정받지 못하고 있습니다. 이제 강대국들은 회의를 통해 국제 지구를 폐지했습니다.Ever since we gained more territory, the international zone in our country has been less and less recognize. A congress of the Great Powers now has removed out international zone status.
+cleaning_after_international_zones_desc	89091a1580e3	검수	dc20166	우리가 더 많은 영토를 확보한 이후, 우리 나라의 국제 지구는 점점 더 인정받지 못하고 있습니다. 이제 강대국들은 회의를 통해 국제 지구를 폐지했습니다.
 core_heligoland_title	b6379a11d483	검수	dc20166	$COUNTRY$령 헬골란트 영유권 주장
-core_heligoland_desc	b2ce772ce7bc	검수	dc20166	북해에 위치한 작은 섬 헬골란트는 나폴레옹 전쟁 동안 덴마크의 영토였으나, 전쟁이 끝난 후 1814년 킬 조약을 통해 영국의 소유가 되었습니다. 독일의 통일 후 이 섬은 $COUNTRY$에 대한 희망의 대상이 되었습니다. 이제 이곳이 우리의 손안에 확고히 놓여있으니, 아무도 우리의 영유권 주장을 부인할 수 없습니다.The small North Sea island of Heligoland had become a British possession during the Napoleonic Wars, ceded formally by Denmark in the 1814 Treaty of Kiel. After the Unification of Germany the island became an object of desire for $COUNTRY$, as the few inhabitants of the Island were by and large Germans. Now with it firmly in our hands, no one can deny our claims to Heligoland.
+core_heligoland_desc	b2ce772ce7bc	검수	dc20166	북해에 위치한 작은 섬 헬골란트는 나폴레옹 전쟁 동안 덴마크의 영토였으나, 전쟁이 끝난 후 1814년 킬 조약을 통해 영국의 소유가 되었습니다. 독일의 통일 후 섬의 몇 안 되는 주민 대부분이 독일인이었기에 $COUNTRY$은(는) 이 섬을 탐내게 되었습니다. 이제 이곳이 우리의 손안에 확고히 놓여있으니, 아무도 우리의 영유권 주장을 부인할 수 없습니다.
 von_moltkes_staff_reforms_desc	d20efc9c9e39	가져옴	dc20166	1857년 헬무트 폰 몰트케는 프로이센 총참모장에 임명되자마다 곧 개혁에 착수했습니다. 폰 몰트케가 시행한 사상 중에는 역사학부, 광범한 모의전, 프로이센의 전신/철도망의 목록화 및 연구를 전담하는 특별부서, 그리고 그것들을 전쟁이 났을 때 어떻게 최선으로 사용할지에 관한 것도 포함했습니다. 최종 결과는 프로이센-프랑스 전쟁에서 무렵 프로이센의 총참모부가 유럽에서 가장 효율적이라고 여겨져 프로이센의 방법이 널리 연구되어 해외에서도 채택되었습니다. 몰트케는 이후 30년 동안 프로이센 참모총장 자리를 지켰고, 19세기의 뛰어난 군사 전략가로 유명합니다.
 option_localized_names_title	89d279473417	가져옴	dc20166	지명 현지화
 option_localized_names_desc	51fbbf3e186d	기계	claude-opus	기본적으로 프로빈스 이름은 영어 이름이 있으면 영어 이름을 사용합니다. 항상 현지어 이름을 사용하고 싶다면 이 옵션을 선택하십시오. 이름은 현대 국가의 언어 또는 다수 문화의 언어를 따릅니다. 가급적이면 두 가지가 일치하도록 했습니다. 이 옵션은 아직 제작 중이며 완성되지 않았으므로, 제안해 주시면 반영하겠습니다.
@@ -141,7 +141,7 @@ native_assimilation_act_ended_title	99fa544ec1a3	가져옴	dc20166	통합법 종
 native_assimilation_act_ended_desc	0b66e36d7231	가져옴	dc20166	20년 후, 토착민에 대한 정부의 통합 정책이 개정되고 있습다. 이 결정을 시행함으로써 우리는 그것을 갱신하거나 새로운 정책을 선택할 수 있습니다.
 native_assimilation_act_title	d767b0333248	가져옴	dc20166	원주민의 지위: 통합법
 native_assimilation_act_desc	a85876f6085a	검수	dc20166	"우선, 원주민들이 $COUNTRY$에 동화될 경우에만 동등하게 대우받아야 한다고 주장해야 합니다. 왜냐하면 종교, 출생지 또는 핏줄로 사람을 차별하는 것은 분노를 부르기 때문입니다. 그러나 이것은 개인들이 모든 면에서 $COUNTRY$이(가) 되는 것만을 전제로 합니다. 자신이 $COUNTRY$이(가)며 다른 어떤 것도 아니라고 말하는 사람만이 $COUNTRY$입니다.""\nn$MONARCHTITLE$은(는) $CAPITAL$(으)로 구성된 군중을 대상으로 하며, $COUNTRY$ 사회에 원주민을 통합하는 정부의 정책을 설명합니다. 전통적인 마을들에서 그들을 옮기는 것은 어려울 것이고 시간이 걸릴 수도 있지만, 정부는 원주민들이 모든 면에서 $COUNTRY$이(가) 될 것이라고 결정했습니다."
-native_protection_act_title	9b4ea1ed61eb	가져옴	dc20166	The Natives' Status:보호법
+native_protection_act_title	9b4ea1ed61eb	검수	dc20166	원주민의 지위: 보호법
 native_protection_act_desc	936b0a84ae40	기계	claude-opus	§G악명 5 감소§! $COUNTRY$의 모든 원주민과 모든 원주민 혼혈인 또는 혼혈인의 자녀로서 평소 원주민과 어울려 함께 생활하는 자는 이 법에서 말하는 원주민으로 간주하며, 사건을 심리할 때 재판을 맡은 판사는 달리 충분한 증거가 없는 경우 이 법에 따라 절차가 진행된 자가 원주민인지 아닌지를 자신의 견해와 판단에 따라 결정할 수 있습니다. 누구든지 이 법에 따라 또는 이 법을 이행하기 위해 제정된 규정을 위반하거나, 위원회, 지역 위원회, 원주민 지역 후견인 또는 그 밖의 관리가 이 법이나 해당 규정에 따른 직무를 수행하는 것을 방해하는 경우, 유죄 판결 시 벌금을 물어야 합니다. $MONARCHTITLE$ 각하께서 현 의회에 소집된 $COUNTRY$ 입법 위원회와 입법 의회의 조언과 동의를 얻어 그 권한으로 다음과 같이 제정하노니, $COUNTRY$의 모든 원주민은 국가의 보호를 받으며 $COUNTRY$ 시민으로 간주됩니다.
 native_integration_status_on_title	2a12fd0ab95f	가져옴	dc20166	원주민의 지위
 native_integration_status_on_desc	1e877452f6b0	기계	claude-opus	$COUNTRY$의 식민화 이래로 원주민들은 $COUNTRY$ 사회에서 주변부로 밀려나 있었습니다. 소외되거나 아예 무시당해 온 원주민들은 자신들의 지위에 대해 점점 더 투쟁적으로 변하고 있으며, 다른 나라들도 $COUNTRY$의 원주민들에 대한 우리의 처우에 눈길을 돌리고 있습니다. $CAPITAL$에서는 원주민 처우에 관한 공식 정책을 두고 논의가 오가고 있습니다. 현 상태를 유지해야 할까요? 그들에게 완전한 권리를 부여해야 할까요? 그들을 $COUNTRY$ 문화에 동화시키려 해야 할까요? 아니면 그들을 멸종 직전까지 몰아넣어야 할까요?
@@ -164,7 +164,7 @@ treaty_of_bata_desc	5307df29cbc9	가져옴	dc20166	우리가 비아프라 만에
 colonization_of_fernando_po_title	459d44eaab39	검수	dc20166	비오코의 식민지화
 colonization_of_fernando_po_desc	a55d83225312	기계	claude-opus	비오코는 서부 아프리카 해안에 있는 전략적으로 중요한 섬입니다. 이상적인 위치 덕분에 이 섬은 네덜란드, 포루투갈, 스페인, 그리고 영국을 비롯한 여러 유럽 해군이 탐내 왔습니다. 하지만 안타깝게도 이 섬은 전략적 위치가 이상적인 반면, 서부 아프리카에 '백인의 무덤'이라는 별명을 안겨 준 풍토병이 극심한 적도 지대에 자리하고 있습니다. 그 때문에 많은 정착 시도가 실패로 끝났습니다. 우리 역시 1827년에 이 식민지를 포기하고, 서부 아프리카 노예 무역을 단속하는 전진 기지로 쓰도록 영국에 임대했습니다. 영국은 북부 해안의 항구를 주요 작전 기지로 삼았으며, 훗날 윌리엄 4세가 된 클래런스 공작을 기리기 위해 이 항구의 이름을 포트클래런스로 바꾸었습니다. 질병과 여러 고난에도 불구하고 영국인들은 이 식민지를 되살리는 데 실제로 성공을 거두었습니다. 임대 계약을 철회하기만 하면 이 섬을 되찾을 수 있습니다.
 start_pearl_hunting_title	e575f761d0f5	가져옴	dc20166	인공지능 결정: 진주 제철 시작
-start_pearl_hunting_desc	dd1aad7ffc31	가져옴	dc20166	"""마나마의 원주민과 함께 사는 수많은 이주민들이 있는데, 그들 중 일부는 수 세대에 걸쳐 이곳에 정착했습니다. 이들은 상업이나 진주 양식장을 이용해 다른 나라로부터 이득을 취해왔으며, 여전히 그들 본국의 문화 양식을 거의 그대로 유지하고 있습니다. 따라서 남 페르시아인의 화려한 드레스, 오만의 사프란 얼룩무늬 조끼, 네즈드의 흰색 가운, 바그다드의 줄무늬 가운, 바레인의 가벼운 옷과 청색/붉은색 터번을 두른 흰색 실크 테브, 허리에 바니안 패션을 입었던 옷감 모두 볼 수 있습니다.: 작지만 틀림없는인도인 식민지(주로 구자라트, 쿠치 및 그 주변 지역)의 상인들은 의상과 태도의 모든 특색을 유지하고 잡다한 군중과 섞여 살아갑니다. ""The cities of Bahrain and Doha lie on a crucial trade routes to India and thus enjoy a manner of riches, provisions and prosperity from trade."
+start_pearl_hunting_desc	dd1aad7ffc31	검수	dc20166	"""마나마의 원주민과 함께 사는 수많은 이주민들이 있는데, 그들 중 일부는 수 세대에 걸쳐 이곳에 정착했습니다. 이들은 상업이나 진주 양식장을 이용해 다른 나라로부터 이득을 취해왔으며, 여전히 그들 본국의 문화 양식을 거의 그대로 유지하고 있습니다. 따라서 남 페르시아인의 화려한 드레스, 오만의 사프란 얼룩무늬 조끼, 네즈드의 흰색 가운, 바그다드의 줄무늬 가운, 바레인의 가벼운 옷과 청색/붉은색 터번을 두른 흰색 실크 테브, 허리에 바니안 패션을 입었던 옷감 모두 볼 수 있습니다.: 작지만 틀림없는 인도인 식민지(주로 구자라트, 쿠치 및 그 주변 지역)의 상인들은 의상과 태도의 모든 특색을 유지하고 잡다한 군중과 섞여 살아갑니다."" 바레인과 도하는 인도로 가는 중요한 무역로에 자리해 무역으로 부와 물자, 번영을 누리고 있습니다."
 end_pearl_hunting_title	af861db9e6af	가져옴	dc20166	인공지능 결정: 진주 제철 끝
 end_pearl_hunting_desc	071eaeb58b19	가져옴	dc20166	어떤 좋은 일에도 끝은 있는 법입니다.
 support_french_foreign_legion_desc	99ce09be058d	가져옴	dc20166	'레지옹 에뜨랑제', 우리말로 '외인 군단'은 프랑스 군대의 부대로 국적과 개인적 배경과는 상관없이 신병을 받아들인다는 점에서 독특합니다. 이 군단은 에스파냐의 카를리스타 전쟁, 멕시코에 대한 프랑스의 개입, 카마르 전투, 프로이센-프랑스 전쟁처럼 근대 이후 프랑스와 관련된 거의 모든 분쟁에 참여했습니다. '개인적인 비극, 탄압, 부채 또는 죄에서 벗어나려 알제리 사막의 프랑스 외인부대에 합류한 젊은이'는 19세기에서 상징적이고 오래 지속된 하나의 이미지가 됐습니다. 군단을 홍보하고 신병들을 현수막 아래에 모아야 합니다.
@@ -330,7 +330,7 @@ commodity_boom_colombia_title	dc8e528ad6ee	가져옴	dc20166	남아메리카 원
 commodity_boom_colombia_desc	97a0a4d3acb6	가져옴	dc20166	$COUNTRY$에서 처음으로 커피가 생산되었습니다. 프란시스코 로메로라는 이름의 성직자가 이 나라의 북동부 지역에서 농작물의 전파에 큰 영향을 미친 것으로 알려져 있습니다. 교구민들의 자백을 들은 후, 그는 커피 재배를 참회할 것을 요구했습니다. 이러한 초기 발전에도 불구하고, 커피를 $COUNTRY$ 주력 상품으로 삼아 수출하는 작업은 지금까지 이루어지지 않았습니다. 세계 경제가 지난 몇 십 년 동안 겪은 엄청난 팽창으로 인해, 국제 시장에서 매력적인 기회를 찾을 수 있게 되었습니다. 미국은 세계에서 가장 중요한 커피 소비국이 되었고 독일과 프랑스는 유럽에서 가장 중요한 시장이 되었습니다. 현재의 상황은 우리 나라의 소득을 크게 증가시킬 수 있는 특정 상품의 생산을 장려하고 확장시키는 데 있어 상서로운 상황입니다.
 french_iron_mines_title	55108e472b08	가져옴	dc20166	광산 타협안
 french_iron_mines_desc	29fcf05d1bf9	가져옴	dc20166	노르망디 및 오앙주의 철 광산 발견은 우리나라의 철 생산을 촉진할 수 있습니다. 새로운 기술들은 우리의 철 생산량을 크게 증가시킬 수 있게 해줄 것입니다. 우리에게 필요한 것은 적절한 개인과 새로운 철광산이 개방될 수 있도록 몇 가지 양보하는 것입니다.
-alsace_lorraine_mines_title	81c5c8a4cd03	가져옴	dc20166	메스의 철 유역과 은의 계곡The Ferriferous Basin of Metz and the Silver Valley
+alsace_lorraine_mines_title	81c5c8a4cd03	검수	dc20166	메스의 철 유역과 은의 계곡
 alsace_lorraine_mines_desc	e28610d4de5e	검수	claude-opus	우리나라의 지질학자들이 메스 인근에서 철광 분지를 발견했습니다. 이 분지는 티옹빌-메스-낭시를 잇는 선의 서쪽으로 펼쳐져 있으며, 벨기에-룩셈부르크 국경에서 뇌브메종까지 남북으로 약 100km, 동서로 20-30km에 걸쳐 있습니다. 동시에, 토양 조사 결과 독일어로 마르키르히라 불리는 생트마리오민 인근, 이른바 은의 계곡에 있는 갱도에 풍부한 은 광맥이 있는 것으로 보입니다. 적임자들에게 채굴권을 내준다면, 메스를 $COUNTRY$ 철 생산의 중심지로 만드는 동시에 은의 계곡의 부를 활용할 수 있을 것입니다.
 the_iron_range_title	aa1247288201	가져옴	dc20166	철의 고리
 the_iron_range_desc	2b6f4809ffdc	기계	claude-opus	아이언 레인지는 서부 개척지에 걸쳐 있는 수많은 철광 산지를 가리킵니다. 이 처트질 철광석 매장층은 버밀리언 산지의 경우 선캄브리아대, 메사비와 카유나 산지의 경우 선캄브리아대 중기에 형성되었습니다. 최근 발견된 이 산지들은 다른 철 매장지와 더불어 아메리카 대륙의 철 생산을 크게 끌어올릴 것입니다.
@@ -415,7 +415,7 @@ international_african_association_desc	f1933d4eddbd	검수	dc20166	"콩고 탐�
 the_confederation_is_legitime	2d37f1c13f90	검수	dc20166	라파스 조약 발표
 organize_indian_territory_title	350237086c57	가져옴	dc20166	원주민 보호구역 조직
 organize_indian_territory_desc	4f326288e553	가져옴	dc20166	원주민 제거법의 통과와 그에 따른 재결성으로, 그 지역의 원주민들의 안정과 자치를 증진시키는 방법으로 그 지역을 구성하는 것은 우리의 책임입니다.
-EVT45104OPTA	1a7119c5d80e	가져옴	dc20166	히스파니올라 섬은 뭉쳐야 한다!Hispaniola must be united!
+EVT45104OPTA	1a7119c5d80e	검수	dc20166	히스파니올라 섬은 뭉쳐야 한다!
 EVT45104OPTB	97bf81ae0c30	가져옴	dc20166	산토도밍고로!
 annexation_santo_domingo_title	9e1f09bd3aef	가져옴	dc20166	도미니카 공화국 합병
 annexation_santo_domingo_desc	a1fdf5eaf1e4	가져옴	dc20166	최근 도미니카 공화국의 합병을 요구하는 법안이 상원에서 나왔습니다. 이 작은 나라는 아이티와 섬 하나를 공유하고 있습니다. 아이티는 도미니카의 독립을 격렬하게 반대하며, 이 영토가 아이티의 일부라고 주장하지만 부패와 재정 문제로 어려움을 겪고 있습니다. 이 법안의 가장 열광적인 지지자들 중 일부는 이미 이 나라의 독재자에게 연락을 취했고, 우리가 합병을 위한 국민투표를 할 것이라고 확신했습니다. 하지만, 강대국들은 아마도 책략을 통해 알게 될 것이고, 그러한 합병이 우리에게 이로울 것이라고 우리 자신의 상원을 설득하는 문제가 여전히 존재합니다.

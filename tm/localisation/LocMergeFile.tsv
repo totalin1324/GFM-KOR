@@ -680,7 +680,7 @@ EVTDESC999972	20237243dba8	가져옴	dc20166	케인스 경제학에 대한 믿�
 EVTNAME999971	dab574e24fee	가져옴	dc20166	소비 증가!
 EVTDESC999971	bafc5ad87be3	가져옴	dc20166	신자유주의 이론에 대한 믿음으로 인해 우리나라의 소비가 증가하기 시작했습니다. 현대 자유주의: 무정한 증기 기관. - 새뮤얼 윌버포스
 EVTNAME48300_NEWS_TITLE	70828b8f9ced	가져옴	dc20166	안할트의 공작
-EVTNAME23400_NEWS_TITLE	1cf2101f8713	가져옴	dc20166	국제 올림픽 위원회International Olympic Committee
+EVTNAME23400_NEWS_TITLE	1cf2101f8713	검수	dc20166	국제 올림픽 위원회
 EVTNAME36700_NEWS_TITLE	b7bc31488867	가져옴	dc20166	플랑드르의 사자
 EIC	d0697df68f44	기계	claude-opus	동인도
 EIC_absolute_monarchy	8eb89e7bd637	기계	claude-opus	동인도 제국
@@ -1326,7 +1326,7 @@ inspiring	3276864f6fe0	가져옴	dc20166	격려함
 gallant	55501c19d6f9	가져옴	dc20166	용맹함
 arrogant	be7da16c748b	가져옴	dc20166	오만함
 vainglorious	ea60c28ad244	가져옴	dc20166	자만함
-brutish	2abfa10aa897	가져옴	dc20166	야성적인Brutish
+brutish	2abfa10aa897	검수	dc20166	야성적인
 bigoted	9662a3c09f0b	가져옴	dc20166	고집불통
 impetuous	454dc0626529	가져옴	dc20166	맹렬함
 polite	439f0481945f	가져옴	dc20166	고상함
