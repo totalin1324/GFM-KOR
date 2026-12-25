@@ -11678,11 +11678,11 @@ TECH_ONCE_BTN2	9ce3bd4224c8	가져옴	dc20166	예
 TECH_ONCE_BTN3	dc3decbb9384	가져옴	dc20166	상세
 TECH_REPEAT_SETUP	3cdf4b899771	가져옴	dc20166	우리나라의 기술적 능력이 향상했을 때.
 TECH_REPEAT_HEADER	788ee3e88e66	가져옴	dc20166	기술 개량
-TECH_REPEAT_1	95042083d6c9	가져옴	dc20166	$TYPE$(이)가 진보!
-TECH_REPEAT_2	67738fcb1bae	가져옴	dc20166	$TITLE$, 우리나라의 $TYPE$에 관한 기술 능력이
-TECH_REPEAT_3	588d48d7ff52	가져옴	dc20166	$LEVEL로 향상했습니다.
-TECH_REPEAT_4	df58248c414f	가져옴	dc20166	여기에 따른 이익은, 이하와 같습니다.
-TECH_REPEAT_LOG	90b053b1d6c2	가져옴	dc20166	$TYPE$(이)가 $LEVEL$(으)로 진보
+TECH_REPEAT_1	95042083d6c9	검수	claude-opus	$TYPE$ 진보!
+TECH_REPEAT_2	67738fcb1bae	검수	claude-opus	$TITLE$, 우리나라의 $TYPE$ 기술 능력이 $LEVEL$단계로 향상되어 다음과 같은 이익을 얻습니다.
+TECH_REPEAT_3	588d48d7ff52	검수	claude-opus	$EFFECT$
+TECH_REPEAT_4	df58248c414f	검수	claude-opus	*
+TECH_REPEAT_LOG	90b053b1d6c2	검수	claude-opus	$TYPE$이(가) $LEVEL$(으)로 진보
 TECH_REPEAT_BTN1	9ce3bd4224c8	가져옴	dc20166	예
 TECH_REPEAT_BTN2	9ce3bd4224c8	가져옴	dc20166	예
 TECH_REPEAT_BTN3	dc3decbb9384	가져옴	dc20166	상세
