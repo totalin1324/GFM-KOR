@@ -26,11 +26,13 @@ CASES = [  # (망가뜨린 것, 검사, 칸, 바꾸는 법, 로그에 나와야 
     ('폰트에 없는 한글', 'check_tm', 'ko', lambda s: s + '뷁', KEY + '\t.*범위 밖 한글'),
     ('$ 하나 빠짐', 'check_tm', 'ko', lambda s: s.replace('$', '', 1), KEY + r'\t.*\$ 짝'),
     ('$PERC$ 뒤 %', 'check_tm', 'ko', lambda s: s + ' $PERC$%', KEY + r'\t.*\$PERC\$ 뒤 %'),
+    ('한글 사이 ?', 'check_tm', 'ko', lambda s: s + ' 퀴?g 카이나르자', KEY + '\t.*깨진 글자'),
+    ('깨진 기호 ´', 'check_tm', 'ko', lambda s: s + ' 됐습니´', KEY + '\t.*깨진 글자'),
     ('변수 빠짐', 'check_tm', 'ko', lambda s: re.sub(r'\$\w+\$', '', s), '의심.*' + KEY + r'\t.*변수'),
     ('색상 코드 빠짐', 'check_tm', 'ko', lambda s: s + '§Y', '의심.*' + KEY + r'\t.*색상 코드'),
     # 대조(None): 이 줄이 걸리면 안 됨
     ('안 망가뜨림', 'check_tm', 'ko', lambda s: s, None),
-    ('금액 $300,000', 'check_tm', 'ko', lambda s: s + ' $300,000의 수수료', None),
+    ('정상 물음표', 'check_tm', 'ko', lambda s: s + ' 정말인가? "그런가?" (왜?)', None),
 ]
 
 

@@ -1,7 +1,7 @@
 """번역 저장소 검사: build.py가 통과시키지만 게임에서 깨지는 글을 찾는다. 저장소는 건드리지 않는다.
 
 사용: python3 tools/check_tm.py [기준 커밋, 기본 마지막 릴리스 태그]
-  실패 — 전체 줄: 한자, 폰트 범위 밖 한글, 짝 안 맞는 $, $PERC$ 뒤 %.
+  실패 — 전체 줄: 한자, 폰트 범위 밖 한글, 짝 안 맞는 $, $PERC$ 뒤 %, 글자 사이 ?·깨진 기호.
   의심 — 기준 커밋 뒤 바뀐 줄만: 영어와 변수·색상 코드·줄바꿈·¤·용어가 다른 곳(translate.check). 옛 줄은 일부러 다르게 둔 것이 많아 뺀다.
 출력: 실패|의심<TAB>파일<TAB>키<TAB>사유. 실패가 있으면 종료 코드 1. 의심은 사람이 읽고 판단한다.
 """
@@ -13,13 +13,12 @@ import sys
 
 from loc import GFM, HANGUL, SUBMODS, TM, entries, first_read, fold, mod_tm, read_tm
 from script import targets
-from translate import VAR, check, english
+from translate import check, english
 
 ROOT = os.path.dirname(TM)
 PERC = re.compile(r'\$PERC\$(§.)?%')
-# 예외: 숫자 앞 `$`는 변수 기호가 아니라 금액이라 짝을 세지 않는다. EVTDESC810003 "$300,000의 일회성 수수료"
-# (원문은 게임 화폐 "300,000¤"인데 디시 번역이 $로 적음. 고치지 않기로 함, 2026-12-25 사용자)
-MONEY = re.compile(r'(?<!\w)\$(?=\d)')
+# 글자가 깨져 남은 자국: 글자·변수 바로 앞의 ?(퀴?g, 천연자원?금, ?$ACTOR$?의), 이어진 ??, 괄호 앞 외국어 ?(Łod?), 기호 ´ ¸, °?
+MOJIBAKE = re.compile(r'\?(?=[가-힣A-Za-z$?])|[A-Za-z]+\?(?=\))|[´¸]|°\?')
 
 
 def broken(en, ko):
@@ -29,10 +28,13 @@ def broken(en, ko):
         why.append('한자')
     if any('가' <= ch <= '힣' and not HANGUL.fullmatch(ch.encode('cp949')) for ch in ko):
         why.append('범위 밖 한글')
-    if (ko.count('$') - len(MONEY.findall(VAR.sub('', ko)))) % 2 and not en.count('$') % 2:
+    if ko.count('$') % 2 and not en.count('$') % 2:
         why.append('$ 짝')
     if PERC.search(ko) and not PERC.search(en):
         why.append('$PERC$ 뒤 %')
+    # 원문에도 있는 외국어 물음(Vaterland?)은 뺀다
+    if len([m for m in MOJIBAKE.findall(ko) if len(m) < 3 or m not in en]) > len(MOJIBAKE.findall(en)):
+        why.append('깨진 글자')
     return why
 
 
