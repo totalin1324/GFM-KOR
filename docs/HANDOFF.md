@@ -13,6 +13,22 @@
 - 확인은 임시 폴더 시험 빌드까지(깨진 글자 0, 변경됨 0줄). 게임 화면은 안 봄
 - **아직 반영 안 된 곳:** 저장소 `build/`, 게임 폴더, 릴리스 zip(`v2026.12.20`)은 예전 글. 세션 31 뒤에 고친 "모든 육지 지방"과 함께 다음 갱신 때 반영
 
+## 고칠 것
+`tools/check_tm.py`를 돌리면 아래 1번의 56줄이 "깨진 글자"로 나온다. 모두 고치기 전에 표로 보여주고 사용자 확인을 받는다.
+
+1. 깨진 글자 56줄
+   - (a) 양쪽을 `?`가 감싼 32줄(모두 `text`, 예: `?$ACTOR$?의`): 양쪽 `?`를 지우는 규칙으로 한 번에. 진짜 물음표인 줄은 빼고, 적용 전에 전부 보여주기
+     - `DIPLOMACY_FILTER_NEIGHBOURS_TOOLTIP` `DIPLOMACY_FILTER_ENEMIES_TOOLTIP` `DIPLOMACY_FILTER_ALLIES_TOOLTIP` `PRODUCTION_TOGGLE_FILTER_TOOLTIP` `BECOME`
+     - `ALLIANCE_WE_ACCEPT_3` `ALLIANCE_WE_DECLINE_4` `ALLIANCE_OTHER_ACCEPT_3` `ALLIANCE_OTHER_ACCEPT_4` `CANCELALLIANCE_THEY_ACCEPT_3` `CANCELALLIANCE_OTHER_ACCEPT_3` `REMOVE_CALLALLY_WE_ACCEPT_4` `REMOVE_CALLALLY_OTHER_ACCEPT_3` `CALLALLY_OTHER_DECLINE_3`
+     - `ASKMILITARYACCESS_OTHER_ACCEPT_4` `ASKMILITARYACCESS_OTHER_ACCEPT_6` `ASKMILITARYACCESS_WE_DECLINE_4` `ASKMILITARYACCESS_WE_DECLINE_6` `ASKMILITARYACCESS_OTHER_DECLINE_4` `CANCELASKMILITARYACCESS_OTHER_ACCEPT_4` `GIVEMILITARYACCESS_OTHER_ACCEPT_4` `GIVEMILITARYACCESS_OTHER_DECLINE_4`
+     - `REMOVEFROMSPHERE_WE_ACCEPT_LOG` `REMOVEFROMSPHERE_THEY_ACCEPT_4` `DISCREDIT_THEY_ACCEPT_2` `INCREASEOPINION_THEY_ACCEPT_2` `DECREASEOPINION_THEY_ACCEPT_6` `DECREASEOPINION_WE_ACCEPT_6` `EXPELADVISORS_WE_ACCEPT_3` `WARSUBSIDIES_THEY_ACCEPT_5` `WARSUBSIDIES_WE_ACCEPT_5` `CANCEL_WARSUBSIDIES_OTHER_ACCEPT_4`
+   - (b) 글자가 사라진 14줄(예: `스??힐리`): 원문을 보고 표로
+     - `LFD` `SWA` `treaty_of_kutahya_title` `EVTNAME31281` `EVTNAME31285` `choshu_five_desc` `EVTDESC187922` `EVTDESC700001` `EVTDESC1905301_NEWS_LONG` `EVTDESC31308` `some_fake_ANY_57` `REMOVE_EVTOPTB14010` `REMOVE_EVTDESC17070` `REMOVE_GUNBOAT_WE_ACCEPT_LOG`
+   - (c) 외국어 악센트가 깨진 10줄(예: `G?n?ral`): 게임 폰트가 악센트 글자를 표시하는지 먼저 확인하고, 안 되면 한글 표기로. 참고: `docs/plan.md` 결정 7에 한패 DLL 아래서 악센트 글자가 사라진다는 2026-12-03 게임 확인이 있고, 빌드가 악센트를 ASCII로 바꾼다
+     - `brz_cabinda` `EVTNEWS23222_short` `EVTDESC203701` `goldendesc` `EVTDESC131512` `EVTDESC120013` `EVTDESC900022` `EVTDESC900023` `EVTDESC743342` `war_minister_boulanger_desc`
+2. `AGRESSION_WAR_NAME_COMMUNISM`의 변수 오타 `$SECON_COUNTRY$` → `$SECOND_COUNTRY$`. 원본 어디에도 없는 변수 이름을 잡는 검사를 `tools/check_tm.py`에, 예시를 `.claude/skills/verify/prove.py`에 추가
+3. `TECH_ONCE_1`~`TECH_ONCE_3` 수정표: `$EFFECT$`가 빠지고 `$TYPE$`가 `_3`에 있음(같은 꼴이던 `TECH_REPEAT`는 원문 변수에 맞춰 고침)
+
 ## 막힌 곳
 - event 32513 툴팁 "시야젠"이 "젠??"으로 보임(빌드 바이트 정상, 게임 쪽 경로로 추정). 배포 안 막아 미룸
 - 이전부터: 지방 이벤트 콘솔 실행 시 `$PROVINCENAME$` 빈칸(정상), `event 566777744` 원본에서도 튕김
