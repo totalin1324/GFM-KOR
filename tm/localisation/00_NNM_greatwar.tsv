@@ -21,7 +21,7 @@ EVTNAME96014	51830e95fa66	가져옴	dc20166	$FROMCOUNTRY$ 해체
 EVTDESC96014	535924b6dde0	기계	claude-opus	$FROMCOUNTRY$은(는) 전쟁에서 패배를 인정할 수밖에 없었으며, 이제 그 제국의 해체를 논의하기 위한 조약 협상이 시작되었습니다. $FROMCOUNTRY$의 적국으로서 우리는 협상 테이블에 당연히 자리를 얻게 될 것입니다. 적어도 현재 $FROMCOUNTRY$이(가) 차지하고 있는 $COUNTRY$의 영토는 모두 반환되어야 합니다.
 EVTOPTA96014	35b012bbc570	가져옴	dc20166	우리 땅의 반환을 원할 뿐이다.
 EVTNAME96015	7be6e1a4186c	가져옴	dc20166	$COUNTRY$ 해방
-EVTDESC96015	85a81b33bc57	가져옴	dc20166	FROMCOUNTRY$(은)는 전쟁에서 패배해 협상을 할 수 밖에 없었습니다. 그들 제국을 해체하는 조건 중 하나는 식민지들을 우리가 해방시키는 것입니다. 이것은 $FROMCOUNTRY$ 관리들을 식민지에서 추방하고 잠재적으로는 독립국으로 만드는 것을 의미합니다. 다른 선택지로 이를 포기하고 $FROMCOUNTRY$(과)와 긴밀한 관계를 유지할 수도 있습니다.
+EVTDESC96015	85a81b33bc57	검수	dc20166	$FROMCOUNTRY$은(는) 전쟁에서 패배해 협상을 할 수 밖에 없었습니다. 그들 제국을 해체하는 조건 중 하나는 식민지들을 우리가 해방시키는 것입니다. 이것은 $FROMCOUNTRY$ 관리들을 식민지에서 추방하고 잠재적으로는 독립국으로 만드는 것을 의미합니다. 다른 선택지로 이를 포기하고 $FROMCOUNTRY$(과)와 긴밀한 관계를 유지할 수도 있습니다.
 EVTOPTA96015	e0c2bc472e2c	가져옴	dc20166	$COUNTRY$(은)는 해방될 것이다
 EVTOPTB96015	eb0020d51499	가져옴	dc20166	$FROMCOUNTRY$(은)는 우리 동맹이다.
 EVTNAME96016	b8769a28fb71	가져옴	dc20166	$FROMCOUNTRY$ 식민지

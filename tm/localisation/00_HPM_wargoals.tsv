@@ -10,7 +10,7 @@ permanent_colonial_claim	3d2f333fd4e9	가져옴	dc20166	식민지 재정복
 permanent_colonial_claim_short	3d2f333fd4e9	가져옴	dc20166	식민지 재정복
 permanent_colonial_claim_desc	f4f513dbcb1d	가져옴	dc20166	강대국 회담에 따라 정당한 식민지인 §Y주§W를 획득합니다.
 permanent_colonial_claim_setup	c6421671e92c	가져옴	dc20166	$RECIPIENT$에 속한 $STATE$을(를) 획득합니다.
-AGRESSION_WAR_NAME_REPARATIONS	027ec9f94a1e	가져옴	dc20166	$ORDER$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+AGRESSION_WAR_NAME_REPARATIONS	027ec9f94a1e	검수	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
 colonial_conquest	ec21fb120ab3	가져옴	dc20166	제국주의 - 주 요구
 colonial_conquest_desc	3425f818fbb7	기계	claude-opus	우리가 §Y식민지 영유권§W을 주장하는 적의 §Y주§W를 획득합니다. 단, 이로 인해 §R0.5에서 2§W 사이의 무작위 §R악명§W을 얻게 됩니다.
 colonial_conquest_short	1c67c48b1c4a	가져옴	dc20166	$STATE$ 획득
@@ -107,7 +107,7 @@ NORMAL_WAR_RESTORE_AMERICA_NAME	09b66fa62f96	가져옴	dc20166	$ORDER$$FIRST_COU
 AGRESSION_WAR_RESTORE_AMERICA_NAME	09b66fa62f96	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
 NORMAL_WAR_HOLY_LAND_NAME	4fcb02079d02	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 레반트 전쟁
 AGRESSION_WAR_HOLY_LAND_NAME	4fcb02079d02	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 레반트 전쟁
-NORMAL_WAR_BRITISH_RAJ_NAME	fa9b3ed6ffc7	가져옴	dc20166	$ORDER$$ $FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
+NORMAL_WAR_BRITISH_RAJ_NAME	fa9b3ed6ffc7	검수	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
 AGRESSION_WAR_BRITISH_RAJ_NAME	fa9b3ed6ffc7	가져옴	dc20166	$ORDER$$FIRST_COUNTRY$-$SECOND_COUNTRY$ 전쟁
 NORMAL_CIVIL_WAR_NAME_USA_FSA	f695e6ce8991	가져옴	dc20166	$ORDER$미국 내전
 NORMAL_CIVIL_WAR_NAME_USA_CSA	f695e6ce8991	가져옴	dc20166	$ORDER$ 남북전쟁
